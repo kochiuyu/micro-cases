@@ -200,25 +200,10 @@ def main(argv=None):
     counts=module(r/"scripts/sync_collection.py","exp_counts")
     nav=module(r/"scripts/sync_case_navigation.py","exp_nav")
     outputs[r/"index.html"]=counts.render(s,reg)
-    outputs[r/"README.md"]=(r/"README.md").read_text(encoding="utf-8")+"\n## "+code+"\n\n"+str(number)+". ["+x["title"]+"]("+slug+".html)\n"
+    # README.md is a faculty-facing document, not a generated catalog. Do not append case sections or rewrite its wording.
     outputs[r/"docs/case-numbering.md"]=(r/"docs/case-numbering.md").read_text(encoding="utf-8").rstrip()+"\n| "+str(number)+" | "+code+" | ["+slug+".html](../"+slug+".html) | "+x["title"]+" |\n"
     if number>release.BASELINE:
-        readme=r/"README.md"
         numbering=r/"docs/case-numbering.md"
-        snapshot=(f"The collection contains {number} cases. The fifth balanced wave started at 579 cases: 50 in Finance, 49 in Economics and 48 in each of the other ten areas."
-                  if number>release.FIFTH_BASELINE else
-                  f"The collection contains {number} cases. The fourth balanced wave started at 558 cases: 50 in Finance, 48 in Economics and 46 in each of the other ten areas."
-                  if number>release.FOURTH_BASELINE else
-                  f"The collection contains {number} cases. The third balanced wave started at 537 cases: 50 in Finance, 47 in Economics and 44 in each of the other ten areas."
-                  if number>release.THIRD_BASELINE else
-                  f"The collection contains {number} cases. The second balanced wave started at 516 cases: 50 in Finance, 46 in Economics and 42 in each of the other ten areas."
-                  if number>release.SECOND_BASELINE else
-                  f"The collection contains {number} cases. The balanced wave started at 495 cases: 50 in Finance, 45 in Economics and 40 in each of the other ten areas.")
-        outputs[readme], n=re.subn(r"The collection contains \d+ cases[.:][^\n]*?ten areas\.",snapshot,outputs[readme],count=1)
-        require(n==1,"README collection snapshot marker missing")
-        outputs[readme], n=re.subn(r"Identity fixtures protect [^\n]+",
-                                  f"Identity fixtures protect all 579 baseline permanent IDs, area codes and URLs. Earlier snapshots remain unchanged. The builder supports all five balanced waves, through ID {limit}.",outputs[readme],count=1)
-        require(n==1,"README identity note marker missing")
         outputs[numbering], n=re.subn(r"Five further Finance cases (?:bring|brought) the collection to 495, with 50 in FIN, 45 in ECO and 40 in every other area\.",
                                      "Five further Finance cases brought the pre-wave collection to 495, with 50 in FIN, 45 in ECO and 40 in every other area.",outputs[numbering],count=1)
         require(n==1 or "brought the pre-wave collection to 495" in outputs[numbering],"Numbering baseline marker missing")

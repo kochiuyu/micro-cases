@@ -60,8 +60,13 @@ class BuilderTests(unittest.TestCase):
 
     def run_builder(self,write=False):
         self.input.write_text(json.dumps(self.x),encoding='utf-8')
-        with contextlib.redirect_stdout(io.StringIO()):
+        readme=(self.repo/'README.md').read_bytes()
+        stdout=io.StringIO()
+        with contextlib.redirect_stdout(stdout):
             builder.main([str(self.input),'--repo',str(self.repo)]+(['--write'] if write else []))
+        # README.md is faculty-facing. A successful build must not plan or write it.
+        self.assertEqual((self.repo/'README.md').read_bytes(), readme)
+        self.assertNotIn('README.md', {line.strip() for line in stdout.getvalue().splitlines()})
 
     def reject(self,needle):
         before=self.snapshot()
@@ -71,6 +76,15 @@ class BuilderTests(unittest.TestCase):
     def test_dry_run_and_portable_default(self):
         self.assertEqual(builder.ROOT,ROOT)
         before=self.snapshot();self.run_builder();self.assertEqual(before,self.snapshot())
+
+    def test_readme_stays_faculty_document(self):
+        (self.repo/(self.x['slug']+'-scene.jpg')).write_bytes(b'fixture only')
+        before=(self.repo/'README.md').read_text(encoding='utf-8')
+        self.run_builder(write=True)
+        after=(self.repo/'README.md').read_text(encoding='utf-8')
+        self.assertEqual(after, before)
+        self.assertNotIn(self.x['slug'], after)
+        self.assertNotIn('## '+self.x['code'], after)
 
     def test_original_fixture_remains_available(self):
         original=(self.repo/'tests/fixtures/original-case-identities.json').read_bytes()
