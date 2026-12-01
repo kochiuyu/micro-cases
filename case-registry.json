@@ -4972,6 +4972,356 @@
       "slug": "gt-50",
       "area": "Game Theory",
       "title": "Save the order or walk away?"
+    },
+    {
+      "legacy_id": 701,
+      "code": "ECO-51",
+      "slug": "eco-51",
+      "area": "Economics, competition and pricing",
+      "title": "A cheaper train. What happens to the bus?"
+    },
+    {
+      "legacy_id": 702,
+      "code": "ECO-52",
+      "slug": "eco-52",
+      "area": "Economics, competition and pricing",
+      "title": "Two permits, four buyers. Who gets the surplus?"
+    },
+    {
+      "legacy_id": 703,
+      "code": "ECO-53",
+      "slug": "eco-53",
+      "area": "Economics, competition and pricing",
+      "title": "Same output. Do you change the input mix?"
+    },
+    {
+      "legacy_id": 704,
+      "code": "ECO-54",
+      "slug": "eco-54",
+      "area": "Economics, competition and pricing",
+      "title": "Open this week. Leave the lease?"
+    },
+    {
+      "legacy_id": 705,
+      "code": "ECO-55",
+      "slug": "eco-55",
+      "area": "Economics, competition and pricing",
+      "title": "Output held steady. Whose income fell?"
+    },
+    {
+      "legacy_id": 706,
+      "code": "ECO-56",
+      "slug": "eco-56",
+      "area": "Economics, competition and pricing",
+      "title": "Why don’t the real figures add up?"
+    },
+    {
+      "legacy_id": 707,
+      "code": "ECO-57",
+      "slug": "eco-57",
+      "area": "Economics, competition and pricing",
+      "title": "Why did the same prices feel different?"
+    },
+    {
+      "legacy_id": 708,
+      "code": "ECO-58",
+      "slug": "eco-58",
+      "area": "Economics, competition and pricing",
+      "title": "Did unemployment fall because people found work?"
+    },
+    {
+      "legacy_id": 709,
+      "code": "ECO-59",
+      "slug": "eco-59",
+      "area": "Economics, competition and pricing",
+      "title": "More output, less output per hour?"
+    },
+    {
+      "legacy_id": 710,
+      "code": "ECO-60",
+      "slug": "eco-60",
+      "area": "Economics, competition and pricing",
+      "title": "The average grew. Did the middle?"
+    },
+    {
+      "legacy_id": 711,
+      "code": "ECO-61",
+      "slug": "eco-61",
+      "area": "Economics, competition and pricing",
+      "title": "Output is up. Are customers buying?"
+    },
+    {
+      "legacy_id": 712,
+      "code": "ECO-62",
+      "slug": "eco-62",
+      "area": "Economics, competition and pricing",
+      "title": "Did spare capacity disappear?"
+    },
+    {
+      "legacy_id": 713,
+      "code": "ECO-63",
+      "slug": "eco-63",
+      "area": "Economics, competition and pricing",
+      "title": "More openings, still more jobless"
+    },
+    {
+      "legacy_id": 714,
+      "code": "ECO-64",
+      "slug": "eco-64",
+      "area": "Economics, competition and pricing",
+      "title": "The forecast missed. What did it identify?"
+    },
+    {
+      "legacy_id": 715,
+      "code": "ECO-65",
+      "slug": "eco-65",
+      "area": "Economics, competition and pricing",
+      "title": "Prices up, output down. What moved?"
+    },
+    {
+      "legacy_id": 716,
+      "code": "ECO-66",
+      "slug": "eco-66",
+      "area": "Economics, competition and pricing",
+      "title": "The budget slipped. Did policy change?"
+    },
+    {
+      "legacy_id": 717,
+      "code": "ECO-67",
+      "slug": "eco-67",
+      "area": "Economics, competition and pricing",
+      "title": "How much of the boost stays here?"
+    },
+    {
+      "legacy_id": 718,
+      "code": "ECO-68",
+      "slug": "eco-68",
+      "area": "Economics, competition and pricing",
+      "title": "Better targeted, but too late?"
+    },
+    {
+      "legacy_id": 719,
+      "code": "ECO-69",
+      "slug": "eco-69",
+      "area": "Economics, competition and pricing",
+      "title": "Same policy rate, different real stance?"
+    },
+    {
+      "legacy_id": 720,
+      "code": "ECO-70",
+      "slug": "eco-70",
+      "area": "Economics, competition and pricing",
+      "title": "The rate changed. Whose payment changed?"
+    },
+    {
+      "legacy_id": 721,
+      "code": "ECO-71",
+      "slug": "eco-71",
+      "area": "Economics, competition and pricing",
+      "title": "Why would a bank pay above the ceiling?"
+    },
+    {
+      "legacy_id": 722,
+      "code": "ECO-72",
+      "slug": "eco-72",
+      "area": "Economics, competition and pricing",
+      "title": "A cut that can tighten"
+    },
+    {
+      "legacy_id": 723,
+      "code": "ECO-73",
+      "slug": "eco-73",
+      "area": "Economics, competition and pricing",
+      "title": "A bank can run out of cash before it runs out of equity"
+    },
+    {
+      "legacy_id": 724,
+      "code": "ECO-74",
+      "slug": "eco-74",
+      "area": "Economics, competition and pricing",
+      "title": "Did money shrink, or just change pockets?"
+    },
+    {
+      "legacy_id": 725,
+      "code": "ECO-75",
+      "slug": "eco-75",
+      "area": "Economics, competition and pricing",
+      "title": "A bridge loan is not an equity rescue"
+    },
+    {
+      "legacy_id": 726,
+      "code": "ECO-76",
+      "slug": "eco-76",
+      "area": "Economics, competition and pricing",
+      "title": "Swap the maturities, not the size"
+    },
+    {
+      "legacy_id": 727,
+      "code": "ECO-77",
+      "slug": "eco-77",
+      "area": "Economics, competition and pricing",
+      "title": "Lower expected policy rates, higher bond yields?"
+    },
+    {
+      "legacy_id": 728,
+      "code": "ECO-78",
+      "slug": "eco-78",
+      "area": "Economics, competition and pricing",
+      "title": "Released buffer, not released cash"
+    },
+    {
+      "legacy_id": 729,
+      "code": "ECO-79",
+      "slug": "eco-79",
+      "area": "Economics, competition and pricing",
+      "title": "A deficit with a falling debt ratio"
+    },
+    {
+      "legacy_id": 730,
+      "code": "ECO-80",
+      "slug": "eco-80",
+      "area": "Economics, competition and pricing",
+      "title": "The low coupon that comes due first"
+    },
+    {
+      "legacy_id": 731,
+      "code": "ECO-81",
+      "slug": "eco-81",
+      "area": "Economics, competition and pricing",
+      "title": "The missing billion"
+    },
+    {
+      "legacy_id": 732,
+      "code": "ECO-82",
+      "slug": "eco-82",
+      "area": "Economics, competition and pricing",
+      "title": "Everyone is saving more. Is the economy?"
+    },
+    {
+      "legacy_id": 733,
+      "code": "ECO-83",
+      "slug": "eco-83",
+      "area": "Economics, competition and pricing",
+      "title": "Four percent is not the whole answer"
+    },
+    {
+      "legacy_id": 734,
+      "code": "ECO-84",
+      "slug": "eco-84",
+      "area": "Economics, competition and pricing",
+      "title": "Which side is the cash leaving?"
+    },
+    {
+      "legacy_id": 735,
+      "code": "ECO-85",
+      "slug": "eco-85",
+      "area": "Economics, competition and pricing",
+      "title": "Would a float cushion this export shock?"
+    },
+    {
+      "legacy_id": 736,
+      "code": "ECO-86",
+      "slug": "eco-86",
+      "area": "Economics, competition and pricing",
+      "title": "One exchange rate does not tell the whole story"
+    },
+    {
+      "legacy_id": 737,
+      "code": "ECO-87",
+      "slug": "eco-87",
+      "area": "Economics, competition and pricing",
+      "title": "Same foreign debt, different cash squeeze"
+    },
+    {
+      "legacy_id": 738,
+      "code": "ECO-88",
+      "slug": "eco-88",
+      "area": "Economics, competition and pricing",
+      "title": "Better prices, fewer tonnes"
+    },
+    {
+      "legacy_id": 739,
+      "code": "ECO-89",
+      "slug": "eco-89",
+      "area": "Economics, competition and pricing",
+      "title": "How much of the stimulus reaches the neighbour?"
+    },
+    {
+      "legacy_id": 740,
+      "code": "ECO-90",
+      "slug": "eco-90",
+      "area": "Economics, competition and pricing",
+      "title": "Two islands, one harvest pool"
+    },
+    {
+      "legacy_id": 741,
+      "code": "ECO-91",
+      "slug": "eco-91",
+      "area": "Economics, competition and pricing",
+      "title": "More machines, same extra output?"
+    },
+    {
+      "legacy_id": 742,
+      "code": "ECO-92",
+      "slug": "eco-92",
+      "area": "Economics, competition and pricing",
+      "title": "Did industries improve, or did work move?"
+    },
+    {
+      "legacy_id": 743,
+      "code": "ECO-93",
+      "slug": "eco-93",
+      "area": "Economics, competition and pricing",
+      "title": "More older residents, fewer workers?"
+    },
+    {
+      "legacy_id": 744,
+      "code": "ECO-94",
+      "slug": "eco-94",
+      "area": "Economics, competition and pricing",
+      "title": "More workers, more output per person?"
+    },
+    {
+      "legacy_id": 745,
+      "code": "ECO-95",
+      "slug": "eco-95",
+      "area": "Economics, competition and pricing",
+      "title": "Two thousand jobs, enough places to live?"
+    },
+    {
+      "legacy_id": 746,
+      "code": "ECO-96",
+      "slug": "eco-96",
+      "area": "Economics, competition and pricing",
+      "title": "Switch industries now or train first?"
+    },
+    {
+      "legacy_id": 747,
+      "code": "ECO-97",
+      "slug": "eco-97",
+      "area": "Economics, competition and pricing",
+      "title": "Cleaner per unit, but cleaner overall?"
+    },
+    {
+      "legacy_id": 748,
+      "code": "ECO-98",
+      "slug": "eco-98",
+      "area": "Economics, competition and pricing",
+      "title": "Why did care get relatively costlier?"
+    },
+    {
+      "legacy_id": 749,
+      "code": "ECO-99",
+      "slug": "eco-99",
+      "area": "Economics, competition and pricing",
+      "title": "Buy spare capacity or accept outages?"
+    },
+    {
+      "legacy_id": 750,
+      "code": "ECO-100",
+      "slug": "eco-100",
+      "area": "Economics, competition and pricing",
+      "title": "Growing faster, but catching up?"
     }
   ]
 }

@@ -742,3 +742,53 @@ Cases are displayed by teaching area and two-digit sequence, for example `ACC-01
 | 698 | GT-48 | [gt-48.html](../gt-48.html) | Fair stalls, unequal rents |
 | 699 | GT-49 | [gt-49.html](../gt-49.html) | Can a water cap enforce itself? |
 | 700 | GT-50 | [gt-50.html](../gt-50.html) | Save the order or walk away? |
+| 701 | ECO-51 | [eco-51.html](../eco-51.html) | A cheaper train. What happens to the bus? |
+| 702 | ECO-52 | [eco-52.html](../eco-52.html) | Two permits, four buyers. Who gets the surplus? |
+| 703 | ECO-53 | [eco-53.html](../eco-53.html) | Same output. Do you change the input mix? |
+| 704 | ECO-54 | [eco-54.html](../eco-54.html) | Open this week. Leave the lease? |
+| 705 | ECO-55 | [eco-55.html](../eco-55.html) | Output held steady. Whose income fell? |
+| 706 | ECO-56 | [eco-56.html](../eco-56.html) | Why don’t the real figures add up? |
+| 707 | ECO-57 | [eco-57.html](../eco-57.html) | Why did the same prices feel different? |
+| 708 | ECO-58 | [eco-58.html](../eco-58.html) | Did unemployment fall because people found work? |
+| 709 | ECO-59 | [eco-59.html](../eco-59.html) | More output, less output per hour? |
+| 710 | ECO-60 | [eco-60.html](../eco-60.html) | The average grew. Did the middle? |
+| 711 | ECO-61 | [eco-61.html](../eco-61.html) | Output is up. Are customers buying? |
+| 712 | ECO-62 | [eco-62.html](../eco-62.html) | Did spare capacity disappear? |
+| 713 | ECO-63 | [eco-63.html](../eco-63.html) | More openings, still more jobless |
+| 714 | ECO-64 | [eco-64.html](../eco-64.html) | The forecast missed. What did it identify? |
+| 715 | ECO-65 | [eco-65.html](../eco-65.html) | Prices up, output down. What moved? |
+| 716 | ECO-66 | [eco-66.html](../eco-66.html) | The budget slipped. Did policy change? |
+| 717 | ECO-67 | [eco-67.html](../eco-67.html) | How much of the boost stays here? |
+| 718 | ECO-68 | [eco-68.html](../eco-68.html) | Better targeted, but too late? |
+| 719 | ECO-69 | [eco-69.html](../eco-69.html) | Same policy rate, different real stance? |
+| 720 | ECO-70 | [eco-70.html](../eco-70.html) | The rate changed. Whose payment changed? |
+| 721 | ECO-71 | [eco-71.html](../eco-71.html) | Why would a bank pay above the ceiling? |
+| 722 | ECO-72 | [eco-72.html](../eco-72.html) | A cut that can tighten |
+| 723 | ECO-73 | [eco-73.html](../eco-73.html) | A bank can run out of cash before it runs out of equity |
+| 724 | ECO-74 | [eco-74.html](../eco-74.html) | Did money shrink, or just change pockets? |
+| 725 | ECO-75 | [eco-75.html](../eco-75.html) | A bridge loan is not an equity rescue |
+| 726 | ECO-76 | [eco-76.html](../eco-76.html) | Swap the maturities, not the size |
+| 727 | ECO-77 | [eco-77.html](../eco-77.html) | Lower expected policy rates, higher bond yields? |
+| 728 | ECO-78 | [eco-78.html](../eco-78.html) | Released buffer, not released cash |
+| 729 | ECO-79 | [eco-79.html](../eco-79.html) | A deficit with a falling debt ratio |
+| 730 | ECO-80 | [eco-80.html](../eco-80.html) | The low coupon that comes due first |
+| 731 | ECO-81 | [eco-81.html](../eco-81.html) | The missing billion |
+| 732 | ECO-82 | [eco-82.html](../eco-82.html) | Everyone is saving more. Is the economy? |
+| 733 | ECO-83 | [eco-83.html](../eco-83.html) | Four percent is not the whole answer |
+| 734 | ECO-84 | [eco-84.html](../eco-84.html) | Which side is the cash leaving? |
+| 735 | ECO-85 | [eco-85.html](../eco-85.html) | Would a float cushion this export shock? |
+| 736 | ECO-86 | [eco-86.html](../eco-86.html) | One exchange rate does not tell the whole story |
+| 737 | ECO-87 | [eco-87.html](../eco-87.html) | Same foreign debt, different cash squeeze |
+| 738 | ECO-88 | [eco-88.html](../eco-88.html) | Better prices, fewer tonnes |
+| 739 | ECO-89 | [eco-89.html](../eco-89.html) | How much of the stimulus reaches the neighbour? |
+| 740 | ECO-90 | [eco-90.html](../eco-90.html) | Two islands, one harvest pool |
+| 741 | ECO-91 | [eco-91.html](../eco-91.html) | More machines, same extra output? |
+| 742 | ECO-92 | [eco-92.html](../eco-92.html) | Did industries improve, or did work move? |
+| 743 | ECO-93 | [eco-93.html](../eco-93.html) | More older residents, fewer workers? |
+| 744 | ECO-94 | [eco-94.html](../eco-94.html) | More workers, more output per person? |
+| 745 | ECO-95 | [eco-95.html](../eco-95.html) | Two thousand jobs, enough places to live? |
+| 746 | ECO-96 | [eco-96.html](../eco-96.html) | Switch industries now or train first? |
+| 747 | ECO-97 | [eco-97.html](../eco-97.html) | Cleaner per unit, but cleaner overall? |
+| 748 | ECO-98 | [eco-98.html](../eco-98.html) | Why did care get relatively costlier? |
+| 749 | ECO-99 | [eco-99.html](../eco-99.html) | Buy spare capacity or accept outages? |
+| 750 | ECO-100 | [eco-100.html](../eco-100.html) | Growing faster, but catching up? |

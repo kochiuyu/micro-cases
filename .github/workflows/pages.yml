@@ -39,6 +39,8 @@ jobs:
         run: python3 tests/check_ai_area.py
       - name: Check Game Theory classrooms and language editions
         run: python3 tests/check_game_theory.py
+      - name: Check Microeconomics and Macroeconomics collections
+        run: python3 tests/check_economics_collections.py
       - uses: actions/configure-pages@v5
       - id: pages_artifact
         uses: actions/upload-pages-artifact@v3

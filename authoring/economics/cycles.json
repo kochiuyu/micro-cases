@@ -1,0 +1,912 @@
+[
+  {
+    "id": "MAC-11",
+    "art": {
+      "scene": "Warehouse crew comparing packed shelves with a dispatch sheet"
+    },
+    "sources": [
+      {
+        "title": "BEA, GDP and the Economy: First Quarter 2025, second estimates",
+        "url": "https://apps.bea.gov/scb/issues/2025/06-june/0625-gdp-economy.htm",
+        "en": "Reports inventory contributions separately from final sales.",
+        "hk": "把存貨變動的貢獻與最終銷售分開列示。",
+        "cn": "分别列示存货变动的贡献和最终销售。"
+      },
+      {
+        "title": "BEA, Fourth-quarter 2025 GDP, second estimate",
+        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-4th-quarter-and-year-2025",
+        "en": "Publishes revised GDP and final sales to private domestic purchasers.",
+        "hk": "公布修訂後的本地生產總值及向本地私人買家的最終銷售。",
+        "cn": "发布修订后的国内生产总值及面向国内私人购买者的最终销售。"
+      },
+      {
+        "title": "BEA, 2025 Annual Update of the National Economic Accounts",
+        "url": "https://apps.bea.gov/scb/issues/2025/11-november/1125-nea-annual-update.htm",
+        "en": "Shows how revised national accounts change component contributions.",
+        "hk": "展示國民帳修訂如何改變各項目的增長貢獻。",
+        "cn": "展示国民账户修订如何改变各分项的增长贡献。"
+      },
+      {
+        "title": "HKMA, Briefing to Legislative Council, November 2022",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/about-the-hkma/legislative-council-issues/20221130e2.pdf",
+        "en": "Shows Hong Kong GDP and labour-market indicators alongside voucher disbursement.",
+        "hk": "並列香港本地生產總值、勞工市場指標與消費券派發時間。",
+        "cn": "并列香港本地生产总值、劳动力市场指标和消费券发放时间。"
+      },
+      {
+        "title": "BLS, Employment Dynamics During and After the 2007–2009 Recession",
+        "url": "https://www.bls.gov/opub/ted/2011/ted_20110915_data.htm",
+        "en": "Reports gross job changes and gross worker flows side by side.",
+        "hk": "並列職位增減與僱員流入流出的數據。",
+        "cn": "并列岗位增减与人员流入流出的数据。"
+      }
+    ],
+    "en": {
+      "title": "Output is up. Are customers buying?",
+      "subtitle": "Inventories, final sales and GDP",
+      "anchor": "The US BEA’s June 2025 report showed a larger inventory contribution in its revised first-quarter estimate, alongside weaker growth in final sales to private domestic purchasers.",
+      "context": "In a fictional export hub, quarterly GDP rises from 1,000 to 1,030. Final sales of domestic output fall from 1,000 to 990. All figures use the same constant prices; assume the difference is inventory investment. A regional wholesaler must choose next quarter’s production schedule.",
+      "decision": "What explains the GDP increase, and what should the wholesaler do?",
+      "options": [
+        "Expand in line with measured GDP.",
+        "Keep production steady until orders clarify demand.",
+        "Cut the schedule now to clear stock."
+      ],
+      "reveal": "In the next quarter, final sales rise to 1,010 while factories produce 1,000.",
+      "followup": "Which direction do GDP and sales now move, and how much stock is used?",
+      "takeaway": "Inventory investment rises by 40 as sales fall by 10, so GDP rises by 30. Next quarter inventories fall by 10, GDP falls by 30, and final sales rise by 20. Neither contrast establishes whether the earlier build-up was planned.",
+      "alt": "Workers look at inventory stacked in a warehouse."
+    },
+    "hk": {
+      "title": "產出升了，客戶買多了嗎？",
+      "subtitle": "存貨、最終銷售與本地生產總值",
+      "anchor": "美國經濟分析局在2025年6月公布的第一季修訂數字中，上調了存貨的增長貢獻，但向本地私人買家的最終銷售增長反而下調。",
+      "context": "一個虛構出口港的季度本地生產總值由1,000升至1,030，本地產品的最終銷售卻由1,000跌至990。所有數字以相同的不變價格計算；假設差額全屬存貨投資。一家批發商正編排下季度的生產。",
+      "decision": "甚麼推高了產出？批發商該怎樣排產？",
+      "options": [
+        "按本地生產總值的升幅增產。",
+        "先維持產量，待訂單明朗。",
+        "立即減產，先消化存貨。"
+      ],
+      "reveal": "下季度最終銷售升至1,010，工廠只生產了1,000。",
+      "followup": "產出和銷售各往哪個方向走？用了多少存貨？",
+      "takeaway": "存貨投資增加40，最終銷售減少10，所以產出升30。下季存貨減10，產出跌30，最終銷售卻升20。兩組數字都不能證明先前累積存貨是否出於計劃。",
+      "alt": "員工查看貨倉內堆放的存貨。"
+    },
+    "cn": {
+      "title": "产出上升，顾客买得更多了吗？",
+      "subtitle": "存货、最终销售与国内生产总值",
+      "anchor": "美国经济分析局2025年6月公布的一季度修订数据显示，库存对增长的贡献上调，面向国内私人购买者的最终销售增速却下调。",
+      "context": "一个虚构的出口港季度国内生产总值从1,000升至1,030，本国产品的最终销售却从1,000降至990。各项均按相同不变价格计算，假设差额全部是存货投资。一家批发商正在安排下季度的生产。",
+      "decision": "是什么推高了产出？批发商该怎么排产？",
+      "options": [
+        "按国内生产总值的涨幅增产。",
+        "维持产量，等订单更明朗。",
+        "立即减产，先消化库存。"
+      ],
+      "reveal": "下季度最终销售升到1,010，工厂只生产了1,000。",
+      "followup": "产出和销售分别怎么变？用掉多少库存？",
+      "takeaway": "存货投资增加40，最终销售减少10，所以产出增加30。下季度库存减少10，产出下降30，最终销售反而增加20。两组数据都不能证明此前的积压是否出于主动安排。",
+      "alt": "员工查看仓库里堆放的库存。"
+    }
+  },
+  {
+    "id": "MAC-12",
+    "art": {
+      "scene": "Analysts laying two labelled charts of the same quarter side by side"
+    },
+    "sources": [
+      {
+        "title": "IMF WP 20/24, Measuring Output Gap",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2020/024/article-A001-en.xml",
+        "en": "Compares five methods and tests how estimates are revised.",
+        "hk": "比較五種方法，檢驗估算其後如何修訂。",
+        "cn": "比较五种方法，检验估算结果如何修订。"
+      },
+      {
+        "title": "IMF WP 19/200, Real Time Output Gap Estimates in Europe",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2019/200/article-A001-en.xml",
+        "en": "Tests what output-gap estimates known at the time tell us.",
+        "hk": "檢驗當時可得的產出缺口估算有多少參考價值。",
+        "cn": "检验当时可获得的产出缺口估算有多大参考价值。"
+      },
+      {
+        "title": "IMF WP 13/105, What Is in Your Output Gap?",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2013/105/article-A001-en.xml",
+        "en": "Separates the roles of new data and revised observations.",
+        "hk": "區分最新資料與原有數據修訂的影響。",
+        "cn": "区分新增数据与原有数据修订的影响。"
+      },
+      {
+        "title": "IMF WP 24/251, Output Gap Uncertainty and Fiscal Policy Adjustment",
+        "url": "https://www.elibrary.imf.org/abstract/journals/001/2024/251/article-A001-en.xml",
+        "en": "Studies the consequences of measuring slack in real time.",
+        "hk": "研究即時估算閒置產能對財政決策的影響。",
+        "cn": "研究实时估计经济闲置程度对财政决策的影响。"
+      },
+      {
+        "title": "CBO, Effects of Automatic Stabilizers on the Federal Budget: 2024 to 2034",
+        "url": "https://www.cbo.gov/publication/60970",
+        "en": "Estimates budget movements caused by the cycle alone.",
+        "hk": "估算純粹由經濟周期引起的預算變動。",
+        "cn": "估算单由经济周期引起的预算变动。"
+      }
+    ],
+    "en": {
+      "title": "Did spare capacity disappear?",
+      "subtitle": "Real-time estimates and output gaps",
+      "anchor": "A 2020 IMF working paper compared five measures of the UK output gap using data vintages and found that estimates could be revised substantially.",
+      "context": "In a fictional economy, real GDP is 990 and estimated sustainable output is 1,000. A ministry plans a temporary support measure when the estimated output gap is below −0.5%. The gap is actual minus potential output, divided by potential output. All figures are illustrative.",
+      "decision": "Should the ministry activate the measure or seek more evidence?",
+      "options": [
+        "Trigger it using the current gap estimate.",
+        "Wait for a second estimate and cross-check utilisation.",
+        "Ignore the gap and track GDP growth alone."
+      ],
+      "reveal": "Measured GDP remains 990, but new information leads analysts to revise potential output to 980.",
+      "followup": "Does the rule still trigger? What would you redesign?",
+      "takeaway": "The gap moves from −1.0% to about +1.02% without any change to measured output. A second estimate, corroborating indicators or a buffer can reduce sensitivity to noisy vintages. The current gap is an estimate, not observed slack.",
+      "alt": "A team examines two lines on a revised chart."
+    },
+    "hk": {
+      "title": "閒置產能消失了嗎？",
+      "subtitle": "即時估算與產出缺口",
+      "anchor": "國際貨幣基金組織2020年的一份工作論文，用當時可得的不同期數據，比較英國的五種產出缺口估算，發現其後修訂的幅度可以很大。",
+      "context": "在一個虛構經濟體，實質本地生產總值是990，估計潛在產出是1,000。政府某部門規定，估算產出缺口低於−0.5%便啟動臨時支援。缺口等於實際產出減潛在產出，再除以潛在產出。數字只作示範。",
+      "decision": "部門應立即啟動措施，還是再核實？",
+      "options": [
+        "按目前的缺口估算啟動。",
+        "等第二個估算，並核對產能使用率。",
+        "不看缺口，只看產出增長。"
+      ],
+      "reveal": "實測產出仍是990，但新資料令分析員把潛在產出修訂至980。",
+      "followup": "規則還會啟動措施嗎？你會改哪一部分？",
+      "takeaway": "缺口由−1.0%變成約+1.02%，實測產出不變。多一項估算、用其他指標核證，或在門檻加設緩衝，都可減少修訂的影響。缺口是估算，並非直接觀察到的閒置產能。",
+      "alt": "團隊檢視修訂後圖表上的兩條線。"
+    },
+    "cn": {
+      "title": "闲置产能消失了吗？",
+      "subtitle": "实时估计与产出缺口",
+      "anchor": "国际货币基金组织2020年的一篇工作论文用各期当时可得的数据比较了英国的五种产出缺口估计，发现事后修订可能很大。",
+      "context": "在一个虚构经济体，实际国内生产总值为990，潜在产出估计为1,000。某部门计划在估计的产出缺口低于−0.5%时启动临时支持。缺口等于实际产出减去潜在产出，再除以潜在产出。数字仅供演练。",
+      "decision": "应马上启动措施，还是补充核实？",
+      "options": [
+        "按当前的缺口估计启动。",
+        "等待第二个估计，交叉核对产能利用率。",
+        "不看缺口，只看产出增速。"
+      ],
+      "reveal": "实测产出仍是990，但新资料让分析人员把潜在产出修订为980。",
+      "followup": "规则还会触发措施吗？你会怎么改？",
+      "takeaway": "缺口从−1.0%转为约+1.02%，实测产出没有变化。增加一个估计、用其他指标验证，或为阈值设缓冲区，都能降低对数据修订的敏感性。缺口是估计值，不是直接测量值。",
+      "alt": "团队查看修订后图表上的两条线。"
+    }
+  },
+  {
+    "id": "MAC-13",
+    "art": {
+      "scene": "Job centre team beside a board of interview appointments"
+    },
+    "sources": [
+      {
+        "title": "BLS, Employment Dynamics During and After the 2007–2009 Recession",
+        "url": "https://www.bls.gov/opub/ted/2011/ted_20110915_data.htm",
+        "en": "Reports gross job changes and gross worker flows side by side.",
+        "hk": "並列職位增減與僱員流入流出的數據。",
+        "cn": "并列岗位增减与人员流入流出的数据。"
+      },
+      {
+        "title": "BLS, Job Openings and Labor Turnover, January 2010",
+        "url": "https://www.bls.gov/news.release/archives/jolts_03092010.htm",
+        "en": "Distinguishes openings, hires and separations in a release.",
+        "hk": "在統計公布中區分職位空缺、招聘及離職。",
+        "cn": "在统计发布中区分职位空缺、招聘及离职。"
+      },
+      {
+        "title": "BLS, Job Openings, Hires, and Separations Return to Prerecession Levels in 2015",
+        "url": "https://www.bls.gov/opub/mlr/2016/article/job-openings-hires-and-separations-return-to-prerecession-levels-in-2015.htm",
+        "en": "Tracks the timing of the recovery in distinct labour indicators.",
+        "hk": "追蹤不同勞工市場指標何時回復。",
+        "cn": "追踪不同劳动力市场指标何时恢复。"
+      },
+      {
+        "title": "HKMA, Briefing to Legislative Council, November 2022",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/about-the-hkma/legislative-council-issues/20221130e2.pdf",
+        "en": "Shows Hong Kong GDP and labour-market indicators alongside voucher disbursement.",
+        "hk": "並列香港本地生產總值、勞工市場指標與消費券派發時間。",
+        "cn": "并列香港本地生产总值、劳动力市场指标和消费券发放时间。"
+      },
+      {
+        "title": "FRBSF, Labor Markets in the Global Financial Crisis",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2013/12/labor-market-global-financial-crisis-okun-law/",
+        "en": "Estimates the output–unemployment relationship across economies.",
+        "hk": "估算各經濟體產出與失業的關係。",
+        "cn": "估算不同经济体产出与失业的关系。"
+      }
+    ],
+    "en": {
+      "title": "More openings, still more jobless",
+      "subtitle": "Labour-market stocks, flows and lags",
+      "anchor": "In September 2011, the US Bureau of Labor Statistics published gross job changes and worker flows showing that hiring and separations evolved differently during the recovery.",
+      "context": "A fictional Asian port has a fixed labour force of 1,000. At quarter start, 50 are unemployed. Vacancies rose from 20 to 35, and shipments are recovering. The job centre must decide whether to end or renew its short-term placement support. Ignore movements into or out of the labour force.",
+      "decision": "Which indicator would you use to decide whether to renew the support?",
+      "options": [
+        "Let rising vacancies trigger an end.",
+        "Renew based on the unemployment rate alone.",
+        "Track hires and separations alongside openings before changing support."
+      ],
+      "reveal": "Only 12 unemployed people found jobs this quarter, while 16 employed workers became unemployed.",
+      "followup": "What is the new unemployment rate? How could vacancies rise at the same time?",
+      "takeaway": "Unemployment rises from 50 to 54, or from 5% to 5.4%. An opening is not a hire; recruitment and matching take time. Neither timing nor these totals establish the cause of the lag.",
+      "alt": "An employment adviser shows a report to a visitor."
+    },
+    "hk": {
+      "title": "職位空缺多了，失業人數卻上升",
+      "subtitle": "勞工市場的存量、流量與滯後",
+      "anchor": "美國勞工統計局在2011年9月並列職位增減與僱員流動數字，顯示經濟復蘇期間招聘和離職走勢並不一致。",
+      "context": "一個虛構亞洲港口有1,000名勞動人口，季初50人失業。職位空缺由20增至35，貨運亦回升。就業中心要決定是否延續短期轉介支援。假設沒有人加入或退出勞動人口。",
+      "decision": "續不續辦，應看哪項指標？",
+      "options": [
+        "職位空缺一上升便停止支援。",
+        "只按失業率決定是否續辦。",
+        "一併查看招聘、離職及空缺，再決定。"
+      ],
+      "reveal": "本季只有12名失業人士找到工作，卻有16名在職人士轉為失業。",
+      "followup": "新失業率是多少？職位空缺為甚麼可以同時增加？",
+      "takeaway": "失業由50增至54人，失業率由5%升至5.4%。有空缺不等於已聘用；招聘和配對需要時間。僅憑這些總數和時間次序，不能確定滯後成因。",
+      "alt": "就業顧問向訪客展示一份報告。"
+    },
+    "cn": {
+      "title": "职位空缺增多，失业人数却上升",
+      "subtitle": "劳动力市场的存量、流量与滞后",
+      "anchor": "美国劳工统计局2011年9月并列发布岗位增减和人员流动数据，显示复苏期间招聘和离职的变化并不同步。",
+      "context": "一个虚构的亚洲港口有1,000名劳动力，季初50人失业。职位空缺从20增至35，货运也在恢复。就业中心要决定是否延续短期就业对接服务。假设无人进入或退出劳动力队伍。",
+      "decision": "要不要延续服务，应依据哪个指标？",
+      "options": [
+        "职位空缺一上升就停止服务。",
+        "只根据失业率决定是否续办。",
+        "一起查看招聘、离职和空缺再决定。"
+      ],
+      "reveal": "本季度只有12名失业人员找到工作，却有16名在职人员转为失业。",
+      "followup": "新的失业率是多少？为什么职位空缺同时增加？",
+      "takeaway": "失业人数由50增至54，失业率由5%升至5.4%。有空缺不等于已经招到人，招聘和匹配都需要时间。仅凭这些总数和时间先后，不能确定滞后的原因。",
+      "alt": "就业顾问向访客展示一份报告。"
+    }
+  },
+  {
+    "id": "MAC-14",
+    "art": {
+      "scene": "Forecasters checking a scatter plot and a freshly revised statistics sheet"
+    },
+    "sources": [
+      {
+        "title": "Boston Fed, Do Real-Time Okun’s Law Errors Predict GDP Data Revisions?",
+        "url": "https://www.bostonfed.org/publications/research-department-working-paper/2013/do-realtime-okuns-law-errors-predict-gdp-data-revisions.aspx",
+        "en": "Tests whether real-time Okun residuals anticipate GDP revisions.",
+        "hk": "檢驗即時奧肯定律殘差能否預示本地生產總值修訂。",
+        "cn": "检验实时奥肯定律残差能否预示国内生产总值修订。"
+      },
+      {
+        "title": "FRBSF, Labor Markets in the Global Financial Crisis",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2013/12/labor-market-global-financial-crisis-okun-law/",
+        "en": "Estimates the output–unemployment relationship across economies.",
+        "hk": "估算各經濟體產出與失業的關係。",
+        "cn": "估算不同经济体产出与失业的关系。"
+      },
+      {
+        "title": "FRBSF, Okun’s Law and the Unemployment Surprise of 2009",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2010/03/okun-law-unemployment-2009/",
+        "en": "Examines a large deviation from a historically fitted relationship.",
+        "hk": "分析實際走勢明顯偏離歷史估算關係的例子。",
+        "cn": "分析实际走势明显偏离历史估计关系的案例。"
+      },
+      {
+        "title": "St Louis Fed, Output and Unemployment: How Do They Relate Today?",
+        "url": "https://www.stlouisfed.org/publications/regional-economist/october-2013/output-and-unemployment-how-do-they-relate-today",
+        "en": "Re-estimates the coefficient over different US samples.",
+        "hk": "用不同的美國樣本重新估算係數。",
+        "cn": "用不同的美国样本重新估计系数。"
+      },
+      {
+        "title": "Federal Reserve, Principles for the Conduct of Monetary Policy",
+        "url": "https://www.federalreserve.gov/monetarypolicy/principles-for-the-conduct-of-monetary-policy.htm",
+        "en": "Illustrates how output and employment enter policy analysis.",
+        "hk": "說明政策分析如何考慮產出與就業。",
+        "cn": "说明政策分析如何考虑产出与就业。"
+      }
+    ],
+    "en": {
+      "title": "The forecast missed. What did it identify?",
+      "subtitle": "Okun’s law and causal inference",
+      "anchor": "A 2013 Boston Fed working paper found that unusual real-time unemployment movements contained information about later revisions to US GDP.",
+      "context": "For a fictional economy, the forecast rule is: the unemployment rate rises 0.5 percentage points for each percentage point of GDP growth below 2%. First-released growth is 1%, but unemployment rises 1.1 percentage points. A forecaster wants to brief management on the miss.",
+      "decision": "What would you say caused the miss?",
+      "options": [
+        "The extra rise proves labour regulation changed.",
+        "GDP growth caused the full rise by itself.",
+        "State the residual and check data revisions before claiming a cause."
+      ],
+      "reveal": "The statistical office revises GDP growth from 1% to 0%; the unemployment change stays at +1.1 percentage points.",
+      "followup": "Recalculate the forecast and its error. What remains unexplained?",
+      "takeaway": "The rule first predicts +0.5 points and misses by +0.6; after revision it predicts +1.0 and misses by +0.1. A reduced predictive residual does not establish that growth caused job losses.",
+      "alt": "Two analysts compare employment and output charts."
+    },
+    "hk": {
+      "title": "預測落空，找到成因了嗎？",
+      "subtitle": "奧肯定律與因果推論",
+      "anchor": "波士頓聯儲銀行2013年的一份工作論文發現，即時失業數據中不尋常的變動，有助預測美國本地生產總值其後的修訂。",
+      "context": "在一個虛構經濟體，預測規則是：實質產出增長每比2%低一個百分點，失業率便上升0.5個百分點。初值顯示增長1%，失業率卻升了1.1個百分點。預測員要向管理層解釋誤差。",
+      "decision": "你會怎樣解釋預測落空？",
+      "options": [
+        "多出的升幅證明勞工制度有變。",
+        "全部失業升幅都是產出增長引起的。",
+        "先報告殘差，查核修訂，再談成因。"
+      ],
+      "reveal": "統計部門把產出增長調低至0%，失業率仍升1.1個百分點。",
+      "followup": "重算預測值和誤差後，還有甚麼未獲解釋？",
+      "takeaway": "原先預測升0.5個百分點，低估0.6；修訂後預測升1.0個百分點，低估0.1。預測殘差縮小，不代表已證明增長造成失業變動。",
+      "alt": "兩名分析員比較就業與產出圖表。"
+    },
+    "cn": {
+      "title": "预测落空，找到原因了吗？",
+      "subtitle": "奥肯定律与因果推断",
+      "anchor": "波士顿联储2013年的一篇工作论文发现，实时失业数据中的异常变化含有预测美国国内生产总值后续修订的信息。",
+      "context": "在一个虚构经济体，预测规则是：实际产出增速每比2%低一个百分点，失业率就上升0.5个百分点。初值显示增长1%，失业率却上升了1.1个百分点。预测人员要向管理层解释误差。",
+      "decision": "你会怎么解释预测落空？",
+      "options": [
+        "多出的升幅证明劳动监管变了。",
+        "全部失业升幅都是产出增速造成的。",
+        "先报告残差，查核数据修订，再谈原因。"
+      ],
+      "reveal": "统计部门把产出增速从1%修订为0%，失业率仍上升1.1个百分点。",
+      "followup": "重新计算预测和误差。还有什么没解释？",
+      "takeaway": "原预测上升0.5个百分点，低估0.6；修订后预测上升1.0个百分点，低估0.1。预测残差缩小，不能证明产出增速造成了失业变化。",
+      "alt": "两名分析员比较就业和产出图表。"
+    }
+  },
+  {
+    "id": "MAC-15",
+    "art": {
+      "scene": "Policy team reviewing prices and output signals on a chart board"
+    },
+    "sources": [
+      {
+        "title": "FRBSF, How Much Do Supply and Demand Drive Inflation?",
+        "url": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/06/how-much-do-supply-and-demand-drive-inflation/",
+        "en": "Identifies the predicted sign patterns for unexpected price and quantity changes.",
+        "hk": "以價格與數量的意外變動方向區分需求與供應因素。",
+        "cn": "以价格和数量的意外变动方向区分需求与供给因素。"
+      },
+      {
+        "title": "BIS WP 1047, What Drives Inflation?",
+        "url": "https://www.bis.org/publications/working-paper-1047-what-drives-inflation-disentangling-demand-and-supply-factors",
+        "en": "Uses an alternative model to separate aggregate drivers.",
+        "hk": "以另一模型分辨總體需求與供應因素。",
+        "cn": "用另一种模型区分总需求与总供给因素。"
+      },
+      {
+        "title": "BIS, Annual Economic Report 2024, Chapter I",
+        "url": "https://www.bis.org/publications/aer-2024/laying-robust-macro-financial-foundation-future",
+        "en": "Compares the roles of supply conditions and policy after the pandemic.",
+        "hk": "比較疫情後供應條件與政策的影響。",
+        "cn": "比较疫情后供给条件与政策的影响。"
+      },
+      {
+        "title": "Sveriges Riksbank, Monetary Policy in Recent Years (BIS reproduction)",
+        "url": "https://www.bis.org/speeches/20241127-monetary-policy-recent-years-and-key-issues-ahead",
+        "en": "Discusses Sweden’s inflation and supply disruptions.",
+        "hk": "回顧瑞典的通脹與供應受阻情況。",
+        "cn": "回顾瑞典的通胀和供给受阻情况。"
+      },
+      {
+        "title": "FRBSF Working Paper 2022-18, Decomposing Supply and Demand Driven Inflation",
+        "url": "https://www.frbsf.org/research-and-insights/publications/working-papers/2022/10/decomposing-supply-and-demand-driven-inflation/",
+        "en": "Develops the formal decomposition for consumption price categories.",
+        "hk": "建立按消費類別拆解通脹的正式方法。",
+        "cn": "建立按消费类别分解通胀的正式方法。"
+      }
+    ],
+    "en": {
+      "title": "Prices up, output down. What moved?",
+      "subtitle": "Aggregate demand and supply shocks",
+      "anchor": "In June 2022, San Francisco Fed researcher Adam Shapiro published a decomposition using unexpected price and quantity movements in US consumption categories.",
+      "context": "In a fictional trading economy, output falls from an index of 100 to 97 while the price level rises from 100 to 104. Under standard short-run curves, a single negative supply shock reduces output and raises prices, whereas a single negative demand shock reduces both. Policymakers are considering a broad demand boost.",
+      "decision": "If only one curve shifted, what is your diagnosis and initial response?",
+      "options": [
+        "Treat this as weak demand only and stimulate broadly.",
+        "Investigate constrained supply before expanding demand.",
+        "Read higher prices as evidence of excessive demand alone."
+      ],
+      "reveal": "Business surveys show household spending was unusually strong while a major input shortage worsened. Assume these shift demand right and supply left, respectively.",
+      "followup": "Can you still infer a single shock? What can you tell about the net output effect?",
+      "takeaway": "Both shifts raise prices, while their output effects oppose each other. The net output change is −3 index points. The initial sign pattern supports a supply diagnosis only under the one-shock assumption; it cannot decompose simultaneous shocks.",
+      "alt": "A panel debates why two economic indicators diverged."
+    },
+    "hk": {
+      "title": "物價升、產出跌，哪條曲線移了？",
+      "subtitle": "總需求與總供應衝擊",
+      "anchor": "三藩市聯儲銀行研究員Adam Shapiro在2022年6月發表分析，利用美國多類消費品的價格與數量意外變動，區分需求與供應因素。",
+      "context": "虛構外貿經濟體的產出指數由100跌至97，物價水平則由100升至104。按標準短期曲線，單一負面供應衝擊會令產出跌、物價升；單一負面需求衝擊則令兩者同跌。決策者正考慮全面刺激需求。",
+      "decision": "如果只移動了一條曲線，你會如何診斷及應對？",
+      "options": [
+        "只視作需求疲弱，全面刺激。",
+        "先查供應瓶頸，再考慮擴大需求。",
+        "視物價上升為需求過旺的唯一證據。"
+      ],
+      "reveal": "商業調查顯示家庭開支異常強勁，同時一項重要投入品越來越短缺。假設兩者分別令總需求右移、總供應左移。",
+      "followup": "還能推斷只有一項衝擊嗎？產出的淨變動是多少？",
+      "takeaway": "兩項變動都推高物價，但對產出的影響相反，淨跌3個指數點。最初的方向只有在單一衝擊假設下才支持供應診斷，不能分拆同時出現的衝擊。",
+      "alt": "小組討論兩項經濟指標為何走勢不同。"
+    },
+    "cn": {
+      "title": "物价涨、产出降，哪条曲线动了？",
+      "subtitle": "总需求与总供给冲击",
+      "anchor": "旧金山联储研究员Adam Shapiro于2022年6月发布一项分析，用美国消费类别中价格与数量未预期的变化区分需求和供给因素。",
+      "context": "在一个虚构的贸易经济体，产出指数从100降到97，物价水平从100升到104。标准短期曲线下，单一负向供给冲击使产出下降、物价上升；单一负向需求冲击会使两者都下降。决策者正考虑全面刺激需求。",
+      "decision": "如果只有一条曲线移动，你会怎么判断和应对？",
+      "options": [
+        "只当作需求不足，全面刺激。",
+        "先查找供给瓶颈，再考虑扩大需求。",
+        "把物价上涨完全归因于需求过旺。"
+      ],
+      "reveal": "企业调查显示家庭支出异常强劲，同时一项重要投入品更加短缺。假设两者分别推动总需求右移和总供给左移。",
+      "followup": "还能判断只有一种冲击吗？产出的净变化是什么？",
+      "takeaway": "两种冲击都会推高物价，却对产出产生方向相反的影响，净下降3个指数点。最初的走势只在单一冲击假设下支持供给诊断，不能拆解同时发生的冲击。",
+      "alt": "小组讨论两项经济指标为何走势不同。"
+    }
+  },
+  {
+    "id": "MAC-16",
+    "art": {
+      "scene": "Budget officers marking a cycle-driven change on a public ledger"
+    },
+    "sources": [
+      {
+        "title": "CBO, Effects of Automatic Stabilizers on the Federal Budget: 2024 to 2034",
+        "url": "https://www.cbo.gov/publication/60970",
+        "en": "Estimates budget movements caused by the cycle alone.",
+        "hk": "估算純粹由經濟周期引起的預算變動。",
+        "cn": "估算单由经济周期引起的预算变动。"
+      },
+      {
+        "title": "CBO, Automatic Stabilizers: Public Model",
+        "url": "https://github.com/US-CBO/automatic-stabilizers",
+        "en": "Provides the agency’s estimation code.",
+        "hk": "提供該機構的估算程式。",
+        "cn": "提供该机构的估算程序。"
+      },
+      {
+        "title": "CBO, Key Budget and Economic Data",
+        "url": "https://www.cbo.gov/publication/45669",
+        "en": "Provides balances with and without the cyclical component.",
+        "hk": "提供計入及剔除周期因素的財政結餘。",
+        "cn": "提供计入和剔除周期因素的财政余额。"
+      },
+      {
+        "title": "IMF WP 24/251, Output Gap Uncertainty and Fiscal Policy Adjustment",
+        "url": "https://www.elibrary.imf.org/abstract/journals/001/2024/251/article-A001-en.xml",
+        "en": "Studies the consequences of measuring slack in real time.",
+        "hk": "研究即時估算閒置產能對財政決策的影響。",
+        "cn": "研究实时估计经济闲置程度对财政决策的影响。"
+      },
+      {
+        "title": "IMF, World Economic Outlook, April 2020, Chapter 2",
+        "url": "https://www.elibrary.imf.org/display/book/9781513539744/ch02.xml",
+        "en": "Models fiscal responses under different recession conditions.",
+        "hk": "模擬不同衰退條件下的財政應對措施。",
+        "cn": "模拟不同衰退条件下的财政应对措施。"
+      }
+    ],
+    "en": {
+      "title": "The budget slipped. Did policy change?",
+      "subtitle": "Automatic stabilisers versus new measures",
+      "anchor": "In 2024, the Congressional Budget Office estimated how existing US taxes and transfers affect the federal budget as output and unemployment depart from sustainable levels.",
+      "context": "In a fictional economy, taxable income is 1,000. A fixed 20% tax finances public purchases of 170 and unemployment benefits of 20. During a downturn, taxable income falls to 950 and benefit claims raise payouts to 25. Rules and public purchases are unchanged. All figures are illustrative.",
+      "decision": "How should the budget director describe the change?",
+      "options": [
+        "Call the full deterioration new stimulus.",
+        "Separate existing-rule changes from discretionary policy.",
+        "Assume any move into deficit proves purchases increased."
+      ],
+      "reveal": "The legislature then approves 7 of extra public purchases this quarter. No further tax-base or benefit effects materialise this quarter.",
+      "followup": "What is the new balance? Which changes were automatic?",
+      "takeaway": "The balance moves from +10 to −5 before any new measure: tax falls 10 and benefits rise 5. The extra purchases account for a further 7, taking it to −12. This is a mechanical budget calculation, not an estimate of output effects.",
+      "alt": "An adviser discusses support for households with two visitors."
+    },
+    "hk": {
+      "title": "財政由盈轉虧，政策改了嗎？",
+      "subtitle": "自動穩定器與新增措施",
+      "anchor": "美國國會預算辦公室在2024年估算，當產出和失業偏離可持續水平，現行稅制與轉移支付會怎樣影響聯邦預算。",
+      "context": "在一個虛構經濟體，應課稅收入為1,000，以固定稅率20%徵稅。政府購買為170，失業津貼為20。衰退時應課稅收入跌至950，申領增加令津貼支出升至25。規則和政府購買均不變。數字只作示範。",
+      "decision": "預算主管應怎樣解釋結餘變動？",
+      "options": [
+        "把整個惡化幅度視為新增刺激。",
+        "分開計算按現行規則自動變動及新增措施。",
+        "只要出現赤字，就當作政府購買增加了。"
+      ],
+      "reveal": "立法機關另批出本季度政府購買7；本季沒有進一步影響稅基或津貼。",
+      "followup": "新結餘是多少？哪部分變動是自動發生的？",
+      "takeaway": "在推出新措施前，結餘已由+10變成−5：稅收少10，津貼多5。新增政府購買令結餘再跌7，至−12。這是預算帳面的計算，並未估算對產出的影響。",
+      "alt": "顧問與兩名到訪人士討論家庭支援。"
+    },
+    "cn": {
+      "title": "财政由盈转亏，政策改了吗？",
+      "subtitle": "自动稳定器与新增措施",
+      "anchor": "美国国会预算办公室在2024年估算，当产出和失业偏离可持续水平时，现有税制和转移支付如何影响联邦预算。",
+      "context": "在一个虚构经济体，应税收入为1,000，固定税率为20%。政府购买为170，失业补助为20。衰退时应税收入降至950，申领增加使补助支出升至25。规则和政府购买没有变化。数字仅供演练。",
+      "decision": "预算主管应如何解释余额变化？",
+      "options": [
+        "把余额的全部恶化都算作新增刺激。",
+        "把现行规则导致的变化和新增政策分开计算。",
+        "一出现赤字，就认定政府购买增加了。"
+      ],
+      "reveal": "立法机构又批准本季度增加政府购买7；本季度税基和补助没有进一步变化。",
+      "followup": "新的预算余额是多少？哪一部分是自动发生的？",
+      "takeaway": "没有新措施时，余额已从+10变成−5：税收减少10，补助增加5。新增购买使余额再减少7，降至−12。这是预算账面的计算，不是对产出效应的估计。",
+      "alt": "顾问与两名来访者讨论家庭支持措施。"
+    }
+  },
+  {
+    "id": "MAC-17",
+    "art": {
+      "scene": "Town officials tracing purchases from a port to local workshops"
+    },
+    "sources": [
+      {
+        "title": "Ilzetzki, Mendoza and Végh, IMF WP 11/52",
+        "url": "https://www.imf.org/external/pubs/ft/wp/2011/wp1152.pdf",
+        "en": "Estimates how the size of government-purchase multipliers varies with country characteristics.",
+        "hk": "估算不同國家特徵如何影響政府購買乘數。",
+        "cn": "估算不同国家特征如何影响政府购买乘数。"
+      },
+      {
+        "title": "IMF, World Economic Outlook, April 2020, Chapter 2",
+        "url": "https://www.elibrary.imf.org/display/book/9781513539744/ch02.xml",
+        "en": "Models fiscal responses under different recession conditions.",
+        "hk": "模擬不同衰退條件下的財政應對措施。",
+        "cn": "模拟不同衰退条件下的财政应对措施。"
+      },
+      {
+        "title": "IMF Fiscal Monitor, October 2020, Analytical Annex",
+        "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2020/october/english/ch1onlineannexes.pdf",
+        "en": "Simulates different transfer designs and different household spending responses.",
+        "hk": "模擬不同轉移支付設計與家庭消費反應。",
+        "cn": "模拟不同转移支付设计和家庭消费反应。"
+      },
+      {
+        "title": "HKMA, Briefing to Legislative Council, November 2022",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/about-the-hkma/legislative-council-issues/20221130e2.pdf",
+        "en": "Shows Hong Kong GDP and labour-market indicators alongside voucher disbursement.",
+        "hk": "並列香港本地生產總值、勞工市場指標與消費券派發時間。",
+        "cn": "并列香港本地生产总值、劳动力市场指标和消费券发放时间。"
+      },
+      {
+        "title": "IMF WP 24/251, Output Gap Uncertainty and Fiscal Policy Adjustment",
+        "url": "https://www.elibrary.imf.org/abstract/journals/001/2024/251/article-A001-en.xml",
+        "en": "Studies the consequences of measuring slack in real time.",
+        "hk": "研究即時估算閒置產能對財政決策的影響。",
+        "cn": "研究实时估计经济闲置程度对财政决策的影响。"
+      }
+    ],
+    "en": {
+      "title": "How much of the boost stays here?",
+      "subtitle": "Fiscal multipliers and import leakage",
+      "anchor": "In 2011, Ilzetzki, Mendoza and Végh published estimates for 44 economies, finding lower government-spending multipliers in more open economies in their sample.",
+      "context": "A fictional port economy weighs an extra 20 in government purchases, all initially from local workshops. For each extra unit of income, households consume 0.75 and imports across the economy rise by 0.30. Assume fixed prices, idle capacity, constant taxes and no other induced spending. All figures are illustrative.",
+      "decision": "What domestic output gain should go in the briefing under these assumptions?",
+      "options": [
+        "20, since only the first round counts.",
+        "About 36.4, allowing for saving and import leakage.",
+        "80, using the closed-economy multiplier."
+      ],
+      "reveal": "A study of a different project estimates imports would rise by 0.15 per extra unit of income instead. All other assumptions and initial purchases are the same.",
+      "followup": "What output gain does the model now imply? What could make that ranking fail?",
+      "takeaway": "Induced domestic spending is 0.75−0.30=0.45 per unit of income, so 20/(1−0.45)≈36.4. At the lower import response it is 0.60 and output rises by 50. Capacity limits, prices or policy responses can overturn this model comparison.",
+      "alt": "Two officials compare local spending and trade charts."
+    },
+    "hk": {
+      "title": "刺激開支有多少留在本地？",
+      "subtitle": "財政乘數與進口外漏",
+      "anchor": "Ilzetzki、Mendoza及Végh於2011年發表44個經濟體的估算；在該樣本，貿易較開放的經濟體政府開支乘數較低。",
+      "context": "一個虛構港口經濟體考慮增加政府購買20，首輪全向本地工場採購。收入每增加一單位，家庭消費增加0.75，整體進口增加0.30。假設價格固定、產能有餘、稅收固定，並無其他誘發開支。數字只作示範。",
+      "decision": "在這些假設下，你會把多少本地產出增量寫入簡報？",
+      "options": [
+        "20，只計首輪開支。",
+        "約36.4，計及儲蓄及進口外漏。",
+        "80，使用封閉經濟體乘數。"
+      ],
+      "reveal": "另一個項目的研究估計，每增加一單位收入，只會令進口增加0.15。其他假設及首輪購買不變。",
+      "followup": "模型現在預測產出增加多少？甚麼會令兩項目的排序逆轉？",
+      "takeaway": "每單位收入帶動本地開支0.75−0.30=0.45，所以20/(1−0.45)約為36.4。進口反應較低時，本地開支增幅變為0.60，產出增50。產能制約、價格或政策反應都可改變排序。",
+      "alt": "兩位官員比較本地開支與貿易圖表。"
+    },
+    "cn": {
+      "title": "刺激支出有多少留在本地？",
+      "subtitle": "财政乘数与进口漏出",
+      "anchor": "Ilzetzki、Mendoza和Végh于2011年发表44个经济体的估计结果；在其样本中，贸易较开放的经济体政府支出乘数较低。",
+      "context": "一个虚构的港口经济体考虑增加政府购买20，首轮全部向本地工厂采购。收入每增加一单位，居民消费增加0.75，经济体进口增加0.30。假设价格固定、产能有余、税收不变，并无其他诱发支出。数字仅供演练。",
+      "decision": "在这些假设下，简报应报告本地产出增加多少？",
+      "options": [
+        "20，只计首轮支出。",
+        "约36.4，计入储蓄和进口漏出。",
+        "80，套用封闭经济乘数。"
+      ],
+      "reveal": "另一项目的研究估计，每增加一单位收入，进口仅增加0.15。其他假设和首轮购买不变。",
+      "followup": "模型这时预测产出增加多少？什么情况可能改变排序？",
+      "takeaway": "每单位收入带动本地支出0.75−0.30=0.45，所以20/(1−0.45)约为36.4。进口反应较小时，本地支出增量为0.60，产出增50。产能约束、价格或政策反应都可能改变排序。",
+      "alt": "两位官员比较本地支出和贸易图表。"
+    }
+  },
+  {
+    "id": "MAC-18",
+    "art": {
+      "scene": "Budget team comparing two transfer schedules at a service counter"
+    },
+    "sources": [
+      {
+        "title": "HKSAR Government, 2022 Consumption Voucher Scheme Phase II",
+        "url": "https://www.info.gov.hk/gia/general/202206/13/P2022061300806.htm",
+        "en": "Sets out historical eligibility and installment arrangements.",
+        "hk": "列出當年的領取資格和分期安排。",
+        "cn": "列出当年的领取资格和分期安排。"
+      },
+      {
+        "title": "HKSAR Government, August 2022 Voucher Disbursement",
+        "url": "https://www.info.gov.hk/gia/general/202208/03/P2022080300518p.htm",
+        "en": "Reports eligibility verification and the planned start of disbursement.",
+        "hk": "交代資格核實進度及開始派發日期。",
+        "cn": "说明资格核验进度和开始发放日期。"
+      },
+      {
+        "title": "HKMA, Briefing to Legislative Council, November 2022",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/about-the-hkma/legislative-council-issues/20221130e2.pdf",
+        "en": "Shows Hong Kong GDP and labour-market indicators alongside voucher disbursement.",
+        "hk": "並列香港本地生產總值、勞工市場指標與消費券派發時間。",
+        "cn": "并列香港本地生产总值、劳动力市场指标和消费券发放时间。"
+      },
+      {
+        "title": "IMF Fiscal Monitor, October 2020, Analytical Annex",
+        "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2020/october/english/ch1onlineannexes.pdf",
+        "en": "Simulates different transfer designs and different household spending responses.",
+        "hk": "模擬不同轉移支付設計與家庭消費反應。",
+        "cn": "模拟不同转移支付设计和家庭消费反应。"
+      },
+      {
+        "title": "IMF, World Economic Outlook, April 2020, Chapter 2",
+        "url": "https://www.elibrary.imf.org/display/book/9781513539744/ch02.xml",
+        "en": "Models fiscal responses under different recession conditions.",
+        "hk": "模擬不同衰退條件下的財政應對措施。",
+        "cn": "模拟不同衰退条件下的财政应对措施。"
+      }
+    ],
+    "en": {
+      "title": "Better targeted, but too late?",
+      "subtitle": "Fiscal targeting and the marginal propensity to consume",
+      "anchor": "In June 2022, Hong Kong’s government described eligibility and instalment schedules for the second phase of its consumption-voucher scheme.",
+      "context": "A fictional city can transfer 40. A targeted design reaches households that spend 90% of each extra dollar in the payment quarter; a broad design averages 60%. Assume the sole stated objective is first-round consumption this quarter, and both plans are initially expected to pay immediately. Figures are invented.",
+      "decision": "Which plan initially delivers more near-term consumption?",
+      "options": [
+        "Targeted: 36 versus 24.",
+        "Broad: 40 versus 36.",
+        "Both create 40 in new consumption."
+      ],
+      "reveal": "Eligibility checks delay half of the targeted payments until next quarter. The broad payments still all arrive this quarter. Recipients spend nothing in anticipation.",
+      "followup": "Which plan now generates more this quarter? How might another objective change your choice?",
+      "takeaway": "Targeted generates 20×0.9=18 this quarter versus 40×0.6=24 for broad. Faster first-round spending is not the same as greater cumulative spending or stronger protection for households facing hardship.",
+      "alt": "Staff compare support for different household groups."
+    },
+    "hk": {
+      "title": "對象選得更準，錢卻來得太遲？",
+      "subtitle": "財政措施的針對性與邊際消費傾向",
+      "anchor": "2022年6月，香港政府公布第二階段消費券的資格及分期派發安排。",
+      "context": "一個虛構城市可派發40。定向方案的受助家庭每收到一元，會在同季花0.90元；普惠方案平均花0.60元。唯一指定目標是本季首輪消費，最初預計兩個方案都能即時派發。金額及比例屬虛構。",
+      "decision": "哪個方案最初可帶動較多短期消費？",
+      "options": [
+        "定向方案：36對24。",
+        "普惠方案：40對36。",
+        "兩個方案都新增消費40。"
+      ],
+      "reveal": "核實資格使定向方案一半款項延至下季。普惠方案仍在本季全數到帳。家庭不會預先消費。",
+      "followup": "本季哪項方案能帶動較多消費？如果另訂目標，你會改變選擇嗎？",
+      "takeaway": "定向方案本季帶動20×0.9=18，普惠方案則是40×0.6=24。首輪消費較快，不代表累計消費較多，也不等於更能保障有經濟困難的家庭。",
+      "alt": "工作人員比較針對不同家庭的支援。"
+    },
+    "cn": {
+      "title": "对象选得更准，钱却来得太迟？",
+      "subtitle": "财政措施的针对性与边际消费倾向",
+      "anchor": "2022年6月，香港政府公布了第二阶段消费券的领取资格和分期发放安排。",
+      "context": "一个虚构城市可发放40。定向方案的受助家庭每收到一元，会在收款当季花0.90元；普惠方案平均花0.60元。唯一指定目标是本季度的首轮消费，最初预计两个方案都能立即发放。金额和比例均为虚构。",
+      "decision": "哪个方案最初能带来更多近期消费？",
+      "options": [
+        "定向方案：36比24。",
+        "普惠方案：40比36。",
+        "两个方案都新增消费40。"
+      ],
+      "reveal": "资格核验使一半定向款项推迟到下一季度。普惠款项仍在本季度全部到账。家庭不会提前消费。",
+      "followup": "本季度哪个方案能带来更多消费？若目标变了，你会怎么选？",
+      "takeaway": "定向方案本季度带动20×0.9=18，普惠方案为40×0.6=24。首轮消费更快，并不意味着累计消费更多，也不意味着更能保障经济困难家庭。",
+      "alt": "工作人员比较面向不同家庭的支持措施。"
+    }
+  },
+  {
+    "id": "MAC-19",
+    "art": {
+      "scene": "Monetary analysts comparing current inflation with next-year expectations"
+    },
+    "sources": [
+      {
+        "title": "BIS, Annual Economic Report 2024, Chapter I",
+        "url": "https://www.bis.org/publications/aer-2024/laying-robust-macro-financial-foundation-future",
+        "en": "Compares the roles of supply conditions and policy after the pandemic.",
+        "hk": "比較疫情後供應條件與政策的影響。",
+        "cn": "比较疫情后供给条件与政策的影响。"
+      },
+      {
+        "title": "Federal Reserve, Powell Press Conference, July 26, 2023",
+        "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20230726.pdf",
+        "en": "Discusses expected inflation and the effect of anticipated policy on financial conditions.",
+        "hk": "討論通脹預期，以及預期中的政策如何影響金融環境。",
+        "cn": "讨论通胀预期，以及预期中的政策如何影响金融环境。"
+      },
+      {
+        "title": "BIS WP 1047, What Drives Inflation?",
+        "url": "https://www.bis.org/publications/working-paper-1047-what-drives-inflation-disentangling-demand-and-supply-factors",
+        "en": "Uses an alternative model to separate aggregate drivers.",
+        "hk": "以另一模型分辨總體需求與供應因素。",
+        "cn": "用另一种模型区分总需求与总供给因素。"
+      },
+      {
+        "title": "Federal Reserve, Brainard on the Outlook, January 2023",
+        "url": "https://www.federalreserve.gov/newsevents/speech/brainard20230119a.htm",
+        "en": "Separates a quick financial-market response from lagged real activity.",
+        "hk": "區分金融市場的即時反應與實體活動的滯後反應。",
+        "cn": "区分金融市场的即时反应和实体活动的滞后反应。"
+      },
+      {
+        "title": "Federal Reserve, Cook on the Outlook, October 2022",
+        "url": "https://www.federalreserve.gov/newsevents/speech/cook20221006a.htm",
+        "en": "Contrasts quick commodity-price effects and slower transmission through slack.",
+        "hk": "比較商品價格的較快反應與經濟閒置程度的較慢傳導。",
+        "cn": "比较商品价格的较快反应与经济闲置程度的较慢传导。"
+      }
+    ],
+    "en": {
+      "title": "Same policy rate, different real stance?",
+      "subtitle": "Inflation expectations after a supply shock",
+      "anchor": "The BIS 2024 Annual Economic Report distinguished the easing of supply pressures from the role of monetary policy in keeping longer-run inflation expectations anchored.",
+      "context": "In a fictional economy, a fuel supply interruption pushes recorded annual inflation to 6%. A policy committee sets a nominal one-year rate of 4%. Surveys expect prices to rise 2.5% over the coming year. Use the approximation of nominal rate minus expected inflation. Figures are illustrative.",
+      "decision": "What expected real rate belongs in the one-year briefing?",
+      "options": [
+        "−2%, using the inflation just recorded.",
+        "+1.5%, using the one-year expected inflation.",
+        "+4%, using the nominal rate by itself."
+      ],
+      "reveal": "After repeated supply interruptions, the next-year expectation rises to 3.5%; the nominal rate stays at 4%.",
+      "followup": "How has the expected real rate changed? What other evidence is needed before choosing a policy response?",
+      "takeaway": "It falls from about 1.5% to 0.5%. The change does not prove expectations are unanchored: check longer horizons, different surveys and how persistent the supply disruption is. The measured 6% looks backward.",
+      "alt": "A shopkeeper and an analyst discuss a line chart."
+    },
+    "hk": {
+      "title": "名義利率沒變，實質利率呢？",
+      "subtitle": "供應衝擊與通脹預期",
+      "anchor": "國際結算銀行2024年經濟年報，區分了供應壓力消退，以及貨幣政策穩定較長期通脹預期的作用。",
+      "context": "一個虛構經濟體的燃料供應中斷，令已錄得的按年通脹升至6%。委員會設定一年期名義利率4%，調查預計未來一年物價升2.5%。用名義利率減預期通脹作近似計算。數字只作示範。",
+      "decision": "一年期簡報應列出哪個預期實質利率？",
+      "options": [
+        "−2%，用剛公布的通脹率計算。",
+        "+1.5%，用未來一年的通脹預期計算。",
+        "+4%，直接使用名義利率。"
+      ],
+      "reveal": "供應連番中斷後，未來一年通脹預期升至3.5%，名義利率維持4%。",
+      "followup": "預期實質利率如何變動？選擇政策前還須看甚麼？",
+      "takeaway": "預期實質利率約由1.5%降至0.5%。這不證明通脹預期已失去錨定；應再看較長期預期、不同調查及供應問題的持續性。已錄得的6%反映過去。",
+      "alt": "店主和分析員討論一張折線圖。"
+    },
+    "cn": {
+      "title": "名义利率没变，实际利率呢？",
+      "subtitle": "供给冲击与通胀预期",
+      "anchor": "国际清算银行2024年经济年报区分了供给压力缓解与货币政策对稳定较长期通胀预期的作用。",
+      "context": "在一个虚构经济体，燃料供应中断使已公布的同比通胀升至6%。委员会设定一年期名义利率为4%，调查预计未来一年物价上涨2.5%。用名义利率减预期通胀近似计算。数字仅供演练。",
+      "decision": "一年期简报里应该列哪个预期实际利率？",
+      "options": [
+        "−2%，按刚公布的通胀率计算。",
+        "+1.5%，按未来一年的通胀预期计算。",
+        "+4%，直接使用名义利率。"
+      ],
+      "reveal": "供应连续中断后，未来一年通胀预期升至3.5%，名义利率维持4%。",
+      "followup": "预期实际利率怎么变？选择政策之前还应查什么？",
+      "takeaway": "预期实际利率约从1.5%降至0.5%。这不能证明通胀预期已经失锚；还应查看更长时间尺度的预期、其他调查和供给冲击的持续性。已公布的6%反映过去。",
+      "alt": "店主和分析员讨论一张折线图。"
+    }
+  },
+  {
+    "id": "MAC-20",
+    "art": {
+      "scene": "Policy analysts plotting loan reset dates on a quarterly calendar"
+    },
+    "sources": [
+      {
+        "title": "Federal Reserve, Waller on Policy Lags, July 2023",
+        "url": "https://www.federalreserve.gov/newsevents/speech/waller20230713a.htm",
+        "en": "Distinguishes early effects from the time of maximum response.",
+        "hk": "區分政策初期反應與效應最強的時間。",
+        "cn": "区分政策初期反应和效应最强的时间。"
+      },
+      {
+        "title": "Federal Reserve, Brainard on the Outlook, January 2023",
+        "url": "https://www.federalreserve.gov/newsevents/speech/brainard20230119a.htm",
+        "en": "Separates a quick financial-market response from lagged real activity.",
+        "hk": "區分金融市場的即時反應與實體活動的滯後反應。",
+        "cn": "区分金融市场的即时反应和实体活动的滞后反应。"
+      },
+      {
+        "title": "Federal Reserve, Kugler on Monetary Policy Transmission, 2025",
+        "url": "https://www.federalreserve.gov/newsevents/speech/kugler20250422a.htm",
+        "en": "Explains transmission channels and uncertainty around timing.",
+        "hk": "說明傳導渠道與反應時間的不確定性。",
+        "cn": "说明传导渠道和反应时间的不确定性。"
+      },
+      {
+        "title": "Federal Reserve, Bowman on Monetary Policy Transmission, 2025",
+        "url": "https://www.federalreserve.gov/newsevents/speech/bowman20250307a.htm",
+        "en": "Discusses how model estimates of real-activity effects differ.",
+        "hk": "討論各模型對實體經濟影響的估算差異。",
+        "cn": "讨论不同模型对实体经济影响的估计差异。"
+      },
+      {
+        "title": "Federal Reserve, Powell Press Conference, July 26, 2023",
+        "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20230726.pdf",
+        "en": "Discusses expected inflation and the effect of anticipated policy on financial conditions.",
+        "hk": "討論通脹預期，以及預期中的政策如何影響金融環境。",
+        "cn": "讨论通胀预期，以及预期中的政策如何影响金融环境。"
+      }
+    ],
+    "en": {
+      "title": "The rate changed. Whose payment changed?",
+      "subtitle": "Monetary transmission and policy lags",
+      "anchor": "In July 2023, Fed Governor Christopher Waller explained that the time at which policy has its largest estimated effect is not the time at which the first effect appears.",
+      "context": "In a fictional economy a rate increase raises payments by $100 per borrower per month once rates reset. Twenty-five of 100 borrowers reset at the start of the first quarter, the other 75 at the start of the third. The committee sees little immediate movement in total consumption and is considering a second increase. Figures are illustrative.",
+      "decision": "What should the committee measure before acting again?",
+      "options": [
+        "Treat the muted early response as proof the first move failed.",
+        "Track the changing share of borrowers exposed and other transmission channels.",
+        "Assume no one faces higher payments until the third quarter."
+      ],
+      "reveal": "New records show that 15 borrowers in the late group paid off their loans before the third quarter. No additional borrowers take their place.",
+      "followup": "Holding the payoff pattern fixed, what extra monthly payments appear in the first and third quarters relative to unchanged rates? Does that measure demand effects?",
+      "takeaway": "Added payments are $2,500 per month in the first quarter and $8,500 per month in the third, after exits. This tracks one cash-flow channel, not total spending: refinancing, savers, expectations and the policy counterfactual matter.",
+      "alt": "Two analysts compare the timing of two trends."
+    },
+    "hk": {
+      "title": "利率改了，誰的供款跟着變？",
+      "subtitle": "貨幣政策傳導與時滯",
+      "anchor": "聯儲局理事Christopher Waller於2023年7月指出，貨幣政策效應最強的時間，與最初出現效應的時間並不相同。",
+      "context": "在一個虛構經濟體，加息後每名借款人在貸款重訂利率時，每月供款多100元。100人中25人的利率在首季初重訂，其餘75人在第三季初重訂。委員會看到整體消費短期變動很小，正考慮再加息。數字只作示範。",
+      "decision": "再次行動前，委員會應核對甚麼？",
+      "options": [
+        "初期反應不明顯，足以證明首次加息失效。",
+        "追蹤已受加息影響的人數比例，兼看其他傳導渠道。",
+        "假設所有人都要到第三季才供多了。"
+      ],
+      "reveal": "新紀錄顯示，第三季才重訂利率的一組中，有15人提前清還貸款，沒有新借款人補上。",
+      "followup": "假設提前還款的安排不變，相較不加息，首季和第三季每月供款各增多少？這就是需求效應嗎？",
+      "takeaway": "相較不加息，首季每月多付2,500元，到第三季則多付8,500元。這只量度其中一條現金流渠道，並非總消費變動；再融資、儲戶、預期及政策反事實都重要。",
+      "alt": "兩名分析員比較兩種走勢出現的時間。"
+    },
+    "cn": {
+      "title": "利率变了，谁的还款额跟着变？",
+      "subtitle": "货币政策传导与时滞",
+      "anchor": "美联储理事Christopher Waller在2023年7月指出，货币政策效应最强的时间，与政策开始产生效应的时间并不相同。",
+      "context": "在一个虚构经济体，加息后每名借款人在利率重定价时，每月还款增加100元。100人中25人的贷款在第一季度初重定价，其余75人在第三季度初重定价。委员会观察到总消费短期变化很小，正考虑再次加息。数字仅供演练。",
+      "decision": "再次行动之前，委员会应该核查什么？",
+      "options": [
+        "初期反应不强，证明第一次加息无效。",
+        "跟踪受到影响的借款人占比，同时查看其他传导渠道。",
+        "假设第三季度以前没有人多还款。"
+      ],
+      "reveal": "新记录显示，第三季度才重定价的一组中有15人提前还清，没有新的借款人补入。",
+      "followup": "假设提前还款的安排不变，与不加息相比，第一和第三季度每月还款各增加多少？这就是需求效应吗？",
+      "takeaway": "第一季度每月增加2,500元，第三季度在部分人退出后每月增加8,500元。这只量化一条现金流渠道，不是总支出的变化；再融资、储户、预期以及政策反事实都重要。",
+      "alt": "两名分析员比较两种走势出现的时间。"
+    }
+  }
+]

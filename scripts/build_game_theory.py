@@ -28,9 +28,11 @@ def build(repo, rows, check=False):
     validate(rows,GT)
     assert len(rows)==50, 'Game Theory release must contain all 50 sets'
     registry=json.loads((repo/'case-registry.json').read_text())
+    later=len(registry['cases'])>BASE+50
+    assert check or not later, 'Do not overwrite later collections'
     prev=registry['cases'][:BASE]
     assert len(prev)==BASE and prev[-1]['code']=='AI-50'
-    assert all(c['legacy_id']==BASE+i+1 and c['code']==f'GT-{i+1:02}' for i,c in enumerate(registry['cases'][BASE:]))
+    assert all(c['legacy_id']==BASE+i+1 and c['code']==f'GT-{i+1:02}' for i,c in enumerate(registry['cases'][BASE:BASE+50]))
     registry['cases']=prev+[dict(legacy_id=BASE+i,code=x['id'],slug=x['id'].lower(),area=AREA,title=x['en']['title']) for i,x in enumerate(rows,1)]
     registry['areas']=[a for a in registry['areas'] if a['code']!='GT']+[dict(code='GT',name=AREA,label=AREA)]
 
@@ -81,7 +83,9 @@ def build(repo, rows, check=False):
         outputs['authoring/'+slug+'.md']=author(row,i,GT)
     for name, content in outputs.items():
         path=repo/name
-        if check: assert path.read_text(encoding='utf-8')==content, name
+        if check:
+            if later and name in {'case-registry.json','index.html','README.md','planning/collection-roadmap.md','docs/case-numbering.md'}:continue
+            assert path.read_text(encoding='utf-8')==content, name
         else: path.write_text(content,encoding='utf-8')
     print(f'PASS: {len(rows)} Game Theory cases in three languages, {len(outputs)} outputs, with the first 650 entries unchanged.')
 

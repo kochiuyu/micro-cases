@@ -1,0 +1,548 @@
+[
+  {
+    "id": "MAC-05",
+    "art": {
+      "scene": "Hong Kong port-side research desk, analyst comparing a production report with an overseas dividends ledger, container ships visible through a window"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong C&SD (17 March 2025), Gross National Income and External Primary Income Flows, Q4 2024",
+        "url": "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10400052024QQ04&scode=250",
+        "en": "Table 2.1 reconciles GDP and GNI through net external primary income.",
+        "hk": "表 2.1 以對外初次收入流量淨值銜接本地生產總值與本地居民總收入。",
+        "cn": "表 2.1 以境外初次收入净额衔接国内生产总值与国民总收入。"
+      },
+      {
+        "title": "United Nations and partner institutions, System of National Accounts 2008",
+        "url": "https://unstats.un.org/unsd/econstats/national-accounts/sna2008/",
+        "en": "International framework for production, income and volume measures.",
+        "hk": "生產、收入及物量統計的國際框架。",
+        "cn": "生产、收入和物量统计的国际框架。"
+      },
+      {
+        "title": "IMF, Balance of Payments and International Investment Position Manual, Sixth Edition, Chapter 11",
+        "url": "https://www.elibrary.imf.org/abstract/book/9781589068124/ch11.xml",
+        "en": "Distinguishes external primary income receipts from payments.",
+        "hk": "區分對外初次收入流入和流出。",
+        "cn": "区分境外初次收入的收入方与支出方。"
+      },
+      {
+        "title": "World Bank, Atlas Method: Detailed Methodology",
+        "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/378832-what-is-gross-national-income-gni",
+        "en": "Explains exchange-rate smoothing for international GNI-per-capita comparisons.",
+        "hk": "說明跨地區比較人均居民總收入時如何平滑匯率波動。",
+        "cn": "说明比较各经济体人均国民总收入时如何平滑汇率波动。"
+      },
+      {
+        "title": "OECD, GDP and Non-financial Accounts",
+        "url": "https://www.oecd.org/en/data/datasets/gdp-and-non-financial-accounts.html",
+        "en": "Provides separate output and sector-income measures, including household disposable income.",
+        "hk": "分開列報產出和各部門收入，包括住戶可支配收入。",
+        "cn": "分别报告产出与各部门收入，包括住户可支配收入。"
+      }
+    ],
+    "en": {
+      "title": "Output held steady. Whose income fell?",
+      "subtitle": "GDP and GNI · National accounts",
+      "anchor": "On 17 March 2025, Hong Kong’s Census and Statistics Department reported in its preliminary estimate that Q4 2024 GNI exceeded GDP by HK$62.1 billion, reflecting net external primary income.",
+      "context": "A fictional Hong Kong research desk records a region’s quarterly GDP at HK$800 billion. Residents earn HK$120 billion in primary income from nonresidents; nonresidents receive HK$90 billion from the region. Use current prices throughout. A colleague says regional output must be HK$830 billion.",
+      "decision": "What headline should the editor publish?",
+      "options": [
+        "Output was HK$830 billion.",
+        "Output was HK$800 billion and resident primary income was HK$830 billion.",
+        "Resident primary income was HK$710 billion."
+      ],
+      "reveal": "Next quarter, GDP stays at HK$800 billion. Receipts fall to HK$107 billion; payments rise to HK$117 billion. There are no other changes to the accounts.",
+      "followup": "Does the decline belong in a headline about local output or residents’ income?",
+      "takeaway": "GNI = GDP + external primary income received − paid. It falls from HK$830 billion to HK$790 billion, about 4.8%, while GDP is flat. Economic residence, not citizenship, determines whose primary income is counted. GNI does not measure household disposable income.",
+      "alt": "Analysts compare domestic output and income from abroad."
+    },
+    "hk": {
+      "title": "產出不變，誰的收入跌了？",
+      "subtitle": "本地生產總值與本地居民總收入｜國民帳",
+      "anchor": "香港政府統計處於 2025 年 3 月 17 日公布初步估計，2024 年第四季本地居民總收入比本地生產總值高 621 億港元，差額來自對外初次收入流量淨流入。",
+      "context": "設有一份香港研究部門的虛構帳表：某地區季度本地生產總值為 8,000 億港元，居民從非居民取得初次收入 1,200 億港元，非居民從區內取得 900 億港元。全部按當時價格計算。同事認為，區內產出必定是 8,300 億港元。",
+      "decision": "編輯應該用哪個標題？",
+      "options": [
+        "區內產出為 8,300 億港元。",
+        "區內產出為 8,000 億港元，居民初次收入為 8,300 億港元。",
+        "居民初次收入為 7,100 億港元。"
+      ],
+      "reveal": "下季本地生產總值仍是 8,000 億港元。對外初次收入流入減至 1,070 億港元，流出增至 1,170 億港元。其他帳項不變。",
+      "followup": "跌幅應寫在區內產出還是居民收入的標題上？",
+      "takeaway": "本地居民總收入 = 本地生產總值 + 對外初次收入流入 − 流出。由 8,300 億降至 7,900 億港元，跌約 4.8%；區內產出不變。計算按經濟居留身分而非國籍劃分。居民總收入不等同住戶可支配收入。",
+      "alt": "分析員比較本地產出與境外收入。"
+    },
+    "cn": {
+      "title": "产出不变，谁的收入下降了？",
+      "subtitle": "国内生产总值与国民总收入｜国民账户",
+      "anchor": "香港政府统计处于 2025 年 3 月 17 日公布初步估计，2024 年第四季度香港国民总收入比本地生产总值高 621 亿港元，差额来自境外初次收入净流入。",
+      "context": "一家香港研究机构编制了一份虚构账表：某地区季度生产总值为 8,000 亿港元；该地区常住单位从境外获得初次收入 1,200 亿港元，向非常住单位支付 900 亿港元。全部按当期价格计算。同事认为，本地生产总值必定为 8,300 亿港元。",
+      "decision": "编辑应该用哪个标题？",
+      "options": [
+        "本地产出为 8,300 亿港元。",
+        "本地产出为 8,000 亿港元，常住单位初次收入为 8,300 亿港元。",
+        "常住单位初次收入为 7,100 亿港元。"
+      ],
+      "reveal": "下一季度本地生产总值仍为 8,000 亿港元。境外初次收入流入减至 1,070 亿港元，流出增至 1,170 亿港元。其他账项不变。",
+      "followup": "下降的是本地产出，还是常住单位收入？",
+      "takeaway": "国民总收入 = 国内生产总值 + 境外初次收入流入 − 流出。国民总收入从 8,300 亿降至 7,900 亿港元，跌约 4.8%；本地产出不变。归属按经济居留身份而非国籍划分。国民总收入不等于住户可支配收入。",
+      "alt": "分析员比较本地产出和境外收入。"
+    }
+  },
+  {
+    "id": "MAC-06",
+    "art": {
+      "scene": "Two statistical editors at a Hong Kong conference table comparing freight and tourism index cards and an adding machine"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong C&SD (March 2024), Methods and Data Sources for GDP by the Production Approach, Annex 1",
+        "url": "https://www.censtatd.gov.hk/wbr/B1030004/B10300042024QQ04/att/en/65/Concepts%20and%20Definitions%20%282024%20March%29.pdf#page=33",
+        "en": "Explains annually reweighted chain links and distinguishes the base year from the reference year.",
+        "hk": "解釋按年重訂權數及環比連接法，區分基年與參照年。",
+        "cn": "解释逐年更新权重并进行环比链接的方法，区分基年和参照年。"
+      },
+      {
+        "title": "Hong Kong C&SD, GDP by Economic Activity, Q4 2025",
+        "url": "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10300042025QQ04",
+        "en": "The notes explain why volumes of components may not sum to the total.",
+        "hk": "表註解釋為何各組成部分的環比物量不一定加總為總數。",
+        "cn": "表注解释为何各组成部分的链式物量未必加总为总量。"
+      },
+      {
+        "title": "United Nations and partner institutions, System of National Accounts 2008",
+        "url": "https://unstats.un.org/unsd/econstats/national-accounts/sna2008/",
+        "en": "International framework for production, income and volume measures.",
+        "hk": "生產、收入及物量統計的國際框架。",
+        "cn": "生产、收入和物量统计的国际框架。"
+      },
+      {
+        "title": "US BEA, How to Use Chain-Type Indexes and Chained-Dollar Measures",
+        "url": "https://bea.gov/index.php/help/faq/79",
+        "en": "Explains interpretation and the limits of adding chained-dollar components.",
+        "hk": "說明如何解讀環比貨幣數字，以及加總各項的限制。",
+        "cn": "说明如何解读链式货币数据，以及各项加总的限制。"
+      },
+      {
+        "title": "US BEA, Gross Domestic Product Release: Additional Information",
+        "url": "https://www.bea.gov/news/gdp-release-additional-information",
+        "en": "Documents the US Fisher formula, which is not the previous-year-weighted formula used in this exercise.",
+        "hk": "介紹美國的費雪公式，與本個案採用的上年價格權數公式不同。",
+        "cn": "介绍美国采用的费雪公式，与本案例采用的上年价格权重公式不同。"
+      }
+    ],
+    "en": {
+      "title": "Why don’t the real figures add up?",
+      "subtitle": "Chain-volume measures · Reweighting",
+      "anchor": "In March 2024, Hong Kong’s Census and Statistics Department documented its annually reweighted chain-linking method and how component series can be non-additive.",
+      "context": "A fictional two-sector economy produces 100 units of freight and 100 of tours in year 0; each has a unit price of $1. Year 1 quantities are 120 and 100; year 1 prices are $2 and $1. Use the preceding year’s prices for each growth link, and reference year 0. Year 2 quantities are 120 and 130. For year 2 growth, compare both years at year 1 prices.",
+      "decision": "What is year 2’s aggregate chained volume in year-0 dollars, rounded to one decimal?",
+      "options": [
+        "$239.4.",
+        "$250.0.",
+        "$370.0."
+      ],
+      "reveal": "The editor separately chains each component. Freight is $120.0 and tours $130.0 in year-0 dollars. She wants to replace the aggregate by their sum.",
+      "followup": "Is the difference an accounting error? Which number should go into the growth headline?",
+      "takeaway": "Year 1 aggregate is 220 at year-0 prices. Year 2’s growth factor is (2×120+130)/(2×120+100)=370/340, so the linked aggregate is 220×370/340=$239.4. Its year 2 growth is 8.8%. Separately chained components are not generally additive; $250 is a fixed year-0 price total here.",
+      "alt": "Analysts compare charts of prices and quantities."
+    },
+    "hk": {
+      "title": "實質數字為何加不攏？",
+      "subtitle": "環比物量｜逐年重訂權數",
+      "anchor": "香港政府統計處在 2024 年 3 月刊載按年重訂權數及環比連接法，說明組成部分的物量數字不一定可以直接加總。",
+      "context": "某虛構經濟體只有貨運和旅遊。第 0 年各產出 100 單位，單價各 1 元。第 1 年產量為 120、100，單價為 2 元、1 元。每次計算增長都用上一年的價格，以第 0 年為參照年。第 2 年產量為 120、130。計第 2 年增長時，兩年產量均按第 1 年價格計值。",
+      "decision": "四捨五入至一位小數，第 2 年的總體物量（以第 0 年為參照）是多少？",
+      "options": [
+        "239.4 元。",
+        "250.0 元。",
+        "370.0 元。"
+      ],
+      "reveal": "編輯另行為兩個行業作環比連接，得貨運 120.0 元、旅遊 130.0 元（以第 0 年為參照）。她打算用這兩項的總和取代原來的總體數字。",
+      "followup": "差額是不是帳目錯誤？報道增長應用哪個數字？",
+      "takeaway": "按第 0 年價格，第 1 年總值為 220。第 2 年增長倍數為（2×120+130）/（2×120+100）=370/340，連接後總體物量為 220×370/340=239.4 元，增長 8.8%。個別項目的環比數字通常不能直接加總；這裏的 250 元是按固定第 0 年價格計得。",
+      "alt": "分析員比較價格與數量的圖表。"
+    },
+    "cn": {
+      "title": "实际量为什么加不起来？",
+      "subtitle": "链式物量｜逐年更新权重",
+      "anchor": "香港政府统计处在 2024 年 3 月发布的编制方法中，介绍了逐年更新权重的环比链接法，并说明各组成部分的物量未必可以直接加总。",
+      "context": "一个虚构经济体只有货运和旅游两个部门。第 0 年各产出 100 单位，单价均为 1 元；第 1 年产量分别是 120、100，单价分别是 2 元、1 元。每次计算增长均采用上年价格，以第 0 年为参照年。第 2 年产量分别是 120、130。用第 1 年价格对比两年的产量，求第 2 年增幅。",
+      "decision": "保留一位小数，第 2 年以第 0 年为参照的链式物量总额是多少？",
+      "options": [
+        "239.4 元。",
+        "250.0 元。",
+        "370.0 元。"
+      ],
+      "reveal": "编辑对两个部门分别编制链式序列，得到以第 0 年为参照的货运 120.0 元、旅游 130.0 元。她打算用这两个分项之和替换原来的总量。",
+      "followup": "差额是统计错误吗？标题里的增速应该采用哪个数字？",
+      "takeaway": "按第 0 年价格，第 1 年总额为 220。第 2 年增长倍数为（2×120+130）/（2×120+100）=370/340，链接后的总额为 220×370/340=239.4 元，增长 8.8%。分别链接的分项通常不能直接相加；这里的 250 元是按固定的第 0 年价格计算的。",
+      "alt": "分析员比较价格与数量的图表。"
+    }
+  },
+  {
+    "id": "MAC-07",
+    "art": {
+      "scene": "Hong Kong grocery basket with tofu and chicken, a rental receipt, and an analyst comparing two expenditure slips"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong C&SD (28 May 2021), New 2019/20-based Consumer Price Indices",
+        "url": "https://www.info.gov.hk/gia/general/202105/28/P2021052800331p.htm",
+        "en": "Shows how an expenditure survey informs index weights.",
+        "hk": "說明住戶開支統計調查如何用於釐訂指數權數。",
+        "cn": "说明住户开支调查如何用于确定指数权重。"
+      },
+      {
+        "title": "Hong Kong C&SD, Monthly Report on the Consumer Price Index, December 2024",
+        "url": "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10600012024MM12&scode=270",
+        "en": "Publishes several household-group indices and explains the weight-review process.",
+        "hk": "列出多組住戶指數，並說明怎樣檢討權數。",
+        "cn": "公布多组住户指数，并说明如何评估权重。"
+      },
+      {
+        "title": "IMF and partner institutions (2020), Consumer Price Index Manual: Concepts and Methods",
+        "url": "https://www.elibrary.imf.org/display/book/9781484354841/9781484354841.xml",
+        "en": "Documents price index construction and expenditure weights.",
+        "hk": "詳述物價指數的編製和開支權數。",
+        "cn": "详述物价指数的编制和支出权重。"
+      },
+      {
+        "title": "US BLS, Frequently Asked Questions About the Chained Consumer Price Index",
+        "url": "https://www.bls.gov/cpi/additional-resources/chained-cpi-questions-and-answers.htm",
+        "en": "Explains why a chained comparison can capture some substitutions across categories.",
+        "hk": "說明環比指數如何反映部分跨類別的替代行為。",
+        "cn": "说明链式指数如何反映部分跨类别的替代行为。"
+      },
+      {
+        "title": "US BLS, Introducing the Chained Consumer Price Index",
+        "url": "https://www.bls.gov/cpi/additional-resources/chained-cpi-introduction.htm",
+        "en": "Describes the original empirical comparisons of fixed and chained weights.",
+        "hk": "介紹固定與環比權數的原始實證比較。",
+        "cn": "介绍固定权重与链式权重的原始实证比较。"
+      }
+    ],
+    "en": {
+      "title": "Why did the same prices feel different?",
+      "subtitle": "Consumer prices · Weights and substitution",
+      "anchor": "On 28 May 2021, Hong Kong’s Census and Statistics Department released rebased consumer price indices informed by the 2019/20 Household Expenditure Survey.",
+      "context": "A fictional review records rent up 5%, chicken up 25% and tofu unchanged. The simplified official-style basket spends 40%, 40% and 20% on those items at base prices. One family’s old shares were 70%, 20% and 10%. Compare the cost of each unchanged base basket, using its own shares.",
+      "decision": "Which pair correctly reports the simplified overall index increase and this family’s fixed-basket increase?",
+      "options": [
+        "12% and 8.5%.",
+        "10% and 10%.",
+        "8.5% and 12%."
+      ],
+      "reveal": "The family substitutes tofu for chicken. At base prices its new quantities cost the same in total; their shares are 70% rent, 10% chicken and 20% tofu. Prices haven’t changed again.",
+      "followup": "What is the price increase for the new basket? Does it show how much compensation would keep the family equally well off?",
+      "takeaway": "The new basket costs 6% more at new prices than at base prices. Different weights give different exposure to identical prices. The 6% is neither an official CPI update nor a true cost-of-living measure: equal base expenditure does not mean equal satisfaction.",
+      "alt": "A team compares what different households buy."
+    },
+    "hk": {
+      "title": "物價一樣升，為何各家感受不同？",
+      "subtitle": "消費物價｜權數與替代",
+      "anchor": "香港政府統計處在 2021 年 5 月 28 日公布新基期消費物價指數，編製時參考 2019/20 年度住戶開支統計調查。",
+      "context": "一份虛構物價表顯示，租金升 5%、雞肉升 25%，豆腐不變。簡化的官方式購物籃按基期價格計，三項開支佔 40%、40%、20%；一家人的原有比例則為 70%、20%、10%。各用本身的開支權數，量度維持原有購買量的成本變動。",
+      "decision": "哪個答案是簡化整體指數及這家人固定購物籃的升幅？",
+      "options": [
+        "12% 和 8.5%。",
+        "10% 和 10%。",
+        "8.5% 和 12%。"
+      ],
+      "reveal": "這家人改買豆腐、少買雞肉。新購買量按基期價格計，總開支不變，但租金、雞肉、豆腐分別佔 70%、10%、20%。物價沒有再變。",
+      "followup": "新購物籃的價格升幅是多少？可否據此計算維持同等生活水平所需的補償？",
+      "takeaway": "同一新購物籃，以新價格計比以基期價格計貴 6%。相同價格變動可因權數而有不同影響。6% 既非官方消費物價指數更新，也非真正生活成本升幅；基期開支相同不代表滿足程度相同。",
+      "alt": "團隊比較不同家庭購買的物品。"
+    },
+    "cn": {
+      "title": "物价都在涨，为什么各家感受不同？",
+      "subtitle": "居民消费价格｜权重与替代",
+      "anchor": "香港政府统计处在 2021 年 5 月 28 日公布新基期消费物价指数，编制时参考了 2019/20 年度住户开支调查。",
+      "context": "一份虚构价格表显示，房租涨 5%、鸡肉涨 25%，豆腐价格不变。按基期价格计算，简化的官方式消费篮子中，三项支出占 40%、40%、20%；一家人的原有比例为 70%、20%、10%。分别用各自的支出权重，衡量维持原有购买量的成本变化。",
+      "decision": "哪组数值分别是简化总指数与这一家庭固定消费篮子的涨幅？",
+      "options": [
+        "12% 和 8.5%。",
+        "10% 和 10%。",
+        "8.5% 和 12%。"
+      ],
+      "reveal": "这个家庭改为多买豆腐、少买鸡肉。按基期价格计算，新购买量总支出不变，但房租、鸡肉、豆腐分别占 70%、10%、20%。价格没有再发生变化。",
+      "followup": "新消费篮子的价格涨幅是多少？能否据此算出保持同等生活水平所需的补偿？",
+      "takeaway": "同一个新消费篮子，以新价格计算比以基期价格计算贵 6%。不同权重使相同的价格变动产生不同的影响。6% 既不是更新后的官方指数，也不是真实生活成本涨幅；基期支出相同不代表满足程度相同。",
+      "alt": "团队比较不同家庭购买的物品。"
+    }
+  },
+  {
+    "id": "MAC-08",
+    "art": {
+      "scene": "Two Hong Kong labour survey analysts reviewing a participation chart and a job-centre queue outside the office window"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong C&SD, Quarterly Report on General Household Survey, Q4 2024",
+        "url": "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10500012024QQ04&scode=200",
+        "en": "Publishes labour force, participation and unemployment side by side.",
+        "hk": "並列公布勞動人口、勞動人口參與率及失業率。",
+        "cn": "并列公布劳动力人口、劳动参与率和失业率。"
+      },
+      {
+        "title": "Hong Kong C&SD, General Household Survey",
+        "url": "https://www.censtatd.gov.hk/en/page_1299.html",
+        "en": "Describes the local survey design and coverage.",
+        "hk": "介紹本地統計調查的設計及涵蓋範圍。",
+        "cn": "介绍本地统计调查的设计和覆盖范围。"
+      },
+      {
+        "title": "ILO (2013), Resolution Concerning Statistics of Work, Employment and Labour Underutilization",
+        "url": "https://www.ilo.org/resource/resolution-concerning-statistics-work-employment-and-labour-0",
+        "en": "Sets international statistical boundaries for employment, unemployment and the potential labour force.",
+        "hk": "為就業、失業及潛在勞動人口界定國際統計範圍。",
+        "cn": "为就业、失业和潜在劳动力规定国际统计范围。"
+      },
+      {
+        "title": "ILOSTAT, Statistics on Unemployment and Labour Underutilization",
+        "url": "https://ilostat.ilo.org/topics/unemployment-and-labour-underutilization/",
+        "en": "Lists additional measures covering people outside narrow unemployment.",
+        "hk": "列出涵蓋狹義失業人口以外人士的補充指標。",
+        "cn": "列出涵盖狭义失业群体以外人群的补充指标。"
+      },
+      {
+        "title": "Hong Kong C&SD, Labour Force, Employment and Unemployment: Concepts and Definitions",
+        "url": "https://www.censtatd.gov.hk/en/scode200.html",
+        "en": "Defines participation and unemployment and specifies their different denominators.",
+        "hk": "界定參與率和失業率，並列明兩者的不同分母。",
+        "cn": "界定劳动参与率和失业率，并注明两者不同的分母。"
+      }
+    ],
+    "en": {
+      "title": "Did unemployment fall because people found work?",
+      "subtitle": "Labour statistics · Participation",
+      "anchor": "Hong Kong’s fourth-quarter 2024 General Household Survey reported labour-force participation separately from the unemployment rate.",
+      "context": "In a fictional district dashboard, the covered population aged 15 or above is 100,000. Initially 60,000 are employed and 4,000 are unemployed. Later employment is unchanged but 1,000 of the unemployed stop looking and move outside the labour force under the exercise’s classification. The population is unchanged. Use unadjusted rates.",
+      "decision": "What should the briefing say?",
+      "options": [
+        "Both unemployment and participation fell, with no increase in jobs.",
+        "Unemployment fell because employment rose.",
+        "Unemployment and participation both rose."
+      ],
+      "reveal": "In the next report, 500 people outside the labour force actively resume job search and count as unemployed. Nobody gets or loses a job in this period.",
+      "followup": "Can a higher unemployment rate and stronger participation both be true? Compute both rates.",
+      "takeaway": "Labour force equals employed plus unemployed. Initially unemployment was 4,000/64,000=6.25%; after the exit it was 3,000/63,000≈4.76%, and participation fell from 64% to 63%. After renewed search, unemployment rises to 3,500/63,500≈5.51% and participation to 63.5%, without any job loss.",
+      "alt": "Staff review a survey of employment and job seekers."
+    },
+    "hk": {
+      "title": "失業率下跌，真的是多了人就業？",
+      "subtitle": "勞工統計｜勞動人口參與率",
+      "anchor": "香港政府統計處《2024 年第四季綜合住戶統計調查按季統計報告》分別列報勞動人口參與率與失業率。",
+      "context": "某區的虛構統計涵蓋 100,000 名 15 歲或以上人士。起初有 60,000 人就業、4,000 人失業。其後就業人數不變，但 1,000 名失業者停止求職，按本個案的分類退出勞動人口。涵蓋人口不變，採用未經季節性調整的比率。",
+      "decision": "簡報應怎樣寫？",
+      "options": [
+        "失業率和參與率同跌，但職位沒有增加。",
+        "失業率因就業增加而下跌。",
+        "失業率和參與率同升。"
+      ],
+      "reveal": "下一份報告有 500 名原不屬勞動人口的人重新積極求職，並被列作失業。這段期間無人找到或失去工作。",
+      "followup": "失業率上升和參與率提高能否同時出現？試計兩者的比率。",
+      "takeaway": "勞動人口等於就業加失業人數。起初失業率為 4,000/64,000=6.25%；退出後是 3,000/63,000≈4.76%，參與率由 64% 降至 63%。重新求職後，失業率升至 3,500/63,500≈5.51%，參與率回升至 63.5%，並無職位流失。",
+      "alt": "工作人員檢視有關就業及求職的調查。"
+    },
+    "cn": {
+      "title": "失业率下降，真的是就业人数增加了吗？",
+      "subtitle": "劳动力统计｜劳动参与率",
+      "anchor": "香港政府统计处《2024 年第四季度综合住户统计调查按季统计报告》分别公布劳动参与率与失业率。",
+      "context": "某区的虚构统计覆盖 100,000 名年满 15 岁的人口。起初 60,000 人就业、4,000 人失业。随后就业人数不变，但有 1,000 名失业者停止求职，按本案例的分类退出劳动力。覆盖人口不变，采用未经季节调整的比率。",
+      "decision": "简报应怎么写？",
+      "options": [
+        "失业率和劳动参与率都下降，但就业没有增加。",
+        "就业增加，带动失业率下降。",
+        "失业率和劳动参与率都上升。"
+      ],
+      "reveal": "下一份报告中，500 名原不属于劳动力的人重新积极求职，计入失业人数。期间没有人找到或失去工作。",
+      "followup": "失业率和劳动参与率能同时上升吗？计算两个比率。",
+      "takeaway": "劳动力等于就业人数加失业人数。起初失业率为 4,000/64,000=6.25%；退出后为 3,000/63,000≈4.76%，劳动参与率从 64% 降至 63%。重新求职后，失业率升到 3,500/63,500≈5.51%，劳动参与率升到 63.5%，并没有岗位流失。",
+      "alt": "工作人员查看关于就业和求职的调查。"
+    }
+  },
+  {
+    "id": "MAC-09",
+    "art": {
+      "scene": "Korean industrial cluster, shift supervisor comparing a production tally with time-clock records beside an assembly station"
+    },
+    "sources": [
+      {
+        "title": "OECD (2026), Compendium of Productivity Indicators: Labour Productivity in OECD Economies",
+        "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+        "en": "Compares real output per hour across economies and periods.",
+        "hk": "比較不同經濟體和時期的每工時實質產出。",
+        "cn": "比较各经济体和时期的每工时实际产出。"
+      },
+      {
+        "title": "OECD (2001), Measuring Productivity Manual",
+        "url": "https://www.oecd.org/en/publications/measuring-productivity-oecd-manual_9789264194519-en.html",
+        "en": "Explains how inputs and industry measures affect productivity interpretation.",
+        "hk": "解釋投入及行業統計如何影響對生產力的解讀。",
+        "cn": "解释投入和行业统计如何影响对生产率的解读。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Separates output per hour from hours per capita.",
+        "hk": "區分每工時產出與人均工時。",
+        "cn": "区分每工时产出与人均工时。"
+      },
+      {
+        "title": "OECD, GDP Per Hour Worked",
+        "url": "https://www.oecd.org/en/data/indicators/gdp-per-hour-worked.html?oecdcontrol-00b22b2429-var3=2024",
+        "en": "Defines GDP per hour and notes that it also reflects capital and technology.",
+        "hk": "界定每工時 GDP，指出數字亦反映資本及技術。",
+        "cn": "界定每工时 GDP，指出该指标也反映资本和技术。"
+      },
+      {
+        "title": "ILO (2008), Resolution Concerning the Measurement of Working Time",
+        "url": "https://www.ilo.org/resource/resolution-concerning-measurement-working-time-0",
+        "en": "Provides statistical standards for separating hours actually worked from other working-time measures.",
+        "hk": "提供實際工作時數及其他工時概念的統計準則。",
+        "cn": "提供实际工作时间与其他工时概念的统计标准。"
+      }
+    ],
+    "en": {
+      "title": "More output, less output per hour?",
+      "subtitle": "Labour productivity · Hours worked",
+      "anchor": "The OECD’s 2026 productivity compendium compared Korea’s output per hour in 1995 and 2024 using constant purchasing-power-parity dollars.",
+      "context": "A Korean industrial cluster publishes a fictional dashboard. In year 1, real value added is 1,000 units and hours actually worked are 100. In year 2, real value added reaches 1,020 and the preliminary count of hours rises to 105. The same firms are covered. A manager claims that the 2% rise in output proves workers became 2% more productive.",
+      "decision": "Which claim is supported by the preliminary figures?",
+      "options": [
+        "Output per hour rose by 2%.",
+        "Output per hour fell by about 2.9%, even as output rose.",
+        "Output per hour was unchanged."
+      ],
+      "reveal": "Auditors find that year 2’s preliminary hours include 3 hours of paid leave. Removing them gives 102 hours actually worked. Year 1 needs no correction.",
+      "followup": "Does the revised report support changing the productivity headline, or concluding anything about effort?",
+      "takeaway": "The preliminary calculation is (1,020/105)/(1,000/100)−1≈−2.9%. Revised output per hour is 1,020/102=10, unchanged from 10. Real output and hours grew equally. Output per hour depends on technology, capital, worker mix and organisation, not just effort.",
+      "alt": "Two analysts compare work hours with production."
+    },
+    "hk": {
+      "title": "產出多了，每工時產出反而少了？",
+      "subtitle": "勞動生產力｜實際工作時數",
+      "anchor": "經合組織在 2026 年的生產力指標彙編，以固定購買力平價美元比較韓國 1995 年和 2024 年的每工時產出。",
+      "context": "韓國一個工業區有一份虛構統計表。第 1 年實質增加價值為 1,000 單位，實際工作時數為 100。第 2 年實質增加價值為 1,020，工時初值為 105，涵蓋的企業不變。經理說產出升 2%，足以證明工人效率高了 2%。",
+      "decision": "初步數字支持哪個說法？",
+      "options": [
+        "每工時產出升 2%。",
+        "產出增加，但每工時產出跌約 2.9%。",
+        "每工時產出不變。"
+      ],
+      "reveal": "覆核發現，第 2 年初值計入 3 小時的有薪假期。扣除後實際工時是 102。第 1 年毋須修訂。",
+      "followup": "修訂後要不要改寫生產力標題？能否判斷工人更努力還是更懈怠？",
+      "takeaway": "初算為（1,020/105）/（1,000/100）−1≈−2.9%。修訂後每工時產出為 1,020/102=10，與第 1 年一樣。實質產出與實際工時升幅相同。每工時產出受技術、資本、人員組合和工作安排所影響，不能只歸因於努力程度。",
+      "alt": "兩名分析員對照工時與產出。"
+    },
+    "cn": {
+      "title": "产出更多，每工时产出却更少了？",
+      "subtitle": "劳动生产率｜实际工作时间",
+      "anchor": "经合组织在 2026 年的生产率指标汇编中，用不变购买力平价美元比较韩国 1995 年和 2024 年的每工时产出。",
+      "context": "韩国一个工业区发布虚构统计表。第 1 年实际增加值为 1,000 单位，实际工作时间为 100。第 2 年实际增加值为 1,020，工时初值为 105，覆盖企业不变。经理说产出增长 2%，足以证明工人效率提高了 2%。",
+      "decision": "初步统计支持哪种说法？",
+      "options": [
+        "每工时产出增加 2%。",
+        "总产出增加，但每工时产出约下降 2.9%。",
+        "每工时产出没有变化。"
+      ],
+      "reveal": "复核发现第 2 年的初值计入了 3 小时的带薪休假。扣除后实际工时为 102。第 1 年无需修订。",
+      "followup": "修订后的统计是否支持改写生产率标题？能否据此判断工人是否更努力？",
+      "takeaway": "初步计算为（1,020/105）/（1,000/100）−1≈−2.9%。修订后每工时产出为 1,020/102=10，与第 1 年相同。实际产出与实际工时增长相同。每工时产出受技术、资本、人员结构和组织方式影响，不能只归因于努力程度。",
+      "alt": "两名分析员对照工时和产出。"
+    }
+  },
+  {
+    "id": "MAC-10",
+    "art": {
+      "scene": "Hong Kong briefing desk with a per-person output bar and household income percentiles on separate sheets"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong C&SD (May 2023), 2021 Population Census: Household Income Distribution in Hong Kong",
+        "url": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1120108/att/B11201082021XXXXB0100.pdf",
+        "en": "Reports changes in household income at different points of the distribution.",
+        "hk": "列報住戶收入分布各組別的變化。",
+        "cn": "报告住户收入分布各组别的变化。"
+      },
+      {
+        "title": "World Bank, DataBank Metadata Glossary: GDP Per Capita Growth",
+        "url": "https://databank.worldbank.org/metadataglossary/statistical-capacity-indicators/series/5.51.01.10.gdp",
+        "en": "Documents the population denominator and constant-price growth concept.",
+        "hk": "說明人均數字採用的人口分母及固定價格增長概念。",
+        "cn": "说明人均指标采用的人口分母和不变价增长概念。"
+      },
+      {
+        "title": "OECD (2024), Society at a Glance: Household Income",
+        "url": "https://www.oecd.org/en/publications/society-at-a-glance-2024_918d8db3-en/full-report/household-income_3ee61044.html",
+        "en": "Defines median equivalised household disposable income.",
+        "hk": "界定經住戶人數及組合調整的可支配收入中位數。",
+        "cn": "定义经过住户规模与构成调整的可支配收入中位数。"
+      },
+      {
+        "title": "OECD (2024), Handbook on Household Distributional Results in Line with National Accounts Totals",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/01/oecd-handbook-on-the-compilation-of-household-distributional-results-on-income-consumption-and-saving-in-line-with-national-accounts-totals_8315fd05/5a3b9119-en.pdf",
+        "en": "Proposes methods for mapping aggregate totals to income groups.",
+        "hk": "提出把總量與各收入組別連結的統計方法。",
+        "cn": "提出将总量与各收入组别衔接的统计方法。"
+      },
+      {
+        "title": "OECD, GDP and Non-financial Accounts",
+        "url": "https://www.oecd.org/en/data/datasets/gdp-and-non-financial-accounts.html",
+        "en": "Provides separate output and sector-income measures, including household disposable income.",
+        "hk": "分開列報產出和各部門收入，包括住戶可支配收入。",
+        "cn": "分别报告产出与各部门收入，包括住户可支配收入。"
+      }
+    ],
+    "en": {
+      "title": "The average grew. Did the middle?",
+      "subtitle": "GDP per capita · Income distribution",
+      "anchor": "In May 2023, Hong Kong’s thematic report from the 2021 Population Census showed that changes in median household income over 2011–2021 differed across income groups.",
+      "context": "In a fictional regional briefing, real GDP rises from HK$120 billion to HK$132 billion and mid-year population rises from 1.00 million to 1.05 million. Both GDP figures use the same constant prices. A director wants to write: “The typical resident became 10% better off.”",
+      "decision": "What can the published totals establish?",
+      "options": [
+        "Real GDP per person rose about 4.8%; the distribution is unknown.",
+        "The typical resident’s income rose 10%.",
+        "GDP per person fell because the population grew."
+      ],
+      "reveal": "A separate survey finds that monthly real median equivalised household disposable income fell from HK$30,000 to HK$29,000. These incomes are after cash transfers and direct taxes and adjusted for household size and composition.",
+      "followup": "What would you now write? What further data would you need to infer the change in inequality?",
+      "takeaway": "Real GDP per person rose from HK$120,000 to about HK$125,714, while median real equivalised disposable income fell about 3.3%. These measure different things. Neither comparison identifies overall inequality; inspect income shares or quantiles, plus survey coverage and uncertainty.",
+      "alt": "Economists compare an average with a measure for the middle."
+    },
+    "hk": {
+      "title": "平均數升了，中間的住戶怎樣？",
+      "subtitle": "人均本地生產總值｜收入分布",
+      "anchor": "香港在 2023 年 5 月公布的《2021 年人口普查主題性報告》顯示，2011 至 2021 年住戶收入中位數的變幅，因收入組別而異。",
+      "context": "一份虛構地區簡報顯示，實質本地生產總值由 1,200 億增至 1,320 億港元，年中人口由 100 萬增至 105 萬。兩期產出均按相同固定價格計算。主管想寫：「一般居民的生活水平提高 10%。」",
+      "decision": "公布的總量足以證明甚麼？",
+      "options": [
+        "人均實質本地生產總值升約 4.8%，但未知收入如何分布。",
+        "一般居民收入升 10%。",
+        "人口增加，人均產出一定下跌。"
+      ],
+      "reveal": "另一項調查發現，按住戶人數及組合調整的每月實質可支配收入中位數，由 30,000 港元跌至 29,000 港元。收入已計入現金轉移及扣除直接稅項。",
+      "followup": "你現在會怎樣寫？要知道收入不平等如何改變，還須看甚麼資料？",
+      "takeaway": "人均實質本地生產總值由 120,000 升至約 125,714 港元；調整後的實質可支配收入中位數則跌約 3.3%。兩者量度的概念不同，單憑這兩個變幅，不能斷定不平等加劇或減輕。宜再看各收入組別的比重或分位數，並檢查調查涵蓋範圍和估計誤差。",
+      "alt": "經濟學者比較平均數和中位數。"
+    },
+    "cn": {
+      "title": "平均数涨了，中间的家庭怎么样？",
+      "subtitle": "人均生产总值｜收入分布",
+      "anchor": "香港在 2023 年 5 月公布的《2021 年人口普查专题报告》显示，2011 至 2021 年，住户收入中位数的变动幅度因收入组别而异。",
+      "context": "一份虚构简报显示，某地实际生产总值从 1,200 亿升到 1,320 亿港元，年中人口从 100 万升到 105 万；两期产出都按相同不变价格计算。负责人想写：“普通居民的生活水平提高了 10%。”",
+      "decision": "公布的总量足以证明什么？",
+      "options": [
+        "人均实际生产总值约增 4.8%，但无法知道收入如何分布。",
+        "普通居民的收入增加 10%。",
+        "人口增加，人均产出一定下降。"
+      ],
+      "reveal": "另一项调查发现，按住户规模和构成调整后的月度实际可支配收入中位数从 30,000 港元降到 29,000 港元。收入已计入现金转移并扣除直接税。",
+      "followup": "你现在会怎么写？要判断收入不平等的变化，还需要什么资料？",
+      "takeaway": "人均实际生产总值从 120,000 港元升至约 125,714 港元，而调整后的实际可支配收入中位数约下降 3.3%。两者衡量的概念不同，仅凭这两个变动无法断定不平等加剧或减轻。还应查看各收入组所占份额或收入分位数，并核查调查覆盖范围与估计误差。",
+      "alt": "经济学者比较平均数和中位数。"
+    }
+  }
+]

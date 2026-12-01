@@ -1,0 +1,912 @@
+[
+  {
+    "id": "MAC-41",
+    "art": {
+      "scene": "Three workshops with progressively more machines for the same number of workers."
+    },
+    "sources": [
+      {
+        "title": "Solow (1956), A Contribution to the Theory of Economic Growth",
+        "url": "https://academic.oup.com/qje/article-abstract/70/1/65/1903777",
+        "en": "Models diminishing returns to capital and long-run growth.",
+        "hk": "以資本邊際回報遞減分析長期增長。",
+        "cn": "以资本边际回报递减分析长期增长。"
+      },
+      {
+        "title": "Mankiw, Romer and Weil (1992), A Contribution to the Empirics of Economic Growth",
+        "url": "https://www.jstor.org/stable/2118477",
+        "en": "Tests a growth model with physical and human capital.",
+        "hk": "檢驗兼顧實物及人力資本的增長模型。",
+        "cn": "检验兼顾物质资本与人力资本的增长模型。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      },
+      {
+        "title": "OECD, Identifying the Main Drivers of Productivity Growth",
+        "url": "https://www.oecd.org/en/publications/identifying-the-main-drivers-of-productivity-growth_00435b80-en/full-report/component-6.html",
+        "en": "Explains multifactor productivity alongside measured factor inputs.",
+        "hk": "解釋多因素生產力與可觀察的要素投入。",
+        "cn": "解释多因素生产率与可观测的要素投入。"
+      },
+      {
+        "title": "IMF, Accounting for Growth in Singapore",
+        "url": "https://www.elibrary.imf.org/abstract/book/9781557754639/ch002.xml",
+        "en": "Applies growth accounting to Singapore’s factor accumulation.",
+        "hk": "運用增長核算分析新加坡的要素累積。",
+        "cn": "运用增长核算分析新加坡的要素积累。"
+      }
+    ],
+    "en": {
+      "title": "More machines, same extra output?",
+      "subtitle": "Capital deepening and diminishing returns",
+      "anchor": "In 1956 Robert Solow modelled how diminishing returns to capital shape long-run growth.",
+      "context": "A fictional industrial economy holds hours and technology fixed. Capital per worker of 100, 144 and 196 gives output per worker of 10, 12 and 14 respectively. A planning team sees two equally large gains in output and says the extra capital is equally productive in both steps. The figures use illustrative index units.",
+      "decision": "Does output gain per extra unit of capital hold up in the second step?",
+      "options": [
+        "Yes, because output rises by 2 both times.",
+        "No, because the same gain now requires 52 instead of 44 capital units.",
+        "No, because total output falls."
+      ],
+      "reveal": "At capital 144, a process redesign would raise output per worker by 20% at the same budget cost as raising capital from 144 to 196. Assume the gains are equally persistent.",
+      "followup": "Which project gives higher output per worker from 144? What should you verify before scaling the redesign?",
+      "takeaway": "The output gains per extra capital unit are 2/44 and 2/52; the second is smaller. The redesign gives 14.4 versus 14 for machines alone, if the assumed productivity gain materializes. Diminishing returns do not imply capital is unproductive or that all redesigns pay off.",
+      "alt": "An engineering team weighs the output gained from a machine."
+    },
+    "hk": {
+      "title": "機器多了，回報還一樣嗎？",
+      "subtitle": "資本深化與邊際回報遞減",
+      "anchor": "1956 年，羅伯特・索洛以模型說明資本邊際回報遞減如何影響長期增長。",
+      "context": "假設一個工業經濟體的工時與技術不變。人均資本為 100、144、196 時，每名工人的產出分別為 10、12、14。規劃團隊見到兩次產出同樣增加，便說新增資本的回報沒有改變。各數字均為虛構指數。",
+      "decision": "第二次每多投入一單位資本，產出增幅與第一次相同嗎？",
+      "options": [
+        "相同，因為兩次產出均增加 2。",
+        "較低，因為同樣多產 2，要多用 52 而非 44 單位資本。",
+        "較低，因為總產出下跌。"
+      ],
+      "reveal": "在人均資本 144 時，重整流程可提高人均產出 20%，所需預算與把資本加至 196 相同。假設兩種增益同樣持久。",
+      "followup": "由 144 出發，哪項投資的人均產出較高？擴大流程改革前應核實甚麼？",
+      "takeaway": "新增資本每單位帶來的產出依次為 2/44、2/52，後者較小。如果流程增益實現，人均產出會達 14.4，高於單買機器的 14。回報遞減不等於資本沒有回報，也不表示改流程必有回報。",
+      "alt": "工程團隊衡量添置機器可以增加多少產出。"
+    },
+    "cn": {
+      "title": "机器多了，回报还一样吗？",
+      "subtitle": "资本深化与边际回报递减",
+      "anchor": "1956 年，罗伯特·索洛用模型说明资本边际回报递减如何影响长期增长。",
+      "context": "假设一个工业经济体的工时和技术不变。人均资本为 100、144、196 时，每位工人的产出分别为 10、12、14。规划团队看到两次产量增幅相同，就认为新增资本的回报不变。数字均为虚构指数。",
+      "decision": "第二次每多投入一单位资本，增产效果与第一次相同吗？",
+      "options": [
+        "相同，因为两次产出都增加 2。",
+        "更低，因为同样增产 2，要多用 52 而不是 44 单位资本。",
+        "更低，因为总产出下降。"
+      ],
+      "reveal": "在人均资本为 144 时，改造工艺可将人均产出提高 20%，所需预算与将资本增至 196 相同。假设两种增益同样持久。",
+      "followup": "从 144 出发，哪项投资带来的人均产出更高？推广工艺改造前应核实什么？",
+      "takeaway": "新增资本每单位带来的产出分别为 2/44 和 2/52，后者更低。若工艺增益实现，人均产出达 14.4，高于只买机器的 14。边际回报递减不等于资本没有回报，也不表示改工艺一定划算。",
+      "alt": "工程团队权衡添置机器可以增加多少产出。"
+    }
+  },
+  {
+    "id": "MAC-42",
+    "art": {
+      "scene": "A port-city statistician compares two industries and their changing work-hour shares."
+    },
+    "sources": [
+      {
+        "title": "McMillan and Rodrik (2011), Globalization, Structural Change and Productivity Growth",
+        "url": "https://www.nber.org/papers/w17143",
+        "en": "Separates within-industry improvement from labour moving across industries.",
+        "hk": "區分行業內改善與跨行業勞工流動。",
+        "cn": "区分行业内改善与跨行业劳动力流动。"
+      },
+      {
+        "title": "McMillan, Rodrik and Verduzco-Gallo (2014), Globalization, Structural Change, and Productivity Growth, with an Update on Africa",
+        "url": "https://doi.org/10.1016/j.worlddev.2013.10.012",
+        "en": "Extends comparative evidence on productivity and structural change.",
+        "hk": "擴展有關生產力及結構轉型的比較證據。",
+        "cn": "拓展有关生产率与结构转型的比较证据。"
+      },
+      {
+        "title": "OECD Compendium of Productivity Indicators 2026, Labour Productivity",
+        "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+        "en": "Compares productivity trends, inputs and industry contributions.",
+        "hk": "比較生產力走勢、投入與行業貢獻。",
+        "cn": "比较生产率趋势、投入与行业贡献。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      },
+      {
+        "title": "OECD, Identifying the Main Drivers of Productivity Growth",
+        "url": "https://www.oecd.org/en/publications/identifying-the-main-drivers-of-productivity-growth_00435b80-en/full-report/component-6.html",
+        "en": "Explains multifactor productivity alongside measured factor inputs.",
+        "hk": "解釋多因素生產力與可觀察的要素投入。",
+        "cn": "解释多因素生产率与可观测的要素投入。"
+      }
+    ],
+    "en": {
+      "title": "Did industries improve, or did work move?",
+      "subtitle": "Decomposing aggregate labour productivity",
+      "anchor": "In 2011 Margaret McMillan and Dani Rodrik separated productivity growth within industries from the effect of labour reallocation.",
+      "context": "A fictional port economy has retail and logistics. Last year, retail had 60% of hours and produced 20 units per hour; logistics had 40% and produced 50. This year the respective productivity levels are 22 and 52, with hours split equally. Use comparable real output units. Compute the within effect at last year’s shares and the reallocation effect at this year’s productivity levels.",
+      "decision": "What explains the 5-unit increase in aggregate output per hour?",
+      "options": [
+        "The increase is all within industries.",
+        "2 units are within industries and 3 are from reallocation.",
+        "3 units are within industries and 2 are from reallocation."
+      ],
+      "reveal": "A measurement review finds the true hours shares this year are 55% retail and 45% logistics. Output per hour within both industries is unchanged from the initial estimates.",
+      "followup": "What are the revised aggregate and reallocation effect? Does this decomposition identify a causal mechanism?",
+      "takeaway": "Last year’s weighted mean is 32; the first estimate was 37. Holding old shares, within-industry gains add 2, and shifting 10 percentage points toward the 30-unit advantage adds 3. Corrected hours produce 35.5: within 2, reallocation 1.5. This accounting is not causal identification.",
+      "alt": "Planners compare productivity across industries."
+    },
+    "hk": {
+      "title": "是行業進步，還是工時轉移？",
+      "subtitle": "整體勞動生產力的拆分",
+      "anchor": "2011 年，瑪格麗特・麥克米蘭與丹尼・羅德里克區分行業內生產力提升與勞工重新配置的效果。",
+      "context": "虛構港口經濟體有零售與物流兩業。去年零售佔總工時 60%，每小時產出 20；物流佔 40%，每小時產出 50。今年兩業每小時產出分別為 22、52，工時各佔一半。實質產出口徑一致；行業內效果按去年工時比重計，重新配置效果按今年各業生產力計。",
+      "decision": "整體每小時產出增加 5，應如何拆分？",
+      "options": [
+        "全由行業內提升帶動。",
+        "行業內提升 2，重新配置帶來 3。",
+        "行業內提升 3，重新配置帶來 2。"
+      ],
+      "reveal": "覆核發現今年實際工時比重是零售 55%、物流 45%；兩業每小時產出估值不變。",
+      "followup": "修訂後整體生產力及重新配置效果是多少？這種拆分可辨認因果嗎？",
+      "takeaway": "去年加權平均為 32，初估今年為 37。固定舊比重時兩業各升 2；10 個百分點工時轉向每小時多產 30 的物流業，貢獻 3。修訂後為 35.5，分別增加 2 和 1.5。這是核算，不是因果識別。",
+      "alt": "策劃人員比較各行業的生產力。"
+    },
+    "cn": {
+      "title": "是行业进步，还是工时转移？",
+      "subtitle": "总体劳动生产率分解",
+      "anchor": "2011 年，玛格丽特·麦克米兰与丹尼·罗德里克将行业内部的生产率增长与劳动力重新配置的影响区分开来。",
+      "context": "虚构港口经济体有零售与物流两业。去年零售占总工时 60%，每小时产出 20；物流占 40%，每小时产出 50。今年两业每小时产出分别为 22、52，工时各占一半。实际产出口径一致；行业内效应按上年工时份额计算，重新配置效应按本年各行业生产率计算。",
+      "decision": "总体每小时产出增加 5，应该如何分解？",
+      "options": [
+        "完全由行业内增长带动。",
+        "行业内增长贡献 2，重新配置贡献 3。",
+        "行业内增长贡献 3，重新配置贡献 2。"
+      ],
+      "reveal": "复核发现今年实际工时份额为零售 55%、物流 45%，两行业的每小时产出估值均不变。",
+      "followup": "修订后的总体劳动生产率及重新配置效应是多少？分解能识别因果机制吗？",
+      "takeaway": "去年加权平均为 32，初估今年为 37。固定旧份额时两行业各升 2；10 个百分点工时转至每小时多产 30 的物流行业，贡献 3。修订后为 35.5，增长由 2 和 1.5 构成。这是核算，不是因果识别。",
+      "alt": "规划人员比较各行业的生产率。"
+    }
+  },
+  {
+    "id": "MAC-43",
+    "art": {
+      "scene": "An urban planner compares cohorts and employment on a Hong Kong neighbourhood wall chart."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Census and Statistics Department (2023), Hong Kong Population Projections 2022–2046",
+        "url": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1120015/att/B1120015092023XXXXB01.pdf",
+        "en": "Reports population scenarios and the assumptions used for them.",
+        "hk": "列出各人口推算情景及背後假設。",
+        "cn": "列出各人口预测情景及相关假设。"
+      },
+      {
+        "title": "United Nations (2024), World Population Prospects",
+        "url": "https://population.un.org/wpp/",
+        "en": "Provides harmonized estimates and population projection variants.",
+        "hk": "提供統一口徑的人口估算與推算情景。",
+        "cn": "提供统一口径的人口估算与预测情景。"
+      },
+      {
+        "title": "Singapore Population in Brief 2025",
+        "url": "https://www.population.gov.sg/files/Population_in_Brief_2025.pdf",
+        "en": "Separates population categories, age profiles, and demographic changes.",
+        "hk": "按居留身分及年齡列出人口變化。",
+        "cn": "按居留身份及年龄列出人口变化。"
+      },
+      {
+        "title": "Hong Kong Government (2024), Latest Manpower Projection",
+        "url": "https://www.info.gov.hk/gia/general/202411/14/P2024111400292.htm",
+        "en": "Publishes Hong Kong’s sectoral manpower projection.",
+        "hk": "公布香港分行業人力推算。",
+        "cn": "公布香港分行业人力预测。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      }
+    ],
+    "en": {
+      "title": "More older residents, fewer workers?",
+      "subtitle": "Demographic ratios versus employment",
+      "anchor": "In August 2023 Hong Kong’s Census and Statistics Department released population projections up to 2046.",
+      "context": "A fictional district has 25 residents aged 65 or above for every 60 aged 20–64 today. In a future scenario these groups number 35 and 55, respectively, in thousands. Today 80% of the younger group work; assume no older residents work. Ignore children for this exercise. Use ages 20–64 as the working-age definition only in this case.",
+      "decision": "What happens to older residents per 100 working-age residents?",
+      "options": [
+        "It falls from about 64 to 42.",
+        "It rises from about 42 to 64.",
+        "It rises from about 25 to 35."
+      ],
+      "reveal": "A childcare and job-matching programme is assumed to raise future employment among ages 20–64 to 90%. Population counts stay the same; keep today’s rate at 80%.",
+      "followup": "What does the programme change about the number of workers and the age-based ratio?",
+      "takeaway": "The age-based ratio rises from 25/60 to 35/55, about 42 to 64 per 100, regardless of employment. At 80%, employment would drop from 48,000 to 44,000; at 90% it reaches 49,500. Age structure and the number of employed people are separate inputs for fiscal planning.",
+      "alt": "A group discusses an ageing workforce and support needs."
+    },
+    "hk": {
+      "title": "長者多了，工人一定少了嗎？",
+      "subtitle": "人口撫養比與在職人數",
+      "anchor": "2023 年 8 月，香港政府統計處公布推算至 2046 年的人口數據。",
+      "context": "虛構地區現有 65 歲或以上人口 25 千人、20 至 64 歲人口 60 千人。日後情景分別為 35 和 55 千人。現時較年輕組別有 80% 在職，假設長者都不在職。本題略去兒童，並只在本題把 20 至 64 歲定作工作年齡。",
+      "decision": "每 100 名工作年齡人口對應的長者人數如何改變？",
+      "options": [
+        "約由 64 降至 42。",
+        "約由 42 升至 64。",
+        "約由 25 升至 35。"
+      ],
+      "reveal": "假設托兒及職位配對計劃令日後 20 至 64 歲的就業比例升至 90%。人口不變，而現時比例仍為 80%。",
+      "followup": "計劃對在職人數和按年齡計算的比率有甚麼影響？",
+      "takeaway": "不論就業，按年齡計的比率仍由 25/60 升至 35/55，即每 100 人約由 42 升至 64。若維持 80%，在職由 48,000 降至 44,000；在 90% 下增至 49,500。財政規劃要分開考慮年齡結構及就業人數。",
+      "alt": "小組討論勞動人口老化與支援需求。"
+    },
+    "cn": {
+      "title": "老人多了，工人一定少了吗？",
+      "subtitle": "人口抚养比与就业人数",
+      "anchor": "2023 年 8 月，香港政府统计处发布了预测至 2046 年的人口数据。",
+      "context": "虚构地区现有 65 岁及以上人口 2.5 万人、20 至 64 岁人口 6 万人。未来情景分别为 3.5 万和 5.5 万。现在较年轻组别有 80% 就业，假设老人都不在职。本题忽略儿童，并仅在本题把 20 至 64 岁规定为劳动年龄。",
+      "decision": "每 100 名劳动年龄人口对应的老年人数如何变化？",
+      "options": [
+        "约由 64 降到 42。",
+        "约由 42 升到 64。",
+        "约由 25 升到 35。"
+      ],
+      "reveal": "假设托育和岗位匹配计划使未来 20 至 64 岁群体的就业比例升至 90%。人口不变，现在的比例仍为 80%。",
+      "followup": "该计划对就业人数和按年龄计算的比率各有什么影响？",
+      "takeaway": "无论就业率如何，按年龄计算的比率仍由 25/60 升至 35/55，即每 100 人约由 42 升至 64。若维持 80%，就业人数由 48,000 降至 44,000；提高到 90% 后则增至 49,500。财政规划要分别考量年龄结构和就业人数。",
+      "alt": "小组讨论劳动力老龄化与支持需求。"
+    }
+  },
+  {
+    "id": "MAC-44",
+    "art": {
+      "scene": "A city statistics team compares resident counts, shifts and hourly output at a logistics depot."
+    },
+    "sources": [
+      {
+        "title": "Singapore Ministry of Manpower, Foreign Workforce Numbers",
+        "url": "https://www.mom.gov.sg/foreign-workforce-numbers",
+        "en": "Official counts distinguish categories of work passes.",
+        "hk": "官方人數按工作准證種類分類。",
+        "cn": "官方人数按工作准证类别划分。"
+      },
+      {
+        "title": "Singapore Population in Brief 2025",
+        "url": "https://www.population.gov.sg/files/Population_in_Brief_2025.pdf",
+        "en": "Separates population categories, age profiles, and demographic changes.",
+        "hk": "按居留身分及年齡列出人口變化。",
+        "cn": "按居留身份及年龄列出人口变化。"
+      },
+      {
+        "title": "OECD and ADB (2025), Labor Migration in Asia",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/08/labor-migration-in-asia_d1871657/0360fe19-en.pdf",
+        "en": "Reports regional labour migration evidence and policy settings.",
+        "hk": "整理區內勞動移民證據與政策背景。",
+        "cn": "整理亚洲劳动力迁移数据与政策背景。"
+      },
+      {
+        "title": "Hong Kong Government (2024), Legislative Council Reply: Supply of Workforce",
+        "url": "https://www.info.gov.hk/gia/general/202404/24/P2024042400221p.htm",
+        "en": "Distinguishes local participation and imported labour measures.",
+        "hk": "區分本地勞動參與及輸入勞工措施。",
+        "cn": "区分本地劳动参与与引进劳工措施。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      }
+    ],
+    "en": {
+      "title": "More workers, more output per person?",
+      "subtitle": "Migration, hours and GDP per capita",
+      "anchor": "Singapore’s Ministry of Manpower publishes separate year-end foreign workforce counts, including for 2024.",
+      "context": "A fictional city has 125 residents, of whom 100 work 40 hours a week and produce 50 currency units an hour. Ten more workers move in with three non-working family members. Each newcomer works 35 hours and produces 40 an hour. Assume nothing else changes, all are residents for this calculation, and output figures are real.",
+      "decision": "How do weekly output and output per resident change?",
+      "options": [
+        "Total output rises; output per resident falls.",
+        "Both rise.",
+        "Both fall."
+      ],
+      "reveal": "A training programme instead raises the new workers’ output to 60 per hour, with hours and residency unchanged. Ignore training costs in this calculation.",
+      "followup": "Does the comparison flip? What omitted effects matter if this is a policy evaluation?",
+      "takeaway": "Output initially rises from 200,000 to 214,000, but dividing by 138 instead of 125 yields about 1,551 instead of 1,600. At 60 an hour, output reaches 221,000, or about 1,601 per resident. This accounting is not a causal estimate and does not measure distribution or total welfare.",
+      "alt": "People arrive for work as planners consider labour supply."
+    },
+    "hk": {
+      "title": "多了工人，人均產出也一定增加嗎？",
+      "subtitle": "移民、工時與人均產出",
+      "anchor": "新加坡人力部按工作准證類別公布年底外籍勞工人數，包括 2024 年數字。",
+      "context": "虛構城市有居民 125 人，其中 100 人每周工作 40 小時，每小時產出 50 貨幣單位。新遷入 10 名工人及 3 名不工作的家屬；新工人每周各工作 35 小時，每小時產出 40。假定其他不變，所有人均計入居民，產出用實質值。",
+      "decision": "每周總產出和每名居民產出各如何變化？",
+      "options": [
+        "總產出升，人均產出跌。",
+        "兩者皆升。",
+        "兩者皆跌。"
+      ],
+      "reveal": "培訓令新工人的每小時產出改為 60，工時及居民數不變。本計算不扣培訓成本。",
+      "followup": "人均產出的比較結果有沒有翻轉？若要評估政策，還缺甚麼？",
+      "takeaway": "總產出先由 200,000 增至 214,000，但以 138 人而非 125 人作分母，人均約為 1,551 而非 1,600。每小時增至 60 後，總產出達 221,000，人均約 1,601。這是核算，並非因果估計，也未衡量分配或整體福利。",
+      "alt": "僱員上班之際，策劃人員思考勞動力供應。"
+    },
+    "cn": {
+      "title": "工人多了，人均产出也一定增加吗？",
+      "subtitle": "移民、工时与人均产出",
+      "anchor": "新加坡人力部按工作准证类别公布年末外籍劳动者人数，包括 2024 年数据。",
+      "context": "虚构城市有居民 125 人，其中 100 人每周工作 40 小时，每小时产出 50 货币单位。新迁入 10 名工人和 3 名未就业家属；新工人每周各工作 35 小时，每小时产出 40。假定其他不变，所有人都计入居民，产出用实际值。",
+      "decision": "每周总产出和每位居民的产出各如何变化？",
+      "options": [
+        "总产出升，人均产出降。",
+        "两者都升。",
+        "两者都降。"
+      ],
+      "reveal": "培训令新工人的每小时产出改为 60，工时和居民人数不变。本计算不扣培训成本。",
+      "followup": "人均产出的比较结果反转了吗？如果要评估政策，还缺哪些信息？",
+      "takeaway": "总产出先由 200,000 增至 214,000，但分母由 125 变为 138，人均约为 1,551 而不是 1,600。每小时增至 60 后，总产出达 221,000，人均约 1,601。这是核算，不是因果估计，也不反映分配或总体福利。",
+      "alt": "员工上班时，规划人员考虑劳动力供给。"
+    }
+  },
+  {
+    "id": "MAC-45",
+    "art": {
+      "scene": "An urban planner compares new flats, jobs and commuter capacity on a district map."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Housing Bureau (2024), Long Term Housing Strategy Annual Progress Report",
+        "url": "https://www.hb.gov.hk/eng/policy/housing/policy/lths/LTHS_Annual_Progress_Report_2024.pdf",
+        "en": "Distinguishes supply targets and the housing pipeline.",
+        "hk": "區分供應目標與房屋項目進度。",
+        "cn": "区分供应目标与住房项目进度。"
+      },
+      {
+        "title": "Hong Kong Rating and Valuation Department, Hong Kong Property Review 2024",
+        "url": "https://www.rvd.gov.hk/en/press_releases/press_release_282.html",
+        "en": "Provides official market evidence and access to the property review.",
+        "hk": "提供官方物業市場資料及檢視報告。",
+        "cn": "提供官方房地产市场数据及回顾报告。"
+      },
+      {
+        "title": "Singapore HDB, Annual Reports and Financial Statements",
+        "url": "https://www.hdb.gov.sg/hdb-pulse/reports/annual-reports-and-financial-statements",
+        "en": "Records public housing developments and completions.",
+        "hk": "記錄公共房屋發展及落成情況。",
+        "cn": "记录公共住房建设及竣工情况。"
+      },
+      {
+        "title": "Hsieh and Moretti (2019), Housing Constraints and Spatial Misallocation",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20170388",
+        "en": "Models how housing supply constraints affect the spatial allocation of workers.",
+        "hk": "建模分析住房供應限制如何影響勞工的地區分布。",
+        "cn": "建模分析住房供应约束如何影响劳动者的空间分布。"
+      },
+      {
+        "title": "IMF (2025), Hong Kong SAR 2024 Article IV Staff Report",
+        "url": "https://www.elibrary.imf.org/view/journals/002/2025/015/article-A001-en.xml",
+        "en": "Reports Hong Kong macroeconomic and property market conditions.",
+        "hk": "報告香港宏觀經濟與物業市場情況。",
+        "cn": "报告香港宏观经济与房地产市场情况。"
+      }
+    ],
+    "en": {
+      "title": "Two thousand jobs, enough places to live?",
+      "subtitle": "Housing supply as a growth constraint",
+      "anchor": "Hong Kong’s 2024 Long Term Housing Strategy progress report distinguished a housing supply target from the pipeline to deliver it.",
+      "context": "A fictional district expects 2,000 new jobs to be filled by new workers. Existing residents cannot fill them. Its 500 additional flats will house 1.2 workers per flat on average, and existing transport can bring in at most 800 new commuters from elsewhere. Every new worker uses exactly one channel. Ignore price and wage adjustments for this capacity check.",
+      "decision": "How many vacancies could remain because the two channels lack capacity?",
+      "options": [
+        "None.",
+        "600.",
+        "1,400."
+      ],
+      "reveal": "An accelerated phase raises completed flats to 750, but transport capacity does not change. Each flat still houses 1.2 workers on average.",
+      "followup": "Is the extra housing sufficient? Which assumption would you revisit first before making a funding decision?",
+      "takeaway": "Initially 500×1.2 + 800 gives capacity for 1,400 workers, leaving 600. With 750 completions, capacity is 1,700, leaving 300. Announced or approved homes are not completed homes. In practice, worker choice, vacancies, rents and commuting patterns also matter.",
+      "alt": "Planners study how much housing a growing city can supply."
+    },
+    "hk": {
+      "title": "新增二千職位，住房夠嗎？",
+      "subtitle": "住房供應與增長限制",
+      "anchor": "香港《長遠房屋策略》2024 年周年進度報告區分房屋供應目標及落實項目的進度。",
+      "context": "虛構地區預計新增 2,000 個職位，要由新工人補上，原有居民未能填補。500 個額外住宅單位平均可住 1.2 名工人；現有交通最多可從區外接載 800 名新增通勤者。每人只經其中一種途徑。此容量計算不計樓價與工資調整。",
+      "decision": "由於兩種途徑容量不足，可有多少職位無法填補？",
+      "options": [
+        "沒有。",
+        "600。",
+        "1,400。"
+      ],
+      "reveal": "加快施工後，落成住宅升至 750 個，交通容量不變；每戶仍平均可住 1.2 名工人。",
+      "followup": "額外住房夠用嗎？決定投資前，你會先檢驗哪項假設？",
+      "takeaway": "原先容量為 500×1.2 + 800，即 1,400 人，缺額 600。750 戶落成後，容量 1,700 人，仍缺 300。公布或獲批單位不等於落成單位；實際還須考慮求職意願、空置、租金和通勤模式。",
+      "alt": "策劃人員研究一個增長中的城市能提供多少房屋。"
+    },
+    "cn": {
+      "title": "新增两千个岗位，住房够吗？",
+      "subtitle": "住房供给与增长约束",
+      "anchor": "香港《长远房屋策略》2024 年度进度报告区分住房供应目标与项目实施进度。",
+      "context": "虚构地区预计新增 2,000 个岗位，要由新工人填补，原有居民不能填补这些岗位。新增 500 套住房每套平均住 1.2 位工人；现有交通最多承载 800 位来自区外的新通勤者。每个人只通过一种渠道。这是容量核算，不考虑房价和工资调整。",
+      "decision": "由于两种渠道容量不足，可能剩下多少空缺岗位？",
+      "options": [
+        "没有。",
+        "600。",
+        "1,400。"
+      ],
+      "reveal": "加快施工后，竣工套数增至 750，但交通容量不变；每套仍平均住 1.2 位工人。",
+      "followup": "新增住房足够吗？作投资决定前，你会先检验哪个假设？",
+      "takeaway": "原先容量为 500×1.2 + 800，即 1,400 人，缺 600 人。750 套竣工后，容量 1,700 人，仍缺 300 人。宣布或获批的住房并不等于竣工住房。实际还应考虑就业选择、空置、租金和通勤模式。",
+      "alt": "规划人员研究一座不断增长的城市能提供多少住房。"
+    }
+  },
+  {
+    "id": "MAC-46",
+    "art": {
+      "scene": "Twenty workers cross a training workshop between a traditional factory and a higher-output plant."
+    },
+    "sources": [
+      {
+        "title": "McMillan and Rodrik (2011), Globalization, Structural Change and Productivity Growth",
+        "url": "https://www.nber.org/papers/w17143",
+        "en": "Separates within-industry improvement from labour moving across industries.",
+        "hk": "區分行業內改善與跨行業勞工流動。",
+        "cn": "区分行业内改善与跨行业劳动力流动。"
+      },
+      {
+        "title": "McMillan, Rodrik and Verduzco-Gallo (2014), Globalization, Structural Change, and Productivity Growth, with an Update on Africa",
+        "url": "https://doi.org/10.1016/j.worlddev.2013.10.012",
+        "en": "Extends comparative evidence on productivity and structural change.",
+        "hk": "擴展有關生產力及結構轉型的比較證據。",
+        "cn": "拓展有关生产率与结构转型的比较证据。"
+      },
+      {
+        "title": "OECD Compendium of Productivity Indicators 2026, Labour Productivity",
+        "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+        "en": "Compares productivity trends, inputs and industry contributions.",
+        "hk": "比較生產力走勢、投入與行業貢獻。",
+        "cn": "比较生产率趋势、投入与行业贡献。"
+      },
+      {
+        "title": "World Bank (2020), World Development Report: Trading for Development in the Age of Global Value Chains",
+        "url": "https://www.worldbank.org/en/publication/wdr2020",
+        "en": "Reports empirical evidence on global value chain participation.",
+        "hk": "呈報全球價值鏈參與的實證結果。",
+        "cn": "报告全球价值链参与的实证结果。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      }
+    ],
+    "en": {
+      "title": "Switch industries now or train first?",
+      "subtitle": "Structural change and transition costs",
+      "anchor": "McMillan and Rodrik (2011) documented how employment shifts across sectors can raise or lower aggregate productivity.",
+      "context": "A fictional industrial province has 70 workers in a sector producing 15 per worker annually and 30 in one producing 45. Officials consider moving 20 workers to the higher-output sector. If they work there immediately and sector productivity stays fixed, all else is unchanged. Real output is in comparable units.",
+      "decision": "What is the immediate annual output change under those assumptions?",
+      "options": [
+        "A gain of 600.",
+        "A gain of 900.",
+        "No change."
+      ],
+      "reveal": "Instead, the 20 movers spend their first year in full-time training, producing zero output that year. From year two they produce 45 each. Remaining workers’ productivity never changes. Compare against no move, ignoring discounting and explicit training expenses.",
+      "followup": "When does accumulated output recover its first-year loss? What could delay the recovery?",
+      "takeaway": "No move produces 2,400 per year. Immediate switching gives 3,000, a gain of 600. With training, first-year output is 2,100, a loss of 300; second-year output rises to 3,000. By the end of year two the cumulative gain is 300. Higher destination productivity does not remove transition costs.",
+      "alt": "A group discusses training for work in another industry."
+    },
+    "hk": {
+      "title": "轉行即見增長，還是先受訓？",
+      "subtitle": "結構轉型與過渡成本",
+      "anchor": "麥克米蘭與羅德里克在 2011 年指出，勞工跨行業流動可提升或拉低整體生產力。",
+      "context": "虛構工業省份有 70 人在每人每年產出 15 的行業工作，另有 30 人在每人每年產出 45 的行業。當局考慮把 20 人轉往後者。假設他們立即工作、兩行業各自生產力不變，其他條件亦相同。實質產出使用可比單位。",
+      "decision": "在這些假設下，年度產出即時改變多少？",
+      "options": [
+        "增加 600。",
+        "增加 900。",
+        "不變。"
+      ],
+      "reveal": "實際上，20 人首年須全職受訓、產出為零；第二年起各產出 45。留下的人生產力始終不變。與不調動相比，先不計折現及直接培訓費。",
+      "followup": "累計產出何時追回首年損失？甚麼情況會推遲回本？",
+      "takeaway": "不調動每年產出 2,400。即時轉行可達 3,000，增加 600。若需受訓，首年產出 2,100，少了 300；第二年增至 3,000。到第二年年底累計已多 300。目的行業生產力較高，並不代表沒有過渡成本。",
+      "alt": "小組商討轉往其他行業工作所需的培訓。"
+    },
+    "cn": {
+      "title": "转行立即增产，还是先培训？",
+      "subtitle": "结构转型与过渡成本",
+      "anchor": "麦克米兰与罗德里克在 2011 年指出，劳动力跨行业流动既可能提高总体生产率，也可能降低它。",
+      "context": "虚构工业省份有 70 人在每人每年产出 15 的行业工作，另有 30 人在每人每年产出 45 的行业工作。当地考虑调动 20 人转入后者。假设他们立即工作，两个行业各自的生产率不变，其他条件也不变。实际产出使用可比单位。",
+      "decision": "在这些假设下，年度产出立即变化多少？",
+      "options": [
+        "增加 600。",
+        "增加 900。",
+        "不变。"
+      ],
+      "reveal": "实际情况是，20 人首年全职培训，产出为零；第二年起各产出 45。留在原岗位的人的生产率始终不变。与不调动相比，先不计贴现和直接培训费。",
+      "followup": "累计产出何时弥补首年的损失？什么情况会延迟弥补？",
+      "takeaway": "不调动每年产出 2,400。立即转行可达 3,000，增加 600。若需培训，第一年产出 2,100，损失 300；第二年升至 3,000，到第二年末累计增量为 300。目标行业生产率较高，并不等于没有过渡成本。",
+      "alt": "小组商讨转往其他行业工作所需的培训。"
+    }
+  },
+  {
+    "id": "MAC-47",
+    "art": {
+      "scene": "A city analyst compares a factory’s output chart and a carbon meter."
+    },
+    "sources": [
+      {
+        "title": "IEA (2024), CO₂ Emissions in 2023",
+        "url": "https://www.iea.org/reports/co2-emissions-in-2023/executive-summary",
+        "en": "Reports overall emissions and GDP changes with their sectoral drivers.",
+        "hk": "報告總排放與本地生產總值變化，並分析行業因素。",
+        "cn": "报告总排放和国内生产总值的变化及行业驱动因素。"
+      },
+      {
+        "title": "IPCC (2022), AR6 Working Group III, Chapter 2: Emissions Trends and Drivers",
+        "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-2/",
+        "en": "Decomposes emissions into demographic, production and intensity drivers.",
+        "hk": "把排放變動拆分為人口、產出及強度因素。",
+        "cn": "将排放变化分解为人口、产出和强度因素。"
+      },
+      {
+        "title": "IPCC (2022), AR6 Working Group III, Summary for Policymakers",
+        "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/",
+        "en": "Assesses evidence on mitigation and global emissions trajectories.",
+        "hk": "評估減排政策與全球排放路徑的證據。",
+        "cn": "评估减排政策与全球排放路径的证据。"
+      },
+      {
+        "title": "Singapore National Climate Change Secretariat, Mitigation Overview",
+        "url": "https://www.nccs.gov.sg/singapores-climate-action/mitigation-efforts/overview/",
+        "en": "Summarizes Singapore’s approach to emissions mitigation.",
+        "hk": "概述新加坡的減排措施。",
+        "cn": "概述新加坡的减排措施。"
+      },
+      {
+        "title": "OECD (2025), Climate Action Monitor: Mitigation Objectives",
+        "url": "https://www.oecd.org/en/publications/the-climate-action-monitor-2025_1819c631-en/full-report/how-far-are-countries-from-achieving-national-and-global-mitigation-objectives_b19ae3c0.html",
+        "en": "Compares observed emissions changes and national commitments.",
+        "hk": "比較已觀察的排放變幅與國家承諾。",
+        "cn": "比较已观测的排放变化与各国承诺。"
+      }
+    ],
+    "en": {
+      "title": "Cleaner per unit, but cleaner overall?",
+      "subtitle": "Growth, emissions intensity and absolute emissions",
+      "anchor": "The IEA’s 2024 report on 2023 emissions documented examples of GDP and emissions moving in different directions.",
+      "context": "A fictional city produces 100 units of real output and emits 50 tonnes of CO₂. Its carbon policy scenario cuts emissions per unit of output by 8%, while output grows 10%. Keep the accounting boundary unchanged. A briefing calls the intensity improvement an 8% cut in total emissions.",
+      "decision": "What is the implied level of total emissions this year?",
+      "options": [
+        "46 tonnes.",
+        "50.6 tonnes.",
+        "55 tonnes."
+      ],
+      "reveal": "The city adopts a target of no more than 48 tonnes at the same projected output of 110. No offsets or boundary changes count towards this target.",
+      "followup": "How far must emissions intensity fall from the baseline? Why is the intensity goal not the whole story?",
+      "takeaway": "Intensity falls from 0.50 to 0.46; multiplied by 110 that is 50.6, an absolute increase of 1.2%. Hitting 48 requires at most 48/110≈0.436 tonnes per unit, at least a 12.7% reduction from 0.50. The accounting does not isolate the carbon policy’s causal effect.",
+      "alt": "Industry staff compare charts of emissions and output."
+    },
+    "hk": {
+      "title": "每單位排放減少，總排放也減少嗎？",
+      "subtitle": "經濟增長、排放強度與總排放",
+      "anchor": "國際能源署在 2024 年發表的報告，記錄 2023 年出現經濟增長而排放下跌的情況。",
+      "context": "虛構城市的實質產出為 100 單位，二氧化碳排放 50 噸。碳政策情景下每單位產出的排放減少 8%，而產出增長 10%。排放核算範圍不變。一份簡報把排放強度改善說成總排放減少 8%。",
+      "decision": "今年的總排放按計算是多少？",
+      "options": [
+        "46 噸。",
+        "50.6 噸。",
+        "55 噸。"
+      ],
+      "reveal": "在預測產出仍為 110 的情況下，城市以不超過 48 噸為目標，不計碳抵銷，也不可改變核算範圍。",
+      "followup": "排放強度須較基準減少多少？為何不能只看強度目標？",
+      "takeaway": "強度由 0.50 降至 0.46，乘以 110 得 50.6，總排放反增 1.2%。要達到 48，強度不可超過 48/110≈0.436，較 0.50 至少低約 12.7%。這項核算無法識別政策的因果效果。",
+      "alt": "業界人員對照排放與產出圖表。"
+    },
+    "cn": {
+      "title": "单位排放变少，总排放也会减少吗？",
+      "subtitle": "经济增长、排放强度与总排放",
+      "anchor": "国际能源署在 2024 年发布的报告记录了 2023 年经济增长而排放下降的情形。",
+      "context": "虚构城市的实际产出为 100 单位，二氧化碳排放 50 吨。碳政策情景下单位产出的排放下降 8%，而产出增长 10%。排放核算范围不变。一份简报把排放强度改善说成总排放减少 8%。",
+      "decision": "今年的总排放据此是多少？",
+      "options": [
+        "46 吨。",
+        "50.6 吨。",
+        "55 吨。"
+      ],
+      "reveal": "假定预测产出仍为 110，城市将排放目标设为不超过 48 吨，不计碳抵消，也不改变核算边界。",
+      "followup": "排放强度须比基准下降多少？为什么不能只看强度目标？",
+      "takeaway": "强度由 0.50 降至 0.46，乘以 110 得到 50.6，总排放反增 1.2%。要达到 48，强度不能超过 48/110≈0.436，较 0.50 至少下降约 12.7%。这项核算不能识别政策的因果效应。",
+      "alt": "行业人员对照排放和产出图表。"
+    }
+  },
+  {
+    "id": "MAC-48",
+    "art": {
+      "scene": "A community care worker and a factory worker compare hourly pay and output."
+    },
+    "sources": [
+      {
+        "title": "Baumol (1967), Macroeconomics of Unbalanced Growth",
+        "url": "https://cooperative-individualism.org/baumol-william_macroeconomics-of-unbalanced-growth-1967-jun.pdf",
+        "en": "Models cost pressures when sectoral productivity grows at different rates.",
+        "hk": "分析各行業生產力增速不同時的成本壓力。",
+        "cn": "分析各行业生产率增速不同时的成本压力。"
+      },
+      {
+        "title": "Nordhaus (2006), Baumol’s Diseases: A Macroeconomic Perspective",
+        "url": "https://www.nber.org/papers/w12218",
+        "en": "Tests implications for relative prices, wages, and sector shares.",
+        "hk": "檢驗對相對價格、工資及行業比重的推論。",
+        "cn": "检验对相对价格、工资和行业比重的推论。"
+      },
+      {
+        "title": "Baumol (1967), Performing Arts: The Permanent Crisis",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0007681367900833",
+        "en": "Examines the economics of labour-intensive live performance.",
+        "hk": "研究勞動密集的現場表演經濟。",
+        "cn": "研究劳动密集型现场演出的经济问题。"
+      },
+      {
+        "title": "OECD Compendium of Productivity Indicators 2026, Labour Productivity",
+        "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+        "en": "Compares productivity trends, inputs and industry contributions.",
+        "hk": "比較生產力走勢、投入與行業貢獻。",
+        "cn": "比较生产率趋势、投入与行业贡献。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      }
+    ],
+    "en": {
+      "title": "Why did care get relatively costlier?",
+      "subtitle": "Baumol’s cost disease and relative prices",
+      "anchor": "In 1967 William Baumol modelled how productivity differences across industries affect relative costs.",
+      "context": "A fictional economy has a factory making 10 units per labour hour and care staff delivering two comparable visits per hour. Both initially earn 20 per hour, then pay rises to 24 across both sectors. Factory output per hour rises to 12; care productivity is unchanged. Use labour cost per unit as a price proxy and ignore all other costs.",
+      "decision": "Which unit labour cost rises?",
+      "options": [
+        "Factory alone.",
+        "Care alone.",
+        "Both rise 20%."
+      ],
+      "reveal": "A care coordination system raises completed visits per labour hour to 2.2 at the new wage. For the exercise, assume visit quality is unchanged and the system itself is costless.",
+      "followup": "How much of the care cost increase remains? What would you verify about real care quality and system costs?",
+      "takeaway": "Factory unit labour cost stays at 2 (20/10=24/12); care rises from 10 to 12. So relative care cost rises 20%. With 2.2 visits, care cost is around 10.91, about 9.1% above the starting level. Higher relative labour cost does not by itself establish greater waste or lower quality.",
+      "alt": "Care workers discuss the time needed to help patients."
+    },
+    "hk": {
+      "title": "照護為何相對貴了？",
+      "subtitle": "鮑莫爾成本病與相對價格",
+      "anchor": "1967 年，威廉・鮑莫爾建模分析各行業生產力差異如何改變相對成本。",
+      "context": "虛構經濟體內，工廠最初每工時生產 10 件，照護人員每工時完成兩次同等的到訪服務。兩業時薪由 20 同升至 24；工廠每工時增產至 12 件，照護生產力不變。用單位勞工成本作價格代理，忽略其他成本。",
+      "decision": "哪個行業的單位勞工成本上升？",
+      "options": [
+        "只有工廠。",
+        "只有照護業。",
+        "兩者都升 20%。"
+      ],
+      "reveal": "新排程系統把照護服務提升至每工時 2.2 次，時薪按新水平。題目假設到訪質素相同，系統本身沒有成本。",
+      "followup": "照護成本還高出原來多少？現實中要核實哪些服務質素和系統成本？",
+      "takeaway": "工廠單位勞工成本仍是 2（20/10=24/12），照護由 10 升至 12，故相對成本高 20%。若每工時完成 2.2 次，照護單位成本約 10.91，比原來高約 9.1%。相對勞工成本上升，不等於浪費增加或質素下降。",
+      "alt": "照護人員討論照顧病人所需的時間。"
+    },
+    "cn": {
+      "title": "照护为何相对变贵了？",
+      "subtitle": "鲍莫尔成本病与相对价格",
+      "anchor": "1967 年，威廉·鲍莫尔建立模型，分析行业间的生产率差异如何影响相对成本。",
+      "context": "虚构经济体内，工厂起初每个劳动小时生产 10 件，照护人员每小时完成两次同等的上门服务。两行业时薪都从 20 涨到 24；工厂每小时增产至 12 件，照护生产率不变。用单位劳动成本代替价格，忽略其他成本。",
+      "decision": "哪个行业的单位劳动成本上涨？",
+      "options": [
+        "只有工厂。",
+        "只有照护业。",
+        "两者都涨 20%。"
+      ],
+      "reveal": "新排班系统把照护服务提高至每劳动小时 2.2 次，按新时薪计算。本题假设服务质量相同，系统本身没有成本。",
+      "followup": "照护成本还比原来高多少？现实中要核实哪些服务质量与系统成本？",
+      "takeaway": "工厂单位劳动成本仍为 2（20/10=24/12），照护则从 10 升到 12，相对成本高了 20%。如果每小时完成 2.2 次，照护单位成本约为 10.91，比原来高约 9.1%。相对劳动成本上涨，并不等于浪费增加或质量下降。",
+      "alt": "照护人员讨论照顾病人所需的时间。"
+    }
+  },
+  {
+    "id": "MAC-49",
+    "art": {
+      "scene": "Two regional supply routes lead to an industrial cluster, one with standby equipment."
+    },
+    "sources": [
+      {
+        "title": "OECD (2025), Supply Chain Resilience Review",
+        "url": "https://doi.org/10.1787/94e3a8ea-en",
+        "en": "Evaluates resilience strategies and the costs of forced localization.",
+        "hk": "評估供應鏈韌性策略與強制本地化的成本。",
+        "cn": "评估供应链韧性策略与强制本地化的成本。"
+      },
+      {
+        "title": "OECD, Trends in Global Value Chains",
+        "url": "https://www.oecd.org/en/publications/trends-in-global-value-chains_8217c2ff-en/full-report/component-5.html",
+        "en": "Measures the evolution of linkages across suppliers and countries.",
+        "hk": "量度各國之間供應連繫的演變。",
+        "cn": "衡量跨国供应联系的演变。"
+      },
+      {
+        "title": "World Bank (2020), World Development Report: Trading for Development in the Age of Global Value Chains",
+        "url": "https://www.worldbank.org/en/publication/wdr2020",
+        "en": "Reports empirical evidence on global value chain participation.",
+        "hk": "呈報全球價值鏈參與的實證結果。",
+        "cn": "报告全球价值链参与的实证结果。"
+      },
+      {
+        "title": "OECD Compendium of Productivity Indicators 2026, Labour Productivity",
+        "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+        "en": "Compares productivity trends, inputs and industry contributions.",
+        "hk": "比較生產力走勢、投入與行業貢獻。",
+        "cn": "比较生产率趋势、投入与行业贡献。"
+      },
+      {
+        "title": "OECD, Labour Productivity and Utilisation",
+        "url": "https://www.oecd.org/en/data/indicators/labour-productivity-and-utilisation.html",
+        "en": "Official series distinguish output per hour from use of labour.",
+        "hk": "官方數據區分每小時產出與勞動投入。",
+        "cn": "官方数据区分每小时产出与劳动投入。"
+      }
+    ],
+    "en": {
+      "title": "Buy spare capacity or accept outages?",
+      "subtitle": "Resilience and expected output",
+      "anchor": "In 2025 the OECD’s Supply Chain Resilience Review compared risk-management approaches, including supply diversification.",
+      "context": "A fictional industrial region can keep a lean supply network with 100 output units in a normal quarter and 60 in a disruption, or reserve capacity with 94 in normal times and 86 in a disruption. Both use the same total labour hours; idle resources are already reflected in output. Disruptions occur with 25% probability and the regions compare expected output.",
+      "decision": "Which plan delivers higher expected output at 25%?",
+      "options": [
+        "Lean network.",
+        "Reserved capacity.",
+        "They tie."
+      ],
+      "reveal": "A new reliability assessment estimates disruption probability at only 10%. It does not change either plan’s output in either state.",
+      "followup": "Which plan now has higher expected output? At what probability do they tie?",
+      "takeaway": "At 25%, lean yields 90 and reserve 92. At 10%, lean yields 96 and reserve 93.2. The plans yield 100−40p and 94−8p, so tie at p=6/32=18.75%. Beyond the mean, assess downstream disruption costs, distribution and the uncertainty of the probability estimate.",
+      "alt": "Staff consider backup capacity for interruptions."
+    },
+    "hk": {
+      "title": "留後備產能，還是承受停供？",
+      "subtitle": "供應韌性與預期產出",
+      "anchor": "經濟合作與發展組織在 2025 年的供應鏈韌性報告，比較包括供應多元化在內的風險管理做法。",
+      "context": "虛構工業區可用精簡網絡，正常季度產出 100，供應受阻時 60；也可保留後備產能，正常時產出 94、受阻時 86。兩方案工時相同，閒置資源已反映在產出數字。供應受阻機率為 25%，兩方案按預期產出比較。",
+      "decision": "受阻機率為 25% 時，哪個方案預期產出較高？",
+      "options": [
+        "精簡網絡。",
+        "後備產能。",
+        "兩者相同。"
+      ],
+      "reveal": "新評估估計受阻機率只有 10%；兩個方案在各種情況下的產出不變。",
+      "followup": "哪個方案現在預期產出較高？在哪個機率下兩者相同？",
+      "takeaway": "25% 時精簡方案為 90、後備為 92。10% 時分別為 96、93.2。兩方案分別為 100−40p、94−8p，相等時 p=6/32=18.75%。除平均值，還要衡量下游損失、分配及機率估值的不確定性。",
+      "alt": "工作人員考慮為中斷預留的後備容量。"
+    },
+    "cn": {
+      "title": "预留备用产能，还是承担断供？",
+      "subtitle": "供应韧性与预期产出",
+      "anchor": "经合组织在 2025 年的供应链韧性报告中比较了包括供应多样化在内的风险管理手段。",
+      "context": "虚构工业区可采用精简网络，正常季度产出 100，供应受阻时 60；也可预留备用产能，正常时产出 94、受阻时 86。两个方案的总工时相同，闲置资源已反映在产出数字中。受阻概率为 25%，按预期产出比较。",
+      "decision": "受阻概率为 25% 时，哪个方案预期产出更高？",
+      "options": [
+        "精简网络。",
+        "预留备用产能。",
+        "两者相同。"
+      ],
+      "reveal": "新评估认为受阻概率只有 10%；两个方案在各种状态下的产出均不变。",
+      "followup": "现在哪个方案预期产出更高？概率为多少时两者持平？",
+      "takeaway": "25% 时精简方案为 90、备用方案为 92。10% 时分别为 96、93.2。两方案分别为 100−40p、94−8p，持平时 p=6/32=18.75%。除了平均值，还须考虑下游损失、分配及概率估计的不确定性。",
+      "alt": "工作人员考虑为中断预留的备用容量。"
+    }
+  },
+  {
+    "id": "MAC-50",
+    "art": {
+      "scene": "Two economies compare real income per person on a chart with a shared scale."
+    },
+    "sources": [
+      {
+        "title": "Kremer, Willis and You (2022), Converging to Convergence",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/718672",
+        "en": "Documents changes over time in cross-country convergence patterns.",
+        "hk": "記錄跨國經濟收斂形態隨時間的變化。",
+        "cn": "记录跨国经济收敛模式随时间的变化。"
+      },
+      {
+        "title": "Mankiw, Romer and Weil (1992), A Contribution to the Empirics of Economic Growth",
+        "url": "https://www.jstor.org/stable/2118477",
+        "en": "Tests a growth model with physical and human capital.",
+        "hk": "檢驗兼顧實物及人力資本的增長模型。",
+        "cn": "检验兼顾物质资本与人力资本的增长模型。"
+      },
+      {
+        "title": "Solow (1956), A Contribution to the Theory of Economic Growth",
+        "url": "https://academic.oup.com/qje/article-abstract/70/1/65/1903777",
+        "en": "Models diminishing returns to capital and long-run growth.",
+        "hk": "以資本邊際回報遞減分析長期增長。",
+        "cn": "以资本边际回报递减分析长期增长。"
+      },
+      {
+        "title": "Groningen Growth and Development Centre, Penn World Table 11.0",
+        "url": "https://www.rug.nl/ggdc/productivity/pwt/?lang=en",
+        "en": "The dataset separates output, population and cross-country price adjustments.",
+        "hk": "數據集區分產出、人口及跨國價格調整。",
+        "cn": "数据集区分产出、人口与跨国价格调整。"
+      },
+      {
+        "title": "World Bank, World Development Indicators",
+        "url": "https://databank.worldbank.org/id/526d85e4",
+        "en": "Provides separate real GDP, population and per-capita measures.",
+        "hk": "分列實質本地生產總值、人口和人均數據。",
+        "cn": "分列实际国内生产总值、人口和人均指标。"
+      }
+    ],
+    "en": {
+      "title": "Growing faster, but catching up?",
+      "subtitle": "Income convergence, population and comparability",
+      "anchor": "In 2022 Michael Kremer, Jack Willis and Yang You documented changes in measured income convergence across countries over time.",
+      "context": "In a fictional comparison, economy A has half the real output per resident of B. Both are measured at comparable fixed purchasing-power prices. A’s total real GDP grows 4% in one year, B’s 2%. Initially assume each population is stable. For this exercise define catch-up as an increase in the ratio of A’s real GDP per capita to B’s.",
+      "decision": "Under stable populations, does A catch up in this year?",
+      "options": [
+        "Yes, the ratio increases from 0.50 to about 0.510.",
+        "No, the ratio stays at 0.50.",
+        "No, the ratio drops below 0.50."
+      ],
+      "reveal": "Actual population counts rise by 3% in A and 0.5% in B. Output growth estimates are unchanged.",
+      "followup": "Does the per-capita conclusion survive? What extra evidence would support a long-run convergence claim?",
+      "takeaway": "With stable populations the ratio is 0.5×1.04/1.02≈0.510. With population growth it is 0.5×(1.04/1.03)/(1.02/1.005)≈0.497. A’s aggregate growth is higher but its per-capita growth is lower. One year is not a trend, and the relative ratio is not the same as the absolute income gap.",
+      "alt": "Economists compare growth paths in two places."
+    },
+    "hk": {
+      "title": "經濟長得快，就算追上了嗎？",
+      "subtitle": "收入收斂、人口與可比口徑",
+      "anchor": "2022 年，克雷默、威利斯與尤楊記錄了各國收入收斂的測量結果如何隨時間改變。",
+      "context": "虛構比較中，經濟體甲的實質人均產出是乙的一半；兩地均用可比的固定購買力價格。甲的實質本地生產總值一年增長 4%，乙增長 2%。先假設兩地人口不變。本題將追趕定義為甲乙人均實質產出比上升。",
+      "decision": "若人口不變，甲於這年有沒有追上乙一些？",
+      "options": [
+        "有，比率由 0.50 升至約 0.510。",
+        "沒有，比率仍為 0.50。",
+        "沒有，比率跌穿 0.50。"
+      ],
+      "reveal": "實際人口分別增長 3%（甲）及 0.5%（乙），產出增長估計不變。",
+      "followup": "人均比較是否仍成立？要聲稱長期收斂，還要甚麼證據？",
+      "takeaway": "人口不變時，比率為 0.5×1.04/1.02≈0.510。計及人口後為 0.5×(1.04/1.03)/(1.02/1.005)≈0.497。甲的總產出增長較快，人均增長反而較慢。單一年份不是趨勢，相對比率也有別於絕對收入差距。",
+      "alt": "經濟學者比較兩地的增長路徑。"
+    },
+    "cn": {
+      "title": "经济长得快，就算追上了吗？",
+      "subtitle": "收入收敛、人口与可比口径",
+      "anchor": "2022 年，克雷默、威利斯和尤杨记录了各国收入收敛的测量结果如何随时间变化。",
+      "context": "虚构比较中，经济体甲的实际人均产出是乙的一半，两地均采用可比的固定购买力价格。甲的实际国内生产总值一年增长 4%，乙增长 2%。先假设两地人口不变。本题把追赶定义为甲乙人均实际产出比率上升。",
+      "decision": "若人口不变，甲在这一年是否缩小了相对差距？",
+      "options": [
+        "是，比率从 0.50 升至约 0.510。",
+        "没有，比率保持 0.50。",
+        "没有，比率降到 0.50 以下。"
+      ],
+      "reveal": "实际人口分别增长 3%（甲）和 0.5%（乙），产出增速估计不变。",
+      "followup": "按人均衡量时，原结论还成立吗？要判断长期收敛，还需哪些证据？",
+      "takeaway": "人口不变时，比率为 0.5×1.04/1.02≈0.510。计入人口后为 0.5×(1.04/1.03)/(1.02/1.005)≈0.497。甲的总产出增长较快，人均增长却较慢。单独一年不是趋势，相对比率也不等同于绝对收入差。",
+      "alt": "经济学者比较两地的增长路径。"
+    }
+  }
+]

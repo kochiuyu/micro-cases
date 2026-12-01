@@ -89,6 +89,9 @@ def answer_at(rounds):
 
 
 def case_numbers(text, slug, side):
+    # Catalogue counts and adjacent case codes are navigation, not teaching figures.
+    # A later wave can add neighbours while the translated case itself is unchanged.
+    text = re.sub(r'<nav\b[^>]*class="case-navigation"[^>]*>.*?</nav>', '', text, flags=re.S)
     found = list(numbers(text))
     spec = FIGURE_EXEMPT.get(slug)
     if not spec:

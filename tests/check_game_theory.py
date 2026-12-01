@@ -20,8 +20,8 @@ reg=json.loads((ROOT/'case-registry.json').read_text())
 prefix=[{k:c[k] for k in ('legacy_id','code','slug','area')} for c in reg['cases'][:650]]
 digest=hashlib.sha256(json.dumps(prefix,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
 assert digest==(ROOT/'tests/fixtures/published-650-identity-sha256.txt').read_text().strip()
-assert len(reg['cases'])==700 and reg['areas'][-1]['code']=='GT'
-assert [c['code'] for c in reg['cases'][650:]]==[x['id'] for x in rows]
+assert len(reg['cases'])>=700 and reg['areas'][-1]['code']=='GT'
+assert [c['code'] for c in reg['cases'][650:700]]==[x['id'] for x in rows]
 index=html.parse(str(ROOT/'index.html'))
 case_names={x['id'].lower()+'.html' for x in rows}
 assert set(index.xpath('//a[@data-discipline="Game Theory"]/@href'))==case_names

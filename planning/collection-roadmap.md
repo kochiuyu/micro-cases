@@ -1,10 +1,10 @@
-# Micro Cases in Business · Coverage and Game Theory teaching area
+# Micro Cases in Business · Coverage and Economics teaching collections
 
 The balanced 480-case collection was followed by the [ten Finance and Economics cases](finance-economics-extension-490.md). The five subsequent Finance cases, FIN-46–50, use permanent IDs 491–495. Economics stays at 45 and every other area stays at 40. Earlier plans remain historical records.
 
 ## Coverage ledger
 
-700 cases are published: the original 120 plus 580 approved expansion cases. The 2024 award acknowledgement remains limited to Cases 1–8.
+750 cases are published: the original 120 plus 630 approved expansion cases. The 2024 award acknowledgement remains limited to Cases 1–8.
 
 Count each case once by its primary classroom decision. The assignments below are editorial choices. Secondary topics can support browsing across disciplines. Planned assignments can move if the reported story leads to a different decision.
 
@@ -20,11 +20,11 @@ Count each case once by its primary classroom decision. The assignments below ar
 | Information systems, AI and business analytics | 3, 26, 35, 44, 53, 71, 81, 92, 104, 116, 128, 140, 152, 164, 176, 188, 200, 212, 224, 236, 248, 260, 272, 284, 296, 308, 320, 332, 344, 356, 368, 380, 392, 404, 416, 428, 440, 452, 464, 476, 503, 513, 524, 534, 545, 555, 566, 576, 587, 597 | None remaining in this wave | 0 | A forecasting tool beats staff on average but misses festival demand. Who can override it? |
 | Governance, law, ethics and risk | 12, 22, 32, 45, 56, 72, 82, 93, 105, 117, 129, 141, 153, 165, 177, 189, 201, 213, 225, 237, 249, 261, 273, 285, 297, 309, 321, 333, 345, 357, 369, 381, 393, 405, 417, 429, 441, 453, 465, 477, 504, 514, 525, 535, 546, 556, 567, 577, 588, 598 | None remaining in this wave | 0 | A supplier passes an audit, then workers dispute its findings. Release the next order? |
 | Sustainability, social enterprise and public management | 5, 6, 10, 14, 49, 67, 80, 94, 106, 118, 130, 142, 154, 166, 178, 190, 202, 214, 226, 238, 250, 262, 274, 286, 298, 310, 322, 334, 346, 358, 370, 382, 394, 406, 418, 430, 442, 454, 466, 478, 505, 515, 526, 536, 547, 557, 568, 578, 589, 599 | None remaining in this wave | 0 | A reuse scheme cuts packaging but adds return journeys. Expand it? |
-| Economics, competition and pricing | 4, 16, 29, 47, 59, 69, 83, 95, 107, 119, 131, 143, 155, 167, 179, 191, 203, 215, 227, 239, 251, 263, 275, 287, 299, 311, 323, 335, 347, 359, 371, 383, 395, 407, 419, 431, 443, 455, 467, 479, 482, 484, 486, 488, 490, 496, 517, 538, 559, 580 | None remaining in this wave | 0 | A platform drops its booking fee and raises seller commissions. Who changes behaviour? |
+| Economics, competition and pricing | 4, 16, 29, 47, 59, 69, 83, 95, 107, 119, 131, 143, 155, 167, 179, 191, 203, 215, 227, 239, 251, 263, 275, 287, 299, 311, 323, 335, 347, 359, 371, 383, 395, 407, 419, 431, 443, 455, 467, 479, 482, 484, 486, 488, 490, 496, 517, 538, 559, 580, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750 | [Split Economics plan](economics-teaching-area.md) | 0 | 50 Microeconomics and 50 Macroeconomics cases. |
 | Hospitality, tourism, property and service management | 1, 25, 37, 46, 54, 70, 84, 96, 108, 120, 132, 144, 156, 168, 180, 192, 204, 216, 228, 240, 252, 264, 276, 288, 300, 312, 324, 336, 348, 360, 372, 384, 396, 408, 420, 432, 444, 456, 468, 480, 506, 516, 527, 537, 548, 558, 569, 579, 590, 600 | None remaining in this wave | 0 | A hotel is overbooked on concert night. What offer would persuade a guest to move? |
 | Artificial intelligence in teaching, research and business | 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650 | [AI teaching-area plan](ai-teaching-area.md) | 0 | Assess what AI changes in teaching, research and business decisions. |
 | Game Theory | 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700 | [Game Theory teaching-area plan](game-theory-teaching-area.md) | 0 | Choose a move, anticipate responses, and defend a rule change. |
-| **Total** | **700 published** | **0 approved editorial slots** | **0** | |
+| **Total** | **750 published** | **0 approved editorial slots** | **0** | |
 
 ## How a lead earns a place
 

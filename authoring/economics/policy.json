@@ -1,0 +1,912 @@
+[
+  {
+    "id": "MAC-21",
+    "art": {
+      "scene": "At the end of a Hong Kong banking day two treasury desks watch funds settle, an illustrated corridor between them on a wall diagram. Soft watercolor; no visible digits."
+    },
+    "sources": [
+      {
+        "title": "Federal Reserve, 18 September 2024 implementation note",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a1.htm",
+        "en": "Sets the target range and rates for several implementation tools.",
+        "hk": "列明目標區間及不同操作工具的利率。",
+        "cn": "列出目标区间及多项操作工具的利率。"
+      },
+      {
+        "title": "New York Fed, Monetary Policy Implementation",
+        "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation",
+        "en": "Explains administered rates and the observed effective federal funds rate.",
+        "hk": "區分管理利率及按交易計算的有效聯邦基金利率。",
+        "cn": "区分管理利率和按交易计算的有效联邦基金利率。"
+      },
+      {
+        "title": "HKMA, Liquidity Facilities",
+        "url": "https://www.hkma.gov.hk/eng/key-functions/money/liquidity-facility-framework/",
+        "en": "Distinguishes Hong Kong’s facilities and the Base Rate.",
+        "hk": "區分香港各種流動資金安排及基本利率。",
+        "cn": "区分香港各类流动性安排及基本利率。"
+      },
+      {
+        "title": "HKMA, Liquidity Facilities Operational Note (2019)",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/2019/20190826e1a2.pdf",
+        "en": "Details settlement windows, eligible collateral and haircuts.",
+        "hk": "交代結算安排、合資格抵押品及折扣。",
+        "cn": "说明结算安排、合格抵押品及折扣。"
+      },
+      {
+        "title": "Bank of Japan, 19 March 2024 policy framework decision",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/state_2024/k240319a.htm",
+        "en": "Describes a framework shift towards the short-term market rate.",
+        "hk": "說明政策框架如何轉向引導短期市場利率。",
+        "cn": "说明政策框架如何转向引导短期市场利率。"
+      }
+    ],
+    "en": {
+      "title": "Why would a bank pay above the ceiling?",
+      "subtitle": "Central banking · Overnight corridor and access",
+      "anchor": "On 18 September 2024 the Federal Reserve announced separate rates for reserve balances, overnight repo and overnight reverse repo, alongside a target range. The example below is a textbook corridor, not a description of that US framework.",
+      "context": "In a fictional textbook corridor a bank can deposit overnight at the central bank for 3% or borrow against approved collateral at 4%, annualised. Consider each choice independently. With full access, a dealer can place a surplus at 2.8% or cover a shortfall at 4.2% with private counterparties. Treat all quotes as certain and comparable, with no fees.",
+      "decision": "How should it choose its overnight funding and deposit routes?",
+      "options": [
+        "Use the central bank in both examples.",
+        "Use private counterparties in both.",
+        "Place the surplus privately and borrow at the central bank."
+      ],
+      "reveal": "The dealer needs 100 units tonight but has eligible collateral for only 40 units of central-bank borrowing. The same 4.2% private quote remains available without a quantity limit.",
+      "followup": "What is the lowest blended annualised funding rate, and how can a private trade above 4% occur?",
+      "takeaway": "Use 40 at 4% and 60 at 4.2%: the blended rate is 4.12%. With full access, a 2.8% deposit earns less than 3%, while 4.2% credit costs more than 4%. Facility rates anchor accessible choices; collateral, eligibility and timing can prevent those bounds from holding for every private transaction.",
+      "alt": "Analysts inspect a chart with upper and lower bounds."
+    },
+    "hk": {
+      "title": "銀行為何肯付高過走廊上限的息？",
+      "subtitle": "中央銀行｜隔夜利率走廊與使用資格",
+      "anchor": "美聯儲於2024年9月18日公布準備金利率、隔夜回購和隔夜逆回購的不同利率，以及目標區間。下例是教科書式走廊，並非美國當時操作框架。",
+      "context": "虛構例子中，銀行可把隔夜盈餘存入央行，年率3%；也可憑合資格抵押品按4%年率借入。兩個情況獨立看：銀行若可全面使用設施，私人對手提供2.8%存款和4.2%借款。各報價確定、可直接比較，不計費用。",
+      "decision": "有盈餘或短缺時，分別應走哪個渠道？",
+      "options": [
+        "兩個情況都用央行。",
+        "兩個情況都找私人對手。",
+        "向私人對手存款，向央行借款。"
+      ],
+      "reveal": "今晚需借100單位，但合資格抵押品只夠向央行借40。私人對手仍肯按4.2%不限量供應。",
+      "followup": "最低混合年化融資率是多少？為甚麼私人交易仍可能高過4%？",
+      "takeaway": "40按4%借、60按4.2%借，混合年率4.12%。在可全面使用設施時，2.8%低於央行存款的3%，而4.2%高於央行借款的4%。設施利率為可用的選擇定錨，但抵押品、資格及時間限制意味着不是每筆私人交易都受同一上下限約束。",
+      "alt": "分析員檢視一張標有上限和下限的圖表。"
+    },
+    "cn": {
+      "title": "银行为何肯付高于走廊上限的利率？",
+      "subtitle": "中央银行｜隔夜利率走廊与准入",
+      "anchor": "2024年9月18日，美联储公布利率目标区间及准备金、隔夜回购和隔夜逆回购的不同利率。下面是教科书式走廊，并非当时美国操作框架。",
+      "context": "虚构例子中，银行可按3%年率将隔夜盈余存入央行，或凭合格抵押品按4%年率借入。两种情形分别考虑：如银行可充分使用设施，私人对手允许它按2.8%存款，或按4.2%借款。报价确定、可直接比较且无费用。",
+      "decision": "盈余和缺口分别应走哪个渠道？",
+      "options": [
+        "两种情况都用央行。",
+        "两种情况都找私人对手。",
+        "向私人对手存款，向央行借入。"
+      ],
+      "reveal": "今晚需借100单位，但合格抵押品只够向央行借40。私人对手仍按4.2%不限量提供资金。",
+      "followup": "最低混合年化融资利率是多少？为何私人交易仍可能高于4%？",
+      "takeaway": "40按4%借、60按4.2%借，混合年率4.12%。在完全可使用设施时，私人2.8%的存款收益低于3%，而4.2%的借款成本高于4%。操作利率约束可用的选择，但抵押品、准入和时间限制会使个别私人交易突破上下限。",
+      "alt": "分析员查看一张标有上限和下限的图表。"
+    }
+  },
+  {
+    "id": "MAC-22",
+    "art": {
+      "scene": "Economic forecasters compare a nominal borrowing-rate chart and a market basket in a Manila policy office, watercolor, no labels."
+    },
+    "sources": [
+      {
+        "title": "St Louis Fed, Constructing Ex Ante Real Interest Rates (2022)",
+        "url": "https://fred.stlouisfed.org/blog/2022/05/constructing-ex-ante-real-interest-rates-on-fred/",
+        "en": "Derives the inflation-adjusted rate and illustrates horizon matching.",
+        "hk": "推導扣除預期通脹後的利率，並說明年期應配對。",
+        "cn": "推导扣除预期通胀后的利率，并说明期限应匹配。"
+      },
+      {
+        "title": "Federal Reserve, Waller on the evolution of monetary policy (2023)",
+        "url": "https://www.federalreserve.gov/newsevents/speech/waller20231010a.htm",
+        "en": "Links changes in the nominal rate and inflation to changes in the real stance.",
+        "hk": "說明名義利率與通脹如何共同影響實質政策力度。",
+        "cn": "说明名义利率与通胀如何共同影响实际政策力度。"
+      },
+      {
+        "title": "Federal Reserve, Waller on the economic outlook (2023)",
+        "url": "https://www.federalreserve.gov/newsevents/speech/waller20231018a.htm",
+        "en": "Sets out alternative policy outlooks under different activity and inflation scenarios.",
+        "hk": "比較不同經濟活動與通脹情境下的政策取態。",
+        "cn": "比较不同经济活动和通胀情景下的政策取向。"
+      },
+      {
+        "title": "Bank of Japan, 19 September 2024 Tamura speech",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2024/ko240919a.htm",
+        "en": "Discusses the short rate and the BOJ monetary-policy outlook.",
+        "hk": "討論短期利率及日本銀行的貨幣政策展望。",
+        "cn": "讨论短期利率及日本银行的货币政策展望。"
+      },
+      {
+        "title": "Federal Reserve, September 2020 Projection Materials",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20200916.htm",
+        "en": "Shows horizon-specific forecasts and individual policy projections rather than promises.",
+        "hk": "列出各年期預測及個別政策利率推算，不等於承諾。",
+        "cn": "列出分期限预测和个人政策利率预测，不等于承诺。"
+      }
+    ],
+    "en": {
+      "title": "A cut that can tighten",
+      "subtitle": "Monetary stance · Nominal versus expected real rates",
+      "anchor": "In May 2022 St Louis Fed researchers illustrated how to construct ex ante real interest rates from nominal yields and expected inflation of matching horizons.",
+      "context": "A fictional Asian policy panel tracks the one-year rate relevant to spending. Last quarter the nominal rate was 5% and expected one-year inflation 3%. Now the rate is 4%, while expected inflation drops to 1%. Use the approximation real rate = nominal rate minus expected inflation and hold other spending drivers fixed for this comparison.",
+      "decision": "Has the change in the expected real rate made interest-sensitive demand more or less supported?",
+      "options": [
+        "More supported because the nominal rate fell.",
+        "Less supported because the expected real rate rose.",
+        "Unchanged because both numbers fell."
+      ],
+      "reveal": "The panel learns the neutral real rate benchmark also rose, from 1% to 2.5%. Treat it as an estimate, not a directly observable rate.",
+      "followup": "Relative to neutral, did the stance become more or less restrictive? Can you infer actual output from this alone?",
+      "takeaway": "The expected real rate rose from about 2% to 3%, so its isolated effect is weaker support. But the gap above neutral fell from 1 percentage point to 0.5 points: by that benchmark the stance is still restrictive, yet less so. Expectations and neutral rates are estimates; neither comparison by itself forecasts output.",
+      "alt": "Two analysts compare two paths on a rates chart."
+    },
+    "hk": {
+      "title": "減息也可能令實質利率上升",
+      "subtitle": "貨幣政策取態｜名義與預期實質利率",
+      "anchor": "聖路易斯聯儲銀行研究人員於2022年5月示範，用相同年期的名義收益率及預期通脹估算事前實質利率。",
+      "context": "虛構的亞洲政策小組追蹤影響支出的一年期利率。上季名義利率為5%、未來一年預期通脹為3%；現在名義利率降至4%，預期通脹亦降至1%。以「名義利率減預期通脹」近似計算實質利率，暫假設其他支出因素不變。",
+      "decision": "從預期實質利率看，利率敏感的需求會得到更多還是更少支持？",
+      "options": [
+        "更多，因為名義利率下跌。",
+        "更少，因為預期實質利率上升。",
+        "不變，因為兩個數字都下跌。"
+      ],
+      "reveal": "小組得悉中性實質利率的估算也由1%升至2.5%。中性利率是估算值，不能直接觀察。",
+      "followup": "與新的中性水平比較，取態更緊還是較寬？只靠這個結果可否預測實際產出？",
+      "takeaway": "預期實質利率約由2%升至3%，單看這個變量，對支出的支持減弱。但高於中性利率的差距由1個百分點縮至0.5個百分點，按此量度仍偏緊，卻較先前寬鬆。預期通脹及中性利率都是估算，兩項比較都不能單獨預測產出。",
+      "alt": "兩名分析員比較利率圖上的兩條路徑。"
+    },
+    "cn": {
+      "title": "降息也可能让实际利率上升",
+      "subtitle": "货币政策立场｜名义与预期实际利率",
+      "anchor": "2022年5月，圣路易斯联储研究人员演示了如何用相同期限的名义收益率和预期通胀估算事前实际利率。",
+      "context": "虚构的亚洲政策小组关注影响支出的一年期利率。上季名义利率为5%，未来一年预期通胀为3%；现在名义利率降到4%，预期通胀也降到1%。用名义利率减预期通胀近似计算实际利率，先保持其他影响支出的因素不变。",
+      "decision": "从预期实际利率看，对利率敏感的需求得到的支持是增是减？",
+      "options": [
+        "增加，因为名义利率下降。",
+        "减少，因为预期实际利率上升。",
+        "不变，因为两个数字都下降。"
+      ],
+      "reveal": "小组得知估算的中性实际利率也从1%升到2.5%。中性利率不可直接观察。",
+      "followup": "和新的中性水平相比，政策更紧还是更松？能否仅凭这个结果预测实际产出？",
+      "takeaway": "预期实际利率约从2%升到3%，单看该变量，对支出的支持减弱。但高于中性的幅度从1个百分点降到0.5个百分点，按这个基准仍偏紧，却比之前宽松。通胀预期和中性利率都要估计，两项比较均不能单独预测产出。",
+      "alt": "两名分析员比较利率图上的两条路径。"
+    }
+  },
+  {
+    "id": "MAC-23",
+    "art": {
+      "scene": "A bank supervisor marks separate columns for cash and loans on a clipboard while customers queue quietly outside, watercolor."
+    },
+    "sources": [
+      {
+        "title": "Federal Reserve, 2023 Review of Silicon Valley Bank",
+        "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Executive-Summary.htm",
+        "en": "Documents the outflows and weaknesses in liquidity and interest-rate risk management.",
+        "hk": "記載存款流走、流動資金及利率風險管理的問題。",
+        "cn": "记录存款外流、流动性及利率风险管理问题。"
+      },
+      {
+        "title": "Basel Committee, Liquidity Coverage Ratio (2013)",
+        "url": "https://www.bis.org/publications/201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools",
+        "en": "Defines a liquidity buffer for a 30-day stress horizon, not a capital test.",
+        "hk": "界定應付30日壓力情景的流動資金緩衝，並非資本測試。",
+        "cn": "界定应对30天压力情景的流动性缓冲，并非资本测试。"
+      },
+      {
+        "title": "HKMA, 26 August 2019 Framework circular",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/2019/20190826e1.pdf",
+        "en": "Distinguishes settlement, standby and discretionary contingent facilities.",
+        "hk": "區分結算、備用及按酌情權提供的應急安排。",
+        "cn": "区分结算、备用及酌情提供的应急安排。"
+      },
+      {
+        "title": "HKMA, Framework review announcement (August 2019)",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2019/08/20190826-4/",
+        "en": "Explains how the updated liquidity facilities support the bank-resolution regime.",
+        "hk": "說明更新後的流動資金安排如何配合銀行處置制度。",
+        "cn": "说明更新后的流动性安排如何配合银行处置制度。"
+      },
+      {
+        "title": "Federal Reserve, 12 March 2023 BTFP announcement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312a.htm",
+        "en": "Specifies eligible borrowers, collateral and official backstop.",
+        "hk": "列明合資格借款者、抵押品及官方後盾。",
+        "cn": "列出合格借款方、抵押品和官方后盾。"
+      }
+    ],
+    "en": {
+      "title": "A bank can run out of cash before it runs out of equity",
+      "subtitle": "Balance sheets · Liquidity versus solvency",
+      "anchor": "The Federal Reserve’s April 2023 review of Silicon Valley Bank documented more than US$40 billion of deposit outflows on 9 March and weaknesses in contingency funding.",
+      "context": "A fictional bank has 20 units in cash and loans worth 90, financed by deposits of 100 and no other liabilities. Depositors request 35 immediately. The loans cannot be collected today or sold quickly at the recorded value. For now assume 90 is their economic value and there are no contingent claims.",
+      "decision": "What is the immediate problem?",
+      "options": [
+        "A liquidity shortfall with positive equity.",
+        "Negative equity without a liquidity shortfall.",
+        "Both negative equity and a cash shortfall."
+      ],
+      "reveal": "A review estimates economic loan value at just 75. Funding of 15 becomes available immediately as ordinary debt, with no fees, guarantees or forgiveness in this exercise.",
+      "followup": "What would that funding fix, and what would remain unresolved?",
+      "takeaway": "Initially equity is 20 + 90 − 100 = 10, and tonight’s cash gap is 35 − 20 = 15. With revised values, equity is −5. Borrowing 15 adds equal cash and debt; withdrawals then reduce cash and deposits equally. Although the withdrawals can be paid, residual assets of 75 are below remaining deposits of 65 plus new debt of 15. Timing and asset recovery are distinct problems.",
+      "alt": "Two bank staff consider a balance-sheet illustration."
+    },
+    "hk": {
+      "title": "銀行可在仍有資本時缺現金",
+      "subtitle": "資產負債表｜流動性與償債能力",
+      "anchor": "美聯儲於2023年4月的矽谷銀行檢討記載，該行在3月9日流失超過400億美元存款，應急融資亦有弱點。",
+      "context": "虛構銀行持有現金20單位及貸款90單位，負債只有存款100。存戶要求即時提取35。今天不能收回貸款，也不能迅速按記錄價值出售。暫以90為貸款的經濟價值，不計或有申索。",
+      "decision": "眼下最急的問題是甚麼？",
+      "options": [
+        "資本仍為正數，但現金不足。",
+        "資本為負數，但現金充足。",
+        "資本為負數，同時現金不足。"
+      ],
+      "reveal": "覆核發現貸款的經濟價值只有75。現在有15單位普通借款可即時提取；本例不計費用、擔保或債務豁免。",
+      "followup": "借款能解決甚麼？還剩下甚麼問題？",
+      "takeaway": "原先權益是20＋90−100＝10，現金缺口為35−20＝15。重新估值後，權益是−5。借15令現金與負債同額增加；提款則使現金和存款同額減少。銀行雖能支付提款，餘下資產75仍少於存款65加新債15。現金的到帳時間與資產最終可收回的價值是兩回事。",
+      "alt": "兩名銀行職員討論資產負債表的示意圖。"
+    },
+    "cn": {
+      "title": "银行可能先缺现金，后耗尽净资产",
+      "subtitle": "资产负债表｜流动性与偿付能力",
+      "anchor": "美联储2023年4月的硅谷银行审查报告记载，该行3月9日存款外流超过400亿美元，应急融资也有薄弱环节。",
+      "context": "虚构银行持有20单位现金与价值90的贷款，负债仅有100单位存款。存款人立即要求提取35。贷款今天无法收回，也不能很快按记录价值卖出。暂假设90是贷款的经济价值，不计或有索偿。",
+      "decision": "眼下最紧迫的问题是什么？",
+      "options": [
+        "权益为正，但有流动性缺口。",
+        "权益为负，但没有现金缺口。",
+        "负权益和现金缺口同时存在。"
+      ],
+      "reveal": "复核发现贷款的经济价值只有75。现在可立即借入15单位普通债务，本例不计费用、担保或债务减免。",
+      "followup": "新增融资能解决什么？不能解决什么？",
+      "takeaway": "原来权益为20＋90−100＝10，现金缺口为35−20＝15。重估后权益为−5。借15同时增加等额现金和债务；提款再同时减少等额现金和存款。虽然能支付提款，剩余资产75仍低于剩余存款65加新增债务15。资金到账时间和资产可收回价值是不同问题。",
+      "alt": "两名银行职员讨论资产负债表的示意图。"
+    }
+  },
+  {
+    "id": "MAC-24",
+    "art": {
+      "scene": "A Hong Kong statistician sorts three physical tokens into cash, demand deposits and time deposits trays, illustrated chart behind, no legible labels."
+    },
+    "sources": [
+      {
+        "title": "HKMA, Monetary Statistics for November 2024",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2024/20241231e8a1.pdf",
+        "en": "Provides separate rows for monetary aggregates, deposits and loans.",
+        "hk": "分開列出貨幣總量、存款及貸款。",
+        "cn": "分别列出货币总量、存款和贷款。"
+      },
+      {
+        "title": "HKMA, Guide to Monetary, Banking and Financial Terms",
+        "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/guide-to-monetary-banking-and-financial-terms/",
+        "en": "Defines the actual HK monetary aggregates and their institutional coverage.",
+        "hk": "界定香港實際貨幣總量及涵蓋機構。",
+        "cn": "界定香港实际货币总量及覆盖机构。"
+      },
+      {
+        "title": "HKMA, Monetary Statistics for December 2024",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2025/20250128e8a1.pdf",
+        "en": "Supplies a subsequent observation using the same bulletin format.",
+        "hk": "提供同一統計框架的下一期觀察。",
+        "cn": "提供同一统计框架的下一期观测。"
+      },
+      {
+        "title": "HKMA, Monetary statistics API documentation",
+        "url": "https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/monthly-statistical-bulletin/financial/monetary-statistics/",
+        "en": "Identifies the separate published data series and their units.",
+        "hk": "列出各統計序列及單位。",
+        "cn": "列出各统计序列及单位。"
+      },
+      {
+        "title": "Bank of England, Money Creation in the Modern Economy (2014)",
+        "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+        "en": "Explains how a new loan and a deposit can arise together.",
+        "hk": "解釋銀行發放新貸款時如何同時創造存款。",
+        "cn": "解释银行发放新贷款时如何同时创造存款。"
+      }
+    ],
+    "en": {
+      "title": "Did money shrink, or just change pockets?",
+      "subtitle": "Monetary statistics · M1, M2 and credit",
+      "anchor": "On 31 December 2024 the HKMA published November monetary statistics showing separate series for deposits, loans and monetary aggregates.",
+      "context": "In a fictional economy, residents hold 100 in currency, 300 in demand deposits and 200 in time deposits. For the exercise, M1 is currency plus demand deposits and M2 is M1 plus time deposits; there are no other included instruments. A household sector moves 80 from demand into time deposits at the same banks.",
+      "decision": "What changes immediately?",
+      "options": [
+        "Both M1 and M2 fall by 80.",
+        "M1 falls by 80 but M2 is unchanged.",
+        "M2 rises by 80 but M1 is unchanged."
+      ],
+      "reveal": "A domestic bank then grants a new 50-unit loan and credits a resident borrower’s demand account. There are no repayments, cash withdrawals or payments outside the measured sector.",
+      "followup": "What are M1 and M2 now? Is loan growth a component of M2?",
+      "takeaway": "M1 starts at 400 and moves to 320; M2 stays 600 because the initial shift is within M2. The new loan creates a matching deposit: M1 rises to 370 and M2 to 650. The loan itself is a bank asset counted as credit, not a component of the deposit-based measure of money.",
+      "alt": "Officials compare shaded categories of money and credit."
+    },
+    "hk": {
+      "title": "貨幣少了，還是換了口袋？",
+      "subtitle": "貨幣統計｜M1、M2與信貸",
+      "anchor": "金管局於2024年12月31日公布11月份貨幣統計，把存款、貸款及貨幣總量分開列出。",
+      "context": "虛構經濟中，居民持有現金100、活期存款300及定期存款200。本練習將M1定為現金加活期存款，M2則為M1加定期存款，不涉及其他工具。住戶把80由活期轉至同一批銀行的定期戶口。",
+      "decision": "即時有甚麼變化？",
+      "options": [
+        "M1及M2同減80。",
+        "M1減80，M2不變。",
+        "M2增80，M1不變。"
+      ],
+      "reveal": "一家本地銀行再借出50，把等額款項存入居民借款人的活期戶口。沒有人還款或提取現金，也沒有付給統計範圍以外的人。",
+      "followup": "現在M1及M2各有多少？貸款增長是M2的一項組成嗎？",
+      "takeaway": "M1從400跌至320；起初只是M2內部轉移，M2維持600。新貸款同時創造等額活期存款，因此M1升至370、M2升至650。貸款本身是銀行資產，計入信貸，不是以存款為基礎的貨幣總量的一項。",
+      "alt": "官員比較圖上以不同色塊表示的貨幣和信貸類別。"
+    },
+    "cn": {
+      "title": "货币减少了，还是换了地方？",
+      "subtitle": "货币统计｜M1、M2与信贷",
+      "anchor": "2024年12月31日，香港金管局公布11月货币统计，分别列出存款、贷款和货币总量。",
+      "context": "虚构经济体中，居民持有100单位现金、300单位活期存款和200单位定期存款。本题把M1定为现金加活期存款，M2定为M1加定期存款，不含其他工具。住户将80从活期账户转入同一批银行的定期账户。",
+      "decision": "当下有什么变化？",
+      "options": [
+        "M1和M2都减少80。",
+        "M1减少80，M2不变。",
+        "M2增加80，M1不变。"
+      ],
+      "reveal": "一家国内银行新发放50单位贷款，将等额资金记入本地借款人的活期账户。没有还款、提现或对统计范围外的付款。",
+      "followup": "现在M1和M2分别是多少？贷款增加是M2的一项组成吗？",
+      "takeaway": "M1从400降至320；起初只是M2内部调整，M2仍为600。新贷款同步创造活期存款，M1升至370，M2升至650。贷款本身是银行的资产，计入信贷，不属于以存款为基础的货币总量。",
+      "alt": "官员比较图上用不同色块表示的货币和信贷类别。"
+    }
+  },
+  {
+    "id": "MAC-25",
+    "art": {
+      "scene": "An emergency-liquidity committee examines collateral on one side of a desk while a separate resolution folder sits unopened on the other, gentle ink and watercolor."
+    },
+    "sources": [
+      {
+        "title": "HKMA, Framework review announcement (August 2019)",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2019/08/20190826-4/",
+        "en": "Explains how the updated liquidity facilities support the bank-resolution regime.",
+        "hk": "說明更新後的流動資金安排如何配合銀行處置制度。",
+        "cn": "说明更新后的流动性安排如何配合银行处置制度。"
+      },
+      {
+        "title": "HKMA, Liquidity Facilities Operational Note (2019)",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/2019/20190826e1a2.pdf",
+        "en": "Details settlement windows, eligible collateral and haircuts.",
+        "hk": "交代結算安排、合資格抵押品及折扣。",
+        "cn": "说明结算安排、合格抵押品及折扣。"
+      },
+      {
+        "title": "HKMA, 26 August 2019 Framework circular",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/2019/20190826e1.pdf",
+        "en": "Distinguishes settlement, standby and discretionary contingent facilities.",
+        "hk": "區分結算、備用及按酌情權提供的應急安排。",
+        "cn": "区分结算、备用及酌情提供的应急安排。"
+      },
+      {
+        "title": "Federal Reserve, 12 March 2023 BTFP announcement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312a.htm",
+        "en": "Specifies eligible borrowers, collateral and official backstop.",
+        "hk": "列明合資格借款者、抵押品及官方後盾。",
+        "cn": "列出合格借款方、抵押品和官方后盾。"
+      },
+      {
+        "title": "Federal Reserve staff, Evaluation of BTFP (2025)",
+        "url": "https://www.federalreserve.gov/econres/feds/the-federal-reserves-response-to-the-2023-banking-turmoil-the-bank-term-funding-program.htm",
+        "en": "Documents actual repayment and compares terms with the discount window.",
+        "hk": "記載實際還款結果，並與貼現窗條款比較。",
+        "cn": "记录实际还款结果，并与贴现窗口条款比较。"
+      }
+    ],
+    "en": {
+      "title": "A bridge loan is not an equity rescue",
+      "subtitle": "Financial stability · Lender of last resort",
+      "anchor": "In August 2019 the HKMA updated its liquidity facilities framework to support the financial system and its bank-resolution regime.",
+      "context": "In a fictional jurisdiction a bank assessed as viable faces a temporary 20-unit cash gap. It has unpledged eligible collateral currently worth 30, and the proposed lender applies a 20% haircut. A separate proposal would inject new public equity. The regulator wants to maintain payments but avoid transferring avoidable private losses to the public.",
+      "decision": "What is the better first question?",
+      "options": [
+        "Can a repayable secured facility cover 20 with acceptable risk?",
+        "Do shareholders want to keep their stakes?",
+        "Can a new loan increase book equity immediately?"
+      ],
+      "reveal": "Under a plausible failure scenario the collateral would realise only 15. For this exercise the lender can recover nothing elsewhere. Consider a 20-unit draw and ignore interest and recovery costs.",
+      "followup": "What exposure remains after the haircut? How would you distinguish a liquidity bridge from loss absorption?",
+      "takeaway": "The haircut gives a lending limit of 24, so 20 fits at current valuations. In the specified failure, only 15 is recovered and principal loss is 5. That is a conditional loss, not its probability-weighted value. A secured loan must be repaid and does not add equity; weak collateral or unrecoverable losses can still shift risk. Equity injections and resolution allocate losses differently and require separate authority and terms.",
+      "alt": "A committee considers emergency financial support."
+    },
+    "hk": {
+      "title": "救急借款，不等於救股東",
+      "subtitle": "金融穩定｜最後貸款人",
+      "anchor": "香港金管局於2019年8月更新流動資金安排框架，以支援金融體系及銀行處置制度。",
+      "context": "在虛構地方，一間評估為可持續經營的銀行暫缺現金20單位。未抵押的合資格資產值30，貸款方擬扣減估值20%。另有人建議以公帑注入新股本。監管者想維持支付運作，同時避免把可免的私人損失轉嫁公眾。",
+      "decision": "最先應問哪一個問題？",
+      "options": [
+        "有抵押且須償還的貸款，能否在風險可控下填補20？",
+        "股東想不想保留股權？",
+        "新貸款可否立刻提高帳面股本？"
+      ],
+      "reveal": "在一個可信的銀行倒閉情景，抵押品只能變現15。假設貸款人不能從其他渠道收回款項；考慮提取20，不計利息及變現成本。",
+      "followup": "扣減估值後仍承擔甚麼風險？如何區別過渡性流動資金安排和承擔虧損？",
+      "takeaway": "按當前估值扣減後，可借上限是24，足以借20。但指定的倒閉情景只收回15，本金損失5。這是該情景下的損失，不是按機率加權的預期損失。抵押貸款須償還，不會補充股本；抵押品不足或債權不能追回，仍會轉移風險。注資與處置分攤損失方式不同，需要各自的授權和條款。",
+      "alt": "委員會商討緊急財務支援。"
+    },
+    "cn": {
+      "title": "提供过桥贷款，不等于救助股东",
+      "subtitle": "金融稳定｜最后贷款人",
+      "anchor": "2019年8月，香港金管局更新流动性便利框架，以支持金融体系和银行处置机制。",
+      "context": "在虚构辖区，一家评估为能持续经营的银行面临20单位临时现金缺口。尚未质押的合格抵押品市值30，贷款方拟对其估值打八折。另一个方案是用公共资金注入新股权。监管者要维持支付，同时避免由公众承担本可避免的私人损失。",
+      "decision": "首先该问什么？",
+      "options": [
+        "可偿还的有担保贷款，能否以可接受的风险填补20？",
+        "股东是否想保留原有股份？",
+        "新增贷款能否立即提高账面权益？"
+      ],
+      "reveal": "按一个合理的失败情景，抵押品最终只能变现15。本题假设贷款人没有其他追偿来源。考虑提款20，不计利息和处置费用。",
+      "followup": "折扣后仍有多少风险？如何区分流动性过桥和承担损失？",
+      "takeaway": "折后可贷上限为24，按当前估值能覆盖20。但在指定的失败情景中，只收回15，本金损失5。这是给定情景的损失，不是按概率加权的预期损失。有担保贷款应当偿还，也不会补充股权；抵押品不足或债权无法追回仍可转移风险。股权注资与处置以不同方式分摊损失，需要不同授权及条款。",
+      "alt": "委员会商讨紧急资金支持。"
+    }
+  },
+  {
+    "id": "MAC-26",
+    "art": {
+      "scene": "A central-bank dealer exchanges a small stack of short notes for longer bond strips in a Tokyo operations room, gentle ink and watercolor."
+    },
+    "sources": [
+      {
+        "title": "Federal Reserve, Maturity Extension Program",
+        "url": "https://www.federalreserve.gov/monetarypolicy/maturityextensionprogram.htm",
+        "en": "Records matched short sales or redemptions and longer purchases.",
+        "hk": "記錄賣出或贖回短債並購入長債的操作。",
+        "cn": "记录卖出或赎回短债并买入长债的操作。"
+      },
+      {
+        "title": "Federal Reserve, September 2011 FOMC minutes",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20110921.htm",
+        "en": "Compares changing the balance sheet’s composition with purchases that expand it.",
+        "hk": "比較改變資產組合與擴大資產負債表的兩種操作。",
+        "cn": "比较改变资产组合与扩大资产负债表的两种操作。"
+      },
+      {
+        "title": "Federal Reserve staff, Large-Scale Asset Purchase Programs (2012)",
+        "url": "https://www.federalreserve.gov/pubs/feds/2012/201285/index.html",
+        "en": "Distinguishes duration supply, local scarcity and signalling channels.",
+        "hk": "區分久期供應、局部稀缺及訊號渠道。",
+        "cn": "区分久期供给、局部稀缺及信号渠道。"
+      },
+      {
+        "title": "Bank of Japan, 31 July 2024 purchase reduction plan",
+        "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/k240731a.pdf",
+        "en": "Specifies a real schedule for reducing the monthly pace of government bond purchases.",
+        "hk": "列出減少每月購買政府債券規模的實際時間表。",
+        "cn": "列出减少每月购买政府债券规模的实际时间表。"
+      },
+      {
+        "title": "New York Fed, Treasury Term Premia",
+        "url": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
+        "en": "Provides statistical estimates of expected short rates and term premia.",
+        "hk": "提供預期短期利率及期限溢價的統計估算。",
+        "cn": "提供预期短期利率和期限溢价的统计估算。"
+      }
+    ],
+    "en": {
+      "title": "Swap the maturities, not the size",
+      "subtitle": "Central-bank balance sheet · Duration supply",
+      "anchor": "The Federal Reserve announced a US$400 billion maturity extension programme in September 2011, pairing longer-term Treasury purchases with shorter-term sales or redemptions.",
+      "context": "A fictional central bank buys 25 units of long bonds (duration 8 years) from private holders and sells them 25 of short notes (duration 1 year). All trades use market values; the total value of its portfolio is unchanged. Approximate private duration exposure by market value times duration. Hold expected future short rates and risk appetite fixed.",
+      "decision": "How much private-sector duration exposure does the swap remove?",
+      "options": [
+        "25 unit-years.",
+        "175 unit-years.",
+        "200 unit-years."
+      ],
+      "reveal": "The treasury independently issues 20 units of the same long bonds to private investors and retires 20 units of their short notes. The central-bank swap is unchanged.",
+      "followup": "What is the combined change in private duration exposure? Can you calculate the yield change directly?",
+      "takeaway": "The central bank removes 25 × (8 − 1) = 175 unit-years. The treasury adds 20 × (8 − 1) = 140 unit-years, so the net removal is 35. A lower privately held duration supply may lower the term premium when investors demand compensation for bearing that risk. The calculation has no yield elasticity and does not predict a number of basis points.",
+      "alt": "Analysts compare a short and a long curve on a screen."
+    },
+    "hk": {
+      "title": "換債券年期，不一定擴表",
+      "subtitle": "央行資產負債表｜久期供應",
+      "anchor": "美聯儲在2011年9月公布4,000億美元的延長年期計劃，以購入長期國債配合出售或贖回短期國債。",
+      "context": "虛構央行從私人部門購入25單位長債（久期8年），並向其出售25單位短債（久期1年）。交易悉按市值，央行投資組合總值不變。以市值乘久期近似量度私人部門的久期風險敞口。假定預期未來短期利率和風險偏好不變。",
+      "decision": "這項操作減少多少私人部門久期風險敞口？",
+      "options": [
+        "25單位年。",
+        "175單位年。",
+        "200單位年。"
+      ],
+      "reveal": "庫務部門另向私人投資者發行20單位同類長債，並償還其持有的20單位短債。央行操作不變。",
+      "followup": "合計後私人部門的久期風險敞口改變多少？能否直接計算收益率變動？",
+      "takeaway": "央行操作減少25 ×（8−1）＝175單位年，庫務操作增加20 ×（8−1）＝140單位年，淨減35。投資者若要求補償其承擔的久期風險，私人部門承擔的久期下降可能降低期限溢價。但沒有收益率對供應量的敏感度，不能推算實際升跌多少基點。",
+      "alt": "分析員比較畫面上的短期與長期曲線。"
+    },
+    "cn": {
+      "title": "调整期限，不一定扩大资产负债表",
+      "subtitle": "央行资产负债表｜久期供给",
+      "anchor": "美联储于2011年9月公布4,000亿美元的期限延长计划，买入长期国债，同时卖出或赎回短期国债。",
+      "context": "虚构央行从私人部门买入25单位长债（久期8年），同时向其卖出25单位短债（久期1年）。均按市值交易，央行组合总值不变。用市值乘久期近似衡量私人部门的久期风险敞口。保持预期未来短期利率和风险偏好不变。",
+      "decision": "这项操作减少多少私人部门的久期风险敞口？",
+      "options": [
+        "25单位年。",
+        "175单位年。",
+        "200单位年。"
+      ],
+      "reveal": "财政部门另向私人投资者发行20单位同类长债，并偿还其持有的20单位短债。央行操作不变。",
+      "followup": "各项操作加总后，私人部门的久期风险敞口改变多少？能否直接算出收益率变化？",
+      "takeaway": "央行操作减少25 ×（8−1）＝175单位年，财政操作增加20 ×（8−1）＝140单位年，净减35。若投资者要求为承担久期风险获得补偿，私人部门承担的久期降低可能压低期限溢价。但没有收益率对供给的敏感度，无法推断实际变化多少基点。",
+      "alt": "分析员比较屏幕上的短期与长期曲线。"
+    }
+  },
+  {
+    "id": "MAC-27",
+    "art": {
+      "scene": "At a monetary policy press briefing, analysts sketch two diverging yield paths on notebooks, watercolor, no legible words."
+    },
+    "sources": [
+      {
+        "title": "Federal Reserve, 16 September 2020 FOMC statement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+        "en": "Ties its expected policy stance to labour-market and inflation outcomes.",
+        "hk": "把預期政策取態與勞工市場及通脹結果連繫。",
+        "cn": "将预期政策取向与劳动力市场及通胀结果联系起来。"
+      },
+      {
+        "title": "Federal Reserve, September 2020 FOMC minutes",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20200916ep.htm",
+        "en": "Explains assessment and debate around communicating the expected path.",
+        "hk": "解釋公布預期利率路徑時的評估和討論。",
+        "cn": "解释公布预期利率路径时的评估和讨论。"
+      },
+      {
+        "title": "New York Fed, Treasury Term Premia",
+        "url": "https://www.newyorkfed.org/research/data_indicators/term-premia-tabs",
+        "en": "Provides statistical estimates of expected short rates and term premia.",
+        "hk": "提供預期短期利率及期限溢價的統計估算。",
+        "cn": "提供预期短期利率和期限溢价的统计估算。"
+      },
+      {
+        "title": "New York Fed economists, Short-Dated Term Premia and Inflation (2022)",
+        "url": "https://libertystreeteconomics.newyorkfed.org/2022/09/short-dated-term-premia-and-the-level-of-inflation/",
+        "en": "Shows a model-based decomposition of fitted two-year yields.",
+        "hk": "用模型分解兩年期估計收益率。",
+        "cn": "用模型分解两年期拟合收益率。"
+      },
+      {
+        "title": "Federal Reserve, September 2020 Projection Materials",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20200916.htm",
+        "en": "Shows horizon-specific forecasts and individual policy projections rather than promises.",
+        "hk": "列出各年期預測及個別政策利率推算，不等於承諾。",
+        "cn": "列出分期限预测和个人政策利率预测，不等于承诺。"
+      }
+    ],
+    "en": {
+      "title": "Lower expected policy rates, higher bond yields?",
+      "subtitle": "Forward guidance · Expectations and term premium",
+      "anchor": "In September 2020 the Federal Reserve conditioned its expected policy path on labour-market and inflation outcomes rather than giving a fixed lift-off date.",
+      "context": "A research desk models a fictional two-year government yield as the average of expected one-year rates for years 1 and 2 plus a term premium. Its expectations are 4% and 3%, with a 0.5-percentage-point premium. After a policy statement it now expects year 2 at 2.5%, while year 1 stays at 4%. Assume additive rates as an approximation.",
+      "decision": "With the premium still 0.5 points, what yield does the model give?",
+      "options": [
+        "3.25%.",
+        "3.75%.",
+        "4.25%."
+      ],
+      "reveal": "Bond investors now demand a 0.9-point term premium instead. The expected short-rate path is unchanged from the post-announcement estimate.",
+      "followup": "What yield does the model give now? Why could public yields rise after guidance suggesting lower rates?",
+      "takeaway": "The yield begins at (4% + 3%)/2 + 0.5 points = 4%. After the expected-rate revision alone it is 3.75%. The higher premium adds 0.4 points, taking it to 4.15%, above the starting yield. Guidance concerns a contingent policy path; a bond yield combines that path as priced by markets with a risk premium that is not directly observable.",
+      "alt": "A speaker discusses policy communication at a round table."
+    },
+    "hk": {
+      "title": "預期政策利率下跌，債券收益率卻上升？",
+      "subtitle": "前瞻指引｜預期路徑與期限溢價",
+      "anchor": "美聯儲於2020年9月把預期政策路徑與勞工市場及通脹結果掛鈎，沒有承諾在固定日期加息。",
+      "context": "在虛構模型中，兩年期國債收益率等於首兩年各自一年期利率的預期平均，加期限溢價。先前預期是4%和3%，溢價0.5個百分點。央行發聲後，第二年預期降至2.5%，首年仍為4%。本例採簡化加法。",
+      "decision": "若溢價仍為0.5個百分點，模型收益率是多少？",
+      "options": [
+        "3.25%。",
+        "3.75%。",
+        "4.25%。"
+      ],
+      "reveal": "投資者現在要求0.9個百分點的期限溢價。公布指引後預期的短期利率路徑不再變動。",
+      "followup": "新收益率是多少？為何指引暗示利率較低，市場收益率仍可升？",
+      "takeaway": "原收益率為（4%＋3%）/2再加0.5個百分點，即4%。純粹修訂預期路徑後為3.75%。溢價再升0.4個百分點，收益率變4.15%，高於原先水平。前瞻指引是有條件的利率路徑；債券收益率同時反映市場預期及不可直接觀察的風險溢價。",
+      "alt": "講者在圓桌上討論政策溝通。"
+    },
+    "cn": {
+      "title": "预期政策利率下降，债券收益率却上升？",
+      "subtitle": "前瞻指引｜预期路径与期限溢价",
+      "anchor": "美联储在2020年9月把预期政策路径与就业和通胀结果挂钩，没有承诺在固定日期加息。",
+      "context": "在虚构模型中，两年期国债收益率等于头两年各自一年期利率的预期均值，加上期限溢价。原先预期是4%和3%，溢价0.5个百分点。央行发声后，第二年预期降到2.5%，第一年仍为4%。本题用加法近似。",
+      "decision": "如果溢价仍为0.5个百分点，模型给出什么收益率？",
+      "options": [
+        "3.25%。",
+        "3.75%。",
+        "4.25%。"
+      ],
+      "reveal": "投资者现在要求0.9个百分点的期限溢价。公布指引后形成的短期利率预期路径不再变化。",
+      "followup": "新收益率是多少？为什么前瞻指引暗示利率会下降，市场收益率反而能上升？",
+      "takeaway": "原收益率为（4%＋3%）/2加0.5个百分点，即4%。单看利率路径修正，收益率会降至3.75%。溢价增加0.4个百分点后，收益率变为4.15%，高于起点。指引描述的是有条件的政策路径，债券收益率则还包含不能直接观测的风险溢价。",
+      "alt": "发言人在圆桌旁讨论政策沟通。"
+    }
+  },
+  {
+    "id": "MAC-28",
+    "art": {
+      "scene": "A Hong Kong bank risk team reviews layered capital cushions over a tray of loan applications, watercolor, no text."
+    },
+    "sources": [
+      {
+        "title": "HKMA, 18 October 2024 countercyclical buffer circular",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/guidelines-and-circular/2024/20241018e1.pdf",
+        "en": "Announces the cut from 1% to 0.5% and gives the rationale.",
+        "hk": "公布比率由1%降至0.5%，並交代依據。",
+        "cn": "公布比率由1%降至0.5%，并说明依据。"
+      },
+      {
+        "title": "HKMA, March 2025 Monetary and Financial Stability Report",
+        "url": "https://www.hkma.gov.hk/media/eng/publication-and-research/quarterly-bulletin/qb202503/Chapter5.pdf",
+        "en": "Discusses Hong Kong’s credit indicators and buffer release.",
+        "hk": "討論香港信貸指標及釋放緩衝資本。",
+        "cn": "讨论香港信贷指标及释放缓冲资本。"
+      },
+      {
+        "title": "Basel Committee, Countercyclical Capital Buffers",
+        "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/cad/20",
+        "en": "Specifies the countercyclical buffer in the Basel framework.",
+        "hk": "列明巴塞爾框架內的逆周期緩衝資本原則。",
+        "cn": "列明巴塞尔框架内的逆周期资本缓冲原则。"
+      },
+      {
+        "title": "Basel Committee, Positive Neutral CCyB Practices (2024)",
+        "url": "https://www.bis.org/publications/range-practices-implementing-positive-neutral-countercyclical-capital-buffer",
+        "en": "Documents different jurisdictions’ neutral buffer approaches.",
+        "hk": "記錄不同司法管轄區設置正數中性緩衝的方式。",
+        "cn": "记录不同司法管辖区设置正向中性缓冲的方式。"
+      },
+      {
+        "title": "Basel Committee, March 2015 Basel III Monitoring Report",
+        "url": "https://www.bis.org/publications/201503-qis-basel-iii-monitoring-report",
+        "en": "Reports actual risk-based capital ratios and liquidity measures separately.",
+        "hk": "分開匯報實際風險加權資本比率及流動資金指標。",
+        "cn": "分别报告实际风险加权资本比率和流动性指标。"
+      }
+    ],
+    "en": {
+      "title": "Released buffer, not released cash",
+      "subtitle": "Macroprudential policy · Countercyclical capital buffer",
+      "anchor": "On 18 October 2024 the HKMA reduced Hong Kong’s jurisdictional countercyclical capital buffer rate from 1% to 0.5%, effective immediately.",
+      "context": "A fictional bank has 22 units of common equity tier 1 capital (CET1) and 200 of risk-weighted assets (RWA), all subject to the domestic rate. Its simplified CET1 threshold excluding the countercyclical buffer is 10% of RWA. The buffer falls from 1% to 0.5%. Ignore effects on earnings or other requirements.",
+      "decision": "What has the bank gained immediately?",
+      "options": [
+        "One unit of new settlement cash.",
+        "One unit of capital headroom at existing RWA.",
+        "One unit of profit."
+      ],
+      "reveal": "The credit committee can make new loans with a 100% risk weight. It also has an internal CET1 target of 11%, which it chooses not to breach.",
+      "followup": "How much new lending could the bank fit under the new regulatory threshold alone? What if its own target binds?",
+      "takeaway": "The threshold falls from 22 to 21 units at current RWA. The bank has one unit of headroom, not additional cash or equity. Holding capital fixed, 22/10.5% − 200 ≈ 9.52 units of extra loans could fit under the threshold. The unchanged 11% internal target leaves no headroom. The release loosens one constraint but does not compel lending; capital headroom and balance-sheet liquidity are distinct.",
+      "alt": "Two bank staff compare a report with a bar chart."
+    },
+    "hk": {
+      "title": "釋放緩衝資本，不等於注入現金",
+      "subtitle": "宏觀審慎政策｜逆周期緩衝資本",
+      "anchor": "香港金管局於2024年10月18日把香港適用的逆周期緩衝資本比率由1%降至0.5%，即時生效。",
+      "context": "虛構銀行有普通股權一級資本（CET1）22單位，風險加權資產（RWA）200，悉數適用本地比率。未計逆周期緩衝資本的簡化CET1門檻為RWA的10%。緩衝由1%降至0.5%；不計盈利及其他要求的變化。",
+      "decision": "銀行即時多了甚麼？",
+      "options": [
+        "一單位新的結算現金。",
+        "按現有風險加權資產計，一單位資本餘額。",
+        "一單位利潤。"
+      ],
+      "reveal": "信貸委員會可以批出風險權重100%的新貸款，但仍決定維持11%的內部CET1目標。",
+      "followup": "只看新的監管門檻，最多容納多少新貸款？若內部目標仍具約束力呢？",
+      "takeaway": "按現有RWA計，所需資本由22降至21，多出一單位資本餘額，並非增加現金或股本。資本固定，22/10.5%−200約為9.52，即可承受的新貸款。維持11%的內部目標，則沒有餘額。放寬一項監管約束不等於信貸必增；資本餘額和流動資金是兩回事。",
+      "alt": "兩位銀行職員把報告與柱狀圖對照。"
+    },
+    "cn": {
+      "title": "释放资本缓冲，不是注入现金",
+      "subtitle": "宏观审慎政策｜逆周期资本缓冲",
+      "anchor": "香港金管局于2024年10月18日把香港适用的逆周期资本缓冲比率由1%降至0.5%，立即生效。",
+      "context": "虚构银行持有普通股一级资本（CET1）22单位，风险加权资产（RWA）200，全部适用本地比率。不含逆周期资本缓冲的简化CET1门槛为RWA的10%。缓冲从1%降到0.5%，不计利润或其他要求的变化。",
+      "decision": "银行当即增加了什么？",
+      "options": [
+        "一单位结算现金。",
+        "按现有风险加权资产计算，一单位资本余量。",
+        "一单位利润。"
+      ],
+      "reveal": "信贷委员会可发放风险权重为100%的新贷款，但决定仍遵守11%的内部CET1目标。",
+      "followup": "只计新监管门槛，最多容纳多少新增贷款？如果内部目标仍有约束力呢？",
+      "takeaway": "按现有RWA计，所需资本由22降至21，多出一单位资本余量，没有新增现金或权益。资本固定时，22/10.5%−200约为9.52，即可容纳的贷款。若维持11%的内部目标，则没有余量。放宽一项约束不等于信贷一定增加；资本余量和流动性是两个概念。",
+      "alt": "两位银行职员把报告与柱状图对照。"
+    }
+  },
+  {
+    "id": "MAC-29",
+    "art": {
+      "scene": "An Asian finance ministry analyst compares rising and falling paths for economic output and public debt on two sheets, watercolor, no digits."
+    },
+    "sources": [
+      {
+        "title": "IMF, Sovereign Risk and Debt Sustainability Guidance (2022)",
+        "url": "https://www.elibrary.imf.org/view/journals/007/2022/039/article-A001-en.xml",
+        "en": "Derives debt dynamics from the primary balance and interest-growth differential.",
+        "hk": "由基本財政結餘和利率增長差推導債務比率變化。",
+        "cn": "由初级财政余额和利率增长差推导债务比率变化。"
+      },
+      {
+        "title": "IMF, May 2024 Japan Article IV decision",
+        "url": "https://www.imf.org/en/news/articles/2024/05/13/pr24156-japan-imf-executive-board-concludes-2024-article-iv-consultation",
+        "en": "Summarises Japan’s general-government debt and primary balance outlook.",
+        "hk": "概述日本一般政府債務及基本財政結餘展望。",
+        "cn": "概述日本一般政府债务及初级财政余额展望。"
+      },
+      {
+        "title": "IMF, Japan 2024 Article IV Staff Report",
+        "url": "https://www.elibrary.imf.org/abstract/journals/002/2024/118/article-A001-en.xml",
+        "en": "Provides model-based scenarios and analysis of gross financing needs and rollover risk.",
+        "hk": "提供總融資需求及再融資風險的模型情景和分析。",
+        "cn": "提供总融资需求及再融资风险的模型情景和分析。"
+      },
+      {
+        "title": "IMF, October 2024 Global Financial Stability Report, Chapter 1",
+        "url": "https://www.imf.org/-/media/files/publications/gfsr/2024/october/english/ch1revised.pdf",
+        "en": "Gives the primary balance consistent with a stable debt ratio.",
+        "hk": "說明維持債務比率所需的基本財政結餘。",
+        "cn": "说明维持债务比率所需的初级财政余额。"
+      },
+      {
+        "title": "IMF, October 2024 WEO Statistical Appendix",
+        "url": "https://www.imf.org/-/media/files/publications/weo/2024/october/english/tablea.pdf",
+        "en": "Presents debt stocks alongside growth and fiscal data.",
+        "hk": "並列債務存量、經濟增長及財政數據。",
+        "cn": "并列债务存量、经济增长及财政数据。"
+      }
+    ],
+    "en": {
+      "title": "A deficit with a falling debt ratio",
+      "subtitle": "Fiscal dynamics · Interest, growth and primary balance",
+      "anchor": "The IMF’s May 2024 Japan consultation discussed rebuilding fiscal buffers and reported gross public debt and the primary balance separately.",
+      "context": "A fictional economy starts with domestic-currency public debt equal to 80% of prior-year GDP. Its effective nominal interest rate is 4%, nominal GDP growth is 6% and its primary deficit is 1% of current-year GDP. Ignore revaluations and other stock-flow adjustments. Use new debt ratio = 80% × (1 + interest)/(1 + growth) + primary deficit.",
+      "decision": "Does the debt ratio rise this year?",
+      "options": [
+        "It rises above 81%.",
+        "It becomes exactly 81%.",
+        "It falls below 80%."
+      ],
+      "reveal": "Nominal growth turns out to be 2% instead. The effective interest rate and primary deficit are unchanged.",
+      "followup": "What is the new ratio, and what primary balance would hold the ratio at 80% under that slower-growth scenario?",
+      "takeaway": "With 6% growth, 80% × 1.04/1.06 + 1% ≈ 79.49%, so the ratio falls even while nominal debt rises. At 2% growth it is about 82.57%. To stabilise at 80%, the primary balance would need to be a surplus of about 1.57% of GDP, offsetting 80% × (0.04 − 0.02)/1.02. This is an arithmetic benchmark, not a debt-sustainability verdict.",
+      "alt": "Officials compare two trends on a debt chart."
+    },
+    "hk": {
+      "title": "有基本財赤，債務比率仍可下降",
+      "subtitle": "財政動態｜利率、增長與基本財政結餘",
+      "anchor": "國際貨幣基金組織於2024年5月公布日本磋商結果，討論重建財政緩衝，並分別匯報公共債務總額及基本財政結餘。",
+      "context": "虛構經濟體的本幣公共債務為上年GDP的80%。實際支付的平均名義利率為4%，名義GDP增長6%，基本財赤為本年GDP的1%。不計重估等存量與流量調整。新債務比率＝80%乘（1＋利率）/（1＋增長率），再加基本財赤比率。",
+      "decision": "今年的債務比率會上升嗎？",
+      "options": [
+        "升至81%以上。",
+        "剛好為81%。",
+        "跌穿80%。"
+      ],
+      "reveal": "名義GDP實際只增長2%。平均名義利率與基本財赤比率不變。",
+      "followup": "此時債務比率是多少？若要維持80%，需要怎樣的基本財政結餘？",
+      "takeaway": "增長6%時，80% × 1.04/1.06＋1%約為79.49%，即使名義債務增加，比率仍下跌。增長2%時，比率約為82.57%。要維持80%，便須有約1.57% GDP的基本財政盈餘，抵銷80% ×（0.04−0.02）/1.02的影響。這只是算術基準，並未判定債務能否持續。",
+      "alt": "官員比較債務圖上的兩種走勢。"
+    },
+    "cn": {
+      "title": "有初级财政赤字，债务率也可能下降",
+      "subtitle": "财政动态｜利率、增长与初级财政余额",
+      "anchor": "国际货币基金组织于2024年5月公布日本磋商结果，讨论重建财政缓冲，并分别报告公共债务总额和初级财政余额。",
+      "context": "虚构经济体的本币公共债务相当于上年GDP的80%。债务的有效名义利率为4%，名义GDP增长6%，初级赤字为当年GDP的1%。不计重估等存量与流量调整。新债务率＝80%乘（1＋利率）/（1＋增长率），再加初级赤字率。",
+      "decision": "今年债务率会上升吗？",
+      "options": [
+        "升至81%以上。",
+        "正好是81%。",
+        "降至80%以下。"
+      ],
+      "reveal": "结果名义GDP只增长2%，有效利率和初级赤字率不变。",
+      "followup": "此时债务率是多少？要在较慢增长情景下保持80%，初级财政余额应是多少？",
+      "takeaway": "增长6%时，80% × 1.04/1.06＋1%约为79.49%，即便名义债务增加，债务率仍下降。增长2%时约为82.57%。要稳定在80%，所需初级盈余约为GDP的1.57%，以抵消80% ×（0.04−0.02）/1.02。这只是算术基准，不是对债务可持续性的判断。",
+      "alt": "官员比较债务图上的两种走势。"
+    }
+  },
+  {
+    "id": "MAC-30",
+    "art": {
+      "scene": "A public debt office allocates bundles of fixed-rate bonds across a wall calendar with maturity markers; Asian government district mood, soft watercolor."
+    },
+    "sources": [
+      {
+        "title": "Japan Ministry of Finance, FY2024 JGB Issuance Plan",
+        "url": "https://www.mof.go.jp/english/policy/jgbs/publication/debt_management_report/2024/esaimu2024-1-2.pdf",
+        "en": "Shows planned issuance, including refunding bonds.",
+        "hk": "列出發債計劃，當中包括再融資債券。",
+        "cn": "列出发债安排，其中包括再融资债券。"
+      },
+      {
+        "title": "Japan Ministry of Finance, 2024 Comparison of Debt Maturities",
+        "url": "https://www.mof.go.jp/english/policy/jgbs/publication/debt_management_report/2024/esaimu2024-2-12.pdf",
+        "en": "Defines remaining weighted maturity and links it to refunding risk.",
+        "hk": "界定加權剩餘年期，說明其與再融資風險的關係。",
+        "cn": "界定加权剩余期限，说明其与再融资风险的关系。"
+      },
+      {
+        "title": "IMF and World Bank, Revised Guidelines for Public Debt Management (2014)",
+        "url": "https://www.elibrary.imf.org/view/journals/007/2014/002/article-A001-en.xml",
+        "en": "Separates refinancing risk from interest-rate reset risk and discusses cash buffers.",
+        "hk": "區分再融資與利率重訂風險，並討論現金儲備。",
+        "cn": "区分再融资和利率重定价风险，并讨论现金缓冲。"
+      },
+      {
+        "title": "Japan Ministry of Finance, 2024 Debt Report, Box 3 Cost-at-Risk",
+        "url": "https://www.mof.go.jp/english/policy/jgbs/publication/debt_management_report/2024/esaimu2024.pdf#page=31",
+        "en": "Uses simulated rates for cost-risk analysis of alternative debt profiles.",
+        "hk": "用模擬利率比較不同債務年期結構的成本與風險。",
+        "cn": "用模拟利率比较不同债务期限结构的成本与风险。"
+      },
+      {
+        "title": "IMF, Japan 2024 Article IV Staff Report",
+        "url": "https://www.elibrary.imf.org/abstract/journals/002/2024/118/article-A001-en.xml",
+        "en": "Provides model-based scenarios and analysis of gross financing needs and rollover risk.",
+        "hk": "提供總融資需求及再融資風險的模型情景和分析。",
+        "cn": "提供总融资需求及再融资风险的模型情景和分析。"
+      }
+    ],
+    "en": {
+      "title": "The low coupon that comes due first",
+      "subtitle": "Public debt management · Rollover and maturity",
+      "anchor": "Japan’s Ministry of Finance published its FY2024 government bond issuance plan in December 2023 and reported using cost-at-risk analysis alongside market dialogue.",
+      "context": "A fictional treasury issues 100 of fixed-rate domestic debt at par. Plan S uses 60 of one-year notes at 3% and 40 of longer bonds at 4%. Plan L uses 20 of one-year notes at 3% and 80 of longer bonds at 4%. The longer bonds do not mature during the two-year comparison; interest is paid from revenue and there is no new deficit.",
+      "decision": "Which plan has the lower first-year coupon bill?",
+      "options": [
+        "Plan S.",
+        "Plan L.",
+        "Equal because the same amount is raised."
+      ],
+      "reveal": "At the first rollover, refinancing yields jump to 7%; new notes are issued at par. In a separate auction-capacity stress, only 25 units of notes could be sold even at the stressed yield; assume no other funding or cash.",
+      "followup": "Which plan costs less over two years if fully refinanced? Under the separate capacity stress, how much principal cannot be rolled?",
+      "takeaway": "First-year coupons are 3.4 for S and 3.8 for L. Full rollover at 7% gives second-year coupons of 5.8 and 4.6, for two-year totals of 9.2 and 8.4. If investors take only 25 units, S faces a 35-unit principal gap; L needs just 20 and has none. A coupon describes cost; the maturity calendar also shows when market access becomes necessary.",
+      "alt": "Staff review a timeline of payments on a monitor."
+    },
+    "hk": {
+      "title": "票息較低，到期卻較早",
+      "subtitle": "公債管理｜再融資與到期結構",
+      "anchor": "日本財務省於2023年12月公布2024財政年度國債發行計劃，並報告以風險成本分析配合市場對話。",
+      "context": "虛構庫務部門按面值發行100單位本幣定息債。S方案發60單位一年期債（3%）及40長債（4%）；L方案發20一年期債（3%）及80長債（4%）。長債在兩年比較期內不到期；利息由收入支付，沒有新增財赤。",
+      "decision": "哪個方案第一年票息較低？",
+      "options": [
+        "S方案。",
+        "L方案。",
+        "同樣籌得100，票息相同。"
+      ],
+      "reveal": "首次再融資時收益率急升至7%，新債按面值發行。在另一個發債量壓力情景，即使按7%也只能發25單位一年期債；沒有其他資金或現金。",
+      "followup": "若足額再融資，哪個方案兩年票息較低？在另一個壓力情景，各有多少本金續借不到？",
+      "takeaway": "首年S付3.4、L付3.8。按7%全數續借後，第二年S付5.8、L付4.6，兩年合計9.2及8.4。若市場只吸納25，S有35單位本金缺口；L只須續借20，沒有缺口。票息關乎成本；到期表則指出何時一定要再進市場借錢。",
+      "alt": "工作人員檢視螢幕上的付款時間表。"
+    },
+    "cn": {
+      "title": "票息更低，却更早到期",
+      "subtitle": "公共债务管理｜再融资与到期结构",
+      "anchor": "日本财务省于2023年12月发布2024财年国债发行计划，并报告用风险成本分析配合市场沟通。",
+      "context": "虚构财政部门按面值发行100单位本币固定利率债。S方案发行60单位一年期债（3%）与40单位长债（4%）；L方案发行20单位一年期债（3%）和80单位长债（4%）。长债在两年比较期内不到期；利息由财政收入支付，没有新增赤字。",
+      "decision": "哪种方案第一年票息更低？",
+      "options": [
+        "S方案。",
+        "L方案。",
+        "筹资金额相同，所以相等。"
+      ],
+      "reveal": "首次再融资时收益率升到7%，新债按面值发行。在另一个发行量压力情景下，即使付7%也只能发25单位短债，且没有其他融资或现金。",
+      "followup": "若能足额再融资，哪个方案两年票息更低？在另一个压力情景下，各有多少本金无法续借？",
+      "takeaway": "首年S付3.4、L付3.8。按7%全额续借后，次年分别为5.8、4.6，两年合计9.2和8.4。如果投资者只承接25，S有35单位本金缺口，L只需续借20，没有缺口。票息说明资金成本，到期表则说明何时必须再次依赖市场融资。",
+      "alt": "工作人员查看屏幕上的付款时间表。"
+    }
+  }
+]

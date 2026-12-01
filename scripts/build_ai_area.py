@@ -34,6 +34,7 @@ class Edition:
     locales: dict
     tracks: dict
     intros: dict
+    english_catalogue: str | None = None
 
 AI = Edition('AI', AREA, 'ai.html', BASE, LOCALES, TRACKS, {
     'hk':'從課堂評核、研究設計到企業決策：先選方案，再看新資訊會否改變你的判斷。',
@@ -45,7 +46,7 @@ def code(i, edition=AI):
 
 def listing(locale, edition=AI):
     path = 'index.html?area=' + quote(edition.name, safe='') + '#collection'
-    return path if locale == 'en' else edition.catalogue
+    return (edition.english_catalogue or path) if locale == 'en' else edition.catalogue
 
 def switch(slug, locale, edition=AI):
     path = '../' if locale != 'en' else ''
@@ -92,7 +93,7 @@ def validate(rows, edition=AI):
 def case_page(template, x, loc, index, all_rows, registry, edition=AI):
     lang, prefix, all_label, present, print_label, case_label, scenario, background, first, vote, round2, second, debrief, notes, sources, assumption, back, nxt, exit_label, _, duration, unit, instructor = edition.locales[loc]
     t=x[loc]; i=index; slug=x['id'].lower(); cid=x['id']; n=edition.base+i; root='../' if prefix else ''
-    track=edition.tracks[loc][(i-1)//10]
+    track=t.get('track',edition.tracks[loc][(i-1)//10])
     identity=('MICRO CASE' if loc=='en' else ('微型個案' if loc=='hk' else '微型案例'))
     title=f'{cid} · {ESC(t["title"])} · Micro Cases'
     head=template.split('<header>',1)[0].replace('<html lang="en">',f'<html lang="{lang}">').replace('href="case-navigation.css"',f'href="{root}case-navigation.css"',1)
@@ -116,7 +117,7 @@ def case_page(template, x, loc, index, all_rows, registry, edition=AI):
     else:
         def neighbor(j,label):
             if not 1<=j<=len(all_rows): return '<span class="nav-boundary"></span>'
-            return f'<a href="{code(j, edition).lower()}.html"><small>{label} · {code(j, edition)}</small><span>{ESC(all_rows[j-1][loc]["title"])}</span></a>'
+            return f'<a href="{all_rows[j-1]["id"].lower()}.html"><small>{label} · {all_rows[j-1]["id"]}</small><span>{ESC(all_rows[j-1][loc]["title"])}</span></a>'
         nav=f'<nav class="case-navigation" aria-label="{case_label}">{neighbor(i-1,back)}<a href="{edition.catalogue}"><small>{edition.prefix} · {len(all_rows)} {unit}</small><span>{case_label}</span></a>{neighbor(i+1,nxt)}</nav>'
     slides=[[t['title'],img+p(t['subtitle'])],[scenario,p(t['context'])],[first,options(t)+prompt(t['decision'])],
             [round2,p(t['reveal'])],[second,prompt(t['followup'])],[debrief,p(t['takeaway'])]]
@@ -132,7 +133,7 @@ def case_page(template, x, loc, index, all_rows, registry, edition=AI):
 
 def author(x,i, edition=AI):
     t=x['en']; cid=x['id']; slug=cid.lower()
-    return (f'# {t["title"]}\n\n<!-- legacy-case-id: {edition.base+i} -->\n\n{cid} · 10–15 minutes · {edition.tracks["en"][(i-1)//10]}\n\n'
+    return (f'# {t["title"]}\n\n<!-- legacy-case-id: {edition.base+i} -->\n\n{cid} · 10–15 minutes · {t.get("track",edition.tracks["en"][(i-1)//10])}\n\n'
             f'![{t["alt"]}](../{slug}-scene.jpg)\n\n## Classroom scenario\n\n{t["context"]}\n\n## Opening decision\n\n'
             + ''.join(f'{i}. {o}\n' for i,o in enumerate(t['options'],1))
             + f'\n**Student question:** {t["decision"]}\n\n## Round two\n\n{t["reveal"]}\n\n**Student question:** {t["followup"]}\n\n'

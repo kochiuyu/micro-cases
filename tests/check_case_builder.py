@@ -30,9 +30,9 @@ def reduce_to_original_baseline(repo, limit=120):
     """Keep a protected historical prefix independent of production occupancy."""
     ledger=repo/'planning'/'collection-roadmap.md'
     source=ledger.read_text()
-    if re.match(r'^# Micro Cases in Business · Coverage and (?:AI|Game Theory)', source):
+    if re.match(r'^# Micro Cases in Business · Coverage and (?:AI|Game Theory|Economics)', source):
         # Replay the historic builder against its original planning schema.
-        source=re.sub(r'^# Micro Cases in Business · Coverage and (?:AI|Game Theory) teaching area',
+        source=re.sub(r'^# Micro Cases in Business · Coverage and (?:(?:AI|Game Theory) teaching area|Economics teaching collections)',
                               '# Micro Cases in Business · Coverage and fifth balanced wave to 600',source,count=1)
         source=re.sub(r'^\| (?:Artificial intelligence in teaching, research and business|Game Theory) \|[^\n]*\n','',source,flags=re.M)
         ledger.write_text(source,encoding='utf-8')

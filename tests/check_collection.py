@@ -89,7 +89,7 @@ def check_collection(root=ROOT):
     assert set(links) == cases, 'Collection cards and case pages differ'
 
     registry, mapping = load_registry(root)
-    expected_order = sorted(registry['cases'], key=lambda c: ([a['name'] for a in registry['areas']].index(c['area']), c['code']))
+    expected_order = sorted(registry['cases'], key=lambda c: ([a['name'] for a in registry['areas']].index(c['area']), int(c['code'].split('-')[1])))
     assert [c['number'] for c in parser.cards] == [c['legacy_id'] for c in expected_order], 'Cards must follow area and code order'
     legacy_html_only = {'snow-town.html', 'match.html'}
     page_ids = []
@@ -123,7 +123,7 @@ def check_collection(root=ROOT):
     assert len(numbers) == len(set(numbers)) == published, 'Coverage counts repeat or omit cases'
     assert set(numbers) == set(page_ids), 'Coverage numbers differ from actual case pages'
     assert set(numbers) == set(range(1, published + 1)), 'Coverage numbering has gaps'
-    remaining_total=(700 if published>650 else 650 if published>600 else 600 if published>579 else 579 if published>558 else 558 if published>537 else 537 if published>516 else 516 if published>495 else 495)-published
+    remaining_total=(750 if published>700 else 700 if published>650 else 650 if published>600 else 600 if published>579 else 579 if published>558 else 558 if published>537 else 537 if published>516 else 516 if published>495 else 495)-published
     assert f'**{remaining_total} approved editorial slots** | **{remaining_total}**' in ledger, 'Remaining total differs from approved capacity'
     for area in registry['areas']:
         row=re.search(r'^\| '+re.escape(area['name'])+r' \|[^\n]+',ledger,re.M)

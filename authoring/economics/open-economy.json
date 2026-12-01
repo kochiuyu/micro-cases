@@ -1,0 +1,912 @@
+[
+  {
+    "id": "MAC-31",
+    "art": {
+      "scene": "Harbour statistics office beside a shipping pier; two analysts reconcile a ledger and travel tickets."
+    },
+    "sources": [
+      {
+        "title": "IMF, New Global Standards for Macroeconomic Statistics (2025)",
+        "url": "https://www.imf.org/en/News/Articles/2025/03/20/pr25072-imf-and-statistical-community-release-new-global-standards-for-macroeconomic-stats",
+        "en": "Announces the seventh international balance-of-payments manual.",
+        "hk": "公布第七版國際收支統計手冊。",
+        "cn": "发布第七版国际收支统计手册。"
+      },
+      {
+        "title": "Hong Kong Census and Statistics Department, 2025 external accounts (2026)",
+        "url": "https://www.info.gov.hk/gia/general/202603/20/P2026032000317.htm",
+        "en": "Reports Hong Kong’s current, capital and financial accounts and external positions.",
+        "hk": "公布香港經常、資本和金融帳，以及對外頭寸。",
+        "cn": "公布香港经常账户、资本账户、金融账户及对外头寸。"
+      },
+      {
+        "title": "IMF, Balance of Payments data",
+        "url": "https://data.imf.org/Datasets/BOP",
+        "en": "Provides the IMF’s cross-country balance-of-payments data.",
+        "hk": "提供基金組織的跨經濟體國際收支數據。",
+        "cn": "提供基金组织的跨经济体国际收支数据。"
+      },
+      {
+        "title": "IMF, External Sector Report (2025)",
+        "url": "https://www.imf.org/-/media/files/publications/esr/2025/english/text.pdf",
+        "en": "Examines external balances using saving and investment and broader country evidence.",
+        "hk": "從儲蓄、投資及各經濟體數據分析對外失衡。",
+        "cn": "从储蓄、投资及各经济体的数据分析外部失衡。"
+      },
+      {
+        "title": "Cashin and McDermott, Terms of Trade Shocks and the Current Account (1998)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/1998/177/article-A001-en.xml",
+        "en": "Studies current-account reactions to different terms-of-trade shocks.",
+        "hk": "研究經常帳如何回應不同的貿易條件衝擊。",
+        "cn": "研究经常账户对不同贸易条件冲击的反应。"
+      }
+    ],
+    "en": {
+      "title": "The missing billion",
+      "subtitle": "Balance of payments | Reconcile the accounts without inventing a flow",
+      "anchor": "In March 2025 the IMF announced the seventh edition of its international balance-of-payments manual. This classroom ledger and all its amounts are fictional.",
+      "context": "For a port economy, record exports of 18, imports of 25 and net income plus current transfers of +4, all in local billions. The capital account is zero. Residents acquire 5 of foreign financial assets; nonresidents acquire 9 of domestic liabilities. Use the IMF sign convention: financial account equals net acquisition of foreign assets minus net incurrence of liabilities. Define the balancing residual as financial account less current and capital accounts.",
+      "decision": "What belongs in the provisional statistical release?",
+      "options": [
+        "A current-account deficit of 3 and residual of −1",
+        "A current-account deficit of 4 and no residual",
+        "A current-account surplus of 3 and residual of +1"
+      ],
+      "reveal": "Travel records later show residents bought another 1 of foreign services whose payments were already reflected in financial records. Other entries are unchanged.",
+      "followup": "Recompute both balances and the residual. Would an exactly balanced ledger prove that all flows were measured correctly?",
+      "takeaway": "The original current account is 18−25+4=−3, financial account 5−9=−4, and residual −1. Adding the omitted import lowers the current account to −4 and eliminates the residual. Zero residual is a consistency result: equal and opposite errors could still offset one another.",
+      "alt": "Analysts review transactions beside an illustration of a scale."
+    },
+    "hk": {
+      "title": "少了哪十億？",
+      "subtitle": "國際收支｜核對兩邊帳目，不用虛構一筆交易",
+      "anchor": "國際貨幣基金組織於2025年3月公布第七版國際收支統計手冊。以下報表和金額均為虛構。",
+      "context": "某港口經濟體出口18、進口25，對外淨收入與經常轉移合計＋4，以十億本地貨幣計。資本帳為零。居民淨購入5的對外金融資產，非居民淨取得9的本地負債。按基金組織的符號規則，金融帳等於對外資產淨取得減負債淨增加；平衡差額為金融帳減經常帳及資本帳。",
+      "decision": "初步報表應列甚麼？",
+      "options": [
+        "經常帳逆差3，平衡差額−1",
+        "經常帳逆差4，無平衡差額",
+        "經常帳順差3，平衡差額＋1"
+      ],
+      "reveal": "旅遊紀錄後來顯示，居民另購買1的境外服務。付款已計入金融紀錄，其餘項目不變。",
+      "followup": "重算兩個帳戶和差額。帳目完全平衡是否足以證明每筆交易都記得準確？",
+      "takeaway": "原來經常帳是18−25＋4＝−3，金融帳是5−9＝−4，差額為−1。補記服務進口後，經常帳降至−4，差額歸零。這只代表帳目互相吻合；方向相反、大小一樣的誤差仍可互相抵銷。",
+      "alt": "分析員在天平示意圖旁檢視交易。"
+    },
+    "cn": {
+      "title": "少了哪十亿？",
+      "subtitle": "国际收支｜核对两边账户，不凭空补一笔交易",
+      "anchor": "国际货币基金组织于2025年3月发布第七版国际收支统计手册。以下报表和金额均为虚构。",
+      "context": "某港口经济体出口18、进口25，净收入与经常转移合计为＋4，单位是十亿本币。资本账户为零。居民净获得5的对外金融资产，非居民净获得9的国内负债。按基金组织的符号规则，金融账户等于对外资产净获得额减去负债净发生额；平衡差额等于金融账户减去经常账户和资本账户。",
+      "decision": "初步报表应如何列示？",
+      "options": [
+        "经常账户逆差3，差额−1",
+        "经常账户逆差4，无差额",
+        "经常账户顺差3，差额＋1"
+      ],
+      "reveal": "旅行记录随后发现，居民另外购买了1的境外服务。这些款项已经反映在金融记录中，其他项目不变。",
+      "followup": "重新计算两个账户与差额。账目完全平衡能否证明每项交易都统计正确？",
+      "takeaway": "原先经常账户是18−25＋4＝−3，金融账户是5−9＝−4，差额为−1。补记遗漏的服务进口后，经常账户降到−4，差额归零。这只表示账目相互吻合，大小相同、方向相反的误差仍可能抵消。",
+      "alt": "分析员在天平示意图旁查看交易。"
+    }
+  },
+  {
+    "id": "MAC-32",
+    "art": {
+      "scene": "A Taipei policy team maps household purchases, public spending and new home construction on a whiteboard."
+    },
+    "sources": [
+      {
+        "title": "IMF, External Sector Report (2025)",
+        "url": "https://www.imf.org/-/media/files/publications/esr/2025/english/text.pdf",
+        "en": "Examines external balances using saving and investment and broader country evidence.",
+        "hk": "從儲蓄、投資及各經濟體數據分析對外失衡。",
+        "cn": "从储蓄、投资及各经济体的数据分析外部失衡。"
+      },
+      {
+        "title": "IMF, New Global Standards for Macroeconomic Statistics (2025)",
+        "url": "https://www.imf.org/en/News/Articles/2025/03/20/pr25072-imf-and-statistical-community-release-new-global-standards-for-macroeconomic-stats",
+        "en": "Announces the seventh international balance-of-payments manual.",
+        "hk": "公布第七版國際收支統計手冊。",
+        "cn": "发布第七版国际收支统计手册。"
+      },
+      {
+        "title": "Hong Kong Census and Statistics Department, 2025 external accounts (2026)",
+        "url": "https://www.info.gov.hk/gia/general/202603/20/P2026032000317.htm",
+        "en": "Reports Hong Kong’s current, capital and financial accounts and external positions.",
+        "hk": "公布香港經常、資本和金融帳，以及對外頭寸。",
+        "cn": "公布香港经常账户、资本账户、金融账户及对外头寸。"
+      },
+      {
+        "title": "IMF, Balance of Payments data",
+        "url": "https://data.imf.org/Datasets/BOP",
+        "en": "Provides the IMF’s cross-country balance-of-payments data.",
+        "hk": "提供基金組織的跨經濟體國際收支數據。",
+        "cn": "提供基金组织的跨经济体国际收支数据。"
+      },
+      {
+        "title": "Cashin and McDermott, Terms of Trade Shocks and the Current Account (1998)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/1998/177/article-A001-en.xml",
+        "en": "Studies current-account reactions to different terms-of-trade shocks.",
+        "hk": "研究經常帳如何回應不同的貿易條件衝擊。",
+        "cn": "研究经常账户对不同贸易条件冲击的反应。"
+      }
+    ],
+    "en": {
+      "title": "Everyone is saving more. Is the economy?",
+      "subtitle": "Saving, investment and the current account | Look beyond households",
+      "anchor": "The IMF’s 2025 External Sector Report examines external imbalances using national saving and investment. All figures in this classroom economy are fictional.",
+      "context": "GDP is 100, household consumption 60, government consumption 15 and domestic investment 20. Net foreign income and current transfers are zero, so national disposable income equals GDP. A policy adviser says a three-point fall in household consumption must widen the current-account surplus by exactly three.",
+      "decision": "Would you endorse the statement?",
+      "options": [
+        "Yes, no other figures matter",
+        "Only if other relevant totals stay fixed",
+        "No, a rise in saving never affects the current account"
+      ],
+      "reveal": "Household consumption falls by 3 as expected, but government consumption rises by 2 and homebuilding adds 4 to aggregate investment. Assume GDP and net external income and transfers are unchanged.",
+      "followup": "What happens to national saving, investment and the current account under these assumptions?",
+      "takeaway": "Saving initially is 100−60−15=25, and the current account is 25−20=5. After changes, saving rises only to 26, investment rises to 24, and the surplus narrows to 2. This accounting result is conditional on output and the other stated totals, not a forecast about a policy’s causal effects.",
+      "alt": "A group compares amounts saved and invested."
+    },
+    "hk": {
+      "title": "家家儲多了，整個經濟體也一樣嗎？",
+      "subtitle": "儲蓄、投資與經常帳｜家庭帳簿不是全盤數字",
+      "anchor": "國際貨幣基金組織在2025年《對外部門報告》以一國的整體儲蓄和投資分析對外失衡。此課堂情境及數字均屬虛構。",
+      "context": "本地生產總值為100，家庭消費60、政府消費15、本地投資20。對外淨收入及經常轉移皆為零，國民可支配收入等於本地生產總值。顧問說，家庭消費減少3，經常帳順差便一定增加3。",
+      "decision": "你同意顧問的說法嗎？",
+      "options": [
+        "同意，其他數字無關",
+        "只有其餘相關總額不變時才對",
+        "不同意，儲蓄上升永遠不影響經常帳"
+      ],
+      "reveal": "家庭消費如預期減少3，但政府消費增加2，建屋令總投資增加4。假設本地生產總值、對外淨收入和經常轉移不變。",
+      "followup": "在這些假設下，國民儲蓄、投資及經常帳各有甚麼變化？",
+      "takeaway": "原來儲蓄為100−60−15＝25，經常帳為25−20＝5。改變後，儲蓄僅升至26，投資升至24，順差反而縮至2。這是產出及其他所列總額不變下的帳目結論，不是政策因果效果的預測。",
+      "alt": "小組比較儲蓄額和投資額。"
+    },
+    "cn": {
+      "title": "家家多存钱，整个经济体也一样吗？",
+      "subtitle": "储蓄、投资与经常账户｜不能只看家庭账本",
+      "anchor": "国际货币基金组织在2025年《外部部门报告》中用国民储蓄和投资分析外部失衡。以下教学场景及数字均为虚构。",
+      "context": "国内生产总值为100，居民消费60、政府消费15、国内投资20。对外净收入和经常转移均为零，国民可支配收入等于国内生产总值。一位顾问说，居民消费减少3，经常账户顺差就必定增加3。",
+      "decision": "你会支持这一说法吗？",
+      "options": [
+        "支持，其他数字都不影响结论",
+        "只有其余相关总量不变时才成立",
+        "不支持，储蓄增加从来不影响经常账户"
+      ],
+      "reveal": "居民消费如期减少3，但政府消费增加2，住宅建设使总投资增加4。假设国内生产总值、对外净收入和经常转移均不变。",
+      "followup": "这些假设下，国民储蓄、投资和经常账户分别怎么变？",
+      "takeaway": "原先储蓄为100−60−15＝25，经常账户为25−20＝5。变动后储蓄只增到26，投资升至24，顺差反而缩至2。这是产出及其他给定总量不变时的会计结果，不是政策因果效果的预测。",
+      "alt": "小组比较储蓄额和投资额。"
+    }
+  },
+  {
+    "id": "MAC-33",
+    "art": {
+      "scene": "A classroom currency desk compares abstract exchange rate cards and arithmetic, no investment branding."
+    },
+    "sources": [
+      {
+        "title": "Fama, Forward and Spot Exchange Rates (1984)",
+        "url": "https://pages.stern.nyu.edu/~cedmond/phd/Fama%20JME%201984.pdf",
+        "en": "Separates expected currency movements from a risk premium in exchange rate data.",
+        "hk": "以匯率數據區分貨幣預期變動和風險溢價。",
+        "cn": "利用汇率数据区分预期汇率变动和风险溢价。"
+      },
+      {
+        "title": "Engel, Exchange Rates, Interest Rates, and the Risk Premium (2016)",
+        "url": "https://users.ssc.wisc.edu/~cengel/PublishedPapers/AERExchangeRates.pdf",
+        "en": "Examines empirical relationships between interest rates and currency risk premiums.",
+        "hk": "檢視利率與匯率風險溢價的實證關係。",
+        "cn": "检验利率与汇率风险溢价之间的实证关系。"
+      },
+      {
+        "title": "Brunnermeier, Nagel and Pedersen, Carry Trades and Currency Crashes (2008)",
+        "url": "https://www.nber.org/papers/w14473",
+        "en": "Documents downside currency risk in carry trades.",
+        "hk": "記錄套息交易面對的匯率下行風險。",
+        "cn": "记录套息交易面临的汇率下行风险。"
+      },
+      {
+        "title": "Bank of Canada, Foreign exchange risk premiums (2024)",
+        "url": "https://www.bankofcanada.ca/2024/07/staff-analytical-note-2024-20/",
+        "en": "Estimates risk premiums and global factors in currency returns.",
+        "hk": "估計匯率回報的風險溢價與全球因素。",
+        "cn": "估计汇率回报中的风险溢价和全球因素。"
+      },
+      {
+        "title": "Hassan and Mano, Forward and Spot Exchange Rates in a Multi-Currency World (2019)",
+        "url": "https://www.nber.org/papers/w20294",
+        "en": "Studies exchange-rate predictability across currencies.",
+        "hk": "研究多種貨幣匯率的可預測程度。",
+        "cn": "研究多种货币汇率的可预测程度。"
+      }
+    ],
+    "en": {
+      "title": "Four percent is not the whole answer",
+      "subtitle": "Uncovered interest parity | A benchmark for expected returns, not a guarantee",
+      "anchor": "Eugene Fama’s 1984 study separates expected exchange-rate changes from a risk premium. The currencies, rates and scenarios here are fictional and for classroom comparison.",
+      "context": "One foreign currency unit costs 8 home units today. The annual home interest rate is 4% and the foreign rate 2%. Each deposit is default-free in its own currency; there is no hedge, fee or tax. One forecast puts next year’s exchange rate at 8.10 home units per foreign unit. Return means home-currency proceeds after a year per home unit initially used.",
+      "decision": "What would the analyst record for the foreign deposit under this forecast?",
+      "options": [
+        "About 3.28% home-currency return",
+        "Exactly 2% home-currency return",
+        "Exactly 4%, because parity is guaranteed"
+      ],
+      "reveal": "Another economist offers two possible future rates instead: 8.00 with probability 75%, and 8.80 with probability 25%.",
+      "followup": "Calculate the expected foreign return and the exchange rate that would give the same expected return as the home deposit.",
+      "takeaway": "At 8.10 the home-currency return is 1.02×8.10/8−1=3.275%. The two-state mean is 8.20, so expected return becomes 4.55%. Equal expected returns require 8×1.04/1.02≈8.157. Actual returns differ by state; a risk premium can separate real-world expectations from this risk-neutral benchmark.",
+      "alt": "Analysts weigh several interest and exchange-rate scenarios."
+    },
+    "hk": {
+      "title": "四厘利率不是全部",
+      "subtitle": "非拋補利率平價｜比較預期回報，不是保證回報",
+      "anchor": "Fama於1984年研究如何區分預期匯率變動和風險溢價。這裏的貨幣、利率和情境均屬虛構，只作課堂比較。",
+      "context": "今天1單位外幣值8單位本幣。本幣存款年利率4%，外幣2%；兩者以各自貨幣計均無違約，不對沖，也沒有費用或稅項。有一項預測指明年1外幣值8.10本幣。回報以每投入1本幣，一年後可收回的本幣金額計算。",
+      "decision": "按這項預測，分析員應寫下外幣存款的哪個回報？",
+      "options": [
+        "本幣回報約3.28%",
+        "本幣回報剛好2%",
+        "因利率平價有保證，回報剛好4%"
+      ],
+      "reveal": "另一名經濟學者提出兩個情境：明年匯率為8.00的機率是75%，為8.80的機率是25%。",
+      "followup": "計算外幣存款的期望回報，再找出與本幣存款有相同期望回報的匯率。",
+      "takeaway": "匯率為8.10時，本幣回報是1.02×8.10÷8−1＝3.275%。新情境的平均匯率是8.20，故期望回報為4.55%。回報相同的匯率為8×1.04÷1.02，約8.157。實際回報隨情境而變；有風險溢價時，市場預期未必依足這個風險中性基準。",
+      "alt": "分析員衡量幾個利率與匯率情境。"
+    },
+    "cn": {
+      "title": "4%的利率并不是全部",
+      "subtitle": "无抛补利率平价｜比较预期收益，不保证实际收益",
+      "anchor": "Fama于1984年分析如何区分预期汇率变动和风险溢价。此题中的货币、利率及场景均为虚构，只作课堂比较。",
+      "context": "现在1单位外币值8单位本币。本币存款年利率4%，外币2%。两笔存款各自以其计价货币衡量均无违约，无对冲、费用或税。有一份预测认为一年后1外币值8.10本币。收益按照每投入1本币一年后可获得的本币金额计算。",
+      "decision": "按这份预测，分析员应如何记录外币存款的收益率？",
+      "options": [
+        "本币收益约3.28%",
+        "本币收益恰好2%",
+        "平价保证收益恰好4%"
+      ],
+      "reveal": "另一位经济学家给出两个场景：汇率为8.00的概率为75%，为8.80的概率为25%。",
+      "followup": "计算外币存款的期望收益率，以及使两笔存款期望收益相同的汇率。",
+      "takeaway": "汇率为8.10时，本币收益率为1.02×8.10÷8−1＝3.275%。新场景的平均汇率为8.20，期望收益率变成4.55%。使收益相同的汇率为8×1.04÷1.02，约为8.157。实际收益随状态而变；有风险溢价时，市场预期可以偏离这一风险中性基准。",
+      "alt": "分析员权衡几个利率与汇率情境。"
+    }
+  },
+  {
+    "id": "MAC-34",
+    "art": {
+      "scene": "A Hong Kong monetary operations desk with harbour skyline, bank settlement sheets and two directional arrows on a board."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Monetary Authority, Linked Exchange Rate System: 40 Years On (2023)",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/insight/2023/10/20231017/",
+        "en": "Reviews the history of the Hong Kong arrangement introduced in 1983.",
+        "hk": "回顧香港自1983年設立聯匯制度以來的歷程。",
+        "cn": "回顾香港1983年建立联系汇率制度以来的发展。"
+      },
+      {
+        "title": "Hong Kong Monetary Authority, How the LERS Works",
+        "url": "https://www.hkma.gov.hk/eng/key-functions/money/linked-exchange-rate-system/how-does-the-lers-work",
+        "en": "Describes the monetary base, backing and convertibility undertakings.",
+        "hk": "解釋貨幣基礎、資產支持及兌換保證。",
+        "cn": "解释货币基础、资产支持与兑换保证。"
+      },
+      {
+        "title": "Hong Kong Government, Refinements to the LERS (2005)",
+        "url": "https://www.info.gov.hk/gia/general/200505/18/05180288.htm",
+        "en": "Announces the strong-side undertaking and weak-side adjustments.",
+        "hk": "公布強方兌換保證和弱方兌換安排調整。",
+        "cn": "公布强方兑换保证与弱方兑换安排的调整。"
+      },
+      {
+        "title": "Hong Kong Government, Currency Board Arrangements (1999)",
+        "url": "https://www.info.gov.hk/gia/general/199903/31/0331136.htm",
+        "en": "Provides historical detail on currency board operations.",
+        "hk": "交代貨幣發行局安排的歷史運作。",
+        "cn": "提供货币发行局历史运作的细节。"
+      },
+      {
+        "title": "Hong Kong Monetary Authority, LERS Operations: Mechanism and Theory (2018)",
+        "url": "https://www.hkma.gov.hk/media/eng/publication-and-research/research/research-memorandums/2018/RM11-2018.pdf",
+        "en": "Models the adjustment of the Aggregate Balance and interest rates.",
+        "hk": "分析總結餘與利率的調整機制。",
+        "cn": "分析总结余和利率的调整机制。"
+      }
+    ],
+    "en": {
+      "title": "Which side is the cash leaving?",
+      "subtitle": "Hong Kong’s currency board | Follow the Aggregate Balance through conversion",
+      "anchor": "The Hong Kong Monetary Authority’s 2023 retrospective dates the start of the Linked Exchange Rate System to 1983. The current strong- and weak-side arrangements reflect refinements in 2005. All transaction amounts here are fictional.",
+      "context": "Hong Kong bank settlement balances at the HKMA, known collectively as the Aggregate Balance, are HK$60 billion, and the monetary base is HK$1,800 billion. At the weak-side Convertibility Undertaking, banks buy US$2 billion from the HKMA at HK$7.85 per US dollar, paying with balances at the HKMA. Hold all other components and flows fixed.",
+      "decision": "What changes immediately?",
+      "options": [
+        "The Aggregate Balance and monetary base each fall by HK$15.7 billion",
+        "Both rise by HK$15.7 billion",
+        "Only the exchange rate changes"
+      ],
+      "reveal": "Later, banks sell US$1 billion to the HKMA under the strong-side undertaking at HK$7.75 per US dollar. Assume again that nothing else changes.",
+      "followup": "What are the new Aggregate Balance and monetary base? Can you infer the exact interbank rate from those numbers alone?",
+      "takeaway": "After weak-side settlement both fall by 15.7 to 44.3 and 1,784.3. Strong-side settlement credits 7.75, taking them to 52.05 and 1,792.05. This traces currency-board entries. Liquidity conditions can affect rates, but the cash entries alone do not determine the exact interest-rate response.",
+      "alt": "Officials discuss reserves beside a currency display."
+    },
+    "hk": {
+      "title": "結算款項往哪一邊走？",
+      "subtitle": "香港貨幣發行局｜跟着兌換交易看總結餘",
+      "anchor": "金管局在2023年回顧，香港於1983年設立聯繫匯率制度；現行強弱方機制沿自2005年的改進。下列交易金額均屬虛構。",
+      "context": "銀行在金管局的結算戶口合計600億港元，即銀行體系總結餘，貨幣基礎為18,000億港元。觸及弱方兌換保證時，銀行按1美元兌7.85港元向金管局買入20億美元，以其結算戶口付款。假設其他項目及流量不變。",
+      "decision": "哪項即時變動正確？",
+      "options": [
+        "總結餘和貨幣基礎各減157億港元",
+        "兩者各增157億港元",
+        "只有匯率改變"
+      ],
+      "reveal": "其後，銀行按強方兌換保證以1美元兌7.75港元向金管局賣出10億美元。仍假設沒有其他變動。",
+      "followup": "重算總結餘與貨幣基礎。能否單憑這些數字推算確切的銀行同業利率？",
+      "takeaway": "弱方結算使兩者各減157億，至443億和17,843億。強方結算各加77.5億，至520.5億和17,920.5億。這是貨幣發行局的入帳過程。流動性可影響利率，但相關帳目不能單獨決定利率升跌多少。",
+      "alt": "官員在貨幣示意圖旁討論儲備。"
+    },
+    "cn": {
+      "title": "结算资金朝哪边走？",
+      "subtitle": "香港货币发行局｜跟着兑换交易看总结余",
+      "anchor": "香港金管局在2023年回顾，香港于1983年建立联系汇率制度；现行的强方和弱方机制源于2005年的完善措施。下列金额均为虚构。",
+      "context": "银行在金管局结算账户的余额合计600亿港元，即银行体系总结余；货币基础为18,000亿港元。触及弱方兑换保证时，银行按1美元兑7.85港元向金管局买入20亿美元，并从结算账户付款。假设其他组成项和流量不变。",
+      "decision": "哪项即刻变化正确？",
+      "options": [
+        "总结余与货币基础各减157亿港元",
+        "两者各增157亿港元",
+        "只有汇率变化"
+      ],
+      "reveal": "随后，银行按强方兑换保证以1美元兑7.75港元向金管局卖出10亿美元。仍假定没有其他变化。",
+      "followup": "重新计算总结余与货币基础。仅凭这些数字，能确定具体的银行间利率吗？",
+      "takeaway": "弱方结算让两者各减157亿，至443亿和17,843亿。强方结算各增77.5亿，至520.5亿和17,920.5亿。这是货币发行局的账务传导。流动性可能影响利率，但这些会计变动不能单独确定利率的具体幅度。",
+      "alt": "官员在货币示意图旁讨论储备。"
+    }
+  },
+  {
+    "id": "MAC-35",
+    "art": {
+      "scene": "A small port’s export pier viewed from a policy room where a team plots two alternative shock paths."
+    },
+    "sources": [
+      {
+        "title": "Bank of Canada, Senate Opening Statement (2016)",
+        "url": "https://www.bankofcanada.ca/2016/02/opening-statement-3-february-2016/",
+        "en": "Explains how the exchange rate can help absorb a commodity shock.",
+        "hk": "解釋匯率如何分擔商品價格衝擊。",
+        "cn": "解释汇率如何帮助吸收大宗商品冲击。"
+      },
+      {
+        "title": "Ghosh, Ostry and Qureshi, Exchange Rate Management and Crisis Susceptibility (2014)",
+        "url": "https://www.imf.org/external/pubs/ft/wp/2014/wp1411.pdf",
+        "en": "Tests how different exchange-rate regimes relate to different crises.",
+        "hk": "檢驗不同匯率制度與各類危機的關係。",
+        "cn": "检验不同汇率制度与各类危机的关系。"
+      },
+      {
+        "title": "IMF, Toward an Integrated Policy Framework (2020)",
+        "url": "https://www.imf.org/en/publications/policy-papers/issues/2020/10/08/toward-an-integrated-policy-framework-49813",
+        "en": "Examines when market frictions or balance sheets alter policy trade-offs.",
+        "hk": "研究市場摩擦和資產負債表何時會改變政策取捨。",
+        "cn": "研究市场摩擦与资产负债表何时会改变政策权衡。"
+      },
+      {
+        "title": "IMF, Dominant Currencies and External Adjustment (2020)",
+        "url": "https://www.elibrary.imf.org/view/journals/006/2020/005/article-A001-en.xml",
+        "en": "Explains why invoicing and financing can affect economy-wide adjustment after a currency move.",
+        "hk": "解釋計價與融資如何影響匯率變動後的整體經濟調整。",
+        "cn": "解释计价与融资如何影响汇率变动后的经济整体调整。"
+      },
+      {
+        "title": "IMF, The Dominant Currency Financing Channel of External Adjustment (2023)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2023/164/article-A001-en.xml",
+        "en": "Examines how foreign-currency financing affects external adjustment.",
+        "hk": "分析外幣融資如何影響對外調整。",
+        "cn": "分析外币融资如何影响对外调整。"
+      }
+    ],
+    "en": {
+      "title": "Would a float cushion this export shock?",
+      "subtitle": "Fixed versus floating exchange rates | Separate the trade and balance-sheet channels",
+      "anchor": "In a 2016 Senate statement, the Bank of Canada described how its floating currency helped the economy adjust to a commodity-price shock. This separate port economy and all numbers are fictional.",
+      "context": "Foreign orders fall. At initial prices, that directly cuts spending on this port economy’s output by 4% of initial GDP. A credible peg rules out a nominal currency adjustment. Under a float, economists assume that depreciation adds net spending on home output equal to 2% of initial GDP. Compare only these first-round effects: hold monetary, fiscal, multiplier and all other responses fixed.",
+      "decision": "Which regime looks better on this first-round spending measure?",
+      "options": [
+        "The float",
+        "The peg",
+        "They produce identical effects"
+      ],
+      "reveal": "A balance-sheet survey reveals that the same depreciation under the float would trigger defaults and credit retrenchment, cutting home spending by another 3% of initial GDP. This channel is zero under the peg in this example.",
+      "followup": "Would you still rank the regimes the same way? What evidence would you need before making a broader recommendation?",
+      "takeaway": "The peg’s direct drop is 4%; the float’s drop is initially 2% after the trade offset. With the balance-sheet effect it becomes 5%, reversing the ranking in this stripped-down comparison. A genuine regime choice also requires credible policy, longer-run adjustment, financial stability and the incidence of losses.",
+      "alt": "A panel contrasts fixed and flexible exchange arrangements."
+    },
+    "hk": {
+      "title": "浮動匯率能緩衝出口衝擊嗎？",
+      "subtitle": "固定與浮動匯率｜分清貿易渠道及資產負債表渠道",
+      "anchor": "加拿大央行在2016年向參議院解釋，浮動匯率如何協助經濟應對商品價格衝擊。這裏另設一個虛構港口經濟體，所有數字均為示例。",
+      "context": "海外訂單下滑。按原有價格，對本地產出的支出直接減少相當於初始本地生產總值的4%。可信的固定匯率排除名義匯率調整；假設浮動下的貶值能帶來相當於初始產出2%的本地淨支出。只比較第一輪影響：貨幣政策、財政政策、乘數和其餘反應均不變。",
+      "decision": "只按這項首輪支出指標，哪個制度表現較好？",
+      "options": [
+        "浮動匯率",
+        "固定匯率",
+        "兩者相同"
+      ],
+      "reveal": "資產負債表調查顯示，浮動制度下同一次貶值還會觸發違約及信貸收縮，令本地支出再減相當於初始產出的3%。此例固定制度沒有這一渠道。",
+      "followup": "你的排序會變嗎？若要就制度提出全面建議，還缺甚麼資料？",
+      "takeaway": "固定制度直減4%；浮動制度計及貿易抵銷後先減2%。再計資產負債表影響，浮動下跌5%，簡化比較中的排序因而逆轉。實際選制度還要考慮制度公信力、長期調整、金融穩定及損失由誰承擔。",
+      "alt": "小組比較固定和浮動匯率安排。"
+    },
+    "cn": {
+      "title": "浮动汇率能缓冲这次出口冲击吗？",
+      "subtitle": "固定与浮动汇率｜分清贸易渠道与资产负债表渠道",
+      "anchor": "加拿大央行于2016年向参议院介绍浮动汇率如何帮助经济应对商品价格冲击。这里另设一个虚构港口经济体，数字均为示例。",
+      "context": "海外订单减少。按初始价格，对本经济体产出的支出直接减少相当于初始国内生产总值的4%。可信的固定汇率排除了名义汇率调整；假设浮动下的本币贬值带来相当于初始产出2%的本地净支出。只比较首轮影响，货币政策、财政政策、乘数和其他反应均不变。",
+      "decision": "只按首轮支出指标，哪种制度更能减轻冲击？",
+      "options": [
+        "浮动汇率",
+        "固定汇率",
+        "两者影响相同"
+      ],
+      "reveal": "资产负债表调查显示，浮动制度下同一次贬值还会引发违约与信贷收缩，使本地支出再减少相当于初始产出的3%。本例中固定制度没有这一渠道。",
+      "followup": "你还会按原来的顺序排列两种制度吗？提出全面建议还需要什么证据？",
+      "takeaway": "固定制度直接减少4%；浮动制度计入贸易抵消后原先减少2%。计入资产负债表渠道后，浮动下的降幅变为5%，简化比较中的排序逆转。真实制度选择还须考虑政策可信度、长期调整、金融稳定和损失由谁承担。",
+      "alt": "小组比较固定和浮动汇率安排。"
+    }
+  },
+  {
+    "id": "MAC-36",
+    "art": {
+      "scene": "Hong Kong exporting association compares price index boards for two regional destinations."
+    },
+    "sources": [
+      {
+        "title": "Bank for International Settlements, New Effective Exchange Rate Indices (2006)",
+        "url": "https://www.bis.org/media-releases/20060306-quarterly-review-march-2006",
+        "en": "Documents the use of changing weights and treatment of indirect trade through Hong Kong.",
+        "hk": "交代可變貿易權重及香港間接貿易的處理。",
+        "cn": "说明可变贸易权重与经香港的间接贸易处理。"
+      },
+      {
+        "title": "Bank for International Settlements, Effective Exchange Rates",
+        "url": "https://data.bis.org/topics/EER?m=6_381_676",
+        "en": "Provides effective exchange-rate data and describes the price-adjusted indexes.",
+        "hk": "提供有效匯率數據及價格調整指數的說明。",
+        "cn": "提供有效汇率数据及价格调整指数的说明。"
+      },
+      {
+        "title": "IMF, Effective Exchange Rate Dataset",
+        "url": "https://data.imf.org/en/datasets/IMF.STA%3AEER",
+        "en": "Provides nominal and real effective exchange-rate series.",
+        "hk": "提供名義和實質有效匯率序列。",
+        "cn": "提供名义与实际有效汇率序列。"
+      },
+      {
+        "title": "European Commission, Price and Cost Competitiveness Indicators",
+        "url": "https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/price-and-cost-competitiveness/what-price-and-cost-competitiveness-report_en?prefLang=bg",
+        "en": "Explains alternative measures based on prices and labour costs.",
+        "hk": "介紹以物價或勞工成本計算的不同競爭力指標。",
+        "cn": "介绍以价格或劳动成本计算的不同竞争力指标。"
+      },
+      {
+        "title": "IMF, Dominant Currencies and External Adjustment (2020)",
+        "url": "https://www.elibrary.imf.org/view/journals/006/2020/005/article-A001-en.xml",
+        "en": "Explains why invoicing and financing can affect economy-wide adjustment after a currency move.",
+        "hk": "解釋計價與融資如何影響匯率變動後的整體經濟調整。",
+        "cn": "解释计价与融资如何影响汇率变动后的经济整体调整。"
+      }
+    ],
+    "en": {
+      "title": "One exchange rate does not tell the whole story",
+      "subtitle": "Real effective exchange rate | Compare trading partners and relative prices",
+      "anchor": "In 2006 the BIS described a revision that expanded its effective exchange-rate coverage and used time-varying trade weights. This two-partner illustration and all percentages are fictional.",
+      "context": "An export council assigns Partner A a 60% weight and Partner B 40%. Home currency appreciates 4% against A and depreciates 2% against B. Home consumer prices rise 3%; A’s rise 2% and B’s rise 1%. Use small percentage changes: bilateral real appreciation ≈ nominal appreciation + home inflation − partner inflation, then weight the two real changes. An increase means a more expensive home basket.",
+      "decision": "Which number should go on the dashboard?",
+      "options": [
+        "About 3% real appreciation",
+        "About 1.6% real appreciation",
+        "No change because the currency fell against one partner"
+      ],
+      "reveal": "A revised home index instead shows zero inflation; foreign prices, nominal exchange rates and partner weights stay the same.",
+      "followup": "Recalculate the real effective change. Did the nominal effective change move, and is the real index a complete competitiveness measure?",
+      "takeaway": "A’s initial real change is +5%, B’s zero, so the real index appreciates about 3%. In the revised release bilateral changes are +2% and −3%, leaving about zero overall; nominal effective appreciation stays 1.6%. Consumer-price indexes are proxies, not direct measures of productivity, margins or each exporter’s costs.",
+      "alt": "Representatives compare charts of relative prices."
+    },
+    "hk": {
+      "title": "看一個匯價，不等於看清競爭力",
+      "subtitle": "實質有效匯率｜同時看貿易伙伴和相對物價",
+      "anchor": "國際結算銀行於2006年公布修訂，擴大有效匯率的涵蓋範圍，並採用隨時間調整的貿易權重。以下雙伙伴示例及百分比均為虛構。",
+      "context": "出口委員會給伙伴甲60%、乙40%的權重。本幣對甲升4%，對乙跌2%；本地消費物價升3%，甲升2%、乙升1%。以小幅變動近似計算：雙邊實質升幅≈名義升幅＋本地通脹−伙伴通脹，再按權重平均。指數上升即本地籃子相對更貴。",
+      "decision": "儀表板應列哪個數字？",
+      "options": [
+        "實質升約3%",
+        "實質升約1.6%",
+        "由於本幣對一個伙伴下跌，所以不變"
+      ],
+      "reveal": "本地物價指數修訂為零通脹，伙伴物價、名義匯率及權重不變。",
+      "followup": "重算實質有效匯率變動。名義有效匯率有改變嗎？實質指數能完全量度競爭力嗎？",
+      "takeaway": "原先對甲實質升約5%，對乙不變，加權後實質升約3%。修訂後分別為＋2%和−3%，加權後約零；名義有效升幅仍是1.6%。消費物價只是替代指標，不能直接量度生產力、利潤率或個別出口商的成本。",
+      "alt": "代表比較相對價格圖表。"
+    },
+    "cn": {
+      "title": "只看一个汇价，看不清整体竞争力",
+      "subtitle": "实际有效汇率｜同时考虑贸易伙伴与相对物价",
+      "anchor": "国际清算银行于2006年公布修订，扩大有效汇率的覆盖范围，并采用随时间变化的贸易权重。以下两个伙伴的示例及百分比均为虚构。",
+      "context": "出口委员会给伙伴甲60%、乙40%的权重。本币对甲升值4%、对乙贬值2%；国内消费价格上涨3%，甲上涨2%，乙上涨1%。用小幅变动近似计算：双边实际升值≈名义升值＋国内通胀−伙伴通胀，再按权重平均。指数上升表示国内消费篮子相对更贵。",
+      "decision": "仪表板该填哪个数字？",
+      "options": [
+        "实际升值约3%",
+        "实际升值约1.6%",
+        "对一个伙伴贬值了，指数不变"
+      ],
+      "reveal": "国内价格指数修订为零通胀，伙伴价格、名义汇率与权重保持不变。",
+      "followup": "重算实际有效汇率变动。名义有效汇率的结果变了吗？实际指标能完整衡量竞争力吗？",
+      "takeaway": "原先对甲实际升值约5%、对乙不变，加权后实际升值约3%。修订后双边分别为＋2%和−3%，整体约零；名义有效升幅仍是1.6%。消费价格指数是近似指标，不能直接衡量生产率、利润率或个别出口企业的成本。",
+      "alt": "代表比较相对价格图表。"
+    }
+  },
+  {
+    "id": "MAC-37",
+    "art": {
+      "scene": "Central-bank analysts sort exporter and local-service firms’ foreign-currency obligations beside a payment calendar."
+    },
+    "sources": [
+      {
+        "title": "IMF, The Dominant Currency Financing Channel of External Adjustment (2023)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2023/164/article-A001-en.xml",
+        "en": "Examines how foreign-currency financing affects external adjustment.",
+        "hk": "分析外幣融資如何影響對外調整。",
+        "cn": "分析外币融资如何影响对外调整。"
+      },
+      {
+        "title": "Central Bank of the Republic of Türkiye, Exchange Rate Driven Balance Sheet Effect (2019)",
+        "url": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB%2BEN/Main%2BMenu/Publications/Research/Working%2BPaperss/2019/19-16",
+        "en": "Studies exchange-rate balance-sheet effects and capital flows in emerging markets.",
+        "hk": "研究新興市場的匯率資產負債表效應及資本流動。",
+        "cn": "研究新兴市场的汇率资产负债表效应与资本流动。"
+      },
+      {
+        "title": "IMF, Toward an Integrated Policy Framework (2020)",
+        "url": "https://www.imf.org/en/publications/policy-papers/issues/2020/10/08/toward-an-integrated-policy-framework-49813",
+        "en": "Examines when market frictions or balance sheets alter policy trade-offs.",
+        "hk": "研究市場摩擦和資產負債表何時會改變政策取捨。",
+        "cn": "研究市场摩擦与资产负债表何时会改变政策权衡。"
+      },
+      {
+        "title": "IMF, Dominant Currencies and External Adjustment (2020)",
+        "url": "https://www.elibrary.imf.org/view/journals/006/2020/005/article-A001-en.xml",
+        "en": "Explains why invoicing and financing can affect economy-wide adjustment after a currency move.",
+        "hk": "解釋計價與融資如何影響匯率變動後的整體經濟調整。",
+        "cn": "解释计价与融资如何影响汇率变动后的经济整体调整。"
+      },
+      {
+        "title": "IMF, External Sector Report (2025)",
+        "url": "https://www.imf.org/-/media/files/publications/esr/2025/english/text.pdf",
+        "en": "Examines external balances using saving and investment and broader country evidence.",
+        "hk": "從儲蓄、投資及各經濟體數據分析對外失衡。",
+        "cn": "从储蓄、投资及各经济体的数据分析外部失衡。"
+      }
+    ],
+    "en": {
+      "title": "Same foreign debt, different cash squeeze",
+      "subtitle": "Currency mismatch | Do not confuse the balance sheet with the payment calendar",
+      "anchor": "An IMF working paper in 2023 studied how foreign-currency financing changes external adjustment after exchange-rate movements. This central-bank exercise and its figures are fictional.",
+      "context": "An export sector owes 100 million US dollars and holds 20 million in dollar cash. A local-service sector owes 90 million dollars and holds 10 million in dollar cash. Assume no hedges and no other foreign-currency balance-sheet items. The exchange rate moves from 4 to 5 home units per dollar. Exclude cash flows not yet recorded as assets; compare translation effects on current net foreign-currency positions.",
+      "decision": "Which sector has the larger immediate translation loss?",
+      "options": [
+        "Exporters",
+        "Local services",
+        "Same loss"
+      ],
+      "reveal": "All the debt falls due this month. Exporters will receive another 70 million dollars before the due date, and local-service firms just 5 million. Receipts and cash are available for debt service; there is no rollover.",
+      "followup": "Which sector needs to buy more dollars this month, and by how much?",
+      "takeaway": "Both have a net dollar liability of 80 million and take an 80 million home-unit translation loss from the one-unit rate move. For settlement, exporters are short 10 million dollars and local services 75 million, a gap of 65 million. Early export receipts are a cash-flow hedge here, not a reason to erase the opening stock exposure.",
+      "alt": "Analysts discuss assets and debts in different currencies."
+    },
+    "hk": {
+      "title": "外債相近，現金壓力為何不同？",
+      "subtitle": "貨幣錯配｜資產負債表不能代替到期日曆",
+      "anchor": "國際貨幣基金組織一份2023年工作論文研究，外幣融資如何影響匯率變動後的對外調整。以下央行演練及數字均屬虛構。",
+      "context": "出口行業欠1億美元，持有2,000萬美元現金；本地服務行業欠9,000萬美元，持有1,000萬美元現金。假設沒有對沖或其他外幣資產負債；匯率由1美元兌4本幣變至兌5本幣。先不計尚未入帳的現金流，只比較現有外幣淨頭寸的換算影響。",
+      "decision": "哪個行業的即時匯兌換算損失較大？",
+      "options": [
+        "出口行業",
+        "本地服務行業",
+        "一樣大"
+      ],
+      "reveal": "債務全在本月到期；出口行業到期前另收到7,000萬美元，本地服務行業只收到500萬美元。款項和原有現金都可用作還債，債務不可續期。",
+      "followup": "哪個行業本月要多買美元？相差多少？",
+      "takeaway": "兩者美元淨負債均為8,000萬；匯價每美元上升1本幣，換算損失同為8,000萬本幣。實際結算時，出口行業欠1,000萬美元，本地服務欠7,500萬，相差6,500萬。提早收出口款可對沖本例的還款現金流，但不代表期初帳面風險不存在。",
+      "alt": "分析員討論以不同貨幣計值的資產與債務。"
+    },
+    "cn": {
+      "title": "外债相近，现金压力为什么不同？",
+      "subtitle": "货币错配｜资产负债表不能代替到期日历",
+      "anchor": "国际货币基金组织2023年的一份工作论文研究了外币融资如何改变汇率变动后的外部调整。以下央行演练与数字均为虚构。",
+      "context": "出口行业欠1亿美元，持有2,000万美元现金；本地服务行业欠9,000万美元，持有1,000万美元现金。假设没有对冲及其他外币资产负债项目；汇率从1美元兑4本币变为兑5本币。暂不计还没入账的现金流，只比较现有外币净头寸的折算变化。",
+      "decision": "哪个行业的即时汇兑折算损失更大？",
+      "options": [
+        "出口行业",
+        "本地服务行业",
+        "一样大"
+      ],
+      "reveal": "外债都在本月到期。出口行业到期前另收到7,000万美元，本地服务行业只收到500万美元。到款和原有现金都可用于还债，不能续借。",
+      "followup": "哪个行业本月需要多买美元？相差多少？",
+      "takeaway": "两者的美元净负债均为8,000万，汇价每美元上升1本币，折算损失都为8,000万本币。结算时，出口行业缺1,000万美元，本地服务行业缺7,500万，相差6,500万。提前收到的出口款在本例中可以对冲还款现金流，却不抹去期初敞口。",
+      "alt": "分析员讨论以不同货币计价的资产和债务。"
+    }
+  },
+  {
+    "id": "MAC-38",
+    "art": {
+      "scene": "A commodity export port tallying loaded crates, inbound fuel and international price boards."
+    },
+    "sources": [
+      {
+        "title": "Bank of Canada, Dealing with Changes in the Terms of Trade (2006)",
+        "url": "https://www.bankofcanada.ca/2006/04/conduct-monetary-policy-dealing-changes/",
+        "en": "Describes terms-of-trade shifts and how an economy can adjust.",
+        "hk": "講解貿易條件改變與經濟調整。",
+        "cn": "解释贸易条件变化与经济调整。"
+      },
+      {
+        "title": "Cashin and McDermott, Terms of Trade Shocks and the Current Account (1998)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/1998/177/article-A001-en.xml",
+        "en": "Studies current-account reactions to different terms-of-trade shocks.",
+        "hk": "研究經常帳如何回應不同的貿易條件衝擊。",
+        "cn": "研究经常账户对不同贸易条件冲击的反应。"
+      },
+      {
+        "title": "Schmitt-Grohé and Uribe, How Important Are Terms of Trade Shocks? (2015 working paper)",
+        "url": "https://www.nber.org/papers/w21253",
+        "en": "Estimates how terms-of-trade shocks contribute to business-cycle variation.",
+        "hk": "估計貿易條件衝擊對景氣波動的影響。",
+        "cn": "估计贸易条件冲击对经济周期波动的影响。"
+      },
+      {
+        "title": "Inter-American Development Bank, World Shocks, World Prices, and Business Cycles",
+        "url": "https://publications.iadb.org/en/world-shocks-world-prices-and-business-cycles-empirical-investigation",
+        "en": "Investigates external price shocks and their domestic transmission.",
+        "hk": "研究外圍價格衝擊及其本地傳導。",
+        "cn": "研究外部价格冲击及其在国内的传导。"
+      },
+      {
+        "title": "IMF, External Sector Report (2025)",
+        "url": "https://www.imf.org/-/media/files/publications/esr/2025/english/text.pdf",
+        "en": "Examines external balances using saving and investment and broader country evidence.",
+        "hk": "從儲蓄、投資及各經濟體數據分析對外失衡。",
+        "cn": "从储蓄、投资及各经济体的数据分析外部失衡。"
+      }
+    ],
+    "en": {
+      "title": "Better prices, fewer tonnes",
+      "subtitle": "Terms of trade | A price ratio is not a trade balance",
+      "anchor": "In 2006 the Bank of Canada discussed how changes in export prices relative to import prices affect economic adjustment. All prices and quantities in this island exercise are fictional.",
+      "context": "An island sells 100 tonnes of its only export at 100 currency units per tonne. It imports 160 tonnes of fuel at 50 per tonne. Next year its export price rises to 120, but it ships only 80 tonnes. Import price and volume initially stay the same. Define terms of trade as export price divided by import price; trade balance is nominal goods exports less imports.",
+      "decision": "Which description is right?",
+      "options": [
+        "Both measures improve",
+        "Terms of trade improve but the trade surplus shrinks",
+        "Neither measure changes"
+      ],
+      "reveal": "Fuel efficiency reduces imports to 150 tonnes at the same import price of 50, while export price and quantity stay at their new levels.",
+      "followup": "Compare the terms of trade and trade surplus with the original year. What additional evidence would you need before claiming higher real income?",
+      "takeaway": "The relative price rises from 2 to 2.4 in both new scenarios. The trade surplus goes from 2,000 to 1,600, then to 2,100 when import volume falls. Prices and quantities move separately, and real income additionally depends on wider domestic production, prices and how overseas purchasing power is used.",
+      "alt": "A team compares export and import figures beside a port."
+    },
+    "hk": {
+      "title": "價格好轉，出貨卻少了",
+      "subtitle": "貿易條件｜相對價格不是貿易差額",
+      "anchor": "加拿大央行在2006年討論出口價相對進口價改變時，經濟如何調整。以下島嶼個案的價格和數量均屬虛構。",
+      "context": "某島首年唯一出口品售100公噸，每噸100貨幣單位；進口燃料160公噸，每噸50。翌年出口價升至120，但只出貨80公噸，進口價及進口量暫不變。貿易條件為出口價除以進口價；貿易差額則為貨物出口金額減進口金額。",
+      "decision": "哪項說法正確？",
+      "options": [
+        "兩者均改善",
+        "貿易條件改善，但貿易順差縮小",
+        "兩者不變"
+      ],
+      "reveal": "節省燃料後，進口降至150公噸，每噸仍為50；出口價和出貨量維持新水平。",
+      "followup": "與首年比較，貿易條件和貿易順差如何變化？還須甚麼證據才可斷言實質收入上升？",
+      "takeaway": "兩個新情境的相對價格都由2升至2.4。貿易順差由2,000降至1,600，進口量減少後再升至2,100。價格與數量可以各行其道；實質收入亦視乎整體本地生產、物價，以及如何使用對外購買力。",
+      "alt": "團隊在港口旁比較進出口數據。"
+    },
+    "cn": {
+      "title": "价格好转，出货却少了",
+      "subtitle": "贸易条件｜相对价格不是贸易差额",
+      "anchor": "加拿大央行于2006年讨论出口价格与进口价格之比变化时，经济会如何调整。以下岛屿案例的价格与数量均为虚构。",
+      "context": "某岛首年唯一出口品卖出100吨，每吨100货币单位；进口燃料160吨，每吨50。次年出口价格升至120，但只出货80吨。进口价格与数量暂时不变。贸易条件为出口价格除以进口价格；贸易差额为货物出口金额减进口金额。",
+      "decision": "哪种描述正确？",
+      "options": [
+        "两项指标均改善",
+        "贸易条件改善，但贸易顺差缩小",
+        "两项指标不变"
+      ],
+      "reveal": "提高燃料效率后，进口量降至150吨，每吨仍为50；出口价和出口量维持新水平。",
+      "followup": "与首年相比，贸易条件与贸易顺差如何变化？判断实际收入是否上升还需要什么证据？",
+      "takeaway": "两个新场景的相对价格都从2上升至2.4。贸易顺差从2,000降到1,600，进口量下降后又升至2,100。价格和数量各自变化，实际收入还取决于国内整体生产、价格及对外购买力的用途。",
+      "alt": "团队在港口旁比较进出口数据。"
+    }
+  },
+  {
+    "id": "MAC-39",
+    "art": {
+      "scene": "Two small East Asian economies connected by a bridge; officials trace procurement and value-added flows."
+    },
+    "sources": [
+      {
+        "title": "IMF, World Economic Outlook, Cross-Border Impacts of Fiscal Policy (2017)",
+        "url": "https://www.elibrary.imf.org/display/book/9781484312490/ch004.xml",
+        "en": "Estimates spillovers across countries and across economic conditions.",
+        "hk": "估計不同經濟體、不同景氣環境下的財政外溢效應。",
+        "cn": "估计不同经济体和经济环境下的财政溢出效应。"
+      },
+      {
+        "title": "Ilzetzki, Mendoza and Végh, How Big (Small?) Are Fiscal Multipliers? (2010 working paper)",
+        "url": "https://www.nber.org/system/files/working_papers/w16479/w16479.pdf",
+        "en": "Estimates how openness and exchange-rate regimes relate to fiscal multipliers.",
+        "hk": "估計開放程度、匯率制度與財政乘數的關係。",
+        "cn": "估计开放程度、汇率制度与财政乘数之间的关系。"
+      },
+      {
+        "title": "IMF, Cross-Border Transmission of Fiscal Shocks (2018)",
+        "url": "https://www.imf.org/en/publications/wp/issues/2018/05/09/cross-border-transmission-of-fiscal-shocks-the-role-of-monetary-conditions-45833",
+        "en": "Tests how monetary conditions influence fiscal spillovers.",
+        "hk": "檢驗貨幣條件對財政外溢的影響。",
+        "cn": "检验货币条件对财政溢出效应的影响。"
+      },
+      {
+        "title": "IMF, Fiscal Policy Effectiveness in a Small Open Economy: Paraguay (2017)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2017/063/article-A001-en.xml",
+        "en": "Estimates fiscal multipliers for one small open economy.",
+        "hk": "估計一個小型開放經濟體的財政乘數。",
+        "cn": "估计一个小型开放经济体的财政乘数。"
+      },
+      {
+        "title": "IMF, Enhancing Surveillance: Interconnectedness and Clusters (2012)",
+        "url": "https://www.elibrary.imf.org/view/journals/007/2012/016/article-A001-en.xml",
+        "en": "Traces channels that transmit shocks between national economies.",
+        "hk": "梳理衝擊在各國經濟體之間的傳導渠道。",
+        "cn": "梳理冲击在各国经济体之间的传导渠道。"
+      }
+    ],
+    "en": {
+      "title": "How much of the stimulus reaches the neighbour?",
+      "subtitle": "Fiscal spillovers | Imported orders are not the neighbour’s GDP",
+      "anchor": "In 2017 the IMF’s World Economic Outlook studied whether fiscal actions spill across borders and how the response varies with conditions. This two-economy example and its amounts are fictional.",
+      "context": "Island A buys 10 billion of domestically produced services. In a short-run model with fixed prices and no feedback from abroad, households consume 60% of disposable income, taxes take 20% of extra income, and imports rise by 20% of extra GDP. Island B invoices 75% of A’s extra imports. Hold investment and monetary policy fixed.",
+      "decision": "What should the memo report for additional gross orders invoiced from B?",
+      "options": [
+        "About 2.08 billion",
+        "Exactly 10 billion",
+        "None, since government buys domestically"
+      ],
+      "reveal": "A supplier survey finds that only 60% of those extra invoices represent value added in B; the remainder uses imported inputs. Ignore further spending responses within B.",
+      "followup": "What is the direct addition to B’s GDP, and why is that not its full fiscal spillover?",
+      "takeaway": "A’s multiplier is 1/(1−0.60×0.80+0.20)=1/0.72. Output rises by 13.89 billion, imports by 2.78, and B invoices 2.08. At 60% local value added the direct effect on B’s GDP is 1.25 billion. Full spillovers would also include any induced demand, price, exchange-rate and monetary responses.",
+      "alt": "Officials consider a domestic programme and its effects abroad."
+    },
+    "hk": {
+      "title": "刺激計劃有幾多流到鄰國？",
+      "subtitle": "財政外溢｜進口訂單不等於對方的本地生產總值",
+      "anchor": "國際貨幣基金組織在2017年《世界經濟展望》檢視財政措施的跨境外溢，以及影響如何隨經濟環境而變。這個雙經濟體示例屬虛構。",
+      "context": "甲島政府買入100億本地生產的服務。短期模型固定物價，不計海外回饋；家庭消費可支配收入的60%，每一元新增收入納稅20%，進口增加額為新增本地生產總值的20%。甲新增進口有75%由乙島開發票。投資及貨幣政策維持不變。",
+      "decision": "備忘錄應如何記錄乙島開票的新增訂單總額？",
+      "options": [
+        "約20.8億",
+        "剛好100億",
+        "政府只買本地服務，乙島沒有新訂單"
+      ],
+      "reveal": "供應商調查顯示，新增發票金額只有60%是在乙島創造的增加值，其餘是輸入品。先不計乙島其後的開支反應。",
+      "followup": "乙島的本地生產總值直接增加多少？為何那不是完整的財政外溢？",
+      "takeaway": "甲島乘數為1÷（1−0.60×0.80＋0.20）＝1÷0.72。甲島產出增加約138.9億，進口增27.8億，乙島開票20.8億。乙島本地增加值佔60%，直接推高其產出12.5億。完整外溢亦須計及誘發需求、物價、匯率及貨幣政策反應。",
+      "alt": "官員研議本地計劃及其境外影響。"
+    },
+    "cn": {
+      "title": "刺激计划有多少传到邻国？",
+      "subtitle": "财政溢出｜进口订单不等于对方的国内生产总值",
+      "anchor": "国际货币基金组织在2017年《世界经济展望》中研究了财政措施的跨境溢出及其在不同经济条件下的变化。以下双经济体示例为虚构。",
+      "context": "甲岛政府购买100亿本地生产的服务。短期模型中物价固定，不计外国反馈；家庭消费可支配收入的60%，每一元新增收入纳税20%，进口增加额为新增国内生产总值的20%。甲岛新增进口有75%由乙岛开票。投资与货币政策不变。",
+      "decision": "备忘录应如何记录乙岛开票的新增订单总额？",
+      "options": [
+        "约20.8亿",
+        "恰好100亿",
+        "政府只采购国内服务，乙岛没有新增订单"
+      ],
+      "reveal": "供应商调查显示，新增发票金额仅60%是在乙岛创造的增加值，其余是进口投入。暂不计乙岛随后产生的支出反应。",
+      "followup": "乙岛国内生产总值直接增加多少？为什么这不是完整的财政溢出？",
+      "takeaway": "甲岛乘数为1÷（1−0.60×0.80＋0.20）＝1÷0.72。甲岛产出增加约138.9亿，进口增27.8亿，乙岛开票20.8亿。按60%的本地增加值计算，乙岛产出直接增加12.5亿。完整的溢出还要考虑新增需求、价格、汇率及货币政策反应。",
+      "alt": "官员研议本地计划及其境外影响。"
+    }
+  },
+  {
+    "id": "MAC-40",
+    "art": {
+      "scene": "Two neighbouring coastal economies' cooperative planners compare harvest baskets and a reciprocal ownership ledger."
+    },
+    "sources": [
+      {
+        "title": "Kose, Prasad and Terrones, How Does Financial Globalization Affect Risk Sharing? (2007)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2007/238/article-A001-en.xml",
+        "en": "Tests whether international financial integration helps smooth national consumption.",
+        "hk": "檢驗國際金融整合是否有助平滑一國消費。",
+        "cn": "检验国际金融一体化是否有助于平滑一国消费。"
+      },
+      {
+        "title": "IMF, International Risk Sharing During the Globalization Era (2009)",
+        "url": "https://www.imf.org/en/publications/wp/issues/2016/12/31/international-risk-sharing-during-the-globalization-era-23306",
+        "en": "Estimates international risk sharing for advanced economies over time.",
+        "hk": "估計先進經濟體歷來的跨境風險分擔程度。",
+        "cn": "估计发达经济体历年的跨境风险分担程度。"
+      },
+      {
+        "title": "Federal Reserve, International Risk-Sharing and the Transmission of Productivity Shocks (2005)",
+        "url": "https://www.federalreserve.gov/pubs/ifdp/2005/826/ifdp826.htm",
+        "en": "Examines how sharing risks changes transmission of productivity shocks.",
+        "hk": "探討風險分擔如何改變生產力衝擊的傳導。",
+        "cn": "探讨风险分担如何改变生产率冲击的传导。"
+      },
+      {
+        "title": "Obstfeld and Rogoff, The Six Major Puzzles in International Macroeconomics (2000)",
+        "url": "https://www.nber.org/system/files/chapters/c11059/c11059.pdf",
+        "en": "Considers why observed cross-country consumption does not fully realise model risk-sharing predictions.",
+        "hk": "解釋實際跨境消費為何未達模型預測的風險分擔程度。",
+        "cn": "解释实际跨境消费为何未达到模型预测的风险分担程度。"
+      },
+      {
+        "title": "IMF, Volatility and Comovement in a Globalized World Economy (2003)",
+        "url": "https://www.elibrary.imf.org/view/journals/001/2003/246/article-A001-en.xml",
+        "en": "Studies how output and consumption fluctuations move together across countries.",
+        "hk": "研究各國產出與消費波動如何同步。",
+        "cn": "研究不同国家的产出与消费波动如何联动。"
+      }
+    ],
+    "en": {
+      "title": "Two islands, one harvest pool",
+      "subtitle": "International risk sharing | Diversify local shocks, not a shared shortage",
+      "anchor": "In 2007 Kose, Prasad and Terrones examined whether international financial integration helped countries smooth consumption. The island economies and harvest figures here are fictional.",
+      "context": "Two islands each normally produce and consume 100 units of the same tradable good. There are no savings, foreign lenders or transfer costs. Before knowing future harvests, they can make a binding agreement to pool both harvests and split the proceeds evenly. In one possible year a local shock leaves Island A with 70 and Island B with 110 instead.",
+      "decision": "What does joining the pool do in that year?",
+      "options": [
+        "Both consume 90",
+        "A consumes 100 while B consumes 110",
+        "Both consume their own output"
+      ],
+      "reveal": "A regional shock instead reduces both harvests to 70. The pooling agreement still applies; neither island has access to another source of goods.",
+      "followup": "How much can each island consume now? What kind of additional risk-sharing partner would help?",
+      "takeaway": "With a local shock, pooling transfers 20 units from B to A, producing consumption of 90 each instead of 70 and 110. A common shock leaves only 140 units total, so both consume 70. Access to claims on economies with less correlated output, or assets accumulated beforehand, could help; the existing contract cannot create more goods.",
+      "alt": "Participants compare how to share risk across borders."
+    },
+    "hk": {
+      "title": "兩個島，共用一份收成",
+      "subtitle": "跨境風險分擔｜可以分散個別衝擊，不能消除共同短缺",
+      "anchor": "Kose、Prasad和Terrones於2007年研究國際金融整合有否幫助各國平滑消費。以下兩個島嶼經濟體和收成數字均屬虛構。",
+      "context": "兩個島平常各生產及消費100單位同一可交易貨品，沒有儲備、境外貸款或轉移成本。在未知來年收成時，兩島可簽具約束力的協議，把收成合併後平分。一個可能情境是甲島受本地衝擊只得70，乙島則收成110。",
+      "decision": "那一年參加共同分配，結果會如何？",
+      "options": [
+        "兩島各消費90",
+        "甲消費100，乙消費110",
+        "兩島各自消費本身的產出"
+      ],
+      "reveal": "若改為地區性衝擊，兩島收成都只剩70，協議仍有效，也沒有其他貨源。",
+      "followup": "現在每島可消費幾多？若想擴大風險分擔，甚麼伙伴會有幫助？",
+      "takeaway": "個別衝擊下，合併分配令乙轉給甲20單位，兩島各消費90，而非各消費70和110。共同衝擊後合計只得140，兩島各消費70。若可持有產出相關性較低的經濟體的收益權，或事先累積儲備，情況可不同；原協議本身不能創造額外貨品。",
+      "alt": "與會者比較如何跨境分擔風險。"
+    },
+    "cn": {
+      "title": "两座岛，共分一份收成",
+      "subtitle": "跨境风险分担｜可以分散局部冲击，不能凭空消除共同短缺",
+      "anchor": "Kose、Prasad和Terrones于2007年研究国际金融一体化能否帮助各国平滑消费。以下岛屿经济体与收成数字均为虚构。",
+      "context": "两座岛平时各生产并消费100单位同种可交易商品，无储备、外国贷款或转移成本。在不知道来年收成的情况下，两岛可以签订有约束力的协议，将收成合并后平分。一种可能情形是甲岛受局部冲击只收70，乙岛收110。",
+      "decision": "那一年参加共同分配，会怎样？",
+      "options": [
+        "两岛各消费90",
+        "甲岛消费100，乙岛消费110",
+        "两岛各自消费本岛产出"
+      ],
+      "reveal": "若换成区域性冲击，两岛收成都降到70，协议继续有效，双方都没有其他货源。",
+      "followup": "现在每个岛能消费多少？哪种伙伴有助于进一步分担风险？",
+      "takeaway": "局部冲击下，乙岛转给甲岛20单位，使两地都消费90，而不是分别消费70和110。共同冲击使总产出只剩140，两地各消费70。如果能持有与本地产出相关性较低的经济体的收益权，或预先积累资产，情况会不同；原协议不能创造额外资源。",
+      "alt": "与会者比较如何跨境分担风险。"
+    }
+  }
+]

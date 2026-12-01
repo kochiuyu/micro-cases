@@ -130,6 +130,10 @@ def area_bundle(code):
         return list(SLUGS), dict(CODES), format_name
     data = json.loads((ROOT / 'case-registry.json').read_text(encoding='utf-8'))
     rows = [case for case in data['cases'] if case['code'].split('-', 1)[0] == code]
+    # ECO-51 onward uses the trilingual Economics source and renderer, not
+    # legacy per-case translation JSON. Keep this builder on its original pack.
+    if code == 'ECO':
+        rows = [case for case in rows if int(case['code'].split('-',1)[1]) <= 50]
     rows.sort(key=lambda case: case['code'])
     slugs = [case['slug'] for case in rows]
     codes = {case['slug']: case['code'] for case in rows}

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "MIC-47",
+    "art": {
+      "scene": "A Hong Kong resident with a pocket notebook at an interchange, an elevated train and a blue bus in the background, watercolor and ink, no readable fare figures."
+    },
+    "sources": [
+      {
+        "title": "MTR (2024), Interim Results, fare adjustment and concessions",
+        "url": "https://www.mtr.com.hk/archive/corporate/en/press_release/PR-24-049-E.pdf",
+        "en": "Records the real +3.09% overall adjustment and continuing concessions.",
+        "hk": "記錄實際整體票價調整 +3.09% 及延續的優惠。",
+        "cn": "记录实际整体票价调整 +3.09% 和继续实施的优惠。"
+      },
+      {
+        "title": "C&SD, 2024/25 Household Expenditure Survey",
+        "url": "https://www.censtatd.gov.hk/en/wbr.html?ecode=B10600032025XXXX&scode=290",
+        "en": "Survey measures how Hong Kong households allocate expenditure, including on transport.",
+        "hk": "調查記錄香港住戶的開支分布，包括交通。",
+        "cn": "调查记录香港住户的开支构成，包括交通费用。"
+      },
+      {
+        "title": "Hicks (1939), Value and Capital, demand chapter",
+        "url": "https://la.utexas.edu/users/hcleaver/368/368hicksVCdemand.htm",
+        "en": "Introduces the old-utility comparison used in this example.",
+        "hk": "介紹本例採用的固定原有效用比較。",
+        "cn": "介绍本例使用的维持初始效用比较。"
+      },
+      {
+        "title": "Hicks and Allen (1934), A Reconsideration of the Theory of Value, Part I",
+        "url": "https://doi.org/10.2307/2548574",
+        "en": "Original analysis of preferences and consumer choice underlying the decomposition.",
+        "hk": "為效應分解提供偏好及消費選擇的原始理論。",
+        "cn": "为效应分解提供偏好与消费选择的原始理论。"
+      },
+      {
+        "title": "Hong Kong Transport Department (2018), Public Transport Fare Subsidy Scheme launch details",
+        "url": "https://www.td.gov.hk/en/publications_and_press_releases/press_releases/transport_department/index_id_3112.html",
+        "en": "Real programme rules differ from the model’s hypothetical lump-sum budget adjustment.",
+        "hk": "現實津貼的計算規則不同於案例中假設的一筆過預算調整。",
+        "cn": "实际交通补贴计算规则与示例中的一次性预算调整不同。"
+      }
+    ],
+    "en": {
+      "title": "A cheaper train. What happens to the bus?",
+      "subtitle": "Consumer choice · Hicksian compensation",
+      "anchor": "In March 2024 MTR announced a +3.09% overall fare adjustment for 2024/25. The fare cut and choices below are fictional, not evidence about ridership.",
+      "context": "For flexible trips, a Hong Kong resident buys rail rides R and bus rides B to maximize √(R×B) on a HK$144 transport budget. A bus ride costs HK$8. Rail falls from HK$18 to HK$8. These are continuous teaching quantities; quality, preferences and other costs stay fixed. With these preferences, the chosen spending splits equally between the two modes.",
+      "decision": "What happens to bus rides after the rail fare cut?",
+      "options": [
+        "They decrease.",
+        "They stay the same.",
+        "They increase."
+      ],
+      "reveal": "Now give the resident only enough money at the new prices to reach the original utility. Both modes then cost HK$8; this is a notional budget change, not a refund or a real subsidy.",
+      "followup": "Calculate the original, compensated and final bundles. Why does an unchanged bus quantity not imply no substitution?",
+      "takeaway": "Original bundle (R,B)=(4,9), utility 6. At the equal new prices the cheapest bundle delivering utility 6 is (6,6), costing HK$96. With HK$144 the final bundle is (9,9). Rail’s +5 decomposes into +2 substitution and +3 income; bus’s 0 into −3 substitution and +3 income. Compensation holds utility fixed, not the original bundle’s affordability.",
+      "alt": "A rider weighs two public transport options."
+    },
+    "hk": {
+      "title": "搭鐵平了，巴士搭少了嗎？",
+      "subtitle": "消費選擇｜希克斯補償",
+      "anchor": "2024 年 3 月，港鐵公布 2024/25 年度整體票價調整幅度為 +3.09%。以下減價及乘搭選擇是虛構的，並非實際客量資料。",
+      "context": "一名香港居民有 144 港元交通預算，可選鐵路 R 和巴士 B，效用為 √(R×B)。巴士每程 8 港元，鐵路由 18 港元減至 8 港元。課堂上把乘搭次數視為連續量，服務質素、偏好及其他成本不變。按這組偏好，最優開支由兩種交通工具平分。",
+      "decision": "鐵路減價後，巴士乘搭次數有甚麼變化？",
+      "options": [
+        "減少。",
+        "不變。",
+        "增加。"
+      ],
+      "reveal": "現在把預算調至剛好足以在新票價下維持原有效用。兩種交通工具此時每程同為 8 港元；這是分析用的假設，並非真實退款或津貼。",
+      "followup": "算出原來、補償後和最終的交通組合。巴士次數不變，為何不等於沒有替代？",
+      "takeaway": "原來 (R,B)=(4,9)，效用為 6。兩種新票價相同，達到效用 6 的最低開支組合是 (6,6)，花 96 港元。保留 144 港元預算則選 (9,9)。鐵路多 5 程由替代效應 +2 及收入效應 +3 組成；巴士淨變化 0 由 −3 與 +3 抵銷。希克斯補償固定的是效用，而不是剛好買得起原來的組合。",
+      "alt": "乘客衡量兩種公共交通選擇。"
+    },
+    "cn": {
+      "title": "轨道车票便宜了，公交坐得更少吗？",
+      "subtitle": "消费选择｜希克斯补偿",
+      "anchor": "2024 年 3 月，港铁宣布 2024/25 年度整体票价上调 3.09%。以下降价和选择为教学设定，不代表实际客流。",
+      "context": "一位香港居民有 144 港元出行预算，可购买轨道交通 R 和公交 B 的车票，效用为 √(R×B)。公交每程 8 港元，轨道交通从 18 港元降到 8 港元。用连续量表示乘车次数，服务质量、偏好和其他成本不变。这组偏好下的最优选择是把支出平均分给两种交通方式。",
+      "decision": "轨道车票降价后，公交乘坐次数怎么变？",
+      "options": [
+        "减少。",
+        "不变。",
+        "增加。"
+      ],
+      "reveal": "现在把预算调整到刚好能在新票价下达到原来的效用。两种方式均为每程 8 港元。这只是一个分析用的预算调整，不是实际退款或补贴。",
+      "followup": "算出最初、补偿后和最终的三个组合。公交次数没变，为什么不代表没有替代？",
+      "takeaway": "最初 (R,B)=(4,9)，效用为 6。两种新票价相同，要达到效用 6，最省钱的组合是 (6,6)，花 96 港元。预算仍为 144 港元时，最终选 (9,9)。轨道交通增加的 5 程可分为替代效应 +2 和收入效应 +3；公交的 −3 和 +3 恰好抵消。希克斯补偿保持原效用，而非仅让旧组合仍然买得起。",
+      "alt": "乘客权衡两种公共交通选择。"
+    }
+  },
+  {
+    "id": "MIC-48",
+    "art": {
+      "scene": "A Singapore vehicle registration counter, four abstract applicant folders and two permit certificates, with a few parked cars beyond a window, watercolor and ink."
+    },
+    "sources": [
+      {
+        "title": "Singapore LTA (2024), COE quota for August to October",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/7/news-releases/COEs_quota_for_Aug24-Oct24.html",
+        "en": "Official July announcement of 15,283 certificates across categories.",
+        "hk": "2024 年 7 月官方公布各類共 15,283 張擁車證配額。",
+        "cn": "2024 年 7 月官方公布各类拥车证配额共 15,283 张。"
+      },
+      {
+        "title": "Singapore LTA, Certificate of Entitlement rules",
+        "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/certificate-of-entitlement--coe-.html",
+        "en": "Explains legal ownership rights and actual open-bidding rules, not the fictional premium.",
+        "hk": "說明持證權利及實際公開投標規則，並非案例的虛構價格。",
+        "cn": "说明证书权利和实际公开竞价规则，而非案例的虚拟价格。"
+      },
+      {
+        "title": "Singapore LTA, 2020–24 COE bidding results",
+        "url": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/statistics/pdf/M11-COE_Results_2020_2024.pdf",
+        "en": "Reports real successful bids, quotas and premiums by category and bidding round.",
+        "hk": "按類別及輪次列出實際得標數、配額和得標價。",
+        "cn": "分车类和批次报告实际中标数量、配额和成交额。"
+      },
+      {
+        "title": "Singapore LTA, 2024 COE bidding schedule",
+        "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Buying/PDF/COE/COE_Bidding_Schedule_for_Year_2024.pdf",
+        "en": "Specifies when individual quota bidding rounds occur.",
+        "hk": "列出各輪配額競投的時間。",
+        "cn": "列出各轮配额竞价的时间。"
+      },
+      {
+        "title": "Singapore LTA (2023), Further increases in COE quota",
+        "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2023/11/news-releases/further_increases_in_coe_quota.html",
+        "en": "Illustrates how the announced quantity can change independently of auction payments.",
+        "hk": "顯示公布的配額數量可調整，並非由競投付款額直接決定。",
+        "cn": "说明公布的配额数量可以调整，不是由竞价缴款金额直接决定。"
+      }
+    ],
+    "en": {
+      "title": "Two permits, four buyers. Who gets the surplus?",
+      "subtitle": "Quotas · Transfers and misallocation",
+      "anchor": "On 23 July 2024 Singapore’s LTA announced 15,283 Certificates of Entitlement across vehicle categories for August–October. The market below is a fictional abstraction, not the actual auction rule.",
+      "context": "Four buyers each want at most one vehicle. Their values are 90, 70, 40 and 30 (S$000). Each vehicle costs 20 in real resources and is sold at that cost. Ignore congestion and other external effects. A two-permit quota initially gives permits to the two highest-valuing buyers, who each pay the government a stipulated 20 for the permit.",
+      "decision": "How much total surplus is lost relative to no quota?",
+      "options": [
+        "30.",
+        "40.",
+        "70."
+      ],
+      "reveal": "Instead, the authority gives the same two nontransferable permits away by lottery. The buyers valuing vehicles at 40 and 30 win. Their payments to the government are zero.",
+      "followup": "Although public revenue falls, what is the additional real surplus loss? What could resale recover without expanding the quota?",
+      "takeaway": "No quota: total value net of cost is 70+50+20+10=150. The auction yields 120 total (80 buyers, 40 government); quota quantity costs 30, not 70. Lottery yields 30, a further 90 allocation loss. Frictionless resale could put the permits in higher-valuing hands and recover that 90, but not the 30 lost to the cap. Distribution and external benefits are separate questions.",
+      "alt": "Staff discuss how to allocate permits."
+    },
+    "hk": {
+      "title": "兩張許可證、四個買家：剩餘落在誰手上？",
+      "subtitle": "配額｜轉移與錯配",
+      "anchor": "2024 年 7 月 23 日，新加坡陸路交通管理局公布 8 至 10 月各類車輛合共 15,283 張擁車證配額。以下案例是虛構簡化模型，並非實際競投制度。",
+      "context": "四名買家各最多買一輛車，估值分別為 90、70、40 和 30（單位為千新加坡元）。每輛車耗用 20 的實際資源，按成本出售。先不計擠塞等外部效應。配額只有兩個，先給估值最高的兩人，每人按設定向政府付 20 領證。",
+      "decision": "與沒有配額相比，總剩餘少了多少？",
+      "options": [
+        "30。",
+        "40。",
+        "70。"
+      ],
+      "reveal": "政府改為抽籤免費派出同樣兩張不可轉讓的許可證。估值 40 和 30 的買家抽中，毋須向政府繳付領證費用。",
+      "followup": "除了政府收入下降，還多了多少實質剩餘損失？不增加配額而容許轉售，可以挽回甚麼？",
+      "takeaway": "沒有配額，估值扣除成本的總和為 70+50+20+10=150。競投下總剩餘 120（買家 80、政府 40），數量限制只損失 30，不是 70。抽籤令總剩餘降至 30，額外錯配損失 90。無摩擦轉售可讓估值較高者買到證，挽回 90，但不能挽回數量限制帶來的 30。分配和外部效益另行評估。",
+      "alt": "工作人員商議如何分配許可證。"
+    },
+    "cn": {
+      "title": "两张许可、四个买家：剩余归谁？",
+      "subtitle": "配额｜转移与配置损失",
+      "anchor": "2024 年 7 月 23 日，新加坡陆路交通管理局公布了 8–10 月各类车辆合计 15,283 张拥车证配额。以下虚构市场并非实际拍卖规则。",
+      "context": "四人每人最多买一辆车，估值依次是 90、70、40 和 30（千新加坡元）。每辆车消耗 20 的实际资源，按成本出售。不计拥堵等外部效应。两张许可起初发给估值最高的买家，每人按题设向政府交 20。",
+      "decision": "跟没有配额时比，总剩余少了多少？",
+      "options": [
+        "30。",
+        "40。",
+        "70。"
+      ],
+      "reveal": "现在改成免费抽签，两张许可仍不可转让。估值为 40 和 30 的两人中签，不向政府付费。",
+      "followup": "政府收入下降之外，额外的实际剩余损失是多少？如果许可允许转售但不扩充配额，能挽回什么？",
+      "takeaway": "无配额时，估值减成本合计 70+50+20+10=150。拍卖下总剩余 120（买家 80，政府 40），数量限制损失是 30，而非 70。抽签下总剩余只有 30，多出 90 的配置损失。无摩擦转售可让估值更高者得到许可，挽回这 90，但不能抵消配额造成的 30。分配与外部收益须另外评价。",
+      "alt": "工作人员商议如何分配许可证。"
+    }
+  },
+  {
+    "id": "MIC-49",
+    "art": {
+      "scene": "Modular construction fabrication workshop, an engineer compares three process cards next to a component jig, a colleague tends a programmable tool, watercolor and ink."
+    },
+    "sources": [
+      {
+        "title": "Development Bureau (2024), MiC Technical Circular No. 4/2024",
+        "url": "https://www.devb.gov.hk/filemanager/technicalcirculars/en/upload/1399/1/C-2024-04-01.pdf",
+        "en": "Defines the scope and date of the public-works modular construction policy.",
+        "hk": "界定公共工程採用「組裝合成」建築法的範圍與日期。",
+        "cn": "界定公共工程模块化集成建造政策的适用范围和日期。"
+      },
+      {
+        "title": "Buildings Department, Practice Note ADV-36",
+        "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/practice-notes-and-circular-letters/pnap/ADV/ADV036.pdf",
+        "en": "Explains factory fabrication, site assembly and implications for on-site labour.",
+        "hk": "說明工廠預製、現場組裝及工地人手需求的變化。",
+        "cn": "说明工厂预制、现场组装及对现场用工的影响。"
+      },
+      {
+        "title": "Development Bureau, 2024 Policy Address initiatives",
+        "url": "https://www.devb.gov.hk/en/about_us/policy/2024-policy-address-supplement/policy-address-initiatives/index.html",
+        "en": "Sets out manufacturer certification and production links to the Mainland.",
+        "hk": "交代生產商認證及與內地生產基地的配合。",
+        "cn": "介绍制造商认证和与内地生产基地的衔接。"
+      },
+      {
+        "title": "Buildings Department, Environmental Report 2024",
+        "url": "https://www.bd.gov.hk/doc/en/resources/codes-and-references/notices-and-reports/env_reports/EnvironmentalReport2024e.pdf",
+        "en": "Reports completed private MiC projects and real examples of module reuse.",
+        "hk": "記錄已完工的私人「組裝合成」項目及組件重用實例。",
+        "cn": "报告已完工的私营模块化项目与模块再利用实例。"
+      },
+      {
+        "title": "Development Bureau, Environmental Report 2024",
+        "url": "https://www.devb.gov.hk/filemanager/en/content_194/2024_Environmental_Report.pdf",
+        "en": "Documents completed adoption examples and facilitation measures.",
+        "hk": "記錄實際完工項目和促進採用的措施。",
+        "cn": "记录已完成的实际项目和推广措施。"
+      }
+    ],
+    "en": {
+      "title": "Same output. Do you change the input mix?",
+      "subtitle": "Cost minimization · Discrete production techniques",
+      "anchor": "In September 2024 Hong Kong’s Development Bureau issued a circular on modular methods for specified public building projects. The factory data below are fictional; the circular does not prescribe these techniques.",
+      "context": "A maker of modular construction connectors needs a batch of exactly 120 identical units. Three approved techniques use (labour hours, machine hours): A=(16,4), B=(10,6), C=(6,10). Wages are HK$300 per hour and machine time costs HK$500 per hour, excluding labour. All other costs and quality are identical. One technique must be chosen for the entire batch.",
+      "decision": "Which combination minimizes the cost of the fixed batch?",
+      "options": [
+        "A, using the fewest machine hours.",
+        "B, combining both inputs.",
+        "C, using the fewest labour hours."
+      ],
+      "reveal": "An urgent staffing shortage raises labour cost to HK$600 per hour. Machine rates, output target and the three feasible methods stay unchanged.",
+      "followup": "Which method should the factory switch to? At what hourly wage do B and C cost the same?",
+      "takeaway": "Initial costs for A/B/C are HK$6,800/6,000/6,800; B wins. At HK$600 per labour hour, they are 11,600/9,000/8,600; C wins. B uses four more labour hours and four fewer machine hours than C, so they tie at HK$500 per labour hour. This is input substitution at fixed output, not the response of total output to higher costs.",
+      "alt": "A team compares production methods and equipment."
+    },
+    "hk": {
+      "title": "產量相同，要換一組投入嗎？",
+      "subtitle": "成本最小化｜離散生產方法",
+      "anchor": "2024 年 9 月，香港發展局就指定公共建築工程採用「組裝合成」建築法發出通告。以下工廠數字屬虛構，通告沒有規定案例中的工序。",
+      "context": "一家組裝合成建築接駁件工廠要製造剛好 120 個相同零件。三個合格方法以（工時、機時）表示：A=(16,4)、B=(10,6)、C=(6,10)。工資每小時 300 港元，機器每小時 500 港元，不包人手。其餘成本和品質相同，整批只能用一個方法。",
+      "decision": "固定產量下，哪個方法成本最低？",
+      "options": [
+        "A，機時最少。",
+        "B，採用較平均的組合。",
+        "C，工時最少。"
+      ],
+      "reveal": "人手短缺，工資升至每小時 600 港元。機器收費、產量和可用的三個方法均不變。",
+      "followup": "工廠應轉用哪個方法？工資升到每小時多少時，B 和 C 的成本相同？",
+      "takeaway": "A／B／C 原成本是 6,800／6,000／6,800 港元，B 最便宜。工資為每小時 600 港元時，成本是 11,600／9,000／8,600，改選 C。B 比 C 多 4 工時、少 4 機時，所以工資等於每小時 500 港元時打和。比較的是固定產量下的投入替代，不是成本上升後的產量反應。",
+      "alt": "團隊比較不同的生產方式與設備。"
+    },
+    "cn": {
+      "title": "产量不变，投入搭配要不要换？",
+      "subtitle": "成本最小化｜离散生产技术",
+      "anchor": "2024 年 9 月，香港发展局发布了有关特定公共建筑项目采用模块化集成建造的通告。以下工厂数据均为虚构，通告并未指定这些工序。",
+      "context": "一家模块化建筑连接件工厂要生产恰好 120 个同规格部件。三种合格工艺消耗（劳动小时，机器小时）：A=(16,4)、B=(10,6)、C=(6,10)。人工每小时 300 港元，机器每小时另计 500 港元。其他成本和质量一致，整批不能混用工艺。",
+      "decision": "产量固定，哪种搭配成本最低？",
+      "options": [
+        "A，机器用得最少。",
+        "B，均衡使用两种投入。",
+        "C，人工用得最少。"
+      ],
+      "reveal": "人手紧缺，人工成本上升到每小时 600 港元。机器费用、产量目标和三种可用工艺不变。",
+      "followup": "应改用哪种工艺？人工价格达到多少时，B 和 C 成本相同？",
+      "takeaway": "A／B／C 原成本为 6,800／6,000／6,800 港元，B 最便宜。人工每小时 600 港元时，成本为 11,600／9,000／8,600，C 最便宜。B 比 C 多用 4 小时人工、少用 4 小时机器，所以人工也为每小时 500 港元时两者成本相同。这里比较的是固定产量下的投入替代，而非总产量如何改变。",
+      "alt": "团队比较不同的生产方式与设备。"
+    }
+  },
+  {
+    "id": "MIC-50",
+    "art": {
+      "scene": "An owner at a half-open Hong Kong noodle shop with a lease envelope and weekly ledger on a counter, warm dusk, watercolor ink."
+    },
+    "sources": [
+      {
+        "title": "C&SD (2025), Restaurant receipts and purchases for 2024",
+        "url": "https://www.info.gov.hk/gia/general/202502/06/P2025020600273p.htm",
+        "en": "Official release gives full-year and quarter sales patterns by restaurant type.",
+        "hk": "官方公布不同食肆類別的全年及季度收益走勢。",
+        "cn": "官方公布按食肆类别划分的全年和季度收入趋势。"
+      },
+      {
+        "title": "C&SD, 2024 Annual Earnings and Hours Survey, Table 2",
+        "url": "https://gia.info.gov.hk/general/202503/24/P2025032400381_489928_1_1742799704119.pdf#page=3",
+        "en": "Reports observed food and beverage sector wages, not the shop’s fictional avoidable costs.",
+        "hk": "列出餐飲業實際工資，不是麵店的虛構可避免成本。",
+        "cn": "报告餐饮业实际工资，不是面馆的虚构可避免成本。"
+      },
+      {
+        "title": "C&SD (2025), 2024 Annual Survey of Economic Activities",
+        "url": "https://www.info.gov.hk/gia/general/202511/28/P2025112800503p.htm",
+        "en": "Reports operating performance for accommodation and food services alongside other industries.",
+        "hk": "公布包括住宿及膳食服務在內的各業營運統計。",
+        "cn": "公布包括住宿餐饮在内的各行业运营统计。"
+      },
+      {
+        "title": "Rating and Valuation Department, Hong Kong Property Review 2025",
+        "url": "https://www.rvd.gov.hk/doc/en/PR_fullbook/PR2025.pdf",
+        "en": "Original retail property data and context for premises costs.",
+        "hk": "提供零售物業原始統計和舖位成本背景。",
+        "cn": "提供零售物业原始数据与店面成本背景。"
+      },
+      {
+        "title": "C&SD (2024), Restaurant receipts and purchases for Q3 2024",
+        "url": "https://www.info.gov.hk/gia/general/202411/04/P2024110400364.htm",
+        "en": "Dated official release gives an independent quarterly comparison.",
+        "hk": "有日期的官方季度公布可作獨立比較。",
+        "cn": "带日期的官方季度发布可供独立比较。"
+      }
+    ],
+    "en": {
+      "title": "Open this week. Leave the lease?",
+      "subtitle": "Short-run shutdown · Exit and surrender fees",
+      "anchor": "In February 2025 Hong Kong’s C&SD reported that 2024 restaurant receipts varied by type. The shop, lease and weekly estimates below are fictional.",
+      "context": "A Kwun Tong noodle shop expects HK$14,000 weekly takings, HK$11,000 in ingredients and staffing costs avoidable if it closes for the week, and HK$18,000 weekly rent payable even if closed. The owner cannot currently end the lease, which has six weeks left. Ignore taxes, stock salvage and discounting.",
+      "decision": "Should the owner open or shut temporarily next week if the lease cannot change?",
+      "options": [
+        "Open because sales exceed avoidable opening costs.",
+        "Shut because total costs exceed sales.",
+        "Be indifferent because rent is unavoidable."
+      ],
+      "reveal": "Before next week starts, the landlord offers unconditional early surrender for a one-time HK$80,000 fee. Surrender avoids all six weeks of rent and trading cash flows; remaining open would repeat the same estimates each week.",
+      "followup": "With the new option, should the owner open, close temporarily, or exit? What is the break-even surrender fee?",
+      "takeaway": "Under the existing lease, opening loses HK$15,000 a week versus HK$18,000 closed. Across six weeks they total −HK$90,000 and −HK$108,000. Exit now costs HK$80,000 and is better than either. At a HK$90,000 exit fee it ties the best keep-lease choice. Rent was unavoidable for temporary shutdown but is avoidable on surrender, after accounting for the fee.",
+      "alt": "A shopkeeper considers whether to keep operating."
+    },
+    "hk": {
+      "title": "今個星期照開，還是退租離場？",
+      "subtitle": "短期停業｜退出與退租費",
+      "anchor": "2025 年 2 月，香港政府統計處公布 2024 年不同類型食肆的收益。以下店舖、租約及每周數字均屬虛構。",
+      "context": "觀塘一家麵店預期每周收入 14,000 港元，開舖的食材及人手成本 11,000 港元，若暫停營業便可省下。每周租金 18,000 港元，即使不開舖也要付。租期尚餘六周，店主目前不能解約。不計稅、存貨變現或折現。",
+      "decision": "租約不變，下周應照常開舖，還是暫時停業？",
+      "options": [
+        "開舖，因為收入高於可避免的開舖成本。",
+        "停業，因為總成本高於收入。",
+        "沒有分別，反正租金一定要付。"
+      ],
+      "reveal": "下周開始前，業主同意收取一次性 80,000 港元費用，讓店主提早無條件退租。退租便不再有餘下六周的租金和經營收支；繼續開舖則每周重複以上預計收支。",
+      "followup": "多了這個選擇，應開舖、暫停，還是退出？退租費高到多少時，退出和留下同樣划算？",
+      "takeaway": "保留租約開舖，每周虧 15,000 港元；停業虧 18,000。六周分別虧 90,000 和 108,000。立即離場只需 80,000，優於兩者。退租費為 90,000 港元時，退出和保留租約下的最好選擇打和。暫時停業不能省租，但退租可以，代價是退租費。",
+      "alt": "店主考慮是否繼續營業。"
+    },
+    "cn": {
+      "title": "下周继续营业，还是提前退租？",
+      "subtitle": "短期停业｜退出与解约费",
+      "anchor": "2025 年 2 月，香港政府统计处发布了 2024 年按餐馆类型划分的收入数据。以下店铺、租约及每周数据为虚构设定。",
+      "context": "观塘一家面馆预计每周营业收入 14,000 港元，开门所需食材和人工共 11,000 港元，暂时停业就能省下。每周租金 18,000 港元，不营业也必须交。租约还有六周，目前不能解约。不计税、存货变现和折现。",
+      "decision": "如果租约不能改变，下周要开门还是暂时停业？",
+      "options": [
+        "开门，收入高于开业的可避免成本。",
+        "停业，总成本高于收入。",
+        "都一样，因为租金无论如何都要交。"
+      ],
+      "reveal": "下周开始前，房东提出一次性交 80,000 港元就可提前无条件解约。退租后不发生余下六周的租金或经营现金流；继续营业则每周按上述预期收支计算。",
+      "followup": "多了这个选项，应该开门、暂停还是退出？解约费达到多少时，退出与留下无差别？",
+      "takeaway": "原租约下，开门每周亏 15,000 港元，暂时停业每周亏 18,000；六周分别亏 90,000 和 108,000。立即退出只需 80,000，优于两者。解约费为 90,000 港元时，退出与留下的最好方案打平。暂时关门省不了租金，解约可以，但要计入解约费。",
+      "alt": "店主考虑是否继续营业。"
+    }
+  }
+]
