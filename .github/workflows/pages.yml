@@ -4,6 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -39,8 +40,31 @@ jobs:
       - name: Check Game Theory classrooms and language editions
         run: python3 tests/check_game_theory.py
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - id: pages_artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # The Pages deploy action can query before the just-uploaded object is listed.
+      - name: Wait for this run’s Pages artifact
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_ARTIFACT: ${{ steps.pages_artifact.outputs.artifact_id }}
+        run: |
+          if [[ ! "$EXPECTED_ARTIFACT" =~ ^[0-9]+$ ]]; then
+            echo "::error::Missing Pages artifact ID from upload"
+            exit 1
+          fi
+          for attempt in {1..12}; do
+            if artifacts=$(gh api --method GET "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" -f name=github-pages); then
+              if jq -e --argjson id "$EXPECTED_ARTIFACT" '.artifacts | any(.id == $id and .name == "github-pages" and (.expired | not))' <<< "$artifacts" >/dev/null; then
+                echo "Pages artifact is visible"
+                exit 0
+              fi
+            fi
+            if ((attempt < 12)); then sleep 5; fi
+          done
+          echo "::error::Pages artifact was uploaded but did not become visible within the readiness window"
+          exit 1
       - id: deploy
         uses: actions/deploy-pages@v4
