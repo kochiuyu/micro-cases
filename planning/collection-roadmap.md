@@ -1,10 +1,10 @@
-# Micro Cases in Business · Coverage and fifth balanced wave to 600
+# Micro Cases in Business · Coverage and AI teaching area
 
 The balanced 480-case collection was followed by the [ten Finance and Economics cases](finance-economics-extension-490.md). The five subsequent Finance cases, FIN-46–50, use permanent IDs 491–495. Economics stays at 45 and every other area stays at 40. Earlier plans remain historical records.
 
 ## Coverage ledger
 
-600 cases are published: the original 120 plus 480 approved expansion cases. The 2024 award acknowledgement remains limited to Cases 1–8.
+650 cases are published: the original 120 plus 530 approved expansion cases. The 2024 award acknowledgement remains limited to Cases 1–8.
 
 Count each case once by its primary classroom decision. The assignments below are editorial choices. Secondary topics can support browsing across disciplines. Planned assignments can move if the reported story leads to a different decision.
 
@@ -22,7 +22,8 @@ Count each case once by its primary classroom decision. The assignments below ar
 | Sustainability, social enterprise and public management | 5, 6, 10, 14, 49, 67, 80, 94, 106, 118, 130, 142, 154, 166, 178, 190, 202, 214, 226, 238, 250, 262, 274, 286, 298, 310, 322, 334, 346, 358, 370, 382, 394, 406, 418, 430, 442, 454, 466, 478, 505, 515, 526, 536, 547, 557, 568, 578, 589, 599 | None remaining in this wave | 0 | A reuse scheme cuts packaging but adds return journeys. Expand it? |
 | Economics, competition and pricing | 4, 16, 29, 47, 59, 69, 83, 95, 107, 119, 131, 143, 155, 167, 179, 191, 203, 215, 227, 239, 251, 263, 275, 287, 299, 311, 323, 335, 347, 359, 371, 383, 395, 407, 419, 431, 443, 455, 467, 479, 482, 484, 486, 488, 490, 496, 517, 538, 559, 580 | None remaining in this wave | 0 | A platform drops its booking fee and raises seller commissions. Who changes behaviour? |
 | Hospitality, tourism, property and service management | 1, 25, 37, 46, 54, 70, 84, 96, 108, 120, 132, 144, 156, 168, 180, 192, 204, 216, 228, 240, 252, 264, 276, 288, 300, 312, 324, 336, 348, 360, 372, 384, 396, 408, 420, 432, 444, 456, 468, 480, 506, 516, 527, 537, 548, 558, 569, 579, 590, 600 | None remaining in this wave | 0 | A hotel is overbooked on concert night. What offer would persuade a guest to move? |
-| **Total** | **600 published** | **0 approved editorial slots** | **0** | |
+| Artificial intelligence in teaching, research and business | 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650 | [AI teaching-area plan](ai-teaching-area.md) | 0 | Assess what AI changes in teaching, research and business decisions. |
+| **Total** | **650 published** | **0 approved editorial slots** | **0** | |
 
 ## How a lead earns a place
 

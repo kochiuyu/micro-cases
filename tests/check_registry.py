@@ -34,6 +34,7 @@ FIFTH_WAVE_CODES = ("ECO-50",) + tuple(
 )
 
 def slot_code(n):
+ if 601<=n<=650:return f'AI-{n-600:02}'
  if 580<=n<=600:return FIFTH_WAVE_CODES[n-580]
  if 559<=n<=579:return FOURTH_WAVE_CODES[n-559]
  if 538<=n<=558:return THIRD_WAVE_CODES[n-538]
@@ -54,10 +55,10 @@ def ceiling(code,total):
 def validate_registry(data):
  assert data['schema_version']==1
  areas=data['areas'];cases=data['cases']
- assert len(areas)==12 and [a['code'] for a in areas]==list(CODES)
- names=[a['name'] for a in areas];assert len(set(names))==12
+ assert [a['code'] for a in areas]==list(CODES) + (['AI'] if len(cases)>600 else [])
+ names=[a['name'] for a in areas];assert len(set(names))==len(areas)
  assert all(a.get('label','').strip() for a in areas)
- assert 120 <= len(cases) <= 600, 'Expected staged expansion from 120 to 600 cases'
+ assert 120 <= len(cases) <= 650, 'Expected staged expansion from 120 to 650 cases'
  assert all(type(c['legacy_id']) is int for c in cases), 'IDs must be integers'
  assert {c['legacy_id'] for c in cases}==set(range(1,len(cases)+1)), 'Permanent IDs must be contiguous'
  baseline=json.loads((ROOT/'tests/fixtures/original-case-identities.json').read_text())
@@ -123,7 +124,7 @@ def validate_registry(data):
   assert len({c[key] for c in cases})==len(cases),f'Duplicate {key}'
  for area in areas:
   group=sorted([c for c in cases if c['area']==area['name']],key=lambda c:c['legacy_id'])
-  assert 10 <= len(group) <= ceiling(area['code'],len(cases)),area['name']
+  assert (1 if area['code']=='AI' else 10) <= len(group) <= ceiling(area['code'],len(cases)),area['name']
   assert [c['code'] for c in group]==[f"{area['code']}-{i:02}" for i in range(1,len(group)+1)],area['name']
  for c in cases:
   assert c['area'] in names and re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',c['slug'])
@@ -205,5 +206,5 @@ def check(root=ROOT):
   else:raise AssertionError('Mutation escaped: '+mutation)
  from check_expansion import check as check_expansion
  check_expansion(root)
- print(f'PASS: {len(mapping)} stable IDs, 12 area codes, staged sequences, neighbour links and mutations.')
+ print(f"PASS: {len(mapping)} stable IDs, {len(data['areas'])} area codes, staged sequences, neighbour links and mutations.")
 if __name__=='__main__':check()

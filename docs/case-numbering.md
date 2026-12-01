@@ -642,3 +642,53 @@ Cases are displayed by teaching area and two-digit sequence, for example `ACC-01
 | 598 | GVR-50 | [the-promise-isnt-the-protection.html](../the-promise-isnt-the-protection.html) | The supplier promises to pay. Is the money there when needed? |
 | 599 | SUS-50 | [only-light-when-needed.html](../only-light-when-needed.html) | The shops are closed. Why are their signs still lit? |
 | 600 | HSP-50 | [one-ticket-two-entries.html](../one-ticket-two-entries.html) | One ticket. Can we promise a return? |
+| 601 | AI-01 | [ai-01.html](../ai-01.html) | How much of a hint? |
+| 602 | AI-02 | [ai-02.html](../ai-02.html) | What are you grading? |
+| 603 | AI-03 | [ai-03.html](../ai-03.html) | When a flag is not a finding |
+| 604 | AI-04 | [ai-04.html](../ai-04.html) | Same assignment, different access |
+| 605 | AI-05 | [ai-05.html](../ai-05.html) | Two subtitle tracks, one meaning |
+| 606 | AI-06 | [ai-06.html](../ai-06.html) | Fast feedback, checked by whom? |
+| 607 | AI-07 | [ai-07.html](../ai-07.html) | Did the skill travel? |
+| 608 | AI-08 | [ai-08.html](../ai-08.html) | What did the team actually write? |
+| 609 | AI-09 | [ai-09.html](../ai-09.html) | Can everyone read the chart? |
+| 610 | AI-10 | [ai-10.html](../ai-10.html) | No name, still identifiable |
+| 611 | AI-11 | [ai-11.html](../ai-11.html) | The papers below the line |
+| 612 | AI-12 | [ai-12.html](../ai-12.html) | The reference opens. Does it prove the point? |
+| 613 | AI-13 | [ai-13.html](../ai-13.html) | “Not too bad” is not always approval |
+| 614 | AI-14 | [ai-14.html](../ai-14.html) | The interview was approved. Was the upload? |
+| 615 | AI-15 | [ai-15.html](../ai-15.html) | A thousand answers, but from whom? |
+| 616 | AI-16 | [ai-16.html](../ai-16.html) | One trial, two differences |
+| 617 | AI-17 | [ai-17.html](../ai-17.html) | The table ran once |
+| 618 | AI-18 | [ai-18.html](../ai-18.html) | A review under seal |
+| 619 | AI-19 | [ai-19.html](../ai-19.html) | Who signs the result? |
+| 620 | AI-20 | [ai-20.html](../ai-20.html) | Open code, closed rows? |
+| 621 | AI-21 | [ai-21.html](../ai-21.html) | Quick to close, quick to reopen |
+| 622 | AI-22 | [ai-22.html](../ai-22.html) | The bot promised a return |
+| 623 | AI-23 | [ai-23.html](../ai-23.html) | The memo is ready. Is the cash there? |
+| 624 | AI-24 | [ai-24.html](../ai-24.html) | A better forecast, one van short |
+| 625 | AI-25 | [ai-25.html](../ai-25.html) | The same accuracy, different defects |
+| 626 | AI-26 | [ai-26.html](../ai-26.html) | The lowest bid costs more |
+| 627 | AI-27 | [ai-27.html](../ai-27.html) | Both handbooks say “approved” |
+| 628 | AI-28 | [ai-28.html](../ai-28.html) | Twelve good posters, one idea |
+| 629 | AI-29 | [ai-29.html](../ai-29.html) | Cheap to run, expensive to review |
+| 630 | AI-30 | [ai-30.html](../ai-30.html) | They finish the file. Can they explain it? |
+| 631 | AI-31 | [ai-31.html](../ai-31.html) | Can a job break count against you? |
+| 632 | AI-32 | [ai-32.html](../ai-32.html) | The chatbot you cannot get past |
+| 633 | AI-33 | [ai-33.html](../ai-33.html) | An appeal before the offer expires |
+| 634 | AI-34 | [ai-34.html](../ai-34.html) | Delete the chat, keep the receipt? |
+| 635 | AI-35 | [ai-35.html](../ai-35.html) | The assistant can read it. Can it send it? |
+| 636 | AI-36 | [ai-36.html](../ai-36.html) | What should a good test try to break? |
+| 637 | AI-37 | [ai-37.html](../ai-37.html) | Roll back the model, or undo the damage? |
+| 638 | AI-38 | [ai-38.html](../ai-38.html) | Recognise the CFO, verify the instruction |
+| 639 | AI-39 | [ai-39.html](../ai-39.html) | Name the artist, check the rights |
+| 640 | AI-40 | [ai-40.html](../ai-40.html) | Which savings can the board sign off? |
+| 641 | AI-41 | [ai-41.html](../ai-41.html) | Build the model, or own the workflow? |
+| 642 | AI-42 | [ai-42.html](../ai-42.html) | A cheaper answer, an expensive correction |
+| 643 | AI-43 | [ai-43.html](../ai-43.html) | The files can move. Can the business? |
+| 644 | AI-44 | [ai-44.html](../ai-44.html) | When the model stops being the moat |
+| 645 | AI-45 | [ai-45.html](../ai-45.html) | One budget, three ways to read |
+| 646 | AI-46 | [ai-46.html](../ai-46.html) | The GPUs arrive first |
+| 647 | AI-47 | [ai-47.html](../ai-47.html) | Half the power per image, more power in all? |
+| 648 | AI-48 | [ai-48.html](../ai-48.html) | Drafts go faster. When does the client benefit? |
+| 649 | AI-49 | [ai-49.html](../ai-49.html) | The draft is automated. The signature is not. |
+| 650 | AI-50 | [ai-50.html](../ai-50.html) | Who gets the hour that AI saves? |

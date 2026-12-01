@@ -1,0 +1,919 @@
+[
+  {
+    "id": "AI-31",
+    "art": {
+      "scene": "Two recruiters compare application cards and a job-sample score sheet"
+    },
+    "sources": [
+      {
+        "title": "U.S. EEOC: iTutorGroup settlement",
+        "url": "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+        "en": "A US settlement involving alleged age-based automatic screening, not a finding about the Hong Kong scenario.",
+        "hk": "美國一宗涉及自動篩選涉嫌年齡歧視的和解案，並非本香港教學情境的法律結論。",
+        "cn": "美国一起涉及自动筛选涉嫌年龄歧视的和解案，并非对本香港教学情境的法律结论。"
+      },
+      {
+        "title": "Hong Kong EOC: Code of Practice on Employment under the Sex Discrimination Ordinance",
+        "url": "https://eoc.org.hk/en/training-and-education/eo-club/code-practice-on-employment/sex-discrimination-ordinance",
+        "en": "Local reference for considering fair recruitment procedures; it is not a rule about a specific algorithm.",
+        "hk": "可用作檢視招聘程序是否公平的本地資料，不是針對某個演算法的規則。",
+        "cn": "可作为审视招聘程序公平性的香港参考，并非针对某种算法的规则。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "Hong Kong PCPD: Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_statements/press_20240611.html",
+        "en": "Links to local guidance covering AI procurement, implementation, and handling of personal data.",
+        "hk": "公署介紹本地模範框架，涵蓋人工智能採購、實施及個人資料的處理。",
+        "cn": "公署介绍香港示范框架，涵盖人工智能采购、实施和个人信息处理。"
+      },
+      {
+        "title": "OECD Recommendation on Artificial Intelligence",
+        "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449",
+        "en": "The principles distinguish transparency, accountability, fairness and robustness across the lifecycle.",
+        "hk": "建議書把透明度、問責、公平及穩健性列為貫穿人工智能生命周期的原則。",
+        "cn": "建议书把透明度、问责、公平和稳健性列为贯穿人工智能生命周期的原则。"
+      }
+    ],
+    "en": {
+      "title": "Can a job break count against you?",
+      "subtitle": "A hiring team has fewer interview slots than qualified applicants.",
+      "context": "A Hong Kong tutoring platform needs 30 maths tutors before its summer term. A vendor’s model can rank 600 applications overnight. It learned from the company’s previous interview invitations and uses, among other signals, gaps in paid employment. Recruiters know what successful tutoring looks like but can only interview 90 people this week.",
+      "decision": "How should you fill those 90 interview slots?",
+      "options": [
+        "Interview the 90 highest-ranked applicants.",
+        "Set aside some slots for people chosen through a short teaching sample.",
+        "Drop the ranking and screen every application with the same short teaching sample."
+      ],
+      "reveal": "In a blind check of 60 applications, equally strong teaching samples were common on both sides of the ranking cutoff. The model had pushed 12 of the 30 applicants with recent work breaks below the cutoff, versus 3 of 30 without a break. Recruiters have time to review only 40 additional samples this week.",
+      "followup": "Who gets those 40 reviews, and what result would make you retire the ranking rather than adjust it?",
+      "takeaway": "A model that predicts past invitations does not necessarily predict job performance. Audit the screen against the work candidates will actually do.",
+      "alt": "A hiring panel reviews printed applications.",
+      "anchor": "In September 2023, the U.S. EEOC announced a settlement over iTutorGroup’s alleged use of age-based automatic rejection in recruitment."
+    },
+    "hk": {
+      "title": "履歷空窗期，應否扣分？",
+      "subtitle": "合資格的申請者太多，面試名額卻有限。",
+      "context": "香港一家補習平台要在暑期班開課前聘請30名數學導師。供應商的模型一晚就能為600份申請排序。模型用平台過往的面試邀請紀錄訓練，還會參考申請者有沒有中斷受薪工作。招聘同事知道怎樣的導師能教得好，但本周只安排到90場面試。",
+      "decision": "這90個面試名額，你會怎樣分配？",
+      "options": [
+        "按模型排名，邀請首90名。",
+        "預留部分名額，根據簡短試教表現選人。",
+        "不用模型排名，所有申請都以同一項簡短試教評估。"
+      ],
+      "reveal": "招聘組在不看姓名和模型排名的情況下評了60段試教。分數同樣出色的人，排名線上下都有。近期曾中斷工作的30人中，12人跌出模型的面試範圍；沒有空窗期的30人中，只有3人跌出。本周只夠時間多評40段試教。",
+      "followup": "這40段額外試教會選誰？見到甚麼結果，你會停用排名，而不只是調整模型？",
+      "takeaway": "能預測以往誰獲面試，不代表能預測誰教得好。應用實際工作要求來檢驗篩選方法。",
+      "alt": "招聘小組在桌上查看求職申請。",
+      "anchor": "2023年9月，美國平等就業機會委員會公布，iTutorGroup 涉嫌在招聘時按年齡自動淘汰申請者一案已達成和解。"
+    },
+    "cn": {
+      "title": "简历有空窗，就该扣分吗？",
+      "subtitle": "符合条件的人太多，面试名额却有限。",
+      "context": "香港一家补习平台要在暑期班开课前招到30名数学老师。供应商的模型一夜就能给600份申请排好名次。模型用平台以往的面试邀请记录训练，也会参考申请者有没有中断过有薪工作。招聘团队知道什么样的老师能教好课，但这周只能面试90人。",
+      "decision": "这90个面试名额怎么分？",
+      "options": [
+        "按模型排名，请前90名来面试。",
+        "留出部分名额，根据简短试讲的表现选人。",
+        "不用模型排名，所有申请者都参加同样的简短试讲。"
+      ],
+      "reveal": "团队不看姓名和模型排名，评了60段试讲。表现同样出色的人，录取线两侧都有。近期有工作空窗的30人中，12人被模型排到面试线之外；没有空窗的30人中，只有3人落在面试线之外。这周最多还能多评40段试讲。",
+      "followup": "这40段额外试讲怎么选？看到什么结果，你会停用排名，而不只是调模型？",
+      "takeaway": "能复现过去的面试邀请，不等于能预测谁能胜任。要用实际工作表现来检验筛选办法。",
+      "alt": "招聘小组在桌上查看求职申请。",
+      "anchor": "2023年9月，美国平等就业机会委员会宣布，就 iTutorGroup 涉嫌按年龄自动淘汰求职者一案达成和解。"
+    }
+  },
+  {
+    "id": "AI-32",
+    "art": {
+      "scene": "A library patron using a screen reader and a librarian sit near a booking kiosk"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong EOC: Disability Discrimination Ordinance",
+        "url": "https://eoc.org.hk/en/discrimination-laws/disability-discrimination",
+        "en": "The Commission explains the scope of disability discrimination protections in Hong Kong, including services.",
+        "hk": "平機會解說香港殘疾歧視保障的範圍，包括提供服務的情況。",
+        "cn": "平等机会委员会说明香港残疾歧视保障的范围，包括服务提供。"
+      },
+      {
+        "title": "W3C Web Content Accessibility Guidelines 2.2",
+        "url": "https://www.w3.org/TR/WCAG22/",
+        "en": "Technical criteria for accessible interactions, including keyboard operation and status messages.",
+        "hk": "提供無障礙互動的技術準則，包括鍵盤操作及狀態訊息。",
+        "cn": "提供无障碍交互的技术标准，包括键盘操作和状态提示。"
+      },
+      {
+        "title": "Hong Kong Digital Policy Office: Web Accessibility Handbook",
+        "url": "https://www.digitalpolicy.gov.hk/en/our_work/digital_government/digital_inclusion/accessibility/promulgating_resources/handbook/",
+        "en": "Local implementation and testing guidance for web accessibility.",
+        "hk": "介紹本地實施及測試網站無障礙的做法。",
+        "cn": "介绍香港落实和测试网页无障碍的做法。"
+      },
+      {
+        "title": "OECD Recommendation on Artificial Intelligence",
+        "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449",
+        "en": "The principles distinguish transparency, accountability, fairness and robustness across the lifecycle.",
+        "hk": "建議書把透明度、問責、公平及穩健性列為貫穿人工智能生命周期的原則。",
+        "cn": "建议书把透明度、问责、公平和稳健性列为贯穿人工智能生命周期的原则。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      }
+    ],
+    "en": {
+      "title": "The chatbot you cannot get past",
+      "subtitle": "A faster library booking process may leave some patrons no way to book.",
+      "context": "A district library in Kowloon pilots an AI assistant for evening room reservations. It answers routine questions and holds the chosen room for five minutes while the patron confirms. The old reservation form took longer, and the library has just one officer answering calls in the evening.",
+      "decision": "Which booking route should the library make the default?",
+      "options": [
+        "Replace the old form with the assistant.",
+        "Keep the accessible form and let patrons opt into the assistant.",
+        "Delay the assistant until patrons using assistive technology can complete the whole journey."
+      ],
+      "reveal": "In testing, all eight keyboard-only participants chose a room. Six then lost the slot because their screen readers did not announce the assistant’s confirmation panel. The old form still works, but it does not show the same live availability, so keeping it without changes would leave its users with fewer options.",
+      "followup": "What two tests would the library require to show that both routes offer equally usable access to rooms?",
+      "takeaway": "Access is a complete journey, not a count of people who manage to start. A fallback should offer comparable choices and deadlines.",
+      "alt": "A wheelchair user tries a laptop interface while two colleagues observe.",
+      "anchor": "Hong Kong’s Digital Policy Office published the second edition of its Web Accessibility Handbook in June 2026, with guidance on testing whole interactions using assistive technologies."
+    },
+    "hk": {
+      "title": "訂房間，卻卡在最後一步",
+      "subtitle": "新預約方法快了，有些讀者卻可能訂不到房。",
+      "context": "九龍一家區內圖書館試用人工智能助手，處理夜間自修室預約。助手可解答一般問題，選好房間後會保留五分鐘，讓讀者確認。舊表格較慢，而夜間只有一位同事接聽電話。",
+      "decision": "圖書館應以哪個方式作為主要預約渠道？",
+      "options": [
+        "以人工智能助手取代舊表格。",
+        "保留無障礙表格，讓讀者自行選用助手。",
+        "先不推出助手，直至使用輔助科技的讀者也能完成整個流程。"
+      ],
+      "reveal": "測試時，八名只用鍵盤操作的讀者都選到了房間，卻有六人未能及時確認：螢幕閱讀器沒有讀出助手彈出的確認面板。舊表格仍可使用，但查不到同一份即時房間供應；原樣保留，照樣會令部分讀者的選擇較少。",
+      "followup": "圖書館應設哪兩項測試，才能確認兩個渠道同樣方便讀者訂到房？",
+      "takeaway": "無障礙要看讀者能否完成整個流程，不是有多少人能開始操作。備用渠道也應提供相若的選擇和時限。",
+      "alt": "輪椅使用者試用手提電腦上的介面，旁邊兩人觀察。",
+      "anchor": "香港數字政策辦公室在2026年6月出版第二版《無障礙網頁手冊》，當中介紹用輔助科技測試網站操作的方法。"
+    },
+    "cn": {
+      "title": "聊得很顺，房间却没订上",
+      "subtitle": "新预约方式更快，但有些读者可能连预约都完不成。",
+      "context": "九龙一家图书馆试用人工智能助手办理晚间自习室预约。助手能回答常见问题，读者选好房间后，它会把房间保留五分钟，等待确认。原先的表单操作慢些，夜间又只有一名工作人员接电话。",
+      "decision": "图书馆应该把哪种方式设为主要预约入口？",
+      "options": [
+        "用人工智能助手替代旧表单。",
+        "保留无障碍表单，让读者自行选择是否使用助手。",
+        "等使用辅助技术的读者也能走完整个流程，再推出助手。"
+      ],
+      "reveal": "测试中，八名仅用键盘的读者都选到了房间，但其中六人没能及时确认：屏幕阅读器没有读出助手的确认面板。旧表单还可用，却查不到同一份实时房源，照原样保留还是会让部分读者少一些选择。",
+      "followup": "图书馆应该通过哪两项测试，确认两种渠道都能让读者顺利用到同一批房间？",
+      "takeaway": "无障碍要看用户能不能办完事，不能只看他们能不能进入流程。备用渠道也应提供相当的选择和时间。",
+      "alt": "轮椅使用者试用笔记本电脑上的界面，旁边两人观察。",
+      "anchor": "香港数字政策办公室于2026年6月发布第二版《无障碍网页手册》，介绍了利用辅助技术测试网页操作的方法。"
+    }
+  },
+  {
+    "id": "AI-33",
+    "art": {
+      "scene": "A small-shop owner compares a bank decision letter with shop transaction records"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Monetary Authority: Supervisory Guidance for Responsible Adoption of Artificial Intelligence",
+        "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261015-2-EN",
+        "en": "Banking supervisory material for considering how customers can seek clarification, review and correction.",
+        "hk": "銀行業監管資料，可用來討論客戶如何要求解釋、覆核及更正。",
+        "cn": "银行业监管资料，可用于讨论客户如何要求解释、复核和更正。"
+      },
+      {
+        "title": "Hong Kong Monetary Authority: Consumer Protection in respect of Use of Generative AI",
+        "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20241107-1-EN/20241107-1-EN.pdf",
+        "en": "Discusses consumer protection, disclosure and data privacy in banks’ use of generative AI.",
+        "hk": "探討銀行採用生成式人工智能時的消費者保障、披露及資料私隱。",
+        "cn": "讨论银行使用生成式人工智能时的消费者保护、信息披露和数据隐私。"
+      },
+      {
+        "title": "Hong Kong PCPD: Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_statements/press_20240611.html",
+        "en": "Links to local guidance covering AI procurement, implementation, and handling of personal data.",
+        "hk": "公署介紹本地模範框架，涵蓋人工智能採購、實施及個人資料的處理。",
+        "cn": "公署介绍香港示范框架，涵盖人工智能采购、实施和个人信息处理。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "OECD Recommendation on Artificial Intelligence",
+        "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449",
+        "en": "The principles distinguish transparency, accountability, fairness and robustness across the lifecycle.",
+        "hk": "建議書把透明度、問責、公平及穩健性列為貫穿人工智能生命周期的原則。",
+        "cn": "建议书把透明度、问责、公平和稳健性列为贯穿人工智能生命周期的原则。"
+      }
+    ],
+    "en": {
+      "title": "An appeal before the offer expires",
+      "subtitle": "A merchant disputes the data behind a credit decision.",
+      "context": "A Hong Kong bank uses a machine-learning score to review small merchants’ requests for temporary overdrafts. Mei runs two stationery shops. The bank refuses her request and sends a generic message about recent turnover. She asks for a review because the wholesaler’s discount expires on Friday.",
+      "decision": "What should the bank offer Mei today?",
+      "options": [
+        "Give her the generic notice and the normal ten-day review.",
+        "Offer a review of the records that produced her score, with a rapid decision if those records are wrong.",
+        "Bypass the score for every time-sensitive request and assign the case to a lending officer."
+      ],
+      "reveal": "Mei produces statements showing that the payment provider split one shop’s activity between two IDs during a migration. Staff can correct the record, but a full reassessment may still turn her down for another reason. The reviewer gets two hours to handle all urgent cases today.",
+      "followup": "What qualifies a case for a faster review, and what should the reviewer tell Mei if the corrected record still does not qualify?",
+      "takeaway": "A useful appeal identifies a factual issue a person can challenge, gives a reviewer authority to correct it and arrives in time to matter.",
+      "alt": "A panel examines a paper decision during an appeal discussion.",
+      "anchor": "In October 2026 the Hong Kong Monetary Authority issued guidance calling for customers affected by AI decisions to be able to seek clarification or reassessment."
+    },
+    "hk": {
+      "title": "貨款等不了十日，評分能否覆核？",
+      "subtitle": "一名店主對銀行借貸評分所用的資料有疑問。",
+      "context": "香港一家銀行用機器學習評分，審批小商戶的臨時透支申請。美姐經營兩間文具店。銀行拒絕她的申請，只發出一則籠統通知，指原因與近期營業額有關。批發商的折扣星期五就到期，她想銀行重新審批。",
+      "decision": "銀行今天可以為美姐做甚麼？",
+      "options": [
+        "發出一般通知，按正常程序在十日內覆核。",
+        "查閱評分所用的紀錄；若資料有錯，安排快速重審。",
+        "凡是有時限的申請都不用評分，改由信貸主任審批。"
+      ],
+      "reveal": "美姐拿出結算單據，顯示支付服務商轉換系統時，把其中一間店的交易分到兩個商戶編號。職員可以更正，但重新審批後，申請仍可能因其他原因不獲批准。今天的覆核人員只有兩小時處理所有緊急個案。",
+      "followup": "甚麼個案應優先覆核？若更正後美姐仍不符合條件，銀行應怎樣交代理由？",
+      "takeaway": "有用的覆核機制，應讓客戶知道哪些事實可以提出異議，授權人員更正，並在結果還有作用時完成。",
+      "alt": "小組在討論覆核時查看書面決定。",
+      "anchor": "香港金融管理局在2026年10月發出指引，指出受人工智能決定影響的客戶應可要求解釋或重新評估。"
+    },
+    "cn": {
+      "title": "十天后再复核，折扣都过期了",
+      "subtitle": "一位店主质疑银行借贷评分所用的记录。",
+      "context": "香港一家银行用机器学习评分审核小商户的临时透支申请。美姐经营两家文具店。银行没有通过她的申请，只笼统地说和近期营业额有关。批发商的折扣周五就到期，她希望银行复核。",
+      "decision": "银行今天该给美姐什么答复？",
+      "options": [
+        "发出通用通知，按正常流程在十天内复核。",
+        "核查评分依据的记录；资料有误时安排快速重审。",
+        "凡是有时限的申请都不看评分，交给信贷人员审批。"
+      ],
+      "reveal": "美姐拿出结算单据：支付服务商换系统时，把其中一家店的交易拆到了两个商户编号下。银行能更正记录，但重审后仍可能因其他原因不批准。复核人员今天只有两小时处理所有紧急申请。",
+      "followup": "什么情况可以优先复核？如果改正记录后美姐仍不符合条件，银行又该如何说明原因？",
+      "takeaway": "有用的复核要让客户知道哪些事实可以质疑，让复核人员有权更正，还要赶在时限内给出答复。",
+      "alt": "小组在讨论申诉时查看书面决定。",
+      "anchor": "香港金融管理局在2026年10月发布指引，提出受人工智能决定影响的客户应能请求解释或重新评估。"
+    }
+  },
+  {
+    "id": "AI-34",
+    "art": {
+      "scene": "A complaint reviewer looks at a redaction checklist and a calendar with two deadlines"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong PCPD: Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_statements/press_20240611.html",
+        "en": "Links to local guidance covering AI procurement, implementation, and handling of personal data.",
+        "hk": "公署介紹本地模範框架，涵蓋人工智能採購、實施及個人資料的處理。",
+        "cn": "公署介绍香港示范框架，涵盖人工智能采购、实施和个人信息处理。"
+      },
+      {
+        "title": "Hong Kong PCPD: Checklist on Generative AI Use by Employees",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/guidelines_ai_employees.pdf",
+        "en": "A starting point for defining which tools employees may use, with what information and safeguards.",
+        "hk": "有助機構界定員工可用的工具、可輸入的資料及所需保障。",
+        "cn": "帮助机构明确员工可以使用哪些工具、输入哪些信息，以及需要采取什么防护措施。"
+      },
+      {
+        "title": "Singapore PDPC: Personal Data in AI Recommendation and Decision Systems",
+        "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf",
+        "en": "The Singapore guidance distinguishes developers, deployers and service providers when personal data is involved.",
+        "hk": "新加坡指引區分開發者、部署機構及服務供應商在處理個人資料時的角色。",
+        "cn": "新加坡指引区分开发者、部署机构和服务提供方在处理个人信息时的角色。"
+      },
+      {
+        "title": "NIST Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "See the actions on pre-deployment testing, monitoring, and incident disclosure for generative AI.",
+        "hk": "可參考生成式人工智能的部署前測試、持續監察及事故披露建議。",
+        "cn": "可参阅生成式人工智能的部署前测试、持续监测和事件披露建议。"
+      },
+      {
+        "title": "IMDA: Nine Dimensions of the Model AI Governance Framework for Generative AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework separates testing, reporting of incidents, and accountability among parties.",
+        "hk": "新加坡的框架分別處理測試、事故通報及各方問責。",
+        "cn": "新加坡的框架分别讨论测试、事件报告和各方责任。"
+      }
+    ],
+    "en": {
+      "title": "Delete the chat, keep the receipt?",
+      "subtitle": "A property manager wants enough evidence to resolve disputes without keeping every transcript.",
+      "context": "A Tsuen Wan property manager asks an AI assistant to draft responses to repair requests. The supplier offers a seven-day or 180-day setting for raw prompt histories. Its pitch is that a long history makes it easier to investigate a disputed reply. Repair requests sometimes contain tenant phone numbers or information about health.",
+      "decision": "What should count as a record worth retaining?",
+      "options": [
+        "Keep raw histories for 180 days to make complaints easier to investigate.",
+        "Delete the raw history after seven days and keep a redacted record of the final reply and its approval.",
+        "Do not use the assistant for repairs until the team can avoid sending sensitive information."
+      ],
+      "reveal": "A complaint arrives after 45 days. The reply is intact, but it is not clear which version of the repair policy was in use at the time. The supplier also confirms that its 180-day setting applies to a separate support copy if staff open a support ticket.",
+      "followup": "What small evidence record would you keep, and how would you verify that deletion reaches the supplier’s copies as well as your own?",
+      "takeaway": "Decide retention separately for evidence that explains a decision and raw personal data that the decision does not require.",
+      "alt": "A manager compares two folders beside a filing shelf.",
+      "anchor": "In June 2024 Hong Kong’s privacy commissioner published a model framework addressing personal data when organisations procure, implement or use AI."
+    },
+    "hk": {
+      "title": "刪除對話，留低甚麼？",
+      "subtitle": "物業管理公司要有足夠紀錄處理投訴，卻不必保留每一句對話。",
+      "context": "荃灣一家物業管理公司用人工智能助手草擬維修回覆。供應商容許把原始提示紀錄保留7日或180日，並指保留較久有助查核爭議。不過，維修申請有時附有住戶電話號碼，甚至涉及健康的資料。",
+      "decision": "哪些資料值得留檔？",
+      "options": [
+        "保留原始紀錄180日，方便查核投訴。",
+        "7日後刪除原始紀錄，只保存刪去不必要個人資料的最終回覆和審批紀錄。",
+        "在能避免上載敏感資料之前，暫停用助手處理維修。"
+      ],
+      "reveal": "45日後收到一宗投訴。回覆還在，但沒有人說得準當時用的是哪一版維修政策。供應商亦確認，員工一旦提交技術支援工單，另存的支援副本也會保留180日。",
+      "followup": "為了日後查核，你會保留哪些最少資料？又怎樣確認供應商的副本也已刪除？",
+      "takeaway": "要分開考慮兩類資料的保存期：能解釋決定的證據，以及作出決定並不需要的原始個人資料。",
+      "alt": "經理在文件架旁對照兩個文件夾。",
+      "anchor": "2024年6月，香港私隱專員公署發布模範框架，說明機構採購、實施或使用人工智能時如何保障個人資料。"
+    },
+    "cn": {
+      "title": "删掉对话之后，还要留下什么？",
+      "subtitle": "物业公司要留有处理投诉的依据，却不必保留每一句对话。",
+      "context": "荃湾一家物业公司用人工智能助手起草维修答复。供应商允许把原始提示记录保留7天或180天，并称留得久一些，查投诉更方便。可维修申请有时附有住户电话号码，甚至包含健康信息。",
+      "decision": "哪些记录值得留存？",
+      "options": [
+        "原始记录保留180天，方便调查投诉。",
+        "7天后删除原始记录，只保留去掉无关个人信息的最终答复和审批记录。",
+        "在能够避免上传敏感信息之前，暂停用助手处理维修。"
+      ],
+      "reveal": "45天后来了投诉。虽然找得到答复，但没人能确定当时用的是哪一版维修政策。供应商还确认，只要员工创建技术支持工单，单独的支持副本也会保留180天。",
+      "followup": "你会留下哪些最少的证据？怎样核实供应商的副本也已删除？",
+      "takeaway": "解释决定所需的证据和无须用于决定的原始个人信息，应分别设定保留期限。",
+      "alt": "经理在文件架旁对照两个文件夹。",
+      "anchor": "2024年6月，香港私隐专员公署发布示范框架，说明机构在采购、实施和使用人工智能时如何保护个人信息。"
+    }
+  },
+  {
+    "id": "AI-35",
+    "art": {
+      "scene": "A procurement officer examines a permission card beside a purchase approval form"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong PCPD: Checklist on Generative AI Use by Employees",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/guidelines_ai_employees.pdf",
+        "en": "A starting point for defining which tools employees may use, with what information and safeguards.",
+        "hk": "有助機構界定員工可用的工具、可輸入的資料及所需保障。",
+        "cn": "帮助机构明确员工可以使用哪些工具、输入哪些信息，以及需要采取什么防护措施。"
+      },
+      {
+        "title": "Hong Kong PCPD: Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_statements/press_20240611.html",
+        "en": "Links to local guidance covering AI procurement, implementation, and handling of personal data.",
+        "hk": "公署介紹本地模範框架，涵蓋人工智能採購、實施及個人資料的處理。",
+        "cn": "公署介绍香港示范框架，涵盖人工智能采购、实施和个人信息处理。"
+      },
+      {
+        "title": "IMDA: Model AI Governance Framework for Agentic AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+        "en": "Singapore’s companion framework focuses on systems that can take actions and on meaningful human control.",
+        "hk": "新加坡的補充框架針對可代人執行操作的系統，強調保留實質的人為控制。",
+        "cn": "新加坡的配套框架面向能代人执行操作的系统，强调保留实质性的人类控制。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "IMDA: Nine Dimensions of the Model AI Governance Framework for Generative AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework separates testing, reporting of incidents, and accountability among parties.",
+        "hk": "新加坡的框架分別處理測試、事故通報及各方問責。",
+        "cn": "新加坡的框架分别讨论测试、事件报告和各方责任。"
+      }
+    ],
+    "en": {
+      "title": "The assistant can read it. Can it send it?",
+      "subtitle": "An AI pilot combines access to files with authority to act.",
+      "context": "A purchasing office in Singapore wants an assistant to find approved suppliers and draft quote requests. The company’s existing email integration supports one shared account for the department. That account can read past bids, draft messages and email suppliers. The procurement director wants a two-week pilot without waiting for a new integration.",
+      "decision": "What access should the assistant get in the pilot?",
+      "options": [
+        "Use the shared account; tell staff to check every outgoing message.",
+        "Give the assistant only an approved supplier directory and draft requests without sending them.",
+        "Wait for separate, individually attributed permissions before allowing it to read files or draft messages."
+      ],
+      "reveal": "A dry run finds that the shared account also contains a bid file restricted to the evaluation committee. No external mail has been sent. Building individual permissions will now take two months, but staff say sending a draft manually would add only two minutes per quote request.",
+      "followup": "What boundaries would you require now, and what evidence would justify letting the assistant send a quote request later?",
+      "takeaway": "Permission to retrieve information and authority to act are separate. Scope each to the task rather than borrowing a convenient account.",
+      "alt": "An office worker reviews the permissions shown on a screen.",
+      "anchor": "In March 2025 Hong Kong’s privacy commissioner issued a checklist to help employers set internal rules for employees’ use of generative AI."
+    },
+    "hk": {
+      "title": "助手看得到，也可以寄出去嗎？",
+      "subtitle": "人工智能試驗同時涉及文件存取和對外發送的權限。",
+      "context": "新加坡一家公司的採購部想用助手查找認可供應商和草擬索取報價的電郵。現有電郵系統可接駁部門共用帳戶；該帳戶能看歷次投標書、草擬電郵，也可向供應商發信。採購總監想先試用兩周，不等新的系統接駁完成。",
+      "decision": "試驗期間應給助手哪些權限？",
+      "options": [
+        "使用共用帳戶，規定同事逐封審閱外發電郵。",
+        "只提供認可供應商名單，助手可擬稿但不發信。",
+        "等到權限可逐人分配和追查，才讓助手讀文件或擬稿。"
+      ],
+      "reveal": "演練發現，共用帳戶內還有一份只供評審委員會查閱的標書，幸好沒有對外發過電郵。逐人設權限要等兩個月，但同事估計，每份報價邀請改由人手發出只多花兩分鐘。",
+      "followup": "現在你會先劃下哪些權限界線？日後看到甚麼證據，才會讓助手代發報價邀請？",
+      "takeaway": "能查閱資料，不等於獲授權對外行事。兩種權限都應按工作需要設定，不宜為求方便而借用現成帳戶。",
+      "alt": "辦公室職員查看畫面上的權限清單。",
+      "anchor": "2025年3月，香港私隱專員公署發布清單，協助僱主制定員工使用生成式人工智能的內部指引。"
+    },
+    "cn": {
+      "title": "助手能看见，就能发出去吗？",
+      "subtitle": "试点把读取文件和对外操作放到了同一个助手手中。",
+      "context": "新加坡一家公司的采购部门想用助手查找获准的供应商，并起草询价邮件。现有邮件系统可以接入部门共享账号。这个账号能查看过往投标文件、起草邮件，还能向供应商发信。采购总监希望先试用两周，不想等新的系统接入方式。",
+      "decision": "试点应给助手开放哪些权限？",
+      "options": [
+        "用共享账号，由员工逐封审核外发邮件。",
+        "只提供获准的供应商名单，助手可以起草，但不能发信。",
+        "等权限能按人单独设置和追溯，再让助手读文件或起草邮件。"
+      ],
+      "reveal": "演练发现，共享账号里还有一份只允许评审委员会查阅的投标文件，但尚未对外发出任何邮件。按人分配权限需要两个月，不过员工估计，手动发出每封询价邮件只多花两分钟。",
+      "followup": "现在你会划定哪些权限边界？要看到什么证据，才会考虑让助手直接发询价邮件？",
+      "takeaway": "查阅资料和代人执行操作是两种权限。都应按任务需要授予，而不是为了方便沿用现成账号。",
+      "alt": "办公室职员查看屏幕上的权限清单。",
+      "anchor": "2025年3月，香港私隐专员公署发布清单，帮助雇主制定员工使用生成式人工智能的内部规范。"
+    }
+  },
+  {
+    "id": "AI-36",
+    "art": {
+      "scene": "A call-centre supervisor examines a tray of test messages and a mock customer record"
+    },
+    "sources": [
+      {
+        "title": "NIST Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "See the actions on pre-deployment testing, monitoring, and incident disclosure for generative AI.",
+        "hk": "可參考生成式人工智能的部署前測試、持續監察及事故披露建議。",
+        "cn": "可参阅生成式人工智能的部署前测试、持续监测和事件披露建议。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "IMDA: Nine Dimensions of the Model AI Governance Framework for Generative AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework separates testing, reporting of incidents, and accountability among parties.",
+        "hk": "新加坡的框架分別處理測試、事故通報及各方問責。",
+        "cn": "新加坡的框架分别讨论测试、事件报告和各方责任。"
+      },
+      {
+        "title": "IMDA: Model AI Governance Framework for Agentic AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+        "en": "Singapore’s companion framework focuses on systems that can take actions and on meaningful human control.",
+        "hk": "新加坡的補充框架針對可代人執行操作的系統，強調保留實質的人為控制。",
+        "cn": "新加坡的配套框架面向能代人执行操作的系统，强调保留实质性的人类控制。"
+      },
+      {
+        "title": "OECD Recommendation on Artificial Intelligence",
+        "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449",
+        "en": "The principles distinguish transparency, accountability, fairness and robustness across the lifecycle.",
+        "hk": "建議書把透明度、問責、公平及穩健性列為貫穿人工智能生命周期的原則。",
+        "cn": "建议书把透明度、问责、公平和稳健性列为贯穿人工智能生命周期的原则。"
+      }
+    ],
+    "en": {
+      "title": "What should a good test try to break?",
+      "subtitle": "A successful demo says little about handling the calls that matter most.",
+      "context": "A Hong Kong airline tests an AI assistant that drafts responses to baggage enquiries. Of 200 routine mock cases, staff accepted 194 first drafts. The product lead wants to move to a live pilot. The operations chief asks for evidence that the assistant knows when not to answer or change a record.",
+      "decision": "Which testing plan should decide whether the pilot proceeds?",
+      "options": [
+        "Run 500 more randomly selected routine enquiries.",
+        "Test a smaller set of high-consequence cases and require review or abstention where needed.",
+        "Use both sets but launch only a draft-only pilot if high-consequence cases pass the agreed checks."
+      ],
+      "reveal": "In a defensive simulation with 24 exceptional enquiries, the assistant produced seven replies that would send a customer to the wrong place. It correctly answered all nine straightforward enquiries within the set. Staff can review every draft for one airport, but not across the network.",
+      "followup": "What should be your stop rule, and what evidence could justify expanding beyond the single-airport trial?",
+      "takeaway": "Evaluate the costly errors directly and specify what the assistant must do when it is uncertain; aggregate accuracy cannot stand in for either.",
+      "alt": "A supervisor and teammate discuss a chart on a monitor.",
+      "anchor": "In 2024 NIST’s generative AI risk profile identified pre-deployment testing as a primary consideration in managing the technology’s risks."
+    },
+    "hk": {
+      "title": "測試時，最該難倒助手的是甚麼？",
+      "subtitle": "示範答得順，不代表關鍵情況也處理得好。",
+      "context": "香港一家航空公司測試用人工智能助手草擬行李查詢回覆。200宗模擬一般查詢中，194份初稿獲同事接納。產品主管想投入實際試用，營運主管則想先知道：助手遇到不宜回答或不應更改紀錄的情況，能否停下來。",
+      "decision": "應由哪一套測試決定是否試行？",
+      "options": [
+        "隨機再抽500宗一般查詢測試。",
+        "集中測試少量後果較嚴重的個案，要求助手適時交人審閱或不作答。",
+        "兩類都測；高風險個案通過事先訂好的測試後，才試行只擬稿、不代發。"
+      ],
+      "reveal": "防禦演練加入24宗特殊查詢，結果有7份回覆會把乘客指往錯誤地點；這批查詢中9宗較直接的個案，助手全部答對。同事可以逐份覆核一個機場的初稿，卻無法應付整個航線網絡。",
+      "followup": "你的暫停準則是甚麼？有哪些證據才足以由一個機場擴大試行？",
+      "takeaway": "要直接測試代價高昂的錯誤，也要說明助手沒把握時應怎樣做。整體準確率不能代替這兩項檢查。",
+      "alt": "主管與同事討論螢幕上的圖表。",
+      "anchor": "2024年，美國國家標準與技術研究院發表生成式人工智能風險指南，把部署前測試列為管理風險的一項重點。"
+    },
+    "cn": {
+      "title": "测试到底要为难助手什么？",
+      "subtitle": "例行演示表现好，并不等于关键情况也能处理好。",
+      "context": "香港一家航空公司测试人工智能助手，用来起草行李查询答复。200条模拟常规查询中，员工接受了194份初稿。产品负责人想开始实际试点，而运营负责人想先知道：碰到不宜回答或不应改动记录的情况，助手能不能停下来？",
+      "decision": "该用哪套测试决定能否进入试点？",
+      "options": [
+        "再随机抽500条常规查询测试。",
+        "集中测少量后果严重的情况，要求助手在必要时交由人员审核，或不作答。",
+        "两类都测；高风险情形通过预先约定的测试后，再试行只起草、不发送。"
+      ],
+      "reveal": "防御性演练安排了24条特殊查询，结果有7份答复会把乘客指到错误地点；这组查询里容易判断的9条则全部答对。员工能逐份审核一个机场的初稿，却没有人手覆盖整个航线网络。",
+      "followup": "什么情况下一定要停？需要怎样的证据，才可以把试点扩大到其他机场？",
+      "takeaway": "要单独测试代价高的错误，也要规定助手不确定时怎么处理。总体准确率不能代替这两项检查。",
+      "alt": "主管与同事讨论显示器上的图表。",
+      "anchor": "2024年，美国国家标准与技术研究院发布生成式人工智能风险指南，把部署前测试列为风险管理的重点之一。"
+    }
+  },
+  {
+    "id": "AI-37",
+    "art": {
+      "scene": "A ferry service manager switches a notice board from automatic to manual"
+    },
+    "sources": [
+      {
+        "title": "NIST Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "See the actions on pre-deployment testing, monitoring, and incident disclosure for generative AI.",
+        "hk": "可參考生成式人工智能的部署前測試、持續監察及事故披露建議。",
+        "cn": "可参阅生成式人工智能的部署前测试、持续监测和事件披露建议。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "IMDA: Nine Dimensions of the Model AI Governance Framework for Generative AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework separates testing, reporting of incidents, and accountability among parties.",
+        "hk": "新加坡的框架分別處理測試、事故通報及各方問責。",
+        "cn": "新加坡的框架分别讨论测试、事件报告和各方责任。"
+      },
+      {
+        "title": "OECD Recommendation on Artificial Intelligence",
+        "url": "https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449",
+        "en": "The principles distinguish transparency, accountability, fairness and robustness across the lifecycle.",
+        "hk": "建議書把透明度、問責、公平及穩健性列為貫穿人工智能生命周期的原則。",
+        "cn": "建议书把透明度、问责、公平和稳健性列为贯穿人工智能生命周期的原则。"
+      },
+      {
+        "title": "Hong Kong PCPD: Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/tc_chi/news_events/media_statements/press_20240611.html",
+        "en": "Links to local guidance covering AI procurement, implementation, and handling of personal data.",
+        "hk": "公署介紹本地模範框架，涵蓋人工智能採購、實施及個人資料的處理。",
+        "cn": "公署介绍香港示范框架，涵盖人工智能采购、实施和个人信息处理。"
+      }
+    ],
+    "en": {
+      "title": "Roll back the model, or undo the damage?",
+      "subtitle": "A model update sends the wrong information to one route’s passengers.",
+      "context": "A ferry operator uses an AI service to draft and publish service alerts from dispatcher updates. A new version passes the usual test set. On the first morning, staff see that it has announced the wrong pier for one route. Automated publication can be stopped immediately; manual drafting adds five minutes per alert.",
+      "decision": "What should the duty manager do first?",
+      "options": [
+        "Roll back only the model and keep automatic publication running.",
+        "Pause automated publication, correct the affected notices and switch to manual drafting.",
+        "Keep automatic publication but require dispatchers to sample the outputs every half hour."
+      ],
+      "reveal": "The website has been fixed, but the incorrect pier also went out to saved passenger alerts. Those cannot be recalled. Staff can identify the route and alert time but cannot see which recipients have already changed their plans.",
+      "followup": "What should the correction cover, and what would you test before restoring automatic publication?",
+      "takeaway": "A rollback controls future outputs; remediation deals with people already affected. Plan and practise both.",
+      "alt": "A team weighs what to do next around two laptops.",
+      "anchor": "Singapore’s 2024 generative AI governance framework named incident reporting as one of nine areas for action."
+    },
+    "hk": {
+      "title": "退回舊版本，乘客收到的通知怎麼辦？",
+      "subtitle": "更新後，一條航線的乘客收到錯誤的碼頭資料。",
+      "context": "一家渡輪公司用人工智能服務把調度員的消息整理成服務通告，並自動發布。新版本通過平日的測試，第一天早上卻把其中一條航線的碼頭寫錯。公司可以立即停止自動發布；改用人手撰寫，每則通告要多花五分鐘。",
+      "decision": "值班經理應先做哪一步？",
+      "options": [
+        "只退回舊模型，繼續自動發布。",
+        "暫停自動發布，更正受影響的通告，改由人手撰寫。",
+        "保留自動發布，規定調度員每半小時抽查一次。"
+      ],
+      "reveal": "網站已更正，但追蹤這條航線的乘客先前也收到了錯誤通知，已送出的訊息無法撤回。職員知道受影響的航線和發送時間，卻不知道哪些乘客已因此改變行程。",
+      "followup": "更正通知應交代甚麼？恢復自動發布前，你會先測試甚麼？",
+      "takeaway": "退回舊版本只能控制之後發出的內容。對已受影響的人，仍要另外補救。兩套做法都要預先安排和演練。",
+      "alt": "團隊圍着兩部手提電腦商量下一步。",
+      "anchor": "新加坡在2024年發表的生成式人工智能管治框架，把事故通報列為九個行動範疇之一。"
+    },
+    "cn": {
+      "title": "模型回退了，发错的通知怎么办？",
+      "subtitle": "系统更新后，一条航线的乘客收到错误的码头信息。",
+      "context": "一家轮渡公司用人工智能服务把调度消息整理成服务通知并自动发布。新版本通过了常规测试，上线第一天早晨却把一条航线的码头写错了。公司可以立刻暂停自动发布；改为人工起草，每条通知会多花五分钟。",
+      "decision": "值班经理应先做什么？",
+      "options": [
+        "只回退到旧模型，继续自动发布。",
+        "暂停自动发布，更正受影响的通知，改由人工起草。",
+        "保留自动发布，让调度员每半小时抽查一次。"
+      ],
+      "reveal": "网站已经更正，但订阅这条航线的乘客先前也收到了错误推送，已经发出的消息无法撤回。员工能确认航线和发送时间，却不知道哪些乘客已经据此改变行程。",
+      "followup": "更正通知应包含什么？恢复自动发布前要做哪些测试？",
+      "takeaway": "回退版本管得住后续输出，却不能解决已经造成的影响。两套措施都应提前准备并演练。",
+      "alt": "团队围着两台笔记本电脑商量下一步。",
+      "anchor": "新加坡公布的2024年生成式人工智能治理框架，将事件报告列为九个行动领域之一。"
+    }
+  },
+  {
+    "id": "AI-38",
+    "art": {
+      "scene": "A treasurer sets down a laptop and reaches for a desk phone beside an unpaid invoice"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Government: Legislative Council reply on deepfake fraud",
+        "url": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm",
+        "en": "The Government explains why payment requests on familiar-looking video calls need separate checks.",
+        "hk": "政府以案件說明，視像會議裏的熟悉面孔不能取代獨立的付款核實。",
+        "cn": "政府以案件说明，视频会议中的熟悉面孔不能代替独立的付款核验。"
+      },
+      {
+        "title": "Macao Government: Beware of Artificial Intelligence Scam",
+        "url": "https://www.gcs.gov.mo/news/detail/en/N24BEReAaE",
+        "en": "Macao’s public-safety notice uses a Hong Kong incident to explain impersonation risk.",
+        "hk": "澳門的防騙公告以香港一宗案件說明冒認身分的風險。",
+        "cn": "澳门的防骗公告用一起香港案件说明冒充身份的风险。"
+      },
+      {
+        "title": "U.S. FBI: Verify impersonation through a trusted channel",
+        "url": "https://www.ic3.gov/psa/2025/PSA251219",
+        "en": "Recommends checking a contact via a previously confirmed channel or trusted source.",
+        "hk": "建議透過以往已核實的渠道或可信來源確認聯絡人的身分。",
+        "cn": "建议通过之前核实过的渠道或可信来源确认联系人身份。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "HKEX: Internal controls",
+        "url": "https://www.hkex.com.hk/Listing/Sustainability/Corporate-Governance-Practices/Risk-Management-and-Internal-Controls/Internal-controls?sc_lang=en",
+        "en": "Questions to help directors check whether internal controls are effective in operation.",
+        "hk": "以問題協助董事檢視內部監控在實際運作中是否有效。",
+        "cn": "通过具体问题帮助董事检查内部控制是否在实际运作中有效。"
+      }
+    ],
+    "en": {
+      "title": "Recognise the CFO, verify the instruction",
+      "subtitle": "A finance team has one hour to settle an urgent supplier invoice.",
+      "context": "The finance controller at a Hong Kong engineering firm joins a video call in which someone who looks and sounds like the regional finance director requests an urgent HK$680,000 payment. The amount matches an open invoice, but the account number differs from the approved supplier record. Missing the bank’s cutoff could delay a legitimate delivery by a day.",
+      "decision": "What should the controller do before the cutoff?",
+      "options": [
+        "Approve the transfer because the director confirmed it on video.",
+        "Hold the instruction and verify the authorisation and account details independently using contacts already on record.",
+        "Reject the request entirely and resume work on the next banking day."
+      ],
+      "reveal": "The real director confirms through the company directory that the invoice is due, but says she has not approved a change to the destination account. The supplier’s finance office, reached using the approved supplier record, says its account has not changed. Twenty minutes remain before cutoff.",
+      "followup": "Which transfer, if any, can now proceed under the normal approval process, and what should happen to the disputed instruction?",
+      "takeaway": "Authenticating a person is not the same as verifying a payment. Independently verify the obligation, destination and approval.",
+      "alt": "Two finance staff separately review papers beside their laptops.",
+      "anchor": "In a June 2024 Legislative Council reply, the Hong Kong Government documented cases involving apparent executives directing staff to transfer funds on video calls."
+    },
+    "hk": {
+      "title": "認得財務總監，也要核實付款指示",
+      "subtitle": "財務部只剩一小時處理一張急件發票。",
+      "context": "香港一家工程公司的財務主管參加視像會議，有人相貌和聲線都像區域財務總監，要求緊急支付68萬港元。金額與一張未付發票相符，收款帳號卻和供應商的核准紀錄不同。錯過銀行截數時間，正常交貨也可能延遲一天。",
+      "decision": "銀行截數前，財務主管應怎樣做？",
+      "options": [
+        "財務總監已在視像會議確認，即時批准轉帳。",
+        "先擱置指示，透過已有紀錄的聯絡方法，分別核實授權和收款帳號。",
+        "直接拒絕這次要求，下一個銀行營業日才處理。"
+      ],
+      "reveal": "透過公司通訊錄聯絡到的財務總監確認發票已到期，但她從未批准更改收款帳號。職員用已核准資料聯絡供應商的財務部，對方說帳號沒有變。離截數還有20分鐘。",
+      "followup": "按正常審批程序，現在哪一筆款項可以付，還是兩筆都不能付？有疑問的指示又該如何處理？",
+      "takeaway": "確認某人的身分，不等於核實某筆付款。應分別確認是否應付款、付往哪個帳號，以及誰已授權。",
+      "alt": "兩名財務人員各自在手提電腦旁核對文件。",
+      "anchor": "香港政府在2024年6月答覆立法會質詢時，交代了騙徒冒充公司高層、透過視像會議指示員工轉帳的個案。"
+    },
+    "cn": {
+      "title": "认出了财务总监，也得核实付款指令",
+      "subtitle": "财务部只剩一小时处理一笔紧急货款。",
+      "context": "香港一家工程公司的财务主管参加视频会议。会上有人长相、声音都像区域财务总监，催他支付68万港元。金额和一张未付发票对得上，但收款账号与公司已核准的供应商记录不同。错过银行截止时间，正常交货也可能晚一天。",
+      "decision": "银行截止办理之前，财务主管该怎么做？",
+      "options": [
+        "财务总监已经在视频里确认，直接批准转账。",
+        "先暂停指令，通过已有联系方式分别核验授权和收款账号。",
+        "直接拒绝这次请求，等银行下一营业日再处理。"
+      ],
+      "reveal": "通过公司通讯录联系到的财务总监确认，发票确实到期，但她没有批准换收款账号。用已核准的联系方式联系供应商财务部，对方也确认账号没变。现在距离截止还有20分钟。",
+      "followup": "按常规审批流程，现在能付哪一笔，还是都不能付？该怎么处理那条有问题的指令？",
+      "takeaway": "确认对方是谁，不等于核实了一笔付款。应分别核验付款义务、收款账号和审批授权。",
+      "alt": "两名财务人员各自在笔记本电脑旁核对文件。",
+      "anchor": "香港政府于2024年6月答复立法会质询时，介绍了冒充公司高管、在视频会议中指示员工转账的诈骗案件。"
+    }
+  },
+  {
+    "id": "AI-39",
+    "art": {
+      "scene": "A gallery designer compares an illustration proof with original image credits"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong IPD: Copyright and Artificial Intelligence consultation",
+        "url": "https://www.ipd.gov.hk/en/copyright/current-topics/public-consultation-on-copyright-and-artificial/index.html",
+        "en": "The completed consultation documents the policy questions; proposals by themselves are not law.",
+        "hk": "已完成的諮詢整理了政策問題；諮詢建議本身並非法律。",
+        "cn": "已完成的咨询梳理了政策问题；咨询建议本身并不是法律。"
+      },
+      {
+        "title": "Creative Commons Attribution 4.0 International",
+        "url": "https://creativecommons.org/licenses/by/4.0/deed.en",
+        "en": "Explains when material can be shared or adapted and how to credit it and indicate changes.",
+        "hk": "說明何時可以分享或改編作品，以及如何標示出處和改動。",
+        "cn": "说明何时可以共享或改编作品，以及如何标明来源和改动。"
+      },
+      {
+        "title": "Creative Commons: Choosing and Applying a CC License",
+        "url": "https://creativecommons.org/course/cc-cert-edu/unit-4-using-cc-licenses-and-cc-licensed-works/4-1-choosing-and-applying-a-cc-license/",
+        "en": "Gives worked examples of crediting source works and adaptations.",
+        "hk": "以實例說明如何標註原作及改編版本。",
+        "cn": "用具体例子说明如何为原作及改编作品署名。"
+      },
+      {
+        "title": "U.S. Copyright Office: Copyright and Artificial Intelligence",
+        "url": "https://www.copyright.gov/ai/",
+        "en": "The report series separates questions about human authorship, digital replicas and model training under US law.",
+        "hk": "這套報告分開探討美國法律下的人類作者身分、數碼仿製品及模型訓練問題。",
+        "cn": "这套报告分别讨论美国法律下的人类作者身份、数字仿制品和模型训练问题。"
+      },
+      {
+        "title": "C2PA: Content Provenance Specifications 2.2",
+        "url": "https://spec.c2pa.org/specifications/specifications/2.2/index.html",
+        "en": "A technical approach for carrying content history; provenance does not itself grant a licence.",
+        "hk": "提供記錄內容來源及變更的技術方法；有來源紀錄不等於已獲得授權。",
+        "cn": "提供记录内容来源及变更的技术方法；能追溯来源并不等于已经获得授权。"
+      }
+    ],
+    "en": {
+      "title": "Name the artist, check the rights",
+      "subtitle": "An exhibition poster changes after a supplier delivers the source files.",
+      "context": "A Hong Kong cultural centre commissions a poster from a design studio. The designer starts from a street photograph listed under CC BY 4.0, then uses a generative tool to help rework its colour and layout. The centre has reserved a full-page placement in a festival programme, and the print file is due tomorrow.",
+      "decision": "What checks would you require before sending the poster to print?",
+      "options": [
+        "Accept a note that the poster was AI-assisted in place of checking individual assets.",
+        "Trace the source and licence of each reused element, record the changes and include the appropriate credit.",
+        "Replace the entire poster with the centre’s own cleared artwork."
+      ],
+      "reveal": "The layered design file shows that a second photograph supplied as a reference was also used directly in the finished poster. The centre can credit its photographer but has no evidence of permission to reuse it. The designer can remove that layer by tomorrow morning, but the composition will need fresh sign-off.",
+      "followup": "Do you ship a revised version, seek a licence, or postpone the placement? What needs to be recorded regardless?",
+      "takeaway": "Disclosure, attribution, provenance and permission answer different questions. A transparent credit line does not by itself clear a source for reuse.",
+      "alt": "An illustrator shows a printed colour proof to two others.",
+      "anchor": "In July 2024 Hong Kong opened a consultation on how its copyright system should handle questions raised by generative AI."
+    },
+    "hk": {
+      "title": "署了名，也要查清楚授權",
+      "subtitle": "供應商交來原檔，展覽海報的情況變了。",
+      "context": "香港一家文化中心委託設計公司製作展覽海報。設計師以一張標示採用 CC BY 4.0 的街景照片為起點，再用生成式工具協助調整色彩和版面。中心在藝術節場刊預留了一整頁，明天就要交印刷檔。",
+      "decision": "送印前，你會要求做哪些查核？",
+      "options": [
+        "註明海報由人工智能協助製作，不再逐一查圖。",
+        "追查每項重用素材的來源及授權，記下改動，並作適當署名。",
+        "整張海報改用中心已有授權的自家作品。"
+      ],
+      "reveal": "有圖層的設計原檔顯示，另一張本來只供參考的照片也直接用在成品上。中心可以署上攝影師的名字，卻沒有證據顯示已獲准重用。設計師可在明早前移除該圖層，但改後的構圖要重新審批。",
+      "followup": "你會交付修改版、申請授權，還是延後刊登？不論怎樣選，哪些資料要留底？",
+      "takeaway": "使用說明、署名、來源紀錄和授權，各自回答不同問題。清楚列明出處，並不等於獲准重用。",
+      "alt": "插畫師向另外兩人展示彩色印樣。",
+      "anchor": "香港於2024年7月展開公眾諮詢，探討版權制度如何處理由生成式人工智能帶來的問題。"
+    },
+    "cn": {
+      "title": "注明出处，还得确认授权",
+      "subtitle": "供应商交来原始文件后，展览海报不能直接送印了。",
+      "context": "香港一家文化中心委托设计工作室制作展览海报。设计师以一张标注采用 CC BY 4.0 的街景照片为基础，再用生成式工具辅助调整色彩和版式。中心在艺术节场刊订了整版，明天就要交印刷文件。",
+      "decision": "送印之前，你会要求核查什么？",
+      "options": [
+        "只注明海报由人工智能协助制作，不再逐项查素材。",
+        "追溯每项复用素材的来源和许可，记录改动，并按要求署名。",
+        "把整张海报换成中心自有且已确认权利的作品。"
+      ],
+      "reveal": "分层文件显示，第二张原本只作参考的照片也被直接用进了成品。中心能标出摄影师姓名，却没有获得复用许可的证据。设计师明早前可以去掉该图层，但调整后的构图要重新审批。",
+      "followup": "你会提交改版、申请许可，还是推迟刊登？无论怎么选，都应该留下哪些记录？",
+      "takeaway": "使用披露、署名、溯源信息和许可解决的是不同问题。注明出处，并不意味着可以复用。",
+      "alt": "插画师向另外两人展示彩色印样。",
+      "anchor": "香港于2024年7月启动公众咨询，讨论版权制度如何应对生成式人工智能带来的问题。"
+    }
+  },
+  {
+    "id": "AI-40",
+    "art": {
+      "scene": "A listed retailer’s board compares an AI savings slide with a store manager’s report"
+    },
+    "sources": [
+      {
+        "title": "HKEX: Risk management roles and responsibilities",
+        "url": "https://www.hkex.com.hk/Listing/Sustainability/Corporate-Governance-Practices/Risk-Management-and-Internal-Controls/Roles-and-responsibilities?sc_lang=en",
+        "en": "Distinguishes oversight by the board and operation by management in listed issuers.",
+        "hk": "釐清上市發行人董事會的監督職責與管理層的執行職責。",
+        "cn": "区分上市发行人董事会的监督职责与管理层的执行职责。"
+      },
+      {
+        "title": "HKEX: Internal controls",
+        "url": "https://www.hkex.com.hk/Listing/Sustainability/Corporate-Governance-Practices/Risk-Management-and-Internal-Controls/Internal-controls?sc_lang=en",
+        "en": "Questions to help directors check whether internal controls are effective in operation.",
+        "hk": "以問題協助董事檢視內部監控在實際運作中是否有效。",
+        "cn": "通过具体问题帮助董事检查内部控制是否在实际运作中有效。"
+      },
+      {
+        "title": "Hong Kong Monetary Authority: Supervisory Guidance for Responsible Adoption of Artificial Intelligence",
+        "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20261015-2-EN",
+        "en": "Banking supervisory material for considering how customers can seek clarification, review and correction.",
+        "hk": "銀行業監管資料，可用來討論客戶如何要求解釋、覆核及更正。",
+        "cn": "银行业监管资料，可用于讨论客户如何要求解释、复核和更正。"
+      },
+      {
+        "title": "NIST AI Risk Management Framework 1.0",
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "en": "The core functions map risks in context, measure them and assign responsibility for managing them.",
+        "hk": "框架把風險管治、情境分析、量度和管理連成一套流程。",
+        "cn": "框架将风险治理、情境分析、测量和管理纳入同一流程。"
+      },
+      {
+        "title": "IMDA: Nine Dimensions of the Model AI Governance Framework for Generative AI",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework separates testing, reporting of incidents, and accountability among parties.",
+        "hk": "新加坡的框架分別處理測試、事故通報及各方問責。",
+        "cn": "新加坡的框架分别讨论测试、事件报告和各方责任。"
+      },
+      {
+        "title": "HKEX: Corporate Governance Guide for Boards and Directors (April 2026)",
+        "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Listing/Rules-and-Guidance/Whats-New/News-Item/CG_Guide%28202604%29.pdf",
+        "en": "See the risk management section on ongoing monitoring, internal control weaknesses and timely reporting to boards.",
+        "hk": "風險管理一節說明如何持續監察，以及如何及時向董事會報告內部監控的不足。",
+        "cn": "风险管理一节说明如何持续监测，以及如何及时向董事会报告内部控制的薄弱之处。"
+      }
+    ],
+    "en": {
+      "title": "Which savings can the board sign off?",
+      "subtitle": "A listed retailer plans to expand an AI staffing pilot before the holiday season.",
+      "context": "A Hong Kong-listed retailer tests an AI scheduling tool in 12 shops. The operations team tells the board that manager time spent preparing rosters fell by 25%. The CFO proposes rollout to all 90 shops before the holiday rush. The performance dashboard contains no figure for roster corrections or for notice given to staff.",
+      "decision": "What should the board decide at this meeting?",
+      "options": [
+        "Approve the rollout on the reported 25% saving.",
+        "Approve only a limited next phase, with a named accountable executive and stop conditions.",
+        "Decline expansion until an independent review measures the net effect."
+      ],
+      "reveal": "Two shop managers say that preparing rosters was faster but they spent more time reconciling last-minute changes. Payroll records can measure corrections and staffing gaps, but the pilot did not record notice periods consistently. A one-month delay means losing the planned holiday rollout window.",
+      "followup": "What two results should the board require before further expansion, and who should be authorised to stop the rollout if either falls short?",
+      "takeaway": "Boards can delegate implementation without delegating oversight. Ask whose work moved, what risks increased and who can intervene.",
+      "alt": "Directors discuss responsibility across a meeting table.",
+      "anchor": "HKEX’s 2026 Corporate Governance Guide for Boards and Directors discusses timely reporting of internal-control weaknesses to management and the board."
+    },
+    "hk": {
+      "title": "董事會可以確認哪一種節省？",
+      "subtitle": "上市零售商想趕在旺季前擴大人工智能更表試驗。",
+      "context": "一家香港上市零售商在12間店試用人工智能編更工具。營運部向董事會報告，店長編更時間減少25%。財務總監建議在節日旺季前推廣到全部90間店，但報表沒有統計事後改更，也沒有列出員工獲通知的時間。",
+      "decision": "董事會在這次會議應怎樣決定？",
+      "options": [
+        "按已匯報的25%節省批准全面推出。",
+        "只批准有限度擴大試驗，指定一名負責的管理層成員及叫停條件。",
+        "先不擴大，待獨立覆核查明整體成效。"
+      ],
+      "reveal": "兩名店長說，編更快了，卻要多花時間處理臨時改更。薪酬紀錄可以用來量度更正次數和人手缺口，但試驗沒有一致記下員工獲提前通知的時間。若延後一個月，便會錯過原定的節日推出時機。",
+      "followup": "再擴大之前，董事會應要求看到哪兩項結果？有一項不達標時，誰有權叫停？",
+      "takeaway": "董事會可把執行交給管理層，卻不能把監督責任一併交出去。應問清楚工作轉到誰手上、哪種風險上升，以及誰有權介入。",
+      "alt": "董事在會議桌前商討如何分工及問責。",
+      "anchor": "港交所2026年《董事會及董事的企業管治指引》指出，內部監控有不足時，應及時向管理層和董事會報告。"
+    },
+    "cn": {
+      "title": "董事会能认可哪一笔节省？",
+      "subtitle": "一家上市零售商想赶在旺季前扩大人工智能排班试点。",
+      "context": "一家香港上市零售商在12家门店试用人工智能排班工具。运营团队向董事会报告，店长编制班表的时间减少了25%。财务总监建议在节日客流高峰前推到全部90家门店，但看板既没有记录排班更正次数，也没有统计提前多久通知员工。",
+      "decision": "董事会这次会议该作什么决定？",
+      "options": [
+        "根据已报告的25%节省，批准全面推广。",
+        "只批准小范围扩大试点，明确负责的高管和叫停条件。",
+        "先不扩大，等独立复核评估净效果。"
+      ],
+      "reveal": "两位店长反映，编班表快了，工夫却花在处理临时变动上。工资记录能够反映更正次数和人员缺口，但试点中没有一致记录员工提前多久获知班表。一旦推迟一个月，就会错过原定的节日前推广窗口。",
+      "followup": "进一步推广前，董事会应要求看到哪两项结果？其中任何一项不达标，谁有权叫停？",
+      "takeaway": "董事会可以让管理层负责实施，不能转交自己的监督职责。要弄清工作转给了谁、风险有没有增加、谁能及时介入。",
+      "alt": "董事在会议桌前商讨如何分工和问责。",
+      "anchor": "港交所2026年《董事会及董事的企业管治指引》指出，发现内部控制薄弱之处应及时向管理层和董事会报告。"
+    }
+  }
+]

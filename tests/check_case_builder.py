@@ -28,9 +28,18 @@ def payload(repo):
 
 def reduce_to_original_baseline(repo, limit=120):
     """Keep a protected historical prefix independent of production occupancy."""
+    ledger=repo/'planning'/'collection-roadmap.md'
+    source=ledger.read_text()
+    if source.startswith('# Micro Cases in Business · Coverage and AI teaching area'):
+        # Replay the historic builder against its original planning schema.
+        source=source.replace('# Micro Cases in Business · Coverage and AI teaching area',
+                              '# Micro Cases in Business · Coverage and fifth balanced wave to 600',1)
+        source=re.sub(r'^\| Artificial intelligence in teaching, research and business \|[^\n]*\n','',source,flags=re.M)
+        ledger.write_text(source,encoding='utf-8')
     reg_path=repo/'case-registry.json'
     reg=json.loads(reg_path.read_text())
     reg['cases']=[c for c in reg['cases'] if c['legacy_id']<=limit]
+    reg['areas']=[a for a in reg['areas'] if a['code']!='AI']
     reg_path.write_text(json.dumps(reg),encoding='utf-8')
     keep={c['slug']+'.html' for c in reg['cases']}
     index=repo/'index.html'
@@ -96,6 +105,7 @@ class BuilderTests(unittest.TestCase):
         # Restore real protected identities before adding synthetic unpublished slots.
         reg=json.loads((ROOT/'case-registry.json').read_text())
         reg['cases']=[c for c in reg['cases'] if c['legacy_id']<=min(total,579)]
+        reg['areas']=[a for a in reg['areas'] if a['code']!='AI']
         source=(ROOT/'index.html').read_text()
         keep={c['slug']+'.html' for c in reg['cases']}
         source=re.sub(r'<a class="card".*?</a>',lambda m:m[0] if re.search(r'href="([^"]+)"',m[0])[1] in keep else '',source,flags=re.S)

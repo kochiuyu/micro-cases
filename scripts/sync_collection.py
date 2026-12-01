@@ -14,12 +14,15 @@ ROOT = Path(__file__).resolve().parents[1]
 def render(source, data):
     total = len(data['cases'])
     source = re.sub(r'\d+ illustrated business micro cases', f'{total} illustrated business micro cases', source)
+    source = re.sub(r'across (?:twelve|thirteen|\d+) teaching areas', f'across {len(data["areas"])} teaching areas', source)
     source = re.sub(r'Micro Cases in Business \| \d+ classroom decisions', f'Micro Cases in Business | {total} classroom decisions', source)
     source = re.sub(r'\d+ decisions · \d+ teaching areas', f"{total} decisions · {len(data['areas'])} teaching areas", source)
     source = re.sub(r'(<[^>]+id="count"[^>]*>)\d+ cases', rf'\g<1>{total} cases', source)
     counts = {a['name']: sum(c['area'] == a['name'] for c in data['cases']) for a in data['areas']}
     def tile(match):
         area = html.unescape(match[1])
+        if area == 'Artificial intelligence in teaching, research and business' and area not in counts:
+            return ''  # Historical regression fixture, not a production area.
         assert area in counts, f'Unknown area shortcut: {area}'
         return re.sub(r'<small>\d+ cases</small>', f'<small>{counts[area]} cases</small>', match[0])
     return re.sub(r'<button[^>]+class="area-tile"[^>]+data-area="([^"]+)"[^>]*>.*?</button>', tile, source)

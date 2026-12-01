@@ -95,13 +95,13 @@ def ledger_map(text):
         for number in map(int, nums.split(',')):
             assert number not in mapping, 'Repeated ledger case'
             mapping[number] = area
-    assert len(areas) == 12, 'Expected twelve primary teaching areas'
+    assert len(areas) in (12, 13), 'Unexpected number of teaching areas'
     return areas, mapping
 
 
 def validate(p, areas, mapping):
     options = values(p.selects['discipline'])
-    assert len(options) == 13 and options.count('') == 1
+    assert len(options) == len(areas)+1 and options.count('') == 1
     assert len(set(options)) == len(options) and set(options) == set(areas) | {''}, 'Area options differ from ledger'
     topics = values(p.selects['concept'])
     assert len(set(topics)) == len(topics) and '' in topics
@@ -130,7 +130,7 @@ def validate(p, areas, mapping):
     assert p.ids['show-more'][0] == 'button' and p.ids['show-more'][1].get('type') == 'button'
     assert 'hidden' in p.ids['show-more'][1], 'No-JS show-more must be hidden'
     assert 'hidden' in p.ids['area-shortcuts'][1]
-    assert len(p.area_buttons) == 12
+    assert len(p.area_buttons) == len(areas)
     assert {a.get('data-area') for tag,a in p.area_buttons} == set(areas)
     assert all(tag=='button' and a.get('type')=='button' for tag,a in p.area_buttons)
 
@@ -257,7 +257,7 @@ def check(root=ROOT):
         result=run_browse(staged_fixture(payload, registry, target))
         assert result.returncode==0, result.stdout+result.stderr
     print('PASS: staged 121/240/241/360/361/480/481/490/491/493/495/496/516/517/537/538/558/559/579/580/600-card browse flows; malformed text fixtures rejected.')
-    print(f'PASS: {len(p.cards)} cards match all 12 ledger areas, visible labels and selectors; mutations rejected.')
+    print(f'PASS: {len(p.cards)} cards match all {len(areas)} ledger areas, visible labels and selectors; mutations rejected.')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,912 @@
+[
+  {
+    "id": "AI-01",
+    "art": {
+      "scene": "In a Kowloon school classroom, a pencil hovers over a quadratic equation as one student points to a laptop hint and another unfolds a paper solution."
+    },
+    "sources": [
+      {
+        "title": "Bastani et al. — Generative AI without guardrails can harm learning",
+        "url": "https://doi.org/10.1073/pnas.2422633122",
+        "en": "The randomized maths study separates performance during AI-assisted practice from performance without AI.",
+        "hk": "數學科隨機實驗比較使用 AI 練習，以及不用 AI 時的表現。",
+        "cn": "数学随机实验区分了使用 AI 练习时的表现和脱离 AI 后的表现。"
+      },
+      {
+        "title": "Kestin et al. — AI tutoring randomized trial",
+        "url": "https://www.nature.com/articles/s41598-025-97652-6",
+        "en": "A structured AI tutor was compared with in-class active learning in an undergraduate physics setting.",
+        "hk": "研究在大學物理科比較有教學設計的 AI 導師與課堂主動學習。",
+        "cn": "这项大学物理实验比较了经过教学设计的 AI 导师和课堂主动学习。"
+      },
+      {
+        "title": "Wang et al. — Tutor CoPilot",
+        "url": "https://arxiv.org/abs/2410.03017",
+        "en": "Tests AI suggestions to human tutors and considers strategies such as asking guiding questions instead of giving answers.",
+        "hk": "測試 AI 向真人導師提供建議，包括用引導問題代替直接給答案。",
+        "cn": "检验 AI 如何辅助真人导师，例如用引导性提问代替直接给答案。"
+      },
+      {
+        "title": "OpenAI — Introducing study mode",
+        "url": "https://openai.com/index/chatgpt-study-mode/",
+        "en": "An example of a tool designed around incremental guidance; the product description is not an efficacy trial.",
+        "hk": "展示循序提示工具的設計，產品介紹本身不是成效研究。",
+        "cn": "展示逐步引导的产品设计；产品介绍本身并不是效果实验。"
+      },
+      {
+        "title": "UNESCO — Guidance for generative AI in education and research",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "en": "See the guidance on preserving learner agency, inclusion and privacy when designing GenAI activities.",
+        "hk": "可參考如何在生成式 AI 活動中保障學習自主、共融及私隱。",
+        "cn": "介绍怎样在生成式 AI 教学活动中保留学习自主权、促进包容并保护隐私。"
+      }
+    ],
+    "en": {
+      "title": "How much of a hint?",
+      "subtitle": "Designing an AI maths tutor that leaves room to think.",
+      "context": "Fictional scenario and figures. A Kowloon secondary school is piloting an AI tutor for quadratic equations. Teachers want pupils to get unstuck without waiting for the next lesson. Some pupils ask for the complete solution on their first turn; others give up when a hint is too vague.",
+      "decision": "What default should the maths panel set for the next unit?",
+      "options": [
+        "Show a complete worked solution whenever asked.",
+        "Ask for an attempt, then give progressively more specific hints and make a worked example available after the pupil has tried.",
+        "Make AI optional and use a teacher-written hint ladder and scheduled help as the standard route."
+      ],
+      "reveal": "In a 60-pupil pilot split equally between direct answers and graduated hints, 26 versus 22 pupils completed the practice sheet. Two days later, 14 versus 20 solved a new equation without help; interviews suggest several pupils in both groups waited until the last hint to think independently.",
+      "followup": "Which start-of-task behaviour would you change first, and how would you tell if pupils were reasoning independently rather than waiting out the hints?",
+      "takeaway": "Completion and independent learning measure different things; design for the moment when help is withdrawn.",
+      "alt": "A tutor points to an open workbook while a student thinks.",
+      "anchor": "In 2025, a randomized high-school maths study found that strong practice performance with AI did not necessarily carry over to unassisted tests."
+    },
+    "hk": {
+      "title": "提示到哪一步？",
+      "subtitle": "AI 數學導師怎樣幫學生解卡，卻不代勞？",
+      "context": "情境及數字均屬虛構。九龍一間中學試用 AI 導師，協助學生練習二次方程。老師希望學生遇到難題時不用等到下一堂，但有人一開口就要完整解法，也有人看不懂太籠統的提示，索性放棄。",
+      "decision": "數學科下一個單元應採用哪種預設安排？",
+      "options": [
+        "學生一提出要求，就展示完整解題步驟。",
+        "先請學生試做，再逐步給予具體提示；嘗試後才開放解題示例。",
+        "把 AI 列為選用工具，主要依靠老師編寫的分層提示和定時答疑。"
+      ],
+      "reveal": "60 名學生平分為直接看答案組及逐步提示組，兩組分別有 26 人及 22 人完成練習。兩天後，不靠協助解出新題的分別有 14 人及 20 人；訪談顯示，兩組都有學生要等到最後一個提示才開始獨立思考。",
+      "followup": "你會先改動學生開始做題時的哪個步驟？怎樣辨別他們是在推理，還是在等提示出完？",
+      "takeaway": "做完練習不等於學會。設計學習支援時，也要想清楚撤去支援後，學生能否自己做。",
+      "alt": "導師指着攤開的習作，學生在旁思考。",
+      "anchor": "2025 年一項中學數學隨機實驗發現，有 AI 輔助時練習表現較好，未必能延續到不用 AI 的測驗。"
+    },
+    "cn": {
+      "title": "提示给到哪一步？",
+      "subtitle": "AI 数学辅导怎样帮学生解开卡点，又不替学生解题？",
+      "context": "情境与数据均为虚构。九龙一所中学试用 AI 辅导工具，帮助学生练习一元二次方程。老师希望学生卡住时不用等到下一节课，但有人第一次提问就要完整解答，也有人看到含糊的提示就放弃了。",
+      "decision": "数学教研组该为下一个单元设定什么默认方案？",
+      "options": [
+        "学生提出要求时，直接展示完整解题步骤。",
+        "先请学生自己试一试，再逐层给出具体提示；有尝试后才展示完整例题。",
+        "把 AI 作为可选工具，主要依靠老师编写的分层提示和定时答疑。"
+      ],
+      "reveal": "60 名学生平均分入直接看答案组和逐层提示组，两组分别有 26 人和 22 人完成练习。两天后，两组分别有 14 人和 20 人独立解出一道新题；访谈发现，两组都有学生等到最后一条提示才开始自己想。",
+      "followup": "你会优先调整学生开始做题时的哪个环节？怎样分辨他们是在推理，还是在等提示给完？",
+      "takeaway": "完成练习和独立学会是两回事。设计辅导时，别忘了检查撤掉帮助后的表现。",
+      "alt": "辅导老师指着摊开的练习册，学生在一旁思考。",
+      "anchor": "2025 年一项中学数学随机实验发现，有 AI 帮助时练得好，不一定意味着独立测验也考得好。"
+    }
+  },
+  {
+    "id": "AI-02",
+    "art": {
+      "scene": "A marketing lecturer holds a freshly drawn sales chart while students queue outside a small oral defence room."
+    },
+    "sources": [
+      {
+        "title": "TEQSA — Assessment reform for the age of artificial intelligence",
+        "url": "https://www.teqsa.gov.au/guides-resources/resources/corporate-publications/assessment-reform-age-artificial-intelligence",
+        "en": "Outlines how institutions can assure learning while designing assessments that make productive use of AI.",
+        "hk": "討論院校如何驗證學習成果，同時在評核善用 AI。",
+        "cn": "讨论高校怎样核验学习成果，同时让 AI 在考核中发挥价值。"
+      },
+      {
+        "title": "CUHK — A guide for students on the use of AI tools",
+        "url": "https://www.res.cuhk.edu.hk/wp-content/uploads/undergraduate-students/A-guide-for-students_use-of-AI-tools.pdf",
+        "en": "Illustrates how assignment-level rules distinguish permitted and unauthorized assistance, with guidance on disclosure.",
+        "hk": "說明如何按個別作業的指示分辨獲准及未獲准用途，並按要求申報。",
+        "cn": "说明如何依据具体作业要求区分获准与未经许可的用法，并按要求申报。"
+      },
+      {
+        "title": "HKUST CEI — Guidelines and policies on GenAI in education",
+        "url": "https://cei.hkust.edu.hk/en-hk/education-innovation/generative-ai-education/guidelines-and-policies",
+        "en": "Provides institutional examples and links to assessment design strategies.",
+        "hk": "匯集院校做法及評核設計資源。",
+        "cn": "汇集院校的实际做法和考核设计资源。"
+      },
+      {
+        "title": "PolyU — Guidelines on the use of generative AI",
+        "url": "https://www.polyu.edu.hk/edc/-/media/department/edc/content/explore-a-topic/generative-ai/guidelines-on-the-use-of-generative-ai-final.pdf",
+        "en": "Provides sample wording and distinguishes permitted use from work required to be the student’s own.",
+        "hk": "提供指示措辭示例，區分獲准用途和必須由學生自行完成的部分。",
+        "cn": "提供作业说明范例，区分获准用途和必须由学生独立完成的内容。"
+      },
+      {
+        "title": "TEQSA — Artificial intelligence: advice for students",
+        "url": "https://www.teqsa.gov.au/students/artificial-intelligence-advice-students",
+        "en": "Discusses task-specific permissions and concerns about the accessibility of redesigned assessments.",
+        "hk": "說明評核規則因任務而異，以及改變評核形式時如何處理無障礙需要。",
+        "cn": "解释不同任务的 AI 使用规则，以及考核改版时如何处理无障碍需求。"
+      }
+    ],
+    "en": {
+      "title": "What are you grading?",
+      "subtitle": "An AI-polished report can look better than the reasoning inside it.",
+      "context": "Fictional scenario and figures. A Hong Kong business school asks 180 students to recommend a marketing campaign. The final report is worth 40% of the course. The teacher wants students to use workplace tools, but also wants evidence that each student can explain a choice when assumptions change.",
+      "decision": "How would you assess the next cohort?",
+      "options": [
+        "Keep the report; require a short AI-use and evidence log.",
+        "Split the grade between an AI-permitted report and a supervised change-of-assumption task.",
+        "Replace the report with a supervised, tool-free test."
+      ],
+      "reveal": "The trial oral check took eight minutes per student, or 24 staff-hours before breaks. In a trial group of 12, four students with strong reports could not explain why an updated conversion rate changed their recommendation; two students who struggled in the oral format explained it clearly in a timed written response.",
+      "followup": "What evidence would you accept as an equivalent alternative to an oral defence, and how would you grade it consistently?",
+      "takeaway": "Assess the ability you intend to certify, not the polish of one artefact or a student’s comfort with one format.",
+      "alt": "A lecturer discusses a marked assignment with a student.",
+      "anchor": "In November 2023, Australia’s TEQSA published principles for redesigning assessments in response to generative AI."
+    },
+    "hk": {
+      "title": "這份作業，到底評甚麼？",
+      "subtitle": "報告寫得漂亮，未必代表學生能解釋自己的判斷。",
+      "context": "情境及數字均屬虛構。香港一所商學院請 180 名學生為宣傳活動提出建議，期末報告佔本科成績 40%。老師想讓學生使用職場常見的工具，也想知道每人能否在假設改變時交代自己的選擇。",
+      "decision": "下一屆應採用哪種評核方式？",
+      "options": [
+        "保留報告，另附簡短的 AI 使用紀錄和證據清單。",
+        "報告准用 AI，另設受監督的「改變假設」小任務，兩部分各佔一定分數。",
+        "取消報告，改為受監督、不准使用相關工具的測驗。"
+      ],
+      "reveal": "口試試行每人需八分鐘，未計休息已要 24 個人手小時。12 人試行組中，四名報告表現突出的學生說不清轉換率一變，建議為何要改；另有兩名不擅口答的學生，在限時書面回答中解釋清楚。",
+      "followup": "甚麼形式可以提供與口試相當的證據？又怎樣用同一標準評分？",
+      "takeaway": "先確定要驗證甚麼能力，再選評核方式。不要把報告的精美程度或學生對某種答題形式的熟悉度，當成能力本身。",
+      "alt": "講師與學生討論一份已批改的功課。",
+      "anchor": "2023 年 11 月，澳洲高等教育質素及標準署公布評核設計原則，回應生成式 AI 帶來的改變。"
+    },
+    "cn": {
+      "title": "这份作业究竟考什么？",
+      "subtitle": "报告越漂亮，里面的推理就越扎实吗？",
+      "context": "情境与数据均为虚构。香港一所商学院要求 180 名学生提出营销活动方案。期末报告占课程总成绩的 40%。教师希望学生用上职场常见的工具，同时也想确认每个人都能说明：如果假设变了，原来的决策为什么该改，或者为什么不用改。",
+      "decision": "下一届怎么考核？",
+      "options": [
+        "保留报告，加交简短的 AI 使用说明和证据记录。",
+        "报告允许使用 AI，同时安排一项受监督的任务，要求学生在假设改变后作出判断；两部分分别计分。",
+        "取消报告，改用受监督、不允许使用相关工具的测验。"
+      ],
+      "reveal": "试行答辩时每人用八分钟，单是评审就需要 24 个工时。12 人试行小组中，有四名报告出色的学生说不清转化率变化为什么会改变建议；另有两名学生口头回答不流利，却在限时书面作答中讲得很清楚。",
+      "followup": "哪种方式能提供与答辩相当的证据？怎样使用同一套标准评分？",
+      "takeaway": "先明确考核要证明的能力，不要用报告的精美程度或学生对某种作答形式的熟悉程度替代它。",
+      "alt": "讲师与学生讨论一份批改过的作业。",
+      "anchor": "2023 年 11 月，澳大利亚高等教育质量与标准署发布了应对生成式 AI 的考核设计原则。"
+    }
+  },
+  {
+    "id": "AI-03",
+    "art": {
+      "scene": "A teacher and a student examine dated draft notes at a table; an unopened printed detector report lies to one side."
+    },
+    "sources": [
+      {
+        "title": "Liang et al. — GPT detectors are biased against non-native English writers",
+        "url": "https://arxiv.org/abs/2304.02819",
+        "en": "Documents error patterns in a set of tested detectors and essay samples; do not generalize its rates to newer detectors.",
+        "hk": "記錄受測工具對特定作文樣本的誤判，不宜把比率套用到新工具。",
+        "cn": "记录受测工具在特定作文样本上的误判，不能把这些比例套用到新工具。"
+      },
+      {
+        "title": "Turnitin — Using the AI Writing Report",
+        "url": "https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report",
+        "en": "The vendor explains what its percentage measures and warns against using it as the sole basis for adverse action.",
+        "hk": "供應商說明百分比的含義，並提醒不應單憑報告對學生採取不利行動。",
+        "cn": "供应商解释报告百分比的含义，并提醒不能仅凭报告作出不利于学生的决定。"
+      },
+      {
+        "title": "Vanderbilt University — Academic integrity and generative AI",
+        "url": "https://www.vanderbilt.edu/generative-ai/academic-integrity/",
+        "en": "A university’s own approach to examining suspected misuse and its reasons for not relying on a detector.",
+        "hk": "院校說明如何跟進可疑使用情況，以及為何不依賴偵測器。",
+        "cn": "高校说明怎样核查疑似违规，以及为什么不依赖检测器。"
+      },
+      {
+        "title": "CUHK — A guide for students on the use of AI tools",
+        "url": "https://www.res.cuhk.edu.hk/wp-content/uploads/undergraduate-students/A-guide-for-students_use-of-AI-tools.pdf",
+        "en": "Illustrates how assignment-level rules distinguish permitted and unauthorized assistance, with guidance on disclosure.",
+        "hk": "說明如何按個別作業的指示分辨獲准及未獲准用途，並按要求申報。",
+        "cn": "说明如何依据具体作业要求区分获准与未经许可的用法，并按要求申报。"
+      },
+      {
+        "title": "TEQSA — Assessment reform for the age of artificial intelligence",
+        "url": "https://www.teqsa.gov.au/guides-resources/resources/corporate-publications/assessment-reform-age-artificial-intelligence",
+        "en": "Outlines how institutions can assure learning while designing assessments that make productive use of AI.",
+        "hk": "討論院校如何驗證學習成果，同時在評核善用 AI。",
+        "cn": "讨论高校怎样核验学习成果，同时让 AI 在考核中发挥价值。"
+      }
+    ],
+    "en": {
+      "title": "When a flag is not a finding",
+      "subtitle": "Can a writing detector justify opening an integrity case?",
+      "context": "Fictional scenario and figures. At a Hong Kong university, a lecturer receives a high AI-writing flag on a short English essay. The assignment allowed spelling checks but not generated arguments. The student says the wording reflects several revisions with a writing-centre adviser. Final grades are due in three days.",
+      "decision": "What should the lecturer do with the flag?",
+      "options": [
+        "Refer the essay using the flag alone.",
+        "Check the course rule and independently available work evidence before deciding whether to refer.",
+        "Set aside the flag and handle only concerns supported by assessable course work."
+      ],
+      "reveal": "In a local check of 40 essays collected before the detector was introduced, the tool flagged five, including four written by students writing in an additional language. The flagged student has dated early drafts, but the key argument appears only in the final version.",
+      "followup": "What evidence could distinguish a late genuine insight from unauthorized help, without making one student prove innocence because of writing style?",
+      "takeaway": "An indicator may prompt a question, but is not proof of authorship or misconduct.",
+      "alt": "A student and lecturer examine a marked page together.",
+      "anchor": "In 2023, Liang and colleagues found that the detectors they tested misclassified essays by some writers using English as an additional language."
+    },
+    "hk": {
+      "title": "偵測有警示，就等於違規？",
+      "subtitle": "一個 AI 寫作偵測結果，夠不夠啟動學術誠信程序？",
+      "context": "情境及數字均屬虛構。香港一所大學的老師發現，一篇英文短文被系統標為高度疑似使用 AI。作業容許拼字檢查，不容許由 AI 代擬論點。學生表示曾在寫作中心導師協助下反覆修訂。三天後便要交成績。",
+      "decision": "老師應怎樣處理這個警示？",
+      "options": [
+        "單憑偵測警示轉介個案。",
+        "先核對作業規則及可獨立查證的寫作證據，再決定是否轉介。",
+        "不採用偵測警示，只跟進可由課業材料支持的疑點。"
+      ],
+      "reveal": "老師抽查 40 篇在採用偵測器之前收集的短文，有五篇被標記，其中四篇的作者以非第一語言寫作。這名學生交出有日期的早期草稿，但核心論點到終稿才出現。",
+      "followup": "甚麼證據能區分學生後來想到的新論點和未經准許的協助，又不會因寫作風格而要求學生自證清白？",
+      "takeaway": "警示可以引出問題，卻無法證明作者是誰或有否違規。",
+      "alt": "學生與講師一同查看有批註的文件。",
+      "anchor": "2023 年，Liang 等人的測試發現，受測工具誤判了部分以英語作外語的作者所寫的短文。"
+    },
+    "cn": {
+      "title": "被标记就算违规吗？",
+      "subtitle": "AI 写作检测报告，足以启动学术诚信调查吗？",
+      "context": "情境与数据均为虚构。香港一所大学里，一篇英语短文被工具标记为高度疑似 AI 写作。作业允许拼写检查，但不允许 AI 生成论点。学生说自己在写作中心老师的帮助下改了几稿。三天后就要提交成绩。",
+      "decision": "教师应该怎么处理这项提示？",
+      "options": [
+        "只根据检测标记移交调查。",
+        "先核对作业规则，并查找不依赖检测器的写作证据，再决定是否移交。",
+        "不用检测标记，只核查能够由课程作业材料支持的问题。"
+      ],
+      "reveal": "教师拿引入检测器前收集的 40 篇短文做本地检查，五篇被标记，其中四篇的作者用非第一语言写作。这位学生提供了带日期的早期草稿，但核心论点只出现在定稿中。",
+      "followup": "怎样区分学生在最后阶段确实有了新想法和使用了未经许可的帮助，又不因为文风让学生自证清白？",
+      "takeaway": "检测提示可以引出核查问题，不能证明作者是谁，也不能证明存在违规。",
+      "alt": "学生与讲师一同查看标有批注的文件。",
+      "anchor": "2023 年，Liang 等人发现，受测工具把部分以英语为非母语的作者所写的短文误判为 AI 写作。"
+    }
+  },
+  {
+    "id": "AI-04",
+    "art": {
+      "scene": "Students share a desktop in a university library, with a booking clock and a comparison worksheet visible on the desk."
+    },
+    "sources": [
+      {
+        "title": "UNESCO — Guidance for generative AI in education and research",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "en": "See the guidance on preserving learner agency, inclusion and privacy when designing GenAI activities.",
+        "hk": "可參考如何在生成式 AI 活動中保障學習自主、共融及私隱。",
+        "cn": "介绍怎样在生成式 AI 教学活动中保留学习自主权、促进包容并保护隐私。"
+      },
+      {
+        "title": "Hong Kong EDB — Blueprint for digital education",
+        "url": "https://www.edb.gov.hk/en/edu-system/primary-secondary/applicable-to-primary-secondary/it-in-edu/debp.html",
+        "en": "Hong Kong school policy context for digital education, equitable access and AI literacy.",
+        "hk": "香港學校推動數字教育、教育公平及 AI 素養的政策背景。",
+        "cn": "提供香港学校推进数字教育、教育公平和 AI 素养的政策背景。"
+      },
+      {
+        "title": "TEQSA — Artificial intelligence: advice for students",
+        "url": "https://www.teqsa.gov.au/students/artificial-intelligence-advice-students",
+        "en": "Discusses task-specific permissions and concerns about the accessibility of redesigned assessments.",
+        "hk": "說明評核規則因任務而異，以及改變評核形式時如何處理無障礙需要。",
+        "cn": "解释不同任务的 AI 使用规则，以及考核改版时如何处理无障碍需求。"
+      },
+      {
+        "title": "HKUST CEI — Guidelines and policies on GenAI in education",
+        "url": "https://cei.hkust.edu.hk/en-hk/education-innovation/generative-ai-education/guidelines-and-policies",
+        "en": "Provides institutional examples and links to assessment design strategies.",
+        "hk": "匯集院校做法及評核設計資源。",
+        "cn": "汇集院校的实际做法和考核设计资源。"
+      },
+      {
+        "title": "CUHK — A guide for students on the use of AI tools",
+        "url": "https://www.res.cuhk.edu.hk/wp-content/uploads/undergraduate-students/A-guide-for-students_use-of-AI-tools.pdf",
+        "en": "Illustrates how assignment-level rules distinguish permitted and unauthorized assistance, with guidance on disclosure.",
+        "hk": "說明如何按個別作業的指示分辨獲准及未獲准用途，並按要求申報。",
+        "cn": "说明如何依据具体作业要求区分获准与未经许可的用法，并按要求申报。"
+      }
+    ],
+    "en": {
+      "title": "Same assignment, different access",
+      "subtitle": "Who can actually use the AI tool you recommend?",
+      "context": "Fictional scenario and figures. A business analytics course in Hong Kong asks 120 students to compare AI-generated forecast explanations. The course has no software budget outside an existing 40-seat lab, and the paid tool handles larger worksheets. The exercise aims to assess the comparison, not subscription ownership.",
+      "decision": "What access arrangement should the coordinator announce?",
+      "options": [
+        "Allow any model and grade the submitted comparison on common criteria.",
+        "Schedule repeated lab sessions on one shared tool and provide an equivalent route using supplied outputs.",
+        "Use a common packet of AI outputs for everyone and make hands-on use optional."
+      ],
+      "reveal": "A survey finds 29 students cannot use the recommended tool off campus. Two 40-seat lab sessions would be available, but 17 of those 29 students cannot attend either time. A test of the common packet finds that it lets students compare explanations but not ask follow-up questions.",
+      "followup": "If asking good follow-up questions is itself a learning goal, what equivalent opportunity and evidence should replace home access?",
+      "takeaway": "Equal instructions do not create equal opportunity; compare the learning affordances each route actually offers.",
+      "alt": "Two students compare their work on laptops.",
+      "anchor": "In 2023, UNESCO’s GenAI guidance explicitly included equity and inclusion among education policy considerations."
+    },
+    "hk": {
+      "title": "同一份作業，工具用得到嗎？",
+      "subtitle": "老師推薦的 AI 工具，學生是否人人用得上？",
+      "context": "情境及數字均屬虛構。香港一個商業分析課程要求 120 名學生比較 AI 生成的預測解釋。課程只有一間 40 座電腦室，沒有額外軟件預算，而付費工具能處理更大的試算表。這項作業要評的是比較能力，不是學生有沒有訂閱。",
+      "decision": "課程統籌應公布哪種安排？",
+      "options": [
+        "容許使用任何模型，並以同一準則評改比較結果。",
+        "分批開放電腦室，使用同一工具；另提供 AI 輸出供學生循等效途徑完成。",
+        "所有人使用同一套預先備好的 AI 輸出，實際操作列作選修活動。"
+      ],
+      "reveal": "問卷發現有 29 名學生在校外用不到指定工具。電腦室可開兩節，每節 40 個座位，但這 29 人中有 17 人兩節都出席不了。試用亦發現，預備材料可用來比較解釋，卻無法讓學生追問。",
+      "followup": "如果提出好追問本身也是目標，校外用不到工具的學生要有甚麼同等機會？又要交甚麼成果？",
+      "takeaway": "相同作業指示不等於相同學習機會。應看每條途徑實際讓學生做得到甚麼。",
+      "alt": "兩名學生對照各自手提電腦上的功課。",
+      "anchor": "2023 年，聯合國教科文組織的生成式 AI 指引把公平和共融納入教育政策考量。"
+    },
+    "cn": {
+      "title": "作业一样，工具却不一定用得上",
+      "subtitle": "老师推荐的 AI 工具，每个人都能用吗？",
+      "context": "情境与数据均为虚构。香港一门商业分析课要求 120 名学生比较 AI 给出的预测解释。课程只能使用现有的 40 座机房，没有额外的软件预算，而付费工具能处理更大的电子表格。这项练习考查的是比较能力，不是学生有没有买订阅。",
+      "decision": "课程负责人该公布哪种安排？",
+      "options": [
+        "允许学生用任意模型，按统一标准给比较结果评分。",
+        "分批开放机房，统一使用一种工具；另设可用预先提供的 AI 输出完成的等效方案。",
+        "所有人用同一套预先准备的 AI 输出，实际操作不作硬性要求。"
+      ],
+      "reveal": "调查显示，29 名学生在校外无法使用指定工具。机房能开两场，每场 40 个座位，但这 29 人中有 17 人两场都去不了。试用还发现，预备材料可以用来比较解释，却无法支持追问。",
+      "followup": "如果会追问本身就是教学目标，不能在家使用工具的学生应该获得怎样的等效机会，又该提交什么成果？",
+      "takeaway": "作业说明一样，不代表学习机会一样。看一看每条完成路径究竟允许学生做什么。",
+      "alt": "两名学生对照各自笔记本电脑上的作业。",
+      "anchor": "2023 年，联合国教科文组织的生成式 AI 指南明确把公平与包容列入教育政策考虑。"
+    }
+  },
+  {
+    "id": "AI-05",
+    "art": {
+      "scene": "In a Hong Kong lecture capture booth, a teaching assistant pauses a waveform over a cost chart with two competing subtitle tracks."
+    },
+    "sources": [
+      {
+        "title": "W3C WAI — Planning audio and video media",
+        "url": "https://www.w3.org/WAI/media/av/planning/",
+        "en": "Distinguishes captions, transcripts and descriptions of important visual information.",
+        "hk": "區分字幕、文字稿及重要畫面資訊的描述。",
+        "cn": "区分字幕、文字稿和重要画面信息的描述。"
+      },
+      {
+        "title": "CAST — Support multiple ways to perceive information",
+        "url": "https://udlguidelines.cast.org/representation/perception/ways-perceive-information/",
+        "en": "Shows how equivalent representations of spoken or visual information can remove learning barriers.",
+        "hk": "說明如何用能傳達同等資訊的形式，減少聆聽或閱讀畫面時的學習障礙。",
+        "cn": "介绍怎样用传达同等信息的不同形式减少听觉或视觉学习障碍。"
+      },
+      {
+        "title": "CAST — Illustrate through multiple media",
+        "url": "https://udlguidelines.cast.org/representation/language-symbols/multiple-media/",
+        "en": "Provides actionable examples of explaining a concept through more than one format.",
+        "hk": "提供以多種媒介解釋概念的教學例子。",
+        "cn": "提供通过多种媒介解释概念的教学示例。"
+      },
+      {
+        "title": "UNESCO — Guidance for generative AI in education and research",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "en": "See the guidance on preserving learner agency, inclusion and privacy when designing GenAI activities.",
+        "hk": "可參考如何在生成式 AI 活動中保障學習自主、共融及私隱。",
+        "cn": "介绍怎样在生成式 AI 教学活动中保留学习自主权、促进包容并保护隐私。"
+      },
+      {
+        "title": "W3C — Web Content Accessibility Guidelines 2.2",
+        "url": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/",
+        "en": "See the text-alternative requirement for non-text content and the criteria for time-based media.",
+        "hk": "可參考非文字內容的文字替代要求，以及時序媒體的準則。",
+        "cn": "可查阅非文本内容的替代文本要求和基于时间的媒体准则。"
+      }
+    ],
+    "en": {
+      "title": "Two subtitle tracks, one meaning",
+      "subtitle": "When does AI translation need a subject specialist?",
+      "context": "Fictional scenario and figures. A lecturer records a Cantonese business lecture. AI generates English captions and a Putonghua version. Most lines read well, but the course team has just six hours before students start a related assignment. A human can verify the key segments or polish the whole lecture lightly.",
+      "decision": "What should the team release first?",
+      "options": [
+        "Release both automatic versions with a general accuracy warning.",
+        "Verify assignment-critical language and visuals first; release the reviewed segments with an accurate transcript and say what is pending.",
+        "Hold both versions until the whole lecture receives a subject review."
+      ],
+      "reveal": "The first ten minutes contain only two mistranslations, but one uses “total cost” where the lecturer says “marginal cost”; one graph’s turning point is also indicated only by a gesture. The affected students include those who cannot hear the audio clearly and those who do not understand Cantonese.",
+      "followup": "What must be corrected or described before a learner can use the material to solve the assignment independently?",
+      "takeaway": "Measure translation quality by the consequences of errors, not just how many words are right.",
+      "alt": "A lecturer and a colleague wearing headphones review a recording.",
+      "anchor": "In October 2023, W3C published WCAG 2.2, with separate provisions for captions and access to important visual information in prerecorded media."
+    },
+    "hk": {
+      "title": "兩套字幕，意思要一致",
+      "subtitle": "甚麼時候不能只靠 AI 翻譯，要請科目老師覆核？",
+      "context": "情境及數字均屬虛構。一名老師用廣東話錄製商科課堂，再以 AI 生成英文字幕和普通話版本。大部分內容讀起來很順，但離學生開始相關作業只餘六小時。人手只夠細查關鍵片段，或者把整段影片粗略校閱一遍。",
+      "decision": "課程團隊應先發放甚麼？",
+      "options": [
+        "發放兩套自動生成版本，加上一般準確度提示。",
+        "優先核對關乎作業的術語和畫面，發放已覆核的片段及準確文字稿，清楚交代哪些未完成。",
+        "等科目老師覆核整段課堂後，才發放兩套版本。"
+      ],
+      "reveal": "首十分鐘只有兩處譯錯，但其中一處將「邊際成本」譯成「總成本」；有一張圖的轉折點也只靠老師用手指示。受影響的既有聽不清聲音的學生，也有聽不懂廣東話的學生。",
+      "followup": "哪些內容一定要先改正或補充描述，學生才可以靠這套材料自己完成作業？",
+      "takeaway": "衡量翻譯質素，要看錯處會帶來甚麼後果，不只看譯對了多少字。",
+      "alt": "講師與戴上耳機的同事一同檢視錄影。",
+      "anchor": "2023 年 10 月，W3C 發布 WCAG 2.2，分別訂明預錄媒體的字幕和重要畫面資訊的無障礙要求。"
+    },
+    "cn": {
+      "title": "两套字幕，不能讲成两回事",
+      "subtitle": "哪些翻译错误必须请懂课程的人来查？",
+      "context": "情境与数据均为虚构。一位老师用粤语录制商科课程，再用 AI 生成英文字幕和普通话版。大部分内容读着顺畅，但学生六小时后就要开始做配套作业。现有人手要么细查关键片段，要么粗看一遍整段视频。",
+      "decision": "课程团队先发布什么？",
+      "options": [
+        "发布两个自动生成版，同时笼统提醒可能有误。",
+        "先核对做作业必须用到的术语和图示，发布审过的片段和准确文字稿，并注明哪些还在核查。",
+        "等学科老师审完整节课，再发布两个版本。"
+      ],
+      "reveal": "前十分钟只有两处误译，但其中一处把“边际成本”译成“总成本”；还有一张图只靠老师用手指出拐点。听不清声音的学生和听不懂粤语的学生都会受影响。",
+      "followup": "哪些话必须改正确，哪些画面必须补上说明，学生才能不用另找人帮忙完成作业？",
+      "takeaway": "别只数译对了多少字，要看译错的内容会不会改变学生的理解和判断。",
+      "alt": "讲师与戴着耳机的同事一同查看录像。",
+      "anchor": "2023 年 10 月，W3C 发布 WCAG 2.2，分别规定了预录媒体字幕以及重要视觉信息的无障碍要求。"
+    }
+  },
+  {
+    "id": "AI-06",
+    "art": {
+      "scene": "A Shenzhen teaching assistant compares a rubric with two comment cards and circles a mislabelled axis on a printed economics essay."
+    },
+    "sources": [
+      {
+        "title": "FeedbackWriter randomized trial",
+        "url": "https://arxiv.org/abs/2602.16820",
+        "en": "Investigates AI suggestions to teaching assistants, not unchecked messages sent directly to students.",
+        "hk": "研究 AI 向助教提供回饋建議，並非直接向學生發送未經核對的評語。",
+        "cn": "研究 AI 给助教提供反馈建议，而不是直接把未经核查的评语发给学生。"
+      },
+      {
+        "title": "ACM Learning @ Scale — Randomized trials of LLM-generated maths feedback",
+        "url": "https://doi.org/10.1145/3774398.3811594",
+        "en": "A maths feedback study with short-term outcomes and comparisons to expert-written feedback.",
+        "hk": "以數學短期學習表現衡量回饋，並與專家撰寫的回饋比較。",
+        "cn": "用数学短期学习表现衡量反馈，并与专家撰写的反馈作比较。"
+      },
+      {
+        "title": "Wang et al. — Tutor CoPilot",
+        "url": "https://arxiv.org/abs/2410.03017",
+        "en": "Tests AI suggestions to human tutors and considers strategies such as asking guiding questions instead of giving answers.",
+        "hk": "測試 AI 向真人導師提供建議，包括用引導問題代替直接給答案。",
+        "cn": "检验 AI 如何辅助真人导师，例如用引导性提问代替直接给答案。"
+      },
+      {
+        "title": "TEQSA — Assessment reform for the age of artificial intelligence",
+        "url": "https://www.teqsa.gov.au/guides-resources/resources/corporate-publications/assessment-reform-age-artificial-intelligence",
+        "en": "Outlines how institutions can assure learning while designing assessments that make productive use of AI.",
+        "hk": "討論院校如何驗證學習成果，同時在評核善用 AI。",
+        "cn": "讨论高校怎样核验学习成果，同时让 AI 在考核中发挥价值。"
+      },
+      {
+        "title": "CUHK — A guide for students on the use of AI tools",
+        "url": "https://www.res.cuhk.edu.hk/wp-content/uploads/undergraduate-students/A-guide-for-students_use-of-AI-tools.pdf",
+        "en": "Illustrates how assignment-level rules distinguish permitted and unauthorized assistance, with guidance on disclosure.",
+        "hk": "說明如何按個別作業的指示分辨獲准及未獲准用途，並按要求申報。",
+        "cn": "说明如何依据具体作业要求区分获准与未经许可的用法，并按要求申报。"
+      }
+    ],
+    "en": {
+      "title": "Fast feedback, checked by whom?",
+      "subtitle": "Will AI comments help tomorrow’s revision or send it in the wrong direction?",
+      "context": "Fictional scenario and figures. A Shenzhen economics course has 200 drafts and two days before revisions. Its teaching assistants can check about 80 personalized AI comments in that time. A shared checklist would reach everyone quickly, but individual misconceptions might go unnoticed.",
+      "decision": "What should the course release?",
+      "options": [
+        "Send a common checklist and no individual AI comments before the deadline.",
+        "Verify individual AI suggestions for a preannounced group of drafts and send everyone a shared checklist.",
+        "Extend the deadline so each draft can receive checked individual feedback."
+      ],
+      "reveal": "In a 20-draft audit, 16 AI comments were usable without substantive changes. Three overlooked an incorrect graph axis and one asked a student to remove a correct counterexample. All four errors sounded confident.",
+      "followup": "How would you select comments for review without treating confident wording as a signal of accuracy, and how would you handle students who receive less feedback?",
+      "takeaway": "Prioritize verification by consequence and evidence, not by the confidence of the prose.",
+      "alt": "A teaching assistant checks comments against papers spread across a desk.",
+      "anchor": "In February 2026, the FeedbackWriter trial was posted as a preprint describing AI feedback suggestions reviewed by teaching assistants."
+    },
+    "hk": {
+      "title": "評語出得快，誰負責核對？",
+      "subtitle": "AI 評語能幫學生改稿，還是把人帶錯方向？",
+      "context": "情境及數字均屬虛構。深圳一門經濟學課收了 200 份初稿，離修訂限期只剩兩天。助教來得及核對約 80 份 AI 個別評語。共用自查清單可以很快發給所有人，卻可能看漏個別學生的概念錯誤。",
+      "decision": "課程團隊應先發放哪一類回饋？",
+      "options": [
+        "先發共用自查清單，不在限期前提供 AI 個別評語。",
+        "預先公布哪些初稿會有經核對的個別評語，並向所有學生發自查清單。",
+        "延後修訂限期，確保每份初稿都有經核對的個別回饋。"
+      ],
+      "reveal": "抽查 20 份初稿時，16 份 AI 評語無須實質修改。三份漏掉錯誤的圖表坐標軸，一份叫學生刪掉正確的反例。四份有問題的評語，語氣都很肯定。",
+      "followup": "你會如何挑選要核對的評語，而不是相信語氣肯定的評語？又怎樣照顧收到較少回饋的學生？",
+      "takeaway": "核對次序取決於錯誤後果和證據，不是評語說得有多肯定。",
+      "alt": "助教對照桌上攤開的習作，逐項核對評語。",
+      "anchor": "2026 年 2 月，FeedbackWriter 團隊發表預印本，記錄由助教審閱 AI 評語建議的課堂試驗。"
+    },
+    "cn": {
+      "title": "评语来得快，谁来把关？",
+      "subtitle": "AI 评语是帮学生修订，还是把学生引向错误方向？",
+      "context": "情境与数据均为虚构。深圳一门经济学课收了 200 份初稿，距修订截止只有两天。助教大约只能核查 80 份 AI 个别评语。统一的自查单能立刻发给全班，但不一定能指出每个人的具体理解偏差。",
+      "decision": "课程团队先给出哪种反馈？",
+      "options": [
+        "先发统一自查单，截止前不发 AI 个别评语。",
+        "事先说明哪些初稿能得到经过核查的个别评语，同时向全班发自查单。",
+        "延长修订期限，让每份初稿都得到核查过的个别反馈。"
+      ],
+      "reveal": "抽查 20 份初稿后，发现 16 份 AI 评语不用做实质修改。三份评语漏掉了错误的图表坐标轴，一份要求学生删去一个正确反例。这四份有问题的评语，口吻都很肯定。",
+      "followup": "怎样挑出需要重点核查的评语，而不把肯定的口吻当成正确的证据？给反馈较少的学生怎样补足？",
+      "takeaway": "按潜在后果和可核对的证据安排核查，不要被评语的口吻左右。",
+      "alt": "助教对照桌上摊开的作业，逐项核对评语。",
+      "anchor": "2026 年 2 月，FeedbackWriter 团队发布预印本，介绍了由助教审核 AI 评语建议的课堂实验。"
+    }
+  },
+  {
+    "id": "AI-07",
+    "art": {
+      "scene": "A Taipei teaching team compares two quiz envelopes and a sign-in sheet beside a wall calendar showing a week gap."
+    },
+    "sources": [
+      {
+        "title": "Bastani et al. — Generative AI without guardrails can harm learning",
+        "url": "https://doi.org/10.1073/pnas.2422633122",
+        "en": "The randomized maths study separates performance during AI-assisted practice from performance without AI.",
+        "hk": "數學科隨機實驗比較使用 AI 練習，以及不用 AI 時的表現。",
+        "cn": "数学随机实验区分了使用 AI 练习时的表现和脱离 AI 后的表现。"
+      },
+      {
+        "title": "Kestin et al. — AI tutoring randomized trial",
+        "url": "https://www.nature.com/articles/s41598-025-97652-6",
+        "en": "A structured AI tutor was compared with in-class active learning in an undergraduate physics setting.",
+        "hk": "研究在大學物理科比較有教學設計的 AI 導師與課堂主動學習。",
+        "cn": "这项大学物理实验比较了经过教学设计的 AI 导师和课堂主动学习。"
+      },
+      {
+        "title": "Wang et al. — Tutor CoPilot",
+        "url": "https://arxiv.org/abs/2410.03017",
+        "en": "Tests AI suggestions to human tutors and considers strategies such as asking guiding questions instead of giving answers.",
+        "hk": "測試 AI 向真人導師提供建議，包括用引導問題代替直接給答案。",
+        "cn": "检验 AI 如何辅助真人导师，例如用引导性提问代替直接给答案。"
+      },
+      {
+        "title": "UNESCO — Guidance for generative AI in education and research",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "en": "See the guidance on preserving learner agency, inclusion and privacy when designing GenAI activities.",
+        "hk": "可參考如何在生成式 AI 活動中保障學習自主、共融及私隱。",
+        "cn": "介绍怎样在生成式 AI 教学活动中保留学习自主权、促进包容并保护隐私。"
+      },
+      {
+        "title": "HKU — Responsible use of generative AI in research",
+        "url": "https://www.rss.hku.hk/integrity/generative-ai",
+        "en": "Provides guidance on responsible AI use, data protection and oversight when coursework leads into research.",
+        "hk": "如教學活動延伸為研究，可參考關於負責任使用 AI、保障資料和監督的指引。",
+        "cn": "课程活动延伸到研究时，可参考其中关于负责任使用 AI、数据保护和监督的指导。"
+      }
+    ],
+    "en": {
+      "title": "Did the skill travel?",
+      "subtitle": "What would count as learning after the AI tool is gone?",
+      "context": "Fictional scenario and figures. Two Taipei business statistics classes practise interpreting a forecast, one with an AI coach and one with a worked example. The teaching team wants to decide which to expand. It can add one 15-minute check a week later, but cannot grade several long assignments.",
+      "decision": "Which outcome should matter most to the decision?",
+      "options": [
+        "Accuracy while students still have their assigned learning aid.",
+        "Accuracy on a new, unassisted problem that requires the same principle in a different setting.",
+        "A poll about whether students felt more prepared for future work."
+      ],
+      "reveal": "Immediate practice averaged 82 for the AI section and 71 for the worked-example section. One week later, the unassisted averages were 64 and 68 among students who attended; 12 of 40 AI-section students missed that check, versus 3 of 40 in the other section.",
+      "followup": "Can you distinguish a loss of transfer from a change in who took the test? What will you measure or track before running the next comparison?",
+      "takeaway": "Test transfer directly and account for who is missing. Comparing only students who return may give a misleading answer.",
+      "alt": "An instructor hands out papers while students sit at their desks.",
+      "anchor": "In June 2025, Kestin and colleagues published an undergraduate physics trial assessing learning with a post-test rather than relying solely on students’ impressions."
+    },
+    "hk": {
+      "title": "換一道題，還會做嗎？",
+      "subtitle": "撤去 AI 支援之後，怎樣才算學會並能遷移？",
+      "context": "情境及數字均屬虛構。台北兩班商業統計學生練習解讀預測，一班用 AI 導師，另一班看完整解題示例。教學團隊想選一種方式擴大試行，一星期後最多只能加一次 15 分鐘的小測，沒有足夠人手評閱多份長篇作業。",
+      "decision": "哪項結果最值得用來作決定？",
+      "options": [
+        "學生仍可使用各自學習工具時的答題準確度。",
+        "學生不用工具，在不同情境以同一原理解答新題的準確度。",
+        "調查學生是否自覺對往後的工作較有準備。"
+      ],
+      "reveal": "即時練習平均分，AI 班是 82 分，示例班是 71 分。一星期後，不靠工具小測的出席者平均分是 64 及 68；AI 班 40 人中有 12 人缺席，示例班 40 人中只有三人缺席。",
+      "followup": "如何區分學習遷移較弱和應試者組成改變？下次比較前要量度或追蹤甚麼？",
+      "takeaway": "要直接測試學習遷移，也要留意誰沒有應試。只比較回來應試的人，可能會誤導判斷。",
+      "alt": "老師向坐在座位上的學生派發試卷。",
+      "anchor": "2025 年 6 月，Kestin 等人發表大學物理課的隨機實驗，以後測評估學習，而不是只問學生感受。"
+    },
+    "cn": {
+      "title": "换个情境，还会用吗？",
+      "subtitle": "不用 AI 之后，如何检验学生能不能迁移所学？",
+      "context": "情境与数据均为虚构。台北两个商业统计教学班练习解释预测，一个班用 AI 导师，另一个班读有完整步骤的示例。课程团队想选择一种方式扩大试行，但一周后最多只能加一次 15 分钟的小测，没有人手去批改多项长作业。",
+      "decision": "哪项结果最应该影响决策？",
+      "options": [
+        "学生使用各自学习材料时的答题正确率。",
+        "学生不借助工具，把同一原理应用到不同情境的新题时的正确率。",
+        "询问学生是否感觉自己更能胜任将来的工作。"
+      ],
+      "reveal": "即时练习的平均分，AI 班为 82 分，示例班为 71 分。一周后，在参加独立小测的学生中，两班平均得分为 64 和 68；AI 班 40 人里有 12 人没来，示例班 40 人里只有三人没来。",
+      "followup": "如何区分学生的迁移能力变弱，还是参加小测的人变了？下次比较之前，你会记录哪些信息？",
+      "takeaway": "直接检验学习迁移，也要关注缺考者是谁。只比较参加后测的学生，可能得出误导性的结论。",
+      "alt": "老师向坐在座位上的学生分发试卷。",
+      "anchor": "2025 年 6 月，Kestin 等人发表大学物理随机实验，用后测评估学习效果，而不是只询问学生感受。"
+    }
+  },
+  {
+    "id": "AI-08",
+    "art": {
+      "scene": "Two students at a group-project table compare a translation draft and an AI-generated counterargument while a third points to an authorship declaration."
+    },
+    "sources": [
+      {
+        "title": "CUHK — A guide for students on the use of AI tools",
+        "url": "https://www.res.cuhk.edu.hk/wp-content/uploads/undergraduate-students/A-guide-for-students_use-of-AI-tools.pdf",
+        "en": "Illustrates how assignment-level rules distinguish permitted and unauthorized assistance, with guidance on disclosure.",
+        "hk": "說明如何按個別作業的指示分辨獲准及未獲准用途，並按要求申報。",
+        "cn": "说明如何依据具体作业要求区分获准与未经许可的用法，并按要求申报。"
+      },
+      {
+        "title": "PolyU — Guidelines on the use of generative AI",
+        "url": "https://www.polyu.edu.hk/edc/-/media/department/edc/content/explore-a-topic/generative-ai/guidelines-on-the-use-of-generative-ai-final.pdf",
+        "en": "Provides sample wording and distinguishes permitted use from work required to be the student’s own.",
+        "hk": "提供指示措辭示例，區分獲准用途和必須由學生自行完成的部分。",
+        "cn": "提供作业说明范例，区分获准用途和必须由学生独立完成的内容。"
+      },
+      {
+        "title": "TEQSA — Artificial intelligence: advice for students",
+        "url": "https://www.teqsa.gov.au/students/artificial-intelligence-advice-students",
+        "en": "Discusses task-specific permissions and concerns about the accessibility of redesigned assessments.",
+        "hk": "說明評核規則因任務而異，以及改變評核形式時如何處理無障礙需要。",
+        "cn": "解释不同任务的 AI 使用规则，以及考核改版时如何处理无障碍需求。"
+      },
+      {
+        "title": "HKUST CEI — Guidelines and policies on GenAI in education",
+        "url": "https://cei.hkust.edu.hk/en-hk/education-innovation/generative-ai-education/guidelines-and-policies",
+        "en": "Provides institutional examples and links to assessment design strategies.",
+        "hk": "匯集院校做法及評核設計資源。",
+        "cn": "汇集院校的实际做法和考核设计资源。"
+      },
+      {
+        "title": "Vanderbilt University — Academic integrity and generative AI",
+        "url": "https://www.vanderbilt.edu/generative-ai/academic-integrity/",
+        "en": "A university’s own approach to examining suspected misuse and its reasons for not relying on a detector.",
+        "hk": "院校說明如何跟進可疑使用情況，以及為何不依賴偵測器。",
+        "cn": "高校说明怎样核查疑似违规，以及为什么不依赖检测器。"
+      }
+    ],
+    "en": {
+      "title": "What did the team actually write?",
+      "subtitle": "The disclosure box says “language assistance.” What does it leave out?",
+      "context": "Fictional scenario and figures. A Singapore policy course allows AI proofreading and translation but requires students to develop their own analysis. A group labels its report “AI used for language assistance.” One member asks whether the label covers a counterargument proposed by the tool after the group asked for a more persuasive translation.",
+      "decision": "What should the team do before submitting?",
+      "options": [
+        "Leave the statement unchanged because the prompt asked for translation.",
+        "Trace where the counterargument came from, revise the analysis independently and describe any allowed material assistance.",
+        "Ask the instructor about the ambiguous use and submit the team’s own argument rather than retain the disputed material."
+      ],
+      "reveal": "The version history shows the chatbot added a counterargument and a supporting claim. Team members had already discussed the counterargument in their meeting notes, but neither the notes nor the provided reading contains the supporting claim.",
+      "followup": "Which parts should be removed, verified, independently rewritten or disclosed, and why?",
+      "takeaway": "A useful declaration describes what the tool contributed. Disclosure alone cannot make a prohibited use permissible.",
+      "alt": "A student shows a draft to a classmate.",
+      "anchor": "In July 2024, Australia’s TEQSA advised students to check their institution’s policy because what is allowed can differ across assessments."
+    },
+    "hk": {
+      "title": "小組寫了甚麼，AI 又加了甚麼？",
+      "subtitle": "申報填了「語言輔助」，還有甚麼未交代？",
+      "context": "情境及數字均屬虛構。新加坡一門政策課准用 AI 校對及翻譯，但分析必須由學生自己完成。一組人在報告註明「AI 只用作語言輔助」。有組員想問：請工具把翻譯寫得更有說服力時，它順手加入的反駁論點，也算語言輔助嗎？",
+      "decision": "交報告前，小組該做甚麼？",
+      "options": [
+        "保留原來申報，因為當初只提出翻譯要求。",
+        "追查反駁論點的來歷，自行重做分析，並如實交代所有獲准而有實質影響的協助。",
+        "向老師查詢界線，並提交小組自行撰寫的論點，不保留有疑問的內容。"
+      ],
+      "reveal": "版本紀錄顯示，聊天工具加入了一個反駁論點及一項支持該論點的說法。小組的會議筆記本來已有討論過這個反駁論點，但筆記和指定閱讀都找不到那項支持說法。",
+      "followup": "哪些內容應刪去、核實、自行重寫或申報？你為甚麼這樣分？",
+      "takeaway": "有用的申報會交代工具實際出了甚麼力。單憑申報，不能把未獲准的用途變成獲准。",
+      "alt": "學生向同學展示一份草稿。",
+      "anchor": "2024 年 7 月，澳洲高等教育質素及標準署提醒學生查閱院校指引，因為不同評核的獲准用途可以不同。"
+    },
+    "cn": {
+      "title": "小组写了什么，AI 又添了什么？",
+      "subtitle": "“仅用于语言辅助”这句话漏说了什么？",
+      "context": "情境与数据均为虚构。新加坡一门政策课允许用 AI 校对和翻译，但分析必须由学生自己完成。一个小组在报告里填了“AI 仅用于语言辅助”。一位成员提出：要求工具把译文写得更有说服力时，工具顺手补上的反驳论点，也算语言辅助吗？",
+      "decision": "小组交报告之前应该怎么做？",
+      "options": [
+        "保留原说明，因为当时发出的指令只是翻译。",
+        "查清反驳论点从哪儿来，独立重做分析，并如实申报规则允许、且实质影响了作业的协助。",
+        "向教师问清边界，交出小组自己的论点，不再保留有争议的材料。"
+      ],
+      "reveal": "版本记录显示，聊天工具增加了一个反驳论点和一项用来支持它的说法。小组在开会时已经讨论过这个反驳论点，但会议记录和指定阅读材料里都没有那项支持性说法。",
+      "followup": "哪些部分该删除、核实、独立改写或申报？依据是什么？",
+      "takeaway": "有用的申报要写出工具实际贡献了什么。申报本身并不能让未经许可的用法变得合规。",
+      "alt": "一名学生向同学展示草稿。",
+      "anchor": "2024 年 7 月，澳大利亚高等教育质量与标准署提醒学生查看学校规定，因为不同考核允许的用法可能不同。"
+    }
+  },
+  {
+    "id": "AI-09",
+    "art": {
+      "scene": "A screen-reader user at a study table checks an economics chart alongside a keyboard and a tactile line-graph sheet."
+    },
+    "sources": [
+      {
+        "title": "W3C WAI — Complex images",
+        "url": "https://www.w3.org/WAI/tutorials/images/complex/",
+        "en": "Explains how to combine short alternative text with a fuller account of a chart’s essential information.",
+        "hk": "介紹如何配合簡短替代文字及詳細說明，交代圖表的關鍵資訊。",
+        "cn": "介绍如何将简短替代文本与详细说明结合起来，传达图表中的关键信息。"
+      },
+      {
+        "title": "W3C — Web Content Accessibility Guidelines 2.2",
+        "url": "https://www.w3.org/TR/2023/REC-WCAG22-20231005/",
+        "en": "See the text-alternative requirement for non-text content and the criteria for time-based media.",
+        "hk": "可參考非文字內容的文字替代要求，以及時序媒體的準則。",
+        "cn": "可查阅非文本内容的替代文本要求和基于时间的媒体准则。"
+      },
+      {
+        "title": "CAST — Support multiple ways to perceive information",
+        "url": "https://udlguidelines.cast.org/representation/perception/ways-perceive-information/",
+        "en": "Shows how equivalent representations of spoken or visual information can remove learning barriers.",
+        "hk": "說明如何用能傳達同等資訊的形式，減少聆聽或閱讀畫面時的學習障礙。",
+        "cn": "介绍怎样用传达同等信息的不同形式减少听觉或视觉学习障碍。"
+      },
+      {
+        "title": "CAST — Illustrate through multiple media",
+        "url": "https://udlguidelines.cast.org/representation/language-symbols/multiple-media/",
+        "en": "Provides actionable examples of explaining a concept through more than one format.",
+        "hk": "提供以多種媒介解釋概念的教學例子。",
+        "cn": "提供通过多种媒介解释概念的教学示例。"
+      },
+      {
+        "title": "UNESCO — Guidance for generative AI in education and research",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "en": "See the guidance on preserving learner agency, inclusion and privacy when designing GenAI activities.",
+        "hk": "可參考如何在生成式 AI 活動中保障學習自主、共融及私隱。",
+        "cn": "介绍怎样在生成式 AI 教学活动中保留学习自主权、促进包容并保护隐私。"
+      }
+    ],
+    "en": {
+      "title": "Can everyone read the chart?",
+      "subtitle": "AI-produced alternative text sounds plausible, but does it convey the data?",
+      "context": "Fictional scenario and figures. A Macau college uses AI to draft accessibility descriptions for 24 slides of economics charts. The accessibility team can review only eight slides before the first workshop. Students must use several graphs to decide whether a policy improved outcomes for both groups.",
+      "decision": "What should the team provide for the first workshop?",
+      "options": [
+        "Publish all AI descriptions immediately and invite students to report issues.",
+        "Prioritize the charts used to answer questions and give checked descriptions and equivalent data tables.",
+        "Replace every chart with a checked text handout and postpone the visual slides."
+      ],
+      "reveal": "A screen-reader test finds that one AI description says both lines rise steadily. Group B actually drops after the policy change. A second chart can be navigated easily, but its data table omits the baseline period students need to make a comparison.",
+      "followup": "Which information must be available in an equivalent format before class, and what would you ask students to try in an access test?",
+      "takeaway": "Accessibility is the ability to do the same intellectual work, not just to open the same page.",
+      "alt": "A librarian checks a handout with a chart.",
+      "anchor": "In October 2023, WCAG 2.2 reaffirmed the need for text alternatives to informative non-text content."
+    },
+    "hk": {
+      "title": "人人都讀得懂這張圖嗎？",
+      "subtitle": "AI 寫的替代文字很通順，但有沒有交代數據？",
+      "context": "情境及數字均屬虛構。澳門一所學院用 AI 為 24 張經濟圖表投影片擬寫無障礙描述。工作坊前，團隊只能覆核八張。學生要比較幾張圖，判斷新政策是否同時改善兩組的結果。",
+      "decision": "第一次工作坊要先準備甚麼？",
+      "options": [
+        "先發放所有 AI 描述，請學生發現問題時回報。",
+        "先覆核答題必用的圖表，提供經核對的描述和資訊等效的數據表。",
+        "先用經核對的文字講義替代所有圖表，投影片稍後才發。"
+      ],
+      "reveal": "使用屏幕閱讀器試用時，發現有一則 AI 描述把兩條線都寫成穩步上升，但政策改變後，B 組其實下跌。另一張圖的數據表容易操作，卻缺少學生作比較時需要的基準期。",
+      "followup": "開課前，哪些資訊一定要有等效格式？你會請學生在無障礙測試中試做甚麼？",
+      "takeaway": "無障礙不只是打得開同一頁，而是每名學生都能完成同樣的思考任務。",
+      "alt": "圖書館員檢視一張載有圖表的講義。",
+      "anchor": "2023 年 10 月發布的 WCAG 2.2 重申，承載資訊的非文字內容需要文字替代。"
+    },
+    "cn": {
+      "title": "这张图，每个人都能读懂吗？",
+      "subtitle": "AI 写的替代文本很流畅，但能不能把数据讲清楚？",
+      "context": "情境与数据均为虚构。澳门一所学院用 AI 给 24 张经济学图表幻灯片起草无障碍说明。工作坊开始前，团队只能核查其中八张。学生必须对照几张图，判断新政策是否改善了两组的结果。",
+      "decision": "第一次工作坊要先准备什么？",
+      "options": [
+        "先发全部 AI 说明，请学生发现问题时反馈。",
+        "优先核查做题必须用的图表，提供校对过的说明和信息等效的数据表。",
+        "先用核查过的文字讲义替代所有图表，幻灯片稍后再发。"
+      ],
+      "reveal": "用屏幕阅读器试读时，发现一则 AI 说明称两条线都稳步上升，但政策变化后 B 组实际上下降了。另一张图的数据表容易操作，却缺了对照所需的基准期。",
+      "followup": "开课前哪些信息必须有等效格式？你会请学生在可访问性测试中完成什么任务？",
+      "takeaway": "无障碍不只是打开同一个页面，而是让每位学生都能完成同样的思考任务。",
+      "alt": "图书馆员查看一张带有图表的讲义。",
+      "anchor": "2023 年 10 月发布的 WCAG 2.2 重申，提供信息的非文本内容需要文字替代。"
+    }
+  },
+  {
+    "id": "AI-10",
+    "art": {
+      "scene": "A Hong Kong programme coordinator reviews a small anonymised reflection sheet and a dashboard beside a locked filing drawer."
+    },
+    "sources": [
+      {
+        "title": "PCPD — Model Personal Data Protection Framework for AI",
+        "url": "https://www.pcpd.org.hk/sc_chi/news_events/media_statements/press_20240611.html",
+        "en": "Hong Kong’s privacy regulator summarizes governance recommendations for AI procurement and deployment.",
+        "hk": "香港私隱專員公署概述採購及使用 AI 系統時的管治建議。",
+        "cn": "香港个人资料私隐专员公署概述采购和部署 AI 系统时的治理建议。"
+      },
+      {
+        "title": "PCPD — 10 tips for users of AI chatbots",
+        "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20230913.html",
+        "en": "Advises against entering personal and confidential information into AI chatbots.",
+        "hk": "提醒勿向 AI 聊天機械人輸入個人資料或機密資訊。",
+        "cn": "提醒不要向 AI 聊天机器人输入个人信息或保密材料。"
+      },
+      {
+        "title": "PCPD — Checklist on employee use of generative AI",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/guidelines_ai_employees.pdf",
+        "en": "Helps organisations define approved uses and safeguards for information employees handle.",
+        "hk": "協助機構界定僱員可使用 AI 的範圍，並制訂資料保障措施。",
+        "cn": "帮助组织界定员工使用 AI 的范围，并制定信息保护措施。"
+      },
+      {
+        "title": "UNESCO — Guidance for generative AI in education and research",
+        "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+        "en": "See the guidance on preserving learner agency, inclusion and privacy when designing GenAI activities.",
+        "hk": "可參考如何在生成式 AI 活動中保障學習自主、共融及私隱。",
+        "cn": "介绍怎样在生成式 AI 教学活动中保留学习自主权、促进包容并保护隐私。"
+      },
+      {
+        "title": "HKU — Responsible use of generative AI in research",
+        "url": "https://www.rss.hku.hk/integrity/generative-ai",
+        "en": "Provides guidance on responsible AI use, data protection and oversight when coursework leads into research.",
+        "hk": "如教學活動延伸為研究，可參考關於負責任使用 AI、保障資料和監督的指引。",
+        "cn": "课程活动延伸到研究时，可参考其中关于负责任使用 AI、数据保护和监督的指导。"
+      }
+    ],
+    "en": {
+      "title": "No name, still identifiable",
+      "subtitle": "A course wants AI to summarize reflections. What should leave campus?",
+      "context": "Fictional scenario and figures. A Hong Kong programme wants themes from 80 student reflections by Friday. A vendor offers a summarizer, but the course team has not reviewed its retention or reuse terms. Removing names is fast; producing anonymous aggregate counts in-house will take a day.",
+      "decision": "What should the coordinator send to the vendor, if anything?",
+      "options": [
+        "Send the reflections after removing names and student numbers.",
+        "Keep the raw text inside the institution and produce aggregate themes from a small reviewed sample.",
+        "Delay the exercise until an approved workflow, acceptable terms and any necessary notice are in place."
+      ],
+      "reveal": "One unnamed reflection says the author is the only exchange student in a named project group and gives a date and incident. The vendor also states it may keep ordinary account logs for quality review. The programme only needs the three most common course design issues.",
+      "followup": "What information is actually necessary for the decision, and what would need to change before even selected excerpts could be shared?",
+      "takeaway": "Removing names is not anonymisation if details can still identify someone. Minimise data before deciding who processes it.",
+      "alt": "A coordinator considers the records on a laptop beside filing drawers.",
+      "anchor": "In June 2024, Hong Kong’s privacy regulator published a model framework for organisations procuring or deploying AI that handles personal data."
+    },
+    "hk": {
+      "title": "刪了名字，仍然認得出",
+      "subtitle": "想用 AI 整理學生反思，哪些資料真的要交出校外？",
+      "context": "情境及數字均屬虛構。香港一個課程要在星期五前整理 80 份學生反思。供應商有摘要工具，但課程團隊未審閱它的保留及再用條款。刪掉名字很快；在校內整理成匿名的匯總數據，則需要一天。",
+      "decision": "課程統籌應否把資料交給供應商？如果要交，可以交甚麼？",
+      "options": [
+        "刪去姓名和學生編號後，上載反思全文。",
+        "原文留在校內，核對一小部分樣本後整理整體主題。",
+        "押後工作，直至有獲認可的流程、可接受的條款，並完成任何必要的告知。"
+      ],
+      "reveal": "其中一份沒有署名的反思寫明，作者是某個指定項目小組唯一的交換生，又列出日期和事件。供應商亦表示一般帳戶的紀錄可能會保留作質素覆核。課程實際上只需要知道學生最常提出的三項課程設計問題。",
+      "followup": "作這個決定真正需要哪些資料？要先改變甚麼，才可以考慮分享經挑選的節錄？",
+      "takeaway": "如果憑細節仍可辨識個人，刪名就不是匿名化。先把資料減到所需的最少範圍，再決定由誰處理。",
+      "alt": "統籌人員在文件櫃旁查看手提電腦上的紀錄。",
+      "anchor": "2024 年 6 月，香港私隱專員公署發布模範框架，供採購或使用涉及個人資料的 AI 系統的機構參考。"
+    },
+    "cn": {
+      "title": "删掉名字，人还是能认出来",
+      "subtitle": "想用 AI 汇总学习反思，哪些信息真的需要传到校外？",
+      "context": "情境与数据均为虚构。香港一个课程团队要在周五前归纳 80 份学生反思。供应商提供摘要工具，但团队还没审查数据保留和再利用条款。删掉姓名很快；在校内整理出匿名汇总数据，需要一天。",
+      "decision": "课程负责人该不该给供应商发送材料？如果要发，发什么？",
+      "options": [
+        "删去姓名和学号，再上传反思全文。",
+        "把原文留在校内，人工复核少量样本后归纳整体主题。",
+        "暂停工作，等到有经过批准的流程、可接受的条款，并完成必要告知之后再做。"
+      ],
+      "reveal": "一份没有署名的反思写到，作者是某个具体项目组里唯一的交换生，还提到了日期和发生的事。供应商也说，普通账号的日志可能保留用于质量复核。其实，课程只需要知道学生最常提到的三项课程设计问题。",
+      "followup": "作决定实际上需要哪些信息？满足什么条件后，才适合考虑分享少量摘录？",
+      "takeaway": "只要细节还能指向个人，删名就不等于匿名化。先把数据压到最小必要范围，再决定由谁处理。",
+      "alt": "协调员在文件柜旁查看笔记本电脑里的记录。",
+      "anchor": "2024 年 6 月，香港个人资料私隐专员公署发布示范框架，供采购或部署涉及个人信息的 AI 系统的组织参考。"
+    }
+  }
+]

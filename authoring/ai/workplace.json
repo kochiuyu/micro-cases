@@ -1,0 +1,912 @@
+[
+  {
+    "id": "AI-21",
+    "art": {
+      "scene": "Three headset agents at a Kowloon help desk, with one returned ticket clipped above a queue board"
+    },
+    "sources": [
+      {
+        "title": "Brynjolfsson, Li & Raymond: Generative AI at Work",
+        "url": "https://doi.org/10.1093/qje/qjae044",
+        "en": "A staggered workplace rollout measures issues resolved per hour and compares results by experience.",
+        "hk": "研究以分階段推出的安排，觀察客服每小時處理個案的成效，並比較不同資歷員工的表現。",
+        "cn": "研究利用分批上线，比较不同资历的客服人员每小时解决的问题数。"
+      },
+      {
+        "title": "Dell’Acqua et al.: Navigating the Jagged Technological Frontier",
+        "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+        "en": "A consultant experiment shows that AI assistance can help on some tasks and hurt performance on others.",
+        "hk": "顧問實驗顯示，AI 對不同工作的影響並不一致，有時提升、有時削弱表現。",
+        "cn": "顾问实验显示，AI 并不适合所有任务：有些工作做得更好，有些反而容易出错。"
+      },
+      {
+        "title": "NIST: Generative Artificial Intelligence Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "The framework profiles risks such as confident false output and connects them to testing and oversight.",
+        "hk": "框架把看似可信的錯誤輸出等風險，連繫至測試及監督措施。",
+        "cn": "框架说明了如何用测试和监督应对看似可信的错误输出等风险。"
+      },
+      {
+        "title": "Hong Kong PCPD: AI Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Hong Kong’s privacy regulator sets out AI procurement, data governance, and human oversight practices.",
+        "hk": "香港私隱專員公署建議機構在採購、管理資料和安排人手監督時，把私隱風險納入考慮。",
+        "cn": "香港隐私监管机构建议组织在采购、管理数据和安排人工监督时纳入隐私风险。"
+      },
+      {
+        "title": "Singapore IMDA: Nine Dimensions of Generative AI Governance",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework connects accountability, testing, data, and incident reporting.",
+        "hk": "新加坡框架把問責、測試、資料管理及事故通報放在同一個治理架構下。",
+        "cn": "新加坡框架将问责、测试、数据管理与事件报告纳入同一套治理机制。"
+      }
+    ],
+    "en": {
+      "title": "Quick to close, quick to reopen",
+      "subtitle": "Customer service • measuring useful productivity",
+      "context": "A Kowloon internet provider gives agents a copilot that drafts replies. New hires close 9 issues an hour with it instead of 7. The operations manager has to set next month’s rules before a promotion raises demand. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "Where would you make the copilot available next month?",
+      "options": [
+        "Offer it on all enquiries, with agents able to edit.",
+        "Use it for routine enquiries only and route disputed bills to specialists.",
+        "Hold the rollout and extend the trial to include repeat contact."
+      ],
+      "reveal": "For every 100 issues closed during the pilot, 18 AI-assisted issues reopened within a week versus 9 without the tool. Nearly all the extra reopenings involved disputed bills, for which customers often supplied evidence on a second call.",
+      "followup": "Which enquiry should stay in the pilot, and what would you count as one completed issue?",
+      "takeaway": "Measure resolution across repeat contacts, not just the last screen an agent closed.",
+      "alt": "Support agents take calls with headsets at a service desk.",
+      "anchor": "A 2025 study by Brynjolfsson, Li and Raymond tracked a staged introduction of AI assistance across more than 5,000 customer-support agents."
+    },
+    "hk": {
+      "title": "結案快了，為何客人又再打來？",
+      "subtitle": "客戶服務｜怎樣才算提高效率？",
+      "context": "九龍一間電訊商試用 AI 為客服草擬回覆。新入職員工每小時的結案量由 7 宗升至 9 宗。下個月做推廣，預計查詢會增加，營運經理要先定好使用安排。 虛構教學情境，數字只作示例。",
+      "decision": "下月哪些查詢可以用這個工具？",
+      "options": [
+        "所有查詢均可用，回覆由客服自行修改。",
+        "只用於一般查詢，帳單爭議轉交專責同事。",
+        "先不擴大使用，延長試驗並追蹤客人有否再次聯絡。"
+      ],
+      "reveal": "試驗中，每結案 100 宗，一星期內使用 AI 的個案有 18 宗重開，沒用的則有 9 宗。額外重開的個案幾乎全是帳單爭議，客人往往到第二次來電才補交證據。",
+      "followup": "哪些查詢值得繼續試？你會怎樣界定一宗查詢已經解決？",
+      "takeaway": "衡量結案效率，要把客人為同一問題再次來電的情況算進去。",
+      "alt": "客服人員在座位上戴着耳機接聽電話。",
+      "anchor": "Brynjolfsson、Li 和 Raymond 在 2025 年發表研究，跟進逾 5,000 名客服人員分階段採用 AI 助手的情況。"
+    },
+    "cn": {
+      "title": "工单关得快，客户怎么又来电？",
+      "subtitle": "客户服务｜怎样才算提高效率？",
+      "context": "九龙一家电信公司试用 AI 为客服起草回复。新员工每小时结单量从 7 件增至 9 件。下个月促销会带来更多咨询，运营经理要事先确定使用范围。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "下个月哪些咨询可以使用 AI 助手？",
+      "options": [
+        "所有咨询都可以用，回复由客服人员修改。",
+        "只用于常规咨询，账单争议转交专员。",
+        "先不扩大使用，延长试点并跟踪客户是否再次联系。"
+      ],
+      "reveal": "试点期间，每结单 100 件，AI 辅助组有 18 件在一周内重新打开，未使用组只有 9 件。多出来的工单几乎都是账单争议，客户往往到第二次来电才补充证据。",
+      "followup": "哪些咨询值得继续试用？你会怎么定义一件事已经办完？",
+      "takeaway": "衡量解决效率，要把客户因同一问题再次联系算进去。",
+      "alt": "客服人员在座位上戴着耳机接听电话。",
+      "anchor": "Brynjolfsson、Li 和 Raymond 于 2025 年发表研究，跟踪了 5,000 多名客服人员分批使用 AI 助手的过程。"
+    }
+  },
+  {
+    "id": "AI-22",
+    "art": {
+      "scene": "Small appliance storefront checkout with a boxed blender and two incompatible returns notices"
+    },
+    "sources": [
+      {
+        "title": "British Columbia Civil Resolution Tribunal: Moffatt v. Air Canada, 2024 BCCRT 149",
+        "url": "https://longangz.com/ai/case-documents/canada-moffatt-air-canada/source-1.pdf",
+        "en": "The reproduced tribunal decision addresses conflicting advice on bereavement fares from a chatbot and the airline’s website.",
+        "hk": "這份仲裁庭裁決的副本，記錄了航空公司網頁和聊天機械人就恩恤票價給出不同指示的爭議。",
+        "cn": "这份裁决副本记录了航空公司网站与聊天机器人对丧亲优惠票价给出不同指示引发的争议。"
+      },
+      {
+        "title": "Hong Kong Consumer Council: Online shopping returns trials",
+        "url": "https://www.consumer.org.hk/en/press-release/516-online-shopping-refund-and-exchange",
+        "en": "Mystery-shopping trials compare advertised returns policies with what shoppers could actually obtain.",
+        "hk": "消委會以實試比較網購平台宣稱的退貨安排與實際結果。",
+        "cn": "消费者委员会通过实际下单，比较平台宣称的退货安排与消费者遇到的情况。"
+      },
+      {
+        "title": "Hong Kong Consumer Council: Online shopping logistics complaints",
+        "url": "https://www.consumer.org.hk/en/press-release/p-586-logistic-service-online-shopping",
+        "en": "Consumer complaints show how pickup and return logistics can make a promise hard to use.",
+        "hk": "投訴個案說明，即使表面上可退貨，取件及交收安排也可以令退貨難以實行。",
+        "cn": "投诉案例说明，即使政策允许退货，取件和交接环节也可能让承诺难以兑现。"
+      },
+      {
+        "title": "Hong Kong Customs and Excise: Unfair Trade Practices",
+        "url": "https://www.customs.gov.hk/en/service-enforcement-information/consumer-protection/trade-desc/unfair/index.html",
+        "en": "The enforcing authority explains categories such as false trade descriptions and misleading omissions.",
+        "hk": "執法部門說明虛假商品說明、誤導性遺漏等不良營商手法。",
+        "cn": "执法部门解释了虚假商品说明、误导性遗漏等不公平交易行为。"
+      },
+      {
+        "title": "NIST: Generative Artificial Intelligence Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "The framework profiles risks such as confident false output and connects them to testing and oversight.",
+        "hk": "框架把看似可信的錯誤輸出等風險，連繫至測試及監督措施。",
+        "cn": "框架说明了如何用测试和监督应对看似可信的错误输出等风险。"
+      }
+    ],
+    "en": {
+      "title": "The bot promised a return",
+      "subtitle": "Online sales • promises made at checkout",
+      "context": "A Hong Kong appliance shop’s chat assistant says a blender bought online can be returned for 30 days, even if opened. The store’s posted policy allows returns of unopened boxes within 14 days. A weekend promotion has just begun. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "What should the shop do while it investigates?",
+      "options": [
+        "Take the assistant offline and direct shoppers to the policy page.",
+        "Keep it for product questions but transfer return questions to staff.",
+        "Put the 14-day rule directly into chat and have staff review past conversations."
+      ],
+      "reveal": "The disputed wording came from a policy the shop had used last year. Of 32 customers who got the message before buying, 8 have already opened their boxes and asked to return them.",
+      "followup": "Who gets which remedy, and what should the shop check before letting the assistant answer again?",
+      "takeaway": "Fixing the next reply does not undo the promise a customer already relied on.",
+      "alt": "A shop worker discusses a boxed item with a customer at the counter.",
+      "anchor": "In a 2024 ruling, British Columbia’s Civil Resolution Tribunal found Air Canada responsible for misleading bereavement-fare advice given by its website chatbot."
+    },
+    "hk": {
+      "title": "網店助手答應可以退貨",
+      "subtitle": "網上銷售｜付款前說過的承諾",
+      "context": "香港一間小家電網店的聊天助手說，網購攪拌機後，即使拆盒也可在 30 日內退貨。店方刊登的條款卻只接受 14 日內未拆盒退貨。周末推廣剛開始。 虛構教學情境，數字只作示例。",
+      "decision": "店方調查期間，應怎樣處理聊天助手？",
+      "options": [
+        "暫停助手，請顧客查閱退貨條款。",
+        "保留產品查詢，退貨問題由職員接手。",
+        "在對話直接顯示 14 日條款，同時由職員翻查舊對話。"
+      ],
+      "reveal": "調查發現，助手引用了去年已撤換的條款。有 32 名顧客落單前看過那則回覆，其中 8 人已拆盒並要求退貨。",
+      "followup": "哪些顧客應得到甚麼補救？助手恢復回答前，店方要先核對甚麼？",
+      "takeaway": "改好下一則回覆，仍要處理曾經信賴舊承諾的顧客。",
+      "alt": "店員在櫃枱與顧客商量如何處理一件盒裝貨品。",
+      "anchor": "2024 年，加拿大卑詩省民事爭議審裁處裁定，加拿大航空須為網頁聊天機械人就恩恤票價發出的誤導資訊負責。"
+    },
+    "cn": {
+      "title": "网店助手答应可以退货",
+      "subtitle": "线上销售｜付款前作出的承诺",
+      "context": "香港一家小家电网店的聊天助手说，网购搅拌机后，即使拆封也能在 30 天内退货。但店铺公布的规则只接受 14 天内未拆封退货。周末促销才刚开始。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "调查期间，店铺该怎么处理聊天助手？",
+      "options": [
+        "暂停助手，引导顾客查看退货条款。",
+        "只保留产品咨询，退货问题转人工。",
+        "在对话中直接显示 14 天的规定，同时让员工核查历史对话。"
+      ],
+      "reveal": "调查发现，助手引用了去年已经停用的条款。32 位顾客是在收到这条回复后下单的，其中 8 位已拆封并提出退货。",
+      "followup": "应该给哪些顾客什么补救？重新开放退货问答前，店铺还要核查什么？",
+      "takeaway": "修正下一条回复，并不能消除顾客对已有承诺的依赖。",
+      "alt": "店员在柜台与顾客商量如何处理一件盒装商品。",
+      "anchor": "2024 年，加拿大不列颠哥伦比亚省民事纠纷裁决庭裁定，加拿大航空应为网站聊天机器人提供的误导性丧亲优惠票价信息承担责任。"
+    }
+  },
+  {
+    "id": "AI-23",
+    "art": {
+      "scene": "Hong Kong analyst with a laptop, three subsidiary tabs and an intercompany cash transfer circled in a workbook"
+    },
+    "sources": [
+      {
+        "title": "Dell’Acqua et al.: Navigating the Jagged Technological Frontier",
+        "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+        "en": "A consultant experiment shows that AI assistance can help on some tasks and hurt performance on others.",
+        "hk": "顧問實驗顯示，AI 對不同工作的影響並不一致，有時提升、有時削弱表現。",
+        "cn": "顾问实验显示，AI 并不适合所有任务：有些工作做得更好，有些反而容易出错。"
+      },
+      {
+        "title": "Noy & Zhang: Experimental evidence on the productivity effects of generative AI",
+        "url": "https://doi.org/10.1126/science.adh2586",
+        "en": "Randomized access in professional writing tasks separates turnaround time from assessed quality.",
+        "hk": "這項專業寫作實驗隨機分配 AI 使用權，分開衡量完成時間與成品質素。",
+        "cn": "这项专业写作实验随机分配 AI 使用权限，分别考察完成时间和成品质量。"
+      },
+      {
+        "title": "FINRA Regulatory Notice 24-09",
+        "url": "https://www.finra.org/sites/default/files/2024-06/regulatory-notice-24-09.pdf",
+        "en": "A US regulator uses generative AI examples to explain that existing supervision obligations still apply.",
+        "hk": "美國監管機構以生成式 AI 為例，說明採用新工具不會取代原有的監督責任。",
+        "cn": "美国监管机构以生成式 AI 为例，说明采用新工具并不免除既有监督义务。"
+      },
+      {
+        "title": "NIST: Generative Artificial Intelligence Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "The framework profiles risks such as confident false output and connects them to testing and oversight.",
+        "hk": "框架把看似可信的錯誤輸出等風險，連繫至測試及監督措施。",
+        "cn": "框架说明了如何用测试和监督应对看似可信的错误输出等风险。"
+      },
+      {
+        "title": "Gebru et al.: Datasheets for Datasets",
+        "url": "https://arxiv.org/abs/1803.09010",
+        "en": "The authors propose documenting why a dataset was built, how it was collected, and what it can support.",
+        "hk": "作者提出記錄數據集的建立目的、收集過程和適用範圍。",
+        "cn": "作者提出记录数据集的建设目的、收集过程和适用范围。"
+      }
+    ],
+    "en": {
+      "title": "The memo is ready. Is the cash there?",
+      "subtitle": "Financial analysis • reconciliation before sign-off",
+      "context": "A Hong Kong distributor’s treasury team has one afternoon to recommend whether it can fund a HK$4 million inventory order. The analyst’s copilot extracts figures from three subsidiaries’ monthly packs and drafts a memo reporting HK$5.1 million in available cash. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "How would you use the memo to meet the deadline?",
+      "options": [
+        "Use the draft but independently reconcile the cash line before signing.",
+        "Ask a second analyst to review the narrative and missing assumptions.",
+        "Set aside the draft and ask for an extension to rebuild the memo."
+      ],
+      "reveal": "One “cash at bank” line includes HK$1.4 million transferred that morning to a subsidiary whose separate balance already counts it. The memo cites both spreadsheets accurately but never reconciles the transfer.",
+      "followup": "What recommendation can you make now, and what evidence would change it?",
+      "takeaway": "A citation can identify the right cells without showing that they can be added together.",
+      "alt": "Two analysts review a laptop together.",
+      "anchor": "In a 2024 notice, US securities-industry regulator FINRA explained that firms must still meet existing supervisory obligations when using generative AI."
+    },
+    "hk": {
+      "title": "備忘錄寫好了，錢真的夠嗎？",
+      "subtitle": "財務分析｜簽批前先對帳",
+      "context": "香港一間分銷商的財資組，要在當天下午回覆能否支付 400 萬港元入貨款。AI 助手從三家附屬公司的月度報表擷取數字，草擬備忘錄，稱可動用現金有 510 萬港元。 虛構教學情境，數字只作示例。",
+      "decision": "如何運用備忘錄，在限時內提交建議？",
+      "options": [
+        "沿用草稿，但簽批前獨立核對現金。",
+        "找另一位分析員覆核論述及遺漏的假設。",
+        "不用草稿，申請延後提交，重新編製備忘錄。"
+      ],
+      "reveal": "一項「銀行存款」包括當早轉往另一家附屬公司的 140 萬港元，而收款公司的結餘亦已計入該筆款項。備忘錄引用兩份報表都沒出錯，卻沒有核對這筆內部轉帳。",
+      "followup": "目前可提出甚麼建議？手上再多哪項證據，你才會改變建議？",
+      "takeaway": "資料來源正確，不代表那些數字可以直接相加。",
+      "alt": "兩名分析員一同查看手提電腦。",
+      "anchor": "美國證券業自律機構 FINRA 在 2024 年發出通告，說明業界採用生成式 AI 仍須履行既有監督責任。"
+    },
+    "cn": {
+      "title": "报告写好了，钱真的够吗？",
+      "subtitle": "财务分析｜签字前先对账",
+      "context": "香港一家经销商的资金管理团队必须在当天下午答复，能否支付 400 万港元的进货款。AI 助手从三家子公司的月报提取数据，起草报告，写明可动用现金为 510 万港元。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "怎样利用这份报告，在截止时间前给出建议？",
+      "options": [
+        "采用初稿，但签字前独立核对现金数据。",
+        "请另一名分析师复核报告中的论述及遗漏的假设。",
+        "不采用初稿，申请延期，重新编制报告。"
+      ],
+      "reveal": "一项“银行存款”中含当天早上已转给另一家子公司的 140 万港元，而收款公司的余额也已将这笔钱计入。报告引用的两张表都没错，但没有核对这笔内部转账。",
+      "followup": "现在可以提什么建议？看到什么证据后，你会改变建议？",
+      "takeaway": "引用对了单元格，不代表里面的数字可以直接相加。",
+      "alt": "两名分析员一同查看笔记本电脑。",
+      "anchor": "美国证券业自律机构 FINRA 在 2024 年通知中说明，金融机构使用生成式 AI 时仍需履行原有监督义务。"
+    }
+  },
+  {
+    "id": "AI-24",
+    "art": {
+      "scene": "Tai Po dispatch board above a loading bay with two fully loaded vans and a third empty bay"
+    },
+    "sources": [
+      {
+        "title": "Hyndman & Athanasopoulos: The forecaster’s toolbox",
+        "url": "https://otexts.com/fpp3/toolbox.html",
+        "en": "The authors distinguish point forecasts, distributional forecasts, and testing at successive dates.",
+        "hk": "作者區分點預測與機率預測，並示範按時間先後逐期檢驗模型。",
+        "cn": "作者区分点预测和概率预测，并介绍如何按时间顺序逐期检验模型。"
+      },
+      {
+        "title": "Makridakis et al.: The M5 uncertainty competition",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0169207021001722",
+        "en": "Competition organizers compare probabilistic forecasting methods on large-scale retail sales.",
+        "hk": "賽事主辦研究團隊以大型零售銷售資料比較不同的機率預測方法。",
+        "cn": "竞赛组织者用大规模零售销售数据比较概率预测方法。"
+      },
+      {
+        "title": "Makridakis et al.: The M5 accuracy competition",
+        "url": "https://doi.org/10.1016/j.ijforecast.2021.11.013",
+        "en": "The original point-forecast track offers a contrast with the uncertainty track and compares performance across aggregation levels.",
+        "hk": "原本的點預測賽道比較不同彙總層級的成效，與不確定性賽道形成對照。",
+        "cn": "点预测赛道比较不同汇总层级下的准确度，可以与不确定性赛道对照阅读。"
+      },
+      {
+        "title": "Evaluating quantile forecasts in the M5 uncertainty competition",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0169207022000449",
+        "en": "The researchers analyze how published quantile forecasts perform, beyond ranking a single estimate.",
+        "hk": "研究檢視不同分位數預測的實際表現，而不只比較單一預測值。",
+        "cn": "研究检验各个分位数预测的实际表现，而不只给单一预测值排位。"
+      },
+      {
+        "title": "Amazon Science: Measuring time series forecast stability for demand planning",
+        "url": "https://www.amazon.science/publications/measuring-time-series-forecast-stability-for-demand-planning",
+        "en": "Researchers consider why frequent changes to forecasts matter for operational planning.",
+        "hk": "研究探討預測數字反覆修訂時，營運規劃會面對甚麼問題。",
+        "cn": "研究关注预测频繁修订给运营计划带来的问题。"
+      }
+    ],
+    "en": {
+      "title": "A better forecast, one van short",
+      "subtitle": "Logistics • planning for expensive misses",
+      "context": "A Tai Po distributor books delivery vans the day before. The new machine-learning forecast has lower average errors than the weekly rule of thumb. A van can carry 100 crates. A van reserved in advance costs HK$1,100 whether used or not; a last-minute van costs HK$3,600. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "How should the dispatcher turn a forecast into a booking?",
+      "options": [
+        "Book against the better average forecast.",
+        "Book one extra van on promotion days.",
+        "Book against a high-demand scenario and test the rule on past days."
+      ],
+      "reveal": "The model predicts 198 crates for next Tuesday. The latest 20 comparable Tuesdays had more than 200 crates on 7 occasions. The seven misses would each have required one emergency van.",
+      "followup": "Would you book two or three vans, and what would you test before turning that decision into a rule?",
+      "takeaway": "Forecast errors matter through the capacity decisions and costs they trigger.",
+      "alt": "Two dispatch workers review a plan by the warehouse loading bay.",
+      "anchor": "In 2022, organizers of the M5 uncertainty competition published results testing forecasts of multiple demand levels on real retail sales."
+    },
+    "hk": {
+      "title": "預測準了，貨車仍少一架",
+      "subtitle": "物流｜漏訂車的代價",
+      "context": "大埔一間分銷商要提早一日訂貨車。新機器學習模型的平均誤差比原先按星期估算更低。每架車載 100 箱，提前訂車每架 1,100 港元，不論是否用得着；臨時加車則每架 3,600 港元。 虛構教學情境，數字只作示例。",
+      "decision": "調度員應怎樣根據預測訂車？",
+      "options": [
+        "用平均誤差較低的模型決定訂車數。",
+        "每逢推廣日就多訂一架。",
+        "按偏高的需求情境訂車，再用歷史資料檢驗。"
+      ],
+      "reveal": "模型預測下星期二有 198 箱。最近 20 個情況相近的星期二，有 7 日超過 200 箱；這 7 日每次都要臨時加一架車。",
+      "followup": "你會訂兩架還是三架？把這做法定為常規之前，還要檢驗甚麼？",
+      "takeaway": "預測的好壞，不只看誤差，也要看誤差對運力和成本有甚麼影響。",
+      "alt": "兩名調度人員在貨倉裝卸區查看安排。",
+      "anchor": "2022 年，M5 不確定性預測賽的主辦團隊公布結果，以實際零售銷售數據檢驗各個需求分位數的預測。"
+    },
+    "cn": {
+      "title": "预测更准，车还是少了一辆",
+      "subtitle": "物流｜低估需求要付多少代价？",
+      "context": "大埔一家经销商要提前一天预订货车。新机器学习模型的平均误差比原来的周度经验估算更小。每辆车能装 100 箱；提前预订每辆 1,100 港元，不论是否用得上；临时加车则每辆 3,600 港元。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "调度员该怎样根据预测订车？",
+      "options": [
+        "用平均误差更小的模型决定订车数。",
+        "促销日一律多订一辆。",
+        "按需求偏高的情形订车，再用历史数据检验这条规则。"
+      ],
+      "reveal": "模型预测下周二有 198 箱。最近 20 个情况相近的周二中，有 7 天超过 200 箱；这 7 天每次都需要临时加订一辆。",
+      "followup": "你会订两辆还是三辆？把这个做法作为常规前，还要检验什么？",
+      "takeaway": "预测误差是否重要，要看它引发的运力决策和成本。",
+      "alt": "两名调度人员在仓库装卸区查看安排。",
+      "anchor": "2022 年，M5 不确定性预测竞赛组织者公布了结果，用实际零售销售数据检验不同需求分位数的预测。"
+    }
+  },
+  {
+    "id": "AI-25",
+    "art": {
+      "scene": "Dongguan inspection technician with trays of metal phone shells, a dim screen and a bright line camera"
+    },
+    "sources": [
+      {
+        "title": "Bergmann et al.: MVTec AD industrial anomaly benchmark",
+        "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Bergmann_MVTec_AD_--_A_Comprehensive_Real-World_Dataset_for_Unsupervised_Anomaly_CVPR_2019_paper.html",
+        "en": "The original benchmark provides marked industrial image defects for comparing inspection systems.",
+        "hk": "原始基準資料標註了工業影像中的瑕疵，可用來比較檢驗系統。",
+        "cn": "原始基准为工业图像中的缺陷提供标注，用于比较检测系统。"
+      },
+      {
+        "title": "Batzner et al.: EfficientAD",
+        "url": "https://openaccess.thecvf.com/content/WACV2024/html/Batzner_EfficientAD_Accurate_Visual_Anomaly_Detection_at_Millisecond-Level_Latencies_WACV_2024_paper.html",
+        "en": "The engineering study evaluates both anomaly detection and how quickly images can be processed.",
+        "hk": "工程研究同時評估異常偵測能力和影像處理速度。",
+        "cn": "工程研究兼顾异常检测效果和图像处理速度。"
+      },
+      {
+        "title": "Mitchell et al.: Model Cards for Model Reporting",
+        "url": "https://arxiv.org/abs/1810.03993",
+        "en": "The authors propose documenting intended use, evaluation conditions, and performance slices.",
+        "hk": "作者提出以模型卡記錄預期用途、測試條件和細分組別表現。",
+        "cn": "作者提出用模型卡记录预期用途、测试条件和不同子集上的表现。"
+      },
+      {
+        "title": "Gebru et al.: Datasheets for Datasets",
+        "url": "https://arxiv.org/abs/1803.09010",
+        "en": "The authors propose documenting why a dataset was built, how it was collected, and what it can support.",
+        "hk": "作者提出記錄數據集的建立目的、收集過程和適用範圍。",
+        "cn": "作者提出记录数据集的建设目的、收集过程和适用范围。"
+      },
+      {
+        "title": "NIST: Generative Artificial Intelligence Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "The framework profiles risks such as confident false output and connects them to testing and oversight.",
+        "hk": "框架把看似可信的錯誤輸出等風險，連繫至測試及監督措施。",
+        "cn": "框架说明了如何用测试和监督应对看似可信的错误输出等风险。"
+      }
+    ],
+    "en": {
+      "title": "The same accuracy, different defects",
+      "subtitle": "Quality control • choosing an inspection threshold",
+      "context": "A Dongguan factory tests machine vision on 1,000 phone shells, including 100 defective ones. It has capacity to inspect flagged shells manually. A needless review costs HK$8, and a missed defect costs HK$100 on average. The supplier reports 96% accuracy at either of two settings. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "Which inspection policy would you start with?",
+      "options": [
+        "Use the stricter threshold to catch more defects.",
+        "Use the less restrictive threshold to ease the review queue.",
+        "Use the camera only for sorting until defects are audited by type."
+      ],
+      "reveal": "The stricter setting misses 5 defects and sends 35 good shells for extra review. The other misses 25 and sends 15 good shells for review. A supervisor adds that the test used only day-shift images.",
+      "followup": "Which setting would you use on the day shift, and what evidence would you need to deploy it at night?",
+      "takeaway": "Equal accuracy can hide unequal losses. Check the costs and conditions of each error.",
+      "alt": "A technician examines a metal part with a colleague.",
+      "anchor": "In 2019, Bergmann and colleagues released a benchmark of industrial images with labeled defects for testing automated visual inspection."
+    },
+    "hk": {
+      "title": "準確率一樣，漏掉的瑕疵不一樣",
+      "subtitle": "品質控制｜怎樣定影像檢測門檻？",
+      "context": "東莞一間工廠用機器視覺檢驗 1,000 個手機外殼，其中 100 個有瑕疵。工廠有足夠人手覆檢系統標記的外殼。誤把一個合格品送去覆檢要花 8 港元，漏掉一個瑕疵平均損失 100 港元。供應商說兩種設定的整體準確率都是 96%。 虛構教學情境，數字只作示例。",
+      "decision": "你會先採用哪個驗貨安排？",
+      "options": [
+        "較嚴：寧願覆檢多些，盡量捉到瑕疵。",
+        "較寬：減少覆檢，令工序更暢順。",
+        "暫時只用鏡頭分流，先按瑕疵種類再做檢驗。"
+      ],
+      "reveal": "較嚴設定漏掉 5 個瑕疵，35 個合格品被送去覆檢；另一種則漏掉 25 個，誤送 15 個。主管補充，試驗用的全是日班影像。",
+      "followup": "日班你會用哪種設定？夜班要有甚麼證據才可照用？",
+      "takeaway": "同一準確率可以有不同損失。要問錯在哪裏、代價多大。",
+      "alt": "技術員與同事一同檢查金屬零件。",
+      "anchor": "Bergmann 等研究人員在 2019 年發布已標註瑕疵的工業影像基準，供自動影像檢驗系統作比較。"
+    },
+    "cn": {
+      "title": "准确率一样，漏掉的缺陷不一样",
+      "subtitle": "质量控制｜怎样设定机器视觉检测阈值？",
+      "context": "东莞一家工厂用机器视觉检测 1,000 个手机外壳，其中 100 个有缺陷。工厂有足够人手复检系统标记的外壳。一件合格品被误送复检要花 8 港元，漏检一件平均损失 100 港元。供应商说两种设置的整体准确率都是 96%。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "你会先采用哪种检测方案？",
+      "options": [
+        "设严一点，多检出一些缺陷。",
+        "设宽一点，避免复检积压。",
+        "先用相机做分流，按缺陷类型复核后再定。"
+      ],
+      "reveal": "较严设置漏掉 5 个缺陷，误送 35 件合格品去复检；另一种漏掉 25 个缺陷，误送 15 件。主管补充，测试用的图像都来自白班。",
+      "followup": "白班用哪种设置？要看到哪些证据，你才会在夜班上线？",
+      "takeaway": "准确率相同，不代表错误代价相同。还要看错在哪里、损失有多大。",
+      "alt": "技术员与同事一同检查金属零件。",
+      "anchor": "2019 年，Bergmann 等研究人员发布了带缺陷标注的工业图像基准，用于检验自动视觉检测系统。"
+    }
+  },
+  {
+    "id": "AI-26",
+    "art": {
+      "scene": "Shenzhen textile procurement table with scanned quotations and a calculator beside sample fabric rolls"
+    },
+    "sources": [
+      {
+        "title": "World Bank: Project Procurement Rated Criteria",
+        "url": "https://www.worldbank.org/en/brief/2023/04/27/rated-criteria",
+        "en": "The Bank’s procurement material shows how bidding criteria can score quality alongside price.",
+        "hk": "世銀的採購資料示範如何在價格以外，事先訂明質素評分準則。",
+        "cn": "世行的采购资料说明如何在价格之外预先设定质量评分标准。"
+      },
+      {
+        "title": "Digital Policy Office: Hong Kong Generative AI Technical and Application Guideline",
+        "url": "https://www.digitalpolicy.gov.hk/en/our_work/data_governance/policies_standards/ethical_ai_framework/doc/HK_Generative_AI_Technical_and_Application_Guideline_en.pdf",
+        "en": "Hong Kong’s guidance addresses deployment and evaluation as well as the technology itself.",
+        "hk": "香港指引除介紹技術外，也涵蓋應用部署與評估。",
+        "cn": "香港指引不仅介绍技术，也涵盖部署和评估。"
+      },
+      {
+        "title": "Hong Kong PCPD: AI Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Hong Kong’s privacy regulator sets out AI procurement, data governance, and human oversight practices.",
+        "hk": "香港私隱專員公署建議機構在採購、管理資料和安排人手監督時，把私隱風險納入考慮。",
+        "cn": "香港隐私监管机构建议组织在采购、管理数据和安排人工监督时纳入隐私风险。"
+      },
+      {
+        "title": "Gebru et al.: Datasheets for Datasets",
+        "url": "https://arxiv.org/abs/1803.09010",
+        "en": "The authors propose documenting why a dataset was built, how it was collected, and what it can support.",
+        "hk": "作者提出記錄數據集的建立目的、收集過程和適用範圍。",
+        "cn": "作者提出记录数据集的建设目的、收集过程和适用范围。"
+      },
+      {
+        "title": "Singapore IMDA: Nine Dimensions of Generative AI Governance",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework connects accountability, testing, data, and incident reporting.",
+        "hk": "新加坡框架把問責、測試、資料管理及事故通報放在同一個治理架構下。",
+        "cn": "新加坡框架将问责、测试、数据管理与事件报告纳入同一套治理机制。"
+      }
+    ],
+    "en": {
+      "title": "The lowest bid costs more",
+      "subtitle": "Procurement • comparing genuinely equivalent offers",
+      "context": "A Shenzhen uniform maker asks an AI assistant to compare three fabric quotations. The procurement lead needs 1,000 metres delivered next week. The tool ranks Supplier A first at HK$18 per metre and shows A alone meeting the deadline. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "What authority would you give the AI shortlist?",
+      "options": [
+        "Accept the ranking and confirm the order today.",
+        "Use the shortlist, but have an employee check units and terms on the original quotations.",
+        "Ask every vendor to resubmit in a standard form and allow more time."
+      ],
+      "reveal": "Supplier A quoted HK$18 per metre before a HK$2,500 delivery charge. Supplier B quoted HK$20 delivered, and its quote’s final page confirms it can also deliver next week. The assistant had stopped reading before the delivery annex.",
+      "followup": "Which bid now looks better, and what fields must be checked before excluding any supplier?",
+      "takeaway": "Standardize the landed cost and required terms before comparing bids.",
+      "alt": "Procurement staff compare quotes printed on paper.",
+      "anchor": "From September 2023, the World Bank made scoring non-price criteria the default for most international procurement in projects it finances."
+    },
+    "hk": {
+      "title": "最低報價，埋單反而更貴",
+      "subtitle": "採購｜先把報價放在同一基準",
+      "context": "深圳一間制服廠用 AI 比較三份布料報價。採購主管需要下星期收到 1,000 米布。助手把每米 18 港元的 A 排在首位，並指只有 A 可以按時交貨。 虛構教學情境，數字只作示例。",
+      "decision": "AI 排出的名單，應有多大決定權？",
+      "options": [
+        "按排名，今天就向第一名落單。",
+        "參考排名，但職員須查閱原件，核對計價單位和條款。",
+        "請各供應商用劃一格式重新報價，並延後採購。"
+      ],
+      "reveal": "A 的每米 18 港元未包括 2,500 港元運費；B 每米 20 港元已包運費，報價最後一頁還確認下星期可以交貨。助手沒有讀到交貨附頁。",
+      "followup": "現在哪份報價較好？要剔除任何一間供應商，必須先查清楚哪些欄目？",
+      "takeaway": "比較報價前，先統一到貨總成本及必要交付條件。",
+      "alt": "採購團隊比較印出來的報價單。",
+      "anchor": "自 2023 年 9 月起，世界銀行把評分時考慮非價格條件，訂為大部分世銀資助項目國際採購的預設做法。"
+    },
+    "cn": {
+      "title": "报价最低，到货反而更贵",
+      "subtitle": "采购｜先让不同报价可以比较",
+      "context": "深圳一家制服厂用 AI 比较三份面料报价。采购主管需要下周收到 1,000 米布。助手把每米 18 港元的 A 排在首位，还说只有 A 能按时交货。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "AI 给出的排序可以在多大程度上决定采购？",
+      "options": [
+        "按排序，今天就向第一名下单。",
+        "参考排序，但由员工检查原始报价的计价单位和条款。",
+        "请各家供应商按统一模板重新报价，并推迟采购决定。"
+      ],
+      "reveal": "A 的每米 18 港元未包含 2,500 港元运费；B 的每米 20 港元已含运费，报价最后一页也确认下周有货可交。助手没读到交付附件。",
+      "followup": "现在哪份报价更合适？排除任何一家供应商前，必须核对哪些字段？",
+      "takeaway": "先对齐到货总成本和必需的交付条件，再比较报价。",
+      "alt": "采购团队对照打印出来的报价单。",
+      "anchor": "自 2023 年 9 月起，世界银行要求其资助项目的大多数国际采购默认对非价格因素进行评分。"
+    }
+  },
+  {
+    "id": "AI-27",
+    "art": {
+      "scene": "Hong Kong property reception desk with a digital document search and two handbooks bearing different issue dates"
+    },
+    "sources": [
+      {
+        "title": "Lewis et al.: Retrieval-Augmented Generation",
+        "url": "https://papers.nips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+        "en": "The original study combines retrieved documents with generation on knowledge-intensive tasks.",
+        "hk": "原始研究在需要外部知識的任務中，把文件檢索與文字生成配合使用。",
+        "cn": "原始研究将文档检索与文本生成结合，用于需要外部知识的任务。"
+      },
+      {
+        "title": "Liu et al.: Lost in the Middle",
+        "url": "https://aclanthology.org/2024.tacl-1.9/",
+        "en": "Experiments vary where a relevant fact appears in long inputs and measure changes in answer quality.",
+        "hk": "實驗調換關鍵資料在長篇輸入中的位置，再比較答案質素。",
+        "cn": "实验调整关键信息在长输入中的位置，再比较回答质量。"
+      },
+      {
+        "title": "Digital Policy Office: Hong Kong Generative AI Technical and Application Guideline",
+        "url": "https://www.digitalpolicy.gov.hk/en/our_work/data_governance/policies_standards/ethical_ai_framework/doc/HK_Generative_AI_Technical_and_Application_Guideline_en.pdf",
+        "en": "Hong Kong’s guidance addresses deployment and evaluation as well as the technology itself.",
+        "hk": "香港指引除介紹技術外，也涵蓋應用部署與評估。",
+        "cn": "香港指引不仅介绍技术，也涵盖部署和评估。"
+      },
+      {
+        "title": "Hong Kong PCPD: AI Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Hong Kong’s privacy regulator sets out AI procurement, data governance, and human oversight practices.",
+        "hk": "香港私隱專員公署建議機構在採購、管理資料和安排人手監督時，把私隱風險納入考慮。",
+        "cn": "香港隐私监管机构建议组织在采购、管理数据和安排人工监督时纳入隐私风险。"
+      },
+      {
+        "title": "NIST: Generative Artificial Intelligence Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "The framework profiles risks such as confident false output and connects them to testing and oversight.",
+        "hk": "框架把看似可信的錯誤輸出等風險，連繫至測試及監督措施。",
+        "cn": "框架说明了如何用测试和监督应对看似可信的错误输出等风险。"
+      }
+    ],
+    "en": {
+      "title": "Both handbooks say “approved”",
+      "subtitle": "Internal search • finding the rule in force",
+      "context": "A Hong Kong property manager launches an internal assistant that answers staff questions by retrieving sections of the company handbook. Staff ask whether weekend maintenance up to HK$8,000 needs a manager’s signature. The answer cites a real paragraph and says the duty engineer can sign. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "How should the administrator let staff use this assistant?",
+      "options": [
+        "Allow low-value answers to guide approvals if a handbook paragraph is cited.",
+        "Allow search results, but require staff to open the current document before approving.",
+        "Withdraw the tool until the whole document library has been reorganized."
+      ],
+      "reveal": "Two approved handbooks carry the same title. The result cited the 2024 edition; a 2025 circular renewed the old rule for emergencies only. Staff have already approved three routine jobs using the answer.",
+      "followup": "What should happen to the three approvals, and what must a search result show before it can guide a signature?",
+      "takeaway": "A real citation can be obsolete. Verify effective date, scope, and exceptions.",
+      "alt": "Two colleagues consult records beside a shelf of manuals.",
+      "anchor": "In 2024, Liu and colleagues showed that changing where a relevant source sits in a long input can change an AI assistant’s accuracy."
+    },
+    "hk": {
+      "title": "兩本手冊都寫「已核准」",
+      "subtitle": "內部搜尋｜找到現在適用的規定",
+      "context": "香港一間物業管理公司讓內部助手從員工手冊搜尋資料，再回答問題。有人問：周末維修費不超過 8,000 港元，是否需要經理簽名？助手引述一段確實存在的規定，說值班工程師可以簽批。 虛構教學情境，數字只作示例。",
+      "decision": "你會讓員工怎樣使用這個助手？",
+      "options": [
+        "只要引到手冊段落，小額開支可照此簽批。",
+        "可用它找資料，但簽批前要打開現行文件核實。",
+        "暫停使用，待整個文件庫整理妥當才重開。"
+      ],
+      "reveal": "兩本已核准的手冊同名。助手引的是 2024 年版；2025 年通告只保留了緊急情況下的舊安排。已有三項例行工程按助手的答覆獲批。",
+      "followup": "這三項工程如何處理？搜尋結果要列出甚麼資料，才可以用來作簽批依據？",
+      "takeaway": "引文存在，不等於條文仍然適用。要核對生效日期、適用範圍和例外。",
+      "alt": "兩名同事在放滿手冊的架旁翻查紀錄。",
+      "anchor": "Liu 等研究人員在 2024 年發表實驗：在長篇輸入中改動關鍵資料的位置，可以影響 AI 回答的準確度。"
+    },
+    "cn": {
+      "title": "两本手册都写着“已批准”",
+      "subtitle": "内部搜索｜找到当前适用的规定",
+      "context": "香港一家物业管理公司上线内部助手，从员工手册检索信息并回答问题。一名员工问：周末维修不超过 8,000 港元，需要经理签字吗？助手引用了确有其文的条款，称值班工程师可以签批。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "你会让员工怎样使用这个助手？",
+      "options": [
+        "只要引用手册条款，小额开支就可据此签批。",
+        "可以用它找资料，但签批前必须打开现行文件核实。",
+        "暂停工具，等整个文档库整理好再开放。"
+      ],
+      "reveal": "两本已经批准的手册同名。助手引用的是 2024 年版，2025 年的通知只在紧急情况下保留原规定。已有三项例行工程按助手的答复获批。",
+      "followup": "这三项工程怎么处理？检索结果至少要显示哪些信息，才能作为签批依据？",
+      "takeaway": "真实的引文也可能过时；要核实生效日期、适用范围和例外。",
+      "alt": "两名同事在摆满手册的书架旁查阅记录。",
+      "anchor": "Liu 等人于 2024 年发表的实验表明，在长输入中变动关键信息的位置，可以改变 AI 回答的准确度。"
+    }
+  },
+  {
+    "id": "AI-28",
+    "art": {
+      "scene": "Hong Kong studio pinboard filled with fast draft posters in the same misty palette and one conspicuously different concept"
+    },
+    "sources": [
+      {
+        "title": "Doshi & Hauser: Generative AI and collective diversity",
+        "url": "https://doi.org/10.1126/sciadv.adn5290",
+        "en": "A randomized short-story experiment distinguishes individual creative ratings from similarity across the set of stories.",
+        "hk": "短篇故事的隨機實驗區分個別作品的創意評分與整組作品之間的相似程度。",
+        "cn": "短篇故事随机实验区分单件作品的创意得分与整组作品的相似程度。"
+      },
+      {
+        "title": "Doshi, Boussioux et al.: The Hidden Cost of AI-Assisted Creativity",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10232647/1/Doshi_Boussioux%20et%20al%20-%20The%20Hidden%20Cost%20of%20AI-Assisted%20Creativity%20-%20Final.pdf",
+        "en": "This study contrasts the apparent quality of AI-assisted creative outputs with the diversity of the resulting portfolio.",
+        "hk": "研究比較 AI 協作成果各自的質素與組合起來後的多樣性。",
+        "cn": "研究把 AI 辅助创作的单件质量与作品组合的多样性放在一起考察。"
+      },
+      {
+        "title": "Noy & Zhang: Experimental evidence on the productivity effects of generative AI",
+        "url": "https://doi.org/10.1126/science.adh2586",
+        "en": "Randomized access in professional writing tasks separates turnaround time from assessed quality.",
+        "hk": "這項專業寫作實驗隨機分配 AI 使用權，分開衡量完成時間與成品質素。",
+        "cn": "这项专业写作实验随机分配 AI 使用权限，分别考察完成时间和成品质量。"
+      },
+      {
+        "title": "Dell’Acqua et al.: Navigating the Jagged Technological Frontier",
+        "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+        "en": "A consultant experiment shows that AI assistance can help on some tasks and hurt performance on others.",
+        "hk": "顧問實驗顯示，AI 對不同工作的影響並不一致，有時提升、有時削弱表現。",
+        "cn": "顾问实验显示，AI 并不适合所有任务：有些工作做得更好，有些反而容易出错。"
+      },
+      {
+        "title": "Stanford HAI: AI Index research and development",
+        "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development",
+        "en": "The AI Index team tracks trends in inference costs; its aggregate curves are not a quote for an organization’s workflow.",
+        "hk": "AI Index 跟蹤推論成本走勢，但整體曲線並非個別機構工作流程的報價。",
+        "cn": "AI Index 跟踪推理成本的变化；总体趋势不能替代对企业实际流程的报价。"
+      }
+    ],
+    "en": {
+      "title": "Twelve good posters, one idea",
+      "subtitle": "Creative work • managing a portfolio of concepts",
+      "context": "A Hong Kong studio has two days to pitch six distinctly different poster concepts for a museum season. With a generative image tool, the team gets 12 presentable drafts in half a day. In blind ratings, each draft scores at least 7 out of 10 for finish. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "How should the studio spend the remaining day and a half?",
+      "options": [
+        "Polish the six highest-scoring drafts.",
+        "Ask each designer to explore a distinct visual direction before using AI to develop it.",
+        "Commission six new concepts without AI and keep the first set as a fallback."
+      ],
+      "reveal": "Reviewers group 10 drafts into one “misty skyline” concept even though they were made by four different designers. The museum confirms that visitors should be able to tell campaign concepts apart at thumbnail size.",
+      "followup": "What would you keep from the first set, and how would you measure whether the final six are genuinely different?",
+      "takeaway": "Score the range of the set as well as the finish of each individual output.",
+      "alt": "Designers discuss sketches spread across a studio table.",
+      "anchor": "In a 2024 short-story experiment, Doshi and Hauser found that AI assistance raised individual creativity ratings but made stories more similar to one another."
+    },
+    "hk": {
+      "title": "十二張海報，卻只得一個意念",
+      "subtitle": "創意工作｜整組作品夠多元嗎？",
+      "context": "香港一間設計工作室有兩天時間，為博物館新一季活動提出六款風格鮮明的海報方向。團隊用生成式圖像工具，半天就做出 12 張可展示的草稿；盲評中，每張完成度都有至少 7 分（滿分 10 分）。 虛構教學情境，數字只作示例。",
+      "decision": "餘下一天半，工作室應怎樣用？",
+      "options": [
+        "從成績最高的六張着手修飾。",
+        "請設計師先各自構思不同方向，再用 AI 發展草稿。",
+        "不用 AI 另做六個構思，首批草稿留作後備。"
+      ],
+      "reveal": "評審把其中 10 張歸為同一個「霧中天際線」概念，儘管出自四位不同設計師。博物館確認，觀眾看縮圖時也應分得出各方案。",
+      "followup": "首批草稿你會留下哪些？怎樣判斷最後六款真的不一樣？",
+      "takeaway": "除了個別作品的完成度，也要評估整套作品的差異。",
+      "alt": "設計師在工作室討論攤在桌上的草圖。",
+      "anchor": "Doshi 和 Hauser 在 2024 年公布短篇故事實驗：AI 協助提高了個別作品的創意評分，卻令不同故事更相似。"
+    },
+    "cn": {
+      "title": "十二张好海报，却只有一个点子",
+      "subtitle": "创意工作｜怎样让一组方案真正多样？",
+      "context": "香港一家设计工作室只有两天时间，要为博物馆的新一季活动提报六种截然不同的海报创意。团队用生成式图像工具半天做出 12 张可展示的草稿，盲评时每张的完成度都不低于 7 分（满分 10 分）。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "剩下的一天半，该怎么安排？",
+      "options": [
+        "从评分最高的六张入手，继续精修。",
+        "让设计师先各自想出不同视觉方向，再用 AI 把创意做成草稿。",
+        "不用 AI 重做六种方案，把第一批留作备选。"
+      ],
+      "reveal": "评审把 10 张归为同一个“雾中天际线”概念，虽然它们出自四位不同设计师。博物馆确认，观众只看缩略图也应该能分辨方案。",
+      "followup": "第一批你会保留什么？怎样判断最终六张真的不同？",
+      "takeaway": "不仅要评每张作品的完成度，也要评整套方案差异够不够。",
+      "alt": "设计师在工作室讨论摊在桌上的草图。",
+      "anchor": "Doshi 和 Hauser 于 2024 年公布的短篇故事实验发现，AI 辅助提升了单篇作品的创意评分，却也让故事彼此更相似。"
+    }
+  },
+  {
+    "id": "AI-29",
+    "art": {
+      "scene": "Singapore small business owner at a counter with two vendor quotes, a call log and a visible monthly cost worksheet"
+    },
+    "sources": [
+      {
+        "title": "Stanford HAI: AI Index research and development",
+        "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development",
+        "en": "The AI Index team tracks trends in inference costs; its aggregate curves are not a quote for an organization’s workflow.",
+        "hk": "AI Index 跟蹤推論成本走勢，但整體曲線並非個別機構工作流程的報價。",
+        "cn": "AI Index 跟踪推理成本的变化；总体趋势不能替代对企业实际流程的报价。"
+      },
+      {
+        "title": "Hong Kong PCPD: AI Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Hong Kong’s privacy regulator sets out AI procurement, data governance, and human oversight practices.",
+        "hk": "香港私隱專員公署建議機構在採購、管理資料和安排人手監督時，把私隱風險納入考慮。",
+        "cn": "香港隐私监管机构建议组织在采购、管理数据和安排人工监督时纳入隐私风险。"
+      },
+      {
+        "title": "Digital Policy Office: Hong Kong Generative AI Technical and Application Guideline",
+        "url": "https://www.digitalpolicy.gov.hk/en/our_work/data_governance/policies_standards/ethical_ai_framework/doc/HK_Generative_AI_Technical_and_Application_Guideline_en.pdf",
+        "en": "Hong Kong’s guidance addresses deployment and evaluation as well as the technology itself.",
+        "hk": "香港指引除介紹技術外，也涵蓋應用部署與評估。",
+        "cn": "香港指引不仅介绍技术，也涵盖部署和评估。"
+      },
+      {
+        "title": "Singapore IMDA: Nine Dimensions of Generative AI Governance",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/annex-a-nine-dimensions-of-the-model-ai-governance-framework-for-generative-ai.pdf",
+        "en": "Singapore’s framework connects accountability, testing, data, and incident reporting.",
+        "hk": "新加坡框架把問責、測試、資料管理及事故通報放在同一個治理架構下。",
+        "cn": "新加坡框架将问责、测试、数据管理与事件报告纳入同一套治理机制。"
+      },
+      {
+        "title": "World Bank: Project Procurement Rated Criteria",
+        "url": "https://www.worldbank.org/en/brief/2023/04/27/rated-criteria",
+        "en": "The Bank’s procurement material shows how bidding criteria can score quality alongside price.",
+        "hk": "世銀的採購資料示範如何在價格以外，事先訂明質素評分準則。",
+        "cn": "世行的采购资料说明如何在价格之外预先设定质量评分标准。"
+      }
+    ],
+    "en": {
+      "title": "Cheap to run, expensive to review",
+      "subtitle": "Small business • choosing a model supplier",
+      "context": "A Singapore home-services firm wants an AI tool to categorize 2,000 incoming maintenance messages a month. Model A costs S$160 monthly; Model B costs S$340. A supervisor checks cases the tool flags as uncertain, at S$2 per case. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "What would you require before signing a one-year contract?",
+      "options": [
+        "Choose A based on the subscription price.",
+        "Run both tools in a paid pilot on equivalent batches.",
+        "Choose B only if the vendor guarantees a maximum review load."
+      ],
+      "reveal": "On a 200-message sample, A sends 40 cases to review and B sends 10. Both tools have the same accuracy on the messages they handle without review. The sample contains mostly English, but about one-third of incoming messages are written in Chinese.",
+      "followup": "Which supplier is cheaper under the pilot assumptions, and what would you test before treating those assumptions as reliable?",
+      "takeaway": "Compare the cost of a completed, checked task, not just the price of access.",
+      "alt": "Small-business colleagues compare options on their laptops.",
+      "anchor": "Stanford’s 2025 AI Index reports a sharp drop in the price of querying models at a fixed benchmark performance level between 2022 and 2024."
+    },
+    "hk": {
+      "title": "月費便宜，覆核反而貴",
+      "subtitle": "中小企｜怎樣比較 AI 供應商？",
+      "context": "新加坡一間家居維修公司想用 AI 分類每月 2,000 則報修訊息。A 每月收 160 新元，B 收 340 新元。系統不肯定時轉交主管，每宗覆核成本是 2 新元。 虛構教學情境，數字只作示例。",
+      "decision": "簽一年合約之前，你會提出甚麼要求？",
+      "options": [
+        "按月費揀 A。",
+        "付費讓兩個系統各用可相互比較的資料試行。",
+        "只有在供應商保證覆核量不超過上限時，才揀 B。"
+      ],
+      "reveal": "試行的 200 則訊息中，A 轉交 40 宗覆核，B 只轉交 10 宗。就各自沒轉交的訊息而言，兩個系統的分類正確率相同。樣本以英文為主，但實際約三分之一的來訊是中文訊息。",
+      "followup": "按試行假設，哪個供應商的成本較低？相信這些假設之前，你還要測試甚麼？",
+      "takeaway": "比較每宗已完成、經核對工作的成本，不能只看月費。",
+      "alt": "小企同事在手提電腦上比較不同方案。",
+      "anchor": "史丹福大學 2025 年 AI Index 指出，2022 至 2024 年間，達到同一基準測試水平的模型，其查詢費用大幅下降。"
+    },
+    "cn": {
+      "title": "订阅费低，人工复核却贵",
+      "subtitle": "中小企业｜怎样比较模型供应商？",
+      "context": "新加坡一家家庭维修公司想用 AI 对每月 2,000 条报修信息分类。A 月费 160 新元，B 月费 340 新元。系统没把握时转主管复核，每条复核成本 2 新元。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "签一年合同之前，你会提出什么要求？",
+      "options": [
+        "按订阅费选择 A。",
+        "付费试用两套工具，让它们处理可比较的样本。",
+        "只有供应商承诺复核量上限时，才选 B。"
+      ],
+      "reveal": "200 条试点信息里，A 转交 40 条复核，B 转交 10 条。只看各自未转交的消息，两套工具的分类准确率相同。抽样以英文为主，但实际约三分之一的报修消息是中文。",
+      "followup": "按试点假设，哪套工具的总成本更低？在相信这些假设之前还要测试什么？",
+      "takeaway": "要比较一项任务完成并核实后的成本，而不是只比订阅价。",
+      "alt": "小企业同事在笔记本电脑上比较不同方案。",
+      "anchor": "斯坦福大学 2025 年 AI Index 指出，2022 至 2024 年间，达到同一基准测试水平的模型，调用价格大幅下降。"
+    }
+  },
+  {
+    "id": "AI-30",
+    "art": {
+      "scene": "Hong Kong freight forwarding desk with a junior clerk, a mentor and a pile of shipment documents awaiting a manual check"
+    },
+    "sources": [
+      {
+        "title": "Anthropic: How AI assistance impacts the formation of coding skills",
+        "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "en": "A randomized study separately tests AI-assisted work and subsequent understanding without the tool.",
+        "hk": "隨機實驗把 AI 輔助下的工作表現與之後不靠工具的理解程度分開測試。",
+        "cn": "随机实验分别测试有 AI 辅助时的表现和之后脱离工具的理解程度。"
+      },
+      {
+        "title": "Stanford Digital Economy Lab: Task expansion with generative AI",
+        "url": "https://digitaleconomy.stanford.edu/project/task-expansion-with-generative-ai-the-case-of-apprenticeships/",
+        "en": "The research team describes its apprentice experiment on harder tasks and comprehension.",
+        "hk": "研究團隊介紹如何以學徒實驗探討較高難度工作與理解程度。",
+        "cn": "研究团队介绍了如何用学徒实验考察难度较高的任务与理解程度。"
+      },
+      {
+        "title": "ILO: Quality Apprenticeships Recommendation, 2023",
+        "url": "https://www.ilo.org/resource/other/r208-quality-apprenticeships-recommendation-2023",
+        "en": "The recommendation treats structured learning as an explicit goal of an apprenticeship.",
+        "hk": "這項建議書把有系統的學習列為學徒訓練的明確目標。",
+        "cn": "这项建议书把有组织的学习列为学徒培养的明确目标。"
+      },
+      {
+        "title": "Brynjolfsson, Li & Raymond: Generative AI at Work",
+        "url": "https://doi.org/10.1093/qje/qjae044",
+        "en": "A staggered workplace rollout measures issues resolved per hour and compares results by experience.",
+        "hk": "研究以分階段推出的安排，觀察客服每小時處理個案的成效，並比較不同資歷員工的表現。",
+        "cn": "研究利用分批上线，比较不同资历的客服人员每小时解决的问题数。"
+      },
+      {
+        "title": "Dell’Acqua et al.: Navigating the Jagged Technological Frontier",
+        "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+        "en": "A consultant experiment shows that AI assistance can help on some tasks and hurt performance on others.",
+        "hk": "顧問實驗顯示，AI 對不同工作的影響並不一致，有時提升、有時削弱表現。",
+        "cn": "顾问实验显示，AI 并不适合所有任务：有些工作做得更好，有些反而容易出错。"
+      }
+    ],
+    "en": {
+      "title": "They finish the file. Can they explain it?",
+      "subtitle": "Workplace training • speed versus independent judgment",
+      "context": "A Hong Kong freight forwarder gives new clerks an AI assistant to classify charges and draft shipment files. Average completion time drops from 22 to 14 minutes in a training pilot. The next intake starts just before the seasonal rush. Fictional teaching scenario; all figures are illustrative.",
+      "decision": "How would you design the next intake’s training?",
+      "options": [
+        "Allow the tool from day one and train clerks to check its output.",
+        "Keep the first week manual, then introduce the tool.",
+        "Allow it for explanations but require a first attempt and a brief review with a mentor."
+      ],
+      "reveal": "On a short unaided exercise with an unfamiliar invoice, 5 of 12 tool-first trainees identify a duplicate surcharge, versus 9 of 12 manual-first trainees. The training groups were assigned by shift, not randomly.",
+      "followup": "What would you change now, and what would persuade you that a redesigned programme builds independent judgment?",
+      "takeaway": "An assisted productivity gain and learning an unaided skill are different outcomes.",
+      "alt": "An experienced worker demonstrates a task to a younger colleague.",
+      "anchor": "In January 2026, Anthropic researchers reported a randomized coding study in which participants with AI access scored lower on an immediate skills quiz."
+    },
+    "hk": {
+      "title": "文件做完了，原因講得出嗎？",
+      "subtitle": "在職培訓｜做得快，還要識得自己判斷",
+      "context": "香港一間貨運代理試用 AI，讓新入職文員分類收費及草擬出貨文件。培訓試驗中，平均每份文件由 22 分鐘減至 14 分鐘。旺季前，又有一批新人入職。 虛構教學情境，數字只作示例。",
+      "decision": "這批新人的培訓，你會怎樣安排？",
+      "options": [
+        "入職第一天便可用工具，同時訓練員工檢查輸出。",
+        "首星期全靠人手，之後才引入工具。",
+        "容許工具解說，但新人要先自己做一遍，再跟導師簡短覆核。"
+      ],
+      "reveal": "在一項不用工具、採用陌生單據的練習中，12 名先學用工具的學員有 5 名捉到重複收費；12 名先用人手做的有 9 名。分組按更次安排，並非隨機。",
+      "followup": "你會先改哪一部分？怎樣證明新訓練真的有助培養獨立判斷？",
+      "takeaway": "在工具協助下做得快，與學會不靠工具的技能，是兩回事。",
+      "alt": "資深員工向年輕同事示範工作步驟。",
+      "anchor": "Anthropic 研究人員在 2026 年 1 月公布程式編寫的隨機實驗：可用 AI 的一組，在緊接其後的技能小測中分數較低。"
+    },
+    "cn": {
+      "title": "单据做完了，能讲清为什么吗？",
+      "subtitle": "在岗培训｜既要做得快，也要能独立判断",
+      "context": "香港一家货运代理试用 AI，让新员工对费用分类并起草出货单据。试点培训中，平均每份单据的完成时间从 22 分钟降到 14 分钟。旺季前，公司又要招一批新人。 虚构教学情境，数字仅用于课堂讨论。",
+      "decision": "你会怎么设计这批新员工的培训？",
+      "options": [
+        "第一天就可以用工具，同时训练新人检查工具输出。",
+        "先用一周练习手工处理，再引入工具。",
+        "可以用工具获得解释，但新人须先独立尝试，再和导师复核。"
+      ],
+      "reveal": "在一次不借助工具处理陌生票据的练习中，先学工具的 12 人里有 5 人发现重复收费，先手工练习的 12 人里有 9 人发现。培训按班次分组，并不是随机分组。",
+      "followup": "你会先改哪部分？什么证据能说明新培训提高了独立判断能力？",
+      "takeaway": "借助工具做得更快，和学会脱离工具独立处理，是两种不同的结果。",
+      "alt": "资深员工向年轻同事示范工作步骤。",
+      "anchor": "Anthropic 研究人员于 2026 年 1 月公布一项编程随机实验：可使用 AI 的一组，在紧随其后的技能测验中得分较低。"
+    }
+  }
+]

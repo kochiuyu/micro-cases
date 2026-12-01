@@ -1,0 +1,919 @@
+[
+  {
+    "id": "AI-41",
+    "art": {
+      "scene": "Hong Kong interpreting company founder weighs leased studio microphones against a key to a private server room"
+    },
+    "sources": [
+      {
+        "title": "Stanford HAI — AI Index 2025",
+        "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+        "en": "Tracks falling inference prices at comparable benchmark scores, not at identical performance on every task.",
+        "hk": "追蹤相近基準分數下的推論價格走勢；不能據此假設各項工作表現完全相同。",
+        "cn": "追踪基准得分相近的模型推理价格，不能据此认定它们在所有任务上表现相同。"
+      },
+      {
+        "title": "UK CMA — AI Foundation Models: Update paper",
+        "url": "https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+        "en": "Identifies competitive risks involving access to inputs, distribution, and partnerships.",
+        "hk": "分析上游資源、分銷渠道及合作關係可能帶來的競爭風險。",
+        "cn": "分析关键投入、分发渠道和合作关系带来的竞争风险。"
+      },
+      {
+        "title": "UK CMA — Cloud services market investigation",
+        "url": "https://www.gov.uk/cma-cases/cloud-services-market-investigation",
+        "en": "The final report examines the costs and technical barriers customers face when switching or using several cloud providers.",
+        "hk": "最終報告檢視企業轉用供應商及採用多雲方案時面對的成本和技術障礙。",
+        "cn": "最终报告调查企业更换云服务商或使用多云架构时面临的成本和技术障碍。"
+      },
+      {
+        "title": "NIST — Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "Provides a framework for testing, monitoring and assigning responsibilities across the AI lifecycle.",
+        "hk": "就人工智能的全生命周期，提出測試、監察和劃分責任的框架。",
+        "cn": "为人工智能全生命周期的测试、监测和职责划分提供框架。"
+      },
+      {
+        "title": "Brynjolfsson, Rock and Syverson — The Productivity J-Curve",
+        "url": "https://www.nber.org/papers/w25148",
+        "en": "Explains why investments in skills and processes can precede measurable gains.",
+        "hk": "解釋為何企業可能先投資培訓及流程，之後才見到生產力回報。",
+        "cn": "解释为什么培训和流程改造往往先发生，可衡量的收益稍后才出现。"
+      },
+      {
+        "title": "Hong Kong PCPD — Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Provides a Hong Kong framework for AI procurement, risk assessment and protection of personal data.",
+        "hk": "就人工智能採購、風險評估和保障個人資料提供香港本地參考。",
+        "cn": "介绍香港在人工智能采购、风险评估和个人资料保护方面的参考框架。"
+      }
+    ],
+    "en": {
+      "title": "Build the model, or own the workflow?",
+      "subtitle": "Make-or-buy under uncertain demand",
+      "context": "A Hong Kong interpreting agency wants AI to prepare glossaries for meetings. It can subscribe to a hosted service for HK$0.40 per request or run an existing model on its own servers for HK$60,000 a year plus HK$0.10 per request. Demand is forecast at 250,000 requests a year. Both bids meet the agency’s initial accuracy requirement.",
+      "decision": "Which approach should the agency choose for its first year?",
+      "options": [
+        "Subscribe and preserve cash.",
+        "Run the model in-house from day one.",
+        "Build the glossary workflow in-house and pilot hosted inference under a short contract."
+      ],
+      "reveal": "The self-hosted quote excludes backup coverage. Adding it costs HK$24,000 a year. The hosted provider then confirms it can meet the agency’s data requirements under a short paid trial.",
+      "followup": "At what annual volume does self-hosting now break even, and what evidence would make you commit sooner?",
+      "takeaway": "Separate ownership of the customer workflow from ownership of the model. Include the cost of running the service reliably.",
+      "alt": "A team compares two build-or-buy proposals at a meeting table.",
+      "anchor": "Stanford’s 2025 AI Index tracked a sharp drop in inference prices at a comparable benchmark score between 2022 and 2024."
+    },
+    "hk": {
+      "title": "自己部署模型，還是掌握工作流程？",
+      "subtitle": "需求未明朗時的自建與外購",
+      "context": "一家香港傳譯公司想用人工智能為會議整理詞彙表。採用託管服務每次收費 HK$0.40；把現成模型部署在自家伺服器，每年固定成本 HK$60,000，另加每次 HK$0.10。預計一年處理 25 萬次，兩個方案都達到初步準確度要求。",
+      "decision": "第一年應選哪個方案？",
+      "options": [
+        "先訂用託管服務，保留現金。",
+        "由第一天起自行部署模型。",
+        "自行開發詞彙整理流程，先以短約試用託管推論。"
+      ],
+      "reveal": "原來自建報價未包括備援，補上每年要多付 HK$24,000。另一邊廂，託管供應商確認可安排符合公司資料要求的短期付費試用。",
+      "followup": "需求量要到每年多少次，自建成本才與外購打和？有甚麼證據會令你提早投資？",
+      "takeaway": "掌握客戶工作流程，不等於要自行營運模型；比較成本時要把可靠運作的支出算進去。",
+      "alt": "團隊在會議桌比較自行開發和外購方案。",
+      "anchor": "史丹福大學 2025 年《人工智能指數》發現，2022 至 2024 年間，達到相若基準分數的推論價格大幅下降。"
+    },
+    "cn": {
+      "title": "自建模型，还是自建业务流程？",
+      "subtitle": "需求不确定时的自建与外购",
+      "context": "一家香港口译公司计划用人工智能整理会议术语表。购买托管服务每次需付 0.40 港元；用自家服务器运行现成模型，每年需付 6 万港元固定成本，另加每次 0.10 港元。预计每年处理 25 万次，两种方案都能达到初步的准确率要求。",
+      "decision": "公司第一年该怎么选？",
+      "options": [
+        "订用托管服务，保留现金。",
+        "从一开始就在内部部署模型。",
+        "自行开发术语表流程，先通过短期合同试用托管推理。"
+      ],
+      "reveal": "自建报价未包含备用系统，补上每年要再花 2.4 万港元。与此同时，托管服务商确认，短期付费试用可满足公司的数据要求。",
+      "followup": "现在一年要处理多少次，两种方案的成本才相同？什么证据会促使你提前自建？",
+      "takeaway": "掌握面向客户的工作流程，不意味着必须自行运行模型。比价时别漏掉保证服务稳定所需的成本。",
+      "alt": "团队在会议桌前比较自主开发和外购方案。",
+      "anchor": "斯坦福大学 2025 年《人工智能指数》发现，2022 至 2024 年间，达到相近基准分数的推理价格大幅下降。"
+    }
+  },
+  {
+    "id": "AI-42",
+    "art": {
+      "scene": "Kuala Lumpur property desk operator places coloured folders on two parallel tracks ending in a review tray"
+    },
+    "sources": [
+      {
+        "title": "Ong et al. — RouteLLM",
+        "url": "https://arxiv.org/abs/2406.18665",
+        "en": "Tests routing requests between stronger and weaker models to balance cost and quality.",
+        "hk": "測試如何將請求分派給能力不同的模型，在成本和質素之間取捨。",
+        "cn": "测试如何把请求分配给能力不同的模型，权衡费用和结果质量。"
+      },
+      {
+        "title": "Chen et al. — FrugalGPT",
+        "url": "https://arxiv.org/abs/2305.05176",
+        "en": "Explores cascades that call different models depending on whether initial answers meet a criterion.",
+        "hk": "探討級聯方法：初步答案未達標，才交由另一個模型處理。",
+        "cn": "研究模型级联方案：初步结果不达标时，再调用其他模型。"
+      },
+      {
+        "title": "Stanford HAI — AI Index 2025",
+        "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+        "en": "Tracks falling inference prices at comparable benchmark scores, not at identical performance on every task.",
+        "hk": "追蹤相近基準分數下的推論價格走勢；不能據此假設各項工作表現完全相同。",
+        "cn": "追踪基准得分相近的模型推理价格，不能据此认定它们在所有任务上表现相同。"
+      },
+      {
+        "title": "NIST — Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "Provides a framework for testing, monitoring and assigning responsibilities across the AI lifecycle.",
+        "hk": "就人工智能的全生命周期，提出測試、監察和劃分責任的框架。",
+        "cn": "为人工智能全生命周期的测试、监测和职责划分提供框架。"
+      },
+      {
+        "title": "Dell’Acqua et al. — Navigating the Jagged Technological Frontier",
+        "url": "https://doi.org/10.1287/orsc.2025.21838",
+        "en": "Shows why productivity and quality gains on one consulting task should not be extrapolated to another.",
+        "hk": "說明顧問工作中，一項任務的提速和質素改善未必在另一項重現。",
+        "cn": "说明一类咨询任务上的速度和质量改善不能直接外推到另一类任务。"
+      }
+    ],
+    "en": {
+      "title": "A cheaper answer, an expensive correction",
+      "subtitle": "Model routing and the cost of errors",
+      "context": "A Kuala Lumpur property platform drafts tenancy enquiry replies. For a batch of 1,000, the economy model costs RM20 and the advanced model costs RM100. On a blind test the models made 30 and 10 material errors respectively. A material error is one that could change what a tenant does next.",
+      "decision": "How should the team process the next batch?",
+      "options": [
+        "Send everything to the economy model.",
+        "Use the advanced model throughout.",
+        "Route sensitive questions to the advanced model and verify those replies before release."
+      ],
+      "reveal": "Review shows the economy model made 20 of its 30 errors on just 50 deposit questions. Correcting a wrong deposit instruction costs RM25 on average, versus RM1 for other errors. The advanced model made two deposit errors.",
+      "followup": "What would you measure in a routing trial before switching away from the all-advanced baseline?",
+      "takeaway": "Aim for low total expected cost, not the lowest model bill. Track both the share of risky questions that get routed and the errors that still pass.",
+      "alt": "Two colleagues compare two model services on separate screens.",
+      "anchor": "The 2024 RouteLLM paper tested how to route requests between stronger and weaker models to balance quality and cost."
+    },
+    "hk": {
+      "title": "回覆便宜，改錯昂貴",
+      "subtitle": "模型分流與錯誤成本",
+      "context": "吉隆坡一個租屋平台用人工智能擬寫查詢回覆。每處理 1,000 宗，經濟模型收 RM20，進階模型收 RM100。盲測分別錄得 30 宗及 10 宗重大錯誤；這類錯誤足以令租客採取不同的下一步行動。",
+      "decision": "下一批查詢應如何處理？",
+      "options": [
+        "全部用經濟模型。",
+        "全部交由進階模型。",
+        "把高風險問題交給進階模型，覆核後才發出。"
+      ],
+      "reveal": "經濟模型的 30 宗錯誤中，有 20 宗集中在僅 50 條按金問題。改正一項按金指示平均花 RM25，其他錯誤只花 RM1。進階模型在按金問題也答錯兩次。",
+      "followup": "如果以全用進階模型作比較基準，分流試驗要量度甚麼才值得轉用？",
+      "takeaway": "不只看模型帳單，要比較預期總成本。既要追蹤分流有沒有捉到高風險問題，也要統計漏網錯誤。",
+      "alt": "兩名同事透過兩個螢幕比較模型服務。",
+      "anchor": "2024 年 RouteLLM 論文測試如何把請求分派給能力不同的模型，以兼顧質素和成本。"
+    },
+    "cn": {
+      "title": "回答便宜，纠错昂贵",
+      "subtitle": "模型分流与错误成本",
+      "context": "吉隆坡一家租房平台用人工智能起草咨询回复。处理 1,000 条咨询，经济型模型收费 20 林吉特，高性能模型收费 100 林吉特。盲测发现两者分别出现 30 项和 10 项实质性错误；这类错误会影响租客接下来的行动。",
+      "decision": "下一批咨询应该怎样处理？",
+      "options": [
+        "全部交给经济型模型。",
+        "全程使用高性能模型。",
+        "由高性能模型处理高风险问题，复核后再发给租客。"
+      ],
+      "reveal": "经济型模型的 30 项错误中，有 20 项出现在区区 50 条押金咨询里。更正一条错误的押金说明平均花费 25 林吉特，其他错误只需 1 林吉特。高性能模型也答错了两条押金咨询。",
+      "followup": "如果以全部使用高性能模型为基线，试行分流时要测量什么，才能判断是否值得切换？",
+      "takeaway": "别只看模型账单，要算预期总成本。既看分流规则能识别多少高风险问题，也看仍有多少错误没被挡住。",
+      "alt": "两名同事通过两块屏幕比较模型服务。",
+      "anchor": "2024 年的 RouteLLM 论文测试了如何在能力不同的模型之间分配请求，从而权衡质量和成本。"
+    }
+  },
+  {
+    "id": "AI-43",
+    "art": {
+      "scene": "Shenzhen wholesaler wheels archive boxes across a footbridge while a small tray of annotated review slips is left behind"
+    },
+    "sources": [
+      {
+        "title": "UK CMA — Cloud services market investigation",
+        "url": "https://www.gov.uk/cma-cases/cloud-services-market-investigation",
+        "en": "The final report examines the costs and technical barriers customers face when switching or using several cloud providers.",
+        "hk": "最終報告檢視企業轉用供應商及採用多雲方案時面對的成本和技術障礙。",
+        "cn": "最终报告调查企业更换云服务商或使用多云架构时面临的成本和技术障碍。"
+      },
+      {
+        "title": "European Union — Data Act, Chapter VI",
+        "url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+        "en": "Offers a comparative example of cloud switching and portability rules in the EU.",
+        "hk": "以歐盟規定為比較例子，說明雲端轉移及可攜性要求。",
+        "cn": "以欧盟规则为对照，说明云服务迁移和可移植性的要求。"
+      },
+      {
+        "title": "UK CMA — AI Foundation Models: Update paper",
+        "url": "https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+        "en": "Identifies competitive risks involving access to inputs, distribution, and partnerships.",
+        "hk": "分析上游資源、分銷渠道及合作關係可能帶來的競爭風險。",
+        "cn": "分析关键投入、分发渠道和合作关系带来的竞争风险。"
+      },
+      {
+        "title": "NIST — Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "Provides a framework for testing, monitoring and assigning responsibilities across the AI lifecycle.",
+        "hk": "就人工智能的全生命周期，提出測試、監察和劃分責任的框架。",
+        "cn": "为人工智能全生命周期的测试、监测和职责划分提供框架。"
+      },
+      {
+        "title": "Hong Kong PCPD — Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Provides a Hong Kong framework for AI procurement, risk assessment and protection of personal data.",
+        "hk": "就人工智能採購、風險評估和保障個人資料提供香港本地參考。",
+        "cn": "介绍香港在人工智能采购、风险评估和个人资料保护方面的参考框架。"
+      }
+    ],
+    "en": {
+      "title": "The files can move. Can the business?",
+      "subtitle": "Switching costs and practical portability",
+      "context": "A Shenzhen wholesaler uses a hosted AI tool to check supplier quotations. Its vendor offers a 20% discount on a two-year renewal. A competitor will match the undiscounted monthly rate and promises that the firm can bring all its original documents. The wholesaler has just three weeks to choose.",
+      "decision": "What should the procurement lead do before signing?",
+      "options": [
+        "Take the two-year discount now.",
+        "Move to the rival immediately.",
+        "Negotiate a short renewal and test whether an alternative can reproduce the approval workflow."
+      ],
+      "reveal": "The vendor exports every quotation, but not the 1,800 reviewer corrections used to tune the workflow. A clean-document trial works well on standard suppliers and fails on overlapping carton and pallet units.",
+      "followup": "What would make portability real here, and how much of the renewal discount would you trade for it?",
+      "takeaway": "An export of inputs is not a working replacement. Specify which records, corrections and checks must survive a switch.",
+      "alt": "A team maps the work involved in switching suppliers.",
+      "anchor": "The UK competition authority’s 2025 final cloud report found that technical barriers and transfer charges can impede switching."
+    },
+    "hk": {
+      "title": "檔案搬得走，業務也接得上嗎？",
+      "subtitle": "轉換成本與實際可攜性",
+      "context": "深圳一家批發商用託管人工智能工具核對供應商報價。原供應商續約兩年可打八折；另一家願意按原來未折扣的月費收費，並承諾所有原始文件都可搬過去。公司只有三星期決定。",
+      "decision": "採購主管簽約前應怎樣做？",
+      "options": [
+        "現在鎖定兩年折扣。",
+        "立刻轉用另一家服務。",
+        "爭取短期續約，先測試替代方案能否重現審批流程。"
+      ],
+      "reveal": "所有報價都能匯出，唯獨 1,800 項用來調校工作流程的覆核更正帶不走。用乾淨文件測試，常規報價沒有問題；一遇上紙箱和托盤單位混用，系統就出錯。",
+      "followup": "怎樣才算真正可攜？為了取得這項保障，你願意放棄多少續約折扣？",
+      "takeaway": "搬走原始文件只是第一步。轉換前要說清楚哪些紀錄、更正及核對程序也必須保留。",
+      "alt": "團隊在白板上梳理更換供應商涉及的工作。",
+      "anchor": "英國競爭及市場管理局 2025 年的雲端服務最終報告指出，技術障礙和資料轉移費用會阻礙客戶轉用其他服務。"
+    },
+    "cn": {
+      "title": "文件带得走，业务接得上吗？",
+      "subtitle": "迁移成本与实际可移植性",
+      "context": "深圳一家批发商用托管人工智能工具核查供应商报价。现有厂商给出两年续约八折；另一家厂商愿按原价收费，并承诺可迁入全部原始文档。离续约决定只剩三周。",
+      "decision": "采购负责人签约前该怎么做？",
+      "options": [
+        "立即锁定两年折扣。",
+        "马上迁到竞争对手的平台。",
+        "先谈短期续约，验证替代工具能否跑通原有审核流程。"
+      ],
+      "reveal": "报价单全部可以导出，但用于调整流程的 1,800 项人工纠正记录无法带走。替代工具能处理规范报价，一碰到纸箱和托盘单位混用就会出错。",
+      "followup": "这个案例中，怎样才算真正可迁移？为了获得这项保障，你愿意放弃多少续约折扣？",
+      "takeaway": "导出原始输入不等于业务可以接续。提前列清迁移后必须保留的记录、纠正结果和核验环节。",
+      "alt": "团队在白板上梳理更换供应商涉及的工作。",
+      "anchor": "英国竞争与市场管理局 2025 年发布的云服务最终报告指出，技术障碍和数据迁移费用可能阻碍客户更换厂商。"
+    }
+  },
+  {
+    "id": "AI-44",
+    "art": {
+      "scene": "Taipei storefront founders compare two similar shop displays while a technician ties a delivery workflow to the customer counter"
+    },
+    "sources": [
+      {
+        "title": "Stanford HAI — AI Index 2025",
+        "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+        "en": "Tracks falling inference prices at comparable benchmark scores, not at identical performance on every task.",
+        "hk": "追蹤相近基準分數下的推論價格走勢；不能據此假設各項工作表現完全相同。",
+        "cn": "追踪基准得分相近的模型推理价格，不能据此认定它们在所有任务上表现相同。"
+      },
+      {
+        "title": "UK CMA — AI Foundation Models: Update paper",
+        "url": "https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+        "en": "Identifies competitive risks involving access to inputs, distribution, and partnerships.",
+        "hk": "分析上游資源、分銷渠道及合作關係可能帶來的競爭風險。",
+        "cn": "分析关键投入、分发渠道和合作关系带来的竞争风险。"
+      },
+      {
+        "title": "Ong et al. — RouteLLM",
+        "url": "https://arxiv.org/abs/2406.18665",
+        "en": "Tests routing requests between stronger and weaker models to balance cost and quality.",
+        "hk": "測試如何將請求分派給能力不同的模型，在成本和質素之間取捨。",
+        "cn": "测试如何把请求分配给能力不同的模型，权衡费用和结果质量。"
+      },
+      {
+        "title": "Dell’Acqua et al. — The Cybernetic Teammate",
+        "url": "https://www.nber.org/system/files/working_papers/w33641/w33641.pdf",
+        "en": "Separates individual and team performance in a field experiment on AI-assisted product innovation.",
+        "hk": "以產品創新的實地實驗，分開衡量人工智能輔助下個人和團隊的表現。",
+        "cn": "以产品创新现场实验分别衡量人工智能辅助下个人和团队的表现。"
+      },
+      {
+        "title": "Brynjolfsson, Rock and Syverson — The Productivity J-Curve",
+        "url": "https://www.nber.org/papers/w25148",
+        "en": "Explains why investments in skills and processes can precede measurable gains.",
+        "hk": "解釋為何企業可能先投資培訓及流程，之後才見到生產力回報。",
+        "cn": "解释为什么培训和流程改造往往先发生，可衡量的收益稍后才出现。"
+      }
+    ],
+    "en": {
+      "title": "When the model stops being the moat",
+      "subtitle": "Commoditisation and complementary assets",
+      "context": "A Taipei start-up sells AI-written product listings to small retailers. Its rivals can now produce comparable drafts at half the price. The founders must concentrate next quarter’s engineering effort on either a custom model, better integration with retailers’ price and inventory systems, or a simpler product with a lower fee.",
+      "decision": "Which investment would give customers the best reason to stay?",
+      "options": [
+        "Develop a custom model that produces more distinctive listings.",
+        "Automate inventory and price updates within existing retailer processes.",
+        "Match the cheaper service tier and simplify the product."
+      ],
+      "reveal": "Five customers run the same 100 listings through both firms. They prefer the rival’s draft on 52, but their own staff have to fix obsolete prices in 18 rival drafts and in only three start-up drafts. They say price corrections take longer than style edits.",
+      "followup": "What renewal offer would test whether accurate price updates are worth paying for, rather than just appreciated?",
+      "takeaway": "When access to similar models widens, value can shift to the workflow, data or distribution a rival cannot easily match.",
+      "alt": "Two people compare similar competing products at a counter.",
+      "anchor": "The UK competition authority’s 2024 foundation-model update examined competition at different levels, from access to inputs to routes to market."
+    },
+    "hk": {
+      "title": "模型不再是護城河",
+      "subtitle": "服務同質化與互補資產",
+      "context": "一家台北初創公司為小型零售商撰寫人工智能商品文案。競爭對手已能用一半價錢提供相若的初稿。公司要集中一季的開發資源，三選一：打造自家模型、改善與商戶價格及存貨系統的對接，或精簡服務降價。",
+      "decision": "哪項投資最能令商戶續用？",
+      "options": [
+        "開發專用模型，讓文案更有特色。",
+        "在商戶現有流程內，自動更新存貨和價格。",
+        "推出較精簡的低價方案，跟對手競爭。"
+      ],
+      "reveal": "五家商戶把同一批 100 項商品交給兩邊處理。有 52 份文案較喜歡對手的寫法，但對手有 18 份列出過時價格，自家公司只有 3 份。職員說，改價比執字更費時。",
+      "followup": "怎樣設計續約方案，才能分辨商戶是口頭上欣賞更新功能，還是真的肯為它付費？",
+      "takeaway": "當模型能力愈來愈容易取得，價值可能轉到對手難以複製的流程、資料或銷售渠道。",
+      "alt": "兩人在櫃枱比較外形相近的競爭產品。",
+      "anchor": "英國競爭及市場管理局 2024 年的基礎模型更新報告，把關鍵投入及銷售渠道均納入競爭分析。"
+    },
+    "cn": {
+      "title": "模型不再是护城河",
+      "subtitle": "服务同质化与互补资产",
+      "context": "一家台北创业公司为小型零售商生成商品文案。竞争对手已能以一半的价格提供质量相近的初稿。团队只能把下一季度的开发资源投向一个方向：自研专用模型、打通商户的价格和库存系统，或削减功能降低收费。",
+      "decision": "哪项投资最能让客户留下来？",
+      "options": [
+        "开发专用模型，让文案更有辨识度。",
+        "对接商家的工作流程，自动更新库存与价格。",
+        "推出轻量低价版，与竞争对手正面比价。"
+      ],
+      "reveal": "五家客户用同一批 100 件商品测试两家服务。52 份文案更喜欢竞争对手的写法，但对手写错了 18 份商品的现行价格，自家公司只有 3 份。店员说，校正商品价格比润色文案更耗时。",
+      "followup": "续费方案怎样设计，才能分辨客户是认可价格更新功能，还是愿意为它付钱？",
+      "takeaway": "当同类模型越来越容易获得，竞争优势可能来自业务流程、数据或分销渠道。",
+      "alt": "两人在柜台比较外形相近的竞争产品。",
+      "anchor": "英国竞争与市场管理局 2024 年的基础模型报告从关键投入到分销渠道，分析了产业链不同环节的竞争。"
+    }
+  },
+  {
+    "id": "AI-45",
+    "art": {
+      "scene": "Hong Kong neighbourhood publisher listens to a bilingual waveform while a reader compares revised idioms at a tram stop"
+    },
+    "sources": [
+      {
+        "title": "Jiang et al. — Yue Benchmark",
+        "url": "https://arxiv.org/abs/2408.16756",
+        "en": "Benchmarks Cantonese capabilities rather than assuming that Mandarin results transfer.",
+        "hk": "直接測試粵語能力，不以普通話成績代替。",
+        "cn": "直接测试粤语能力，而不是假定普通话的表现可以照搬。"
+      },
+      {
+        "title": "HKCanto-Eval",
+        "url": "https://arxiv.org/abs/2503.12440",
+        "en": "Tests Cantonese language use and Hong Kong cultural understanding across models.",
+        "hk": "比較不同模型對粵語及香港文化的理解。",
+        "cn": "比较不同模型对粤语和香港文化背景的理解。"
+      },
+      {
+        "title": "CantoNLU",
+        "url": "https://arxiv.org/abs/2510.20670",
+        "en": "Benchmarks Cantonese natural-language understanding and compares language-adapted models.",
+        "hk": "以粵語自然語言理解為基準，比較經語言調適的模型。",
+        "cn": "建立粤语自然语言理解基准，对比经过语言适配的模型。"
+      },
+      {
+        "title": "Stanford CRFM and AI Singapore — SEA-HELM",
+        "url": "https://crfm.stanford.edu/helm/seahelm/latest/",
+        "en": "Provides regional language evaluations, useful as a contrast to one global score.",
+        "hk": "提供東南亞語言的評估，可與單一全球基準作對照。",
+        "cn": "提供东南亚语言评测，可与单一的全球分数对照使用。"
+      },
+      {
+        "title": "Languages Still Left Behind",
+        "url": "https://aclanthology.org/2025.emnlp-main.1018/",
+        "en": "Examines what multilingual translation benchmarks can miss across language pairs.",
+        "hk": "說明多語翻譯基準可能忽略哪些語言配對的難點。",
+        "cn": "考察多语种翻译基准可能遗漏哪些语言对的难点。"
+      }
+    ],
+    "en": {
+      "title": "One budget, three ways to read",
+      "subtitle": "Language coverage and the economics of reach",
+      "context": "A Hong Kong community publisher wants an AI reading companion for English, written Chinese and colloquial Cantonese. The cheapest model supports all three on paper. A Cantonese-adapted model costs HK$12,000 more per term to operate. Alternatively, the publisher can spend that amount on bilingual editors to improve selected pages.",
+      "decision": "Where should the publisher put its extra language budget?",
+      "options": [
+        "Keep one model and use editors on the highest-traffic pages.",
+        "Buy the Cantonese-adapted model and evaluate each language separately.",
+        "Start with a smaller, human-reviewed Cantonese collection before widening the rollout."
+      ],
+      "reveal": "A paired user test finds nine costly misunderstandings in 30 colloquial Cantonese prompts and two in 30 written Chinese prompts using the cheapest model. Most Cantonese mistakes come from a handful of idioms repeatedly used in the new reading club, which represents only 8% of anticipated traffic.",
+      "followup": "What would tell you whether targeted editing or better model coverage creates more value for these readers?",
+      "takeaway": "Use language-specific error rates and distinguish reader access from traffic volume when deciding what to fund.",
+      "alt": "Two editors compare differently formatted pages in a library.",
+      "anchor": "In 2025 the HKCanto-Eval researchers tested Cantonese comprehension and Hong Kong cultural knowledge separately from general multilingual claims."
+    },
+    "hk": {
+      "title": "同一筆預算，三種閱讀需要",
+      "subtitle": "語言覆蓋與讀者觸及",
+      "context": "香港一家社區出版社想為讀者推出人工智能閱讀助手，支援英文、書面中文和口語粵語。最便宜的模型聲稱三種都能處理；改用粵語調適模型，每學期多付 HK$12,000。同一筆錢也可請雙語編輯修訂部分頁面。",
+      "decision": "這筆語言預算應怎樣用？",
+      "options": [
+        "沿用同一模型，請編輯先處理最多人看的頁面。",
+        "採用粵語調適模型，分開評估各種語言。",
+        "先推出一批經人工審閱的粵語讀物，再決定是否擴充。"
+      ],
+      "reveal": "同一組讀者試用平價模型：30 條口語粵語問題中有 9 條引起嚴重誤解，30 條書面中文問題則有 2 條。大多數粵語問題出在幾個反覆出現的慣用語，而最常用這些詞的讀書會預計只佔 8% 流量。",
+      "followup": "要知道定點編修還是改善整體模型覆蓋較划算，你會蒐集哪些讀者使用證據？",
+      "takeaway": "投放資源時，既要分語言量度錯誤，也要分清流量多寡與讀者能否使用服務。",
+      "alt": "兩名編輯在圖書館對照兩種排版的文件。",
+      "anchor": "2025 年，HKCanto-Eval 研究團隊獨立測試粵語理解和香港文化知識，不以模型的整體多語能力代替。"
+    },
+    "cn": {
+      "title": "一笔预算，三种阅读需求",
+      "subtitle": "语言覆盖与用户触达",
+      "context": "香港一家社区出版社想推出人工智能阅读助手，兼顾英语、书面中文和口语粤语。价格最低的模型标称支持三种语言；使用针对粤语适配的模型，每学期多花 1.2 万港元。也可以用这笔钱请双语编辑修改部分内容。",
+      "decision": "这笔语言预算怎么花？",
+      "options": [
+        "保留一个模型，让编辑优先修改访问量最大的页面。",
+        "购买适配粤语的模型，逐种语言评测。",
+        "先推出小规模、经过人工审核的粤语读物，再考虑扩展。"
+      ],
+      "reveal": "同一批用户试用低价模型后发现：30 条口语粤语提问中有 9 条造成严重误解，30 条书面中文提问中有 2 条。粤语错误大多来自几个反复出现的习惯表达，常用它们的新读书会预计只占整体流量的 8%。",
+      "followup": "你会收集什么证据，判断定点编辑和改善模型的整体语言覆盖，哪一种更能帮到读者？",
+      "takeaway": "按语言统计错误率，同时区分访问量和读者能否顺利使用服务。",
+      "alt": "两名编辑在图书馆对照两种排版的文件。",
+      "anchor": "2025 年，HKCanto-Eval 研究团队专门测试了粤语理解和香港文化知识，以区别于模型笼统的多语言能力。"
+    }
+  },
+  {
+    "id": "AI-46",
+    "art": {
+      "scene": "Singapore regional cloud planner places a delivery calendar against a long row of parked server racks"
+    },
+    "sources": [
+      {
+        "title": "International Energy Agency — Energy and AI",
+        "url": "https://www.iea.org/reports/energy-and-ai",
+        "en": "Models how AI and data-centre growth interact with electricity demand and supply.",
+        "hk": "以模型分析人工智能及數據中心增長如何影響電力供求。",
+        "cn": "通过建模分析人工智能和数据中心扩张与电力供需的关系。"
+      },
+      {
+        "title": "IMDA — Singapore Green Data Centre Roadmap",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/green-dc-roadmap.pdf",
+        "en": "Sets out Singapore’s approach to expanding data-centre capacity within energy and sustainability constraints.",
+        "hk": "介紹新加坡如何在能源和可持續發展限制下擴充數據中心容量。",
+        "cn": "介绍新加坡如何在能源和可持续发展约束下扩大数据中心容量。"
+      },
+      {
+        "title": "Berkeley Lab — US Data Center Energy Usage Report",
+        "url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+        "en": "Shows how scenarios combine server installation, power draw, cooling and supporting loads.",
+        "hk": "說明用電情景如何同時計及伺服器、冷卻和其他配套設備。",
+        "cn": "展示用电情景如何综合服务器、制冷和辅助设备负荷。"
+      },
+      {
+        "title": "Stanford HAI — AI Index 2025",
+        "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+        "en": "Tracks falling inference prices at comparable benchmark scores, not at identical performance on every task.",
+        "hk": "追蹤相近基準分數下的推論價格走勢；不能據此假設各項工作表現完全相同。",
+        "cn": "追踪基准得分相近的模型推理价格，不能据此认定它们在所有任务上表现相同。"
+      },
+      {
+        "title": "UK CMA — AI Foundation Models: Update paper",
+        "url": "https://www.gov.uk/government/publications/ai-foundation-models-update-paper",
+        "en": "Identifies competitive risks involving access to inputs, distribution, and partnerships.",
+        "hk": "分析上游資源、分銷渠道及合作關係可能帶來的競爭風險。",
+        "cn": "分析关键投入、分发渠道和合作关系带来的竞争风险。"
+      }
+    ],
+    "en": {
+      "title": "The GPUs arrive first",
+      "subtitle": "Compute supply and complementary capacity",
+      "context": "A Singapore research consortium needs 1,000 accelerator hours during a six-week analysis window. A local provider quotes S$6 per hour for guaranteed capacity. Another quotes S$4 per hour with a 70% chance of delivery on time. Missing the window would cost the consortium S$5,000 in extra project expenses on top of the quote.",
+      "decision": "Which capacity deal should the consortium choose?",
+      "options": [
+        "Pay for guaranteed local capacity.",
+        "Take the cheaper full order and accept the possible delay.",
+        "Guarantee the deadline-critical jobs and let less urgent jobs wait for cheaper capacity."
+      ],
+      "reveal": "The cheaper provider has already installed the accelerators, but grid connection is not yet confirmed. The consortium then learns that only 300 accelerator hours must run by the deadline; the other jobs can move into a later window without penalty.",
+      "followup": "If the local provider will sell a 300-hour guarantee at the same rate, how would you split the order? What must you confirm before relying on the split?",
+      "takeaway": "Compute is useful only when power, equipment and scheduling line up. Buy delivery certainty where delay is actually costly.",
+      "alt": "Colleagues tour a row of server racks.",
+      "anchor": "Singapore’s 2024 Green Data Centre Roadmap linked capacity expansion to energy efficiency and greener power."
+    },
+    "hk": {
+      "title": "運算卡到了，何時開得機？",
+      "subtitle": "算力供應與配套容量",
+      "context": "新加坡一個研究聯盟須在六星期分析期內使用 1,000 個加速器小時。本地供應商每小時收 S$6，保證準時提供；另一家收 S$4，估計準時機會只有七成。若錯過這段時間，除報價外，項目還要額外支出 S$5,000。",
+      "decision": "聯盟應怎樣預訂算力？",
+      "options": [
+        "付較高價，鎖定本地算力。",
+        "全數採用低價方案，承擔延期風險。",
+        "只為限期較緊的工作鎖定算力，其餘等候較便宜的時段。"
+      ],
+      "reveal": "低價供應商已裝好加速器，但接駁電網的日期未定。聯盟亦發現，限期前只需完成 300 個加速器小時，其餘工作可延後，不會增加開支。",
+      "followup": "若本地供應商願以原價保證 300 小時，你會如何分單？依賴這個安排前要核實甚麼？",
+      "takeaway": "設備、電力和排程都到位，算力才用得上；只有延誤代價高的工作才值得為確定性付費。",
+      "alt": "同事參觀一列伺服器機櫃。",
+      "anchor": "新加坡 2024 年的《綠色數據中心路線圖》把容量擴充與能源效益和較潔淨電力並列考慮。"
+    },
+    "cn": {
+      "title": "加速卡先到了，供电呢？",
+      "subtitle": "算力供给与配套容量",
+      "context": "新加坡一家研究联盟需要在六周分析窗口内使用 1,000 个加速器小时。本地厂商每小时报价 6 新元，保证准时交付；另一家每小时报价 4 新元，按时交付的概率估为 70%。错过窗口，联盟还要在报价之外多付 5,000 新元项目费用。",
+      "decision": "联盟该怎样采购算力？",
+      "options": [
+        "购买本地厂商的保供服务。",
+        "全量选择低价厂商，接受延误风险。",
+        "只锁定按期必做的任务，其余等候低价算力。"
+      ],
+      "reveal": "低价厂商已装好加速器，却还没确定并网日期。联盟也发现，只有 300 个加速器小时必须按期完成，剩下的任务可以无成本顺延。",
+      "followup": "假如本地厂商愿按原单价保供 300 小时，你会如何拆单？执行前还应核实哪些条件？",
+      "takeaway": "实际可用的算力取决于设备、电力和排程。把交付保障用在延误代价高的任务上。",
+      "alt": "同事参观一排服务器机柜。",
+      "anchor": "新加坡 2024 年《绿色数据中心路线图》将容量扩张与提高能效、使用更清洁的电力相结合。"
+    }
+  },
+  {
+    "id": "AI-47",
+    "art": {
+      "scene": "Seoul digital studio lead compares two electricity meters beside a stack of image proof sheets"
+    },
+    "sources": [
+      {
+        "title": "International Energy Agency — Energy and AI",
+        "url": "https://www.iea.org/reports/energy-and-ai",
+        "en": "Models how AI and data-centre growth interact with electricity demand and supply.",
+        "hk": "以模型分析人工智能及數據中心增長如何影響電力供求。",
+        "cn": "通过建模分析人工智能和数据中心扩张与电力供需的关系。"
+      },
+      {
+        "title": "IMDA — Singapore Green Data Centre Roadmap",
+        "url": "https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2024/05/green-dc-roadmap.pdf",
+        "en": "Sets out Singapore’s approach to expanding data-centre capacity within energy and sustainability constraints.",
+        "hk": "介紹新加坡如何在能源和可持續發展限制下擴充數據中心容量。",
+        "cn": "介绍新加坡如何在能源和可持续发展约束下扩大数据中心容量。"
+      },
+      {
+        "title": "Berkeley Lab — US Data Center Energy Usage Report",
+        "url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+        "en": "Shows how scenarios combine server installation, power draw, cooling and supporting loads.",
+        "hk": "說明用電情景如何同時計及伺服器、冷卻和其他配套設備。",
+        "cn": "展示用电情景如何综合服务器、制冷和辅助设备负荷。"
+      },
+      {
+        "title": "Luccioni et al. — Power Hungry Processing",
+        "url": "https://arxiv.org/abs/2311.16863",
+        "en": "Measures inference energy across tasks and models instead of assuming a single cost per request.",
+        "hk": "實測不同模型和任務的推論耗電量，不假設每次請求能耗相同。",
+        "cn": "实测不同模型执行各类任务的推理耗电量，而非套用统一的单次耗电量。"
+      },
+      {
+        "title": "Dodge et al. — Measuring the Carbon Intensity of AI in Cloud Instances",
+        "url": "https://arxiv.org/abs/2206.05229",
+        "en": "Separates energy use from emissions by accounting for electricity carbon intensity.",
+        "hk": "按電力碳強度區分耗電量和碳排放。",
+        "cn": "通过电力碳强度换算排放量，说明用电量和碳排放不能混为一谈。"
+      }
+    ],
+    "en": {
+      "title": "Half the power per image, more power in all?",
+      "subtitle": "Efficiency, demand and rebound",
+      "context": "A Seoul design studio generates 20,000 AI proof images per month. The studio estimates that each takes 12 watt-hours of electricity at the facility, including cooling. A new model can make comparable proofs at 6 watt-hours each, and the vendor recommends removing the portfolio’s image quota.",
+      "decision": "How should the studio roll out the more efficient model?",
+      "options": [
+        "Remove the quota and make the cheaper images freely available.",
+        "Keep the existing monthly quota.",
+        "Allow more images on projects that can demonstrate a measurable benefit."
+      ],
+      "reveal": "In a quota-free pilot, the studio generates 46,000 proofs in a month. The approval rate falls from 10% to 5%; all of the approvals still need one manual quality check.",
+      "followup": "How much electricity did the pilot use compared with the old process? Would you cap images, energy or energy per approved proof?",
+      "takeaway": "Per-image efficiency is not a total energy target. Keep an eye on volume and on how many outputs are useful.",
+      "alt": "An analyst compares two reports with energy charts.",
+      "anchor": "In 2025 the International Energy Agency modelled how both AI demand and equipment efficiency could change future data-centre electricity use."
+    },
+    "hk": {
+      "title": "每張圖省一半電，總用電反而增加？",
+      "subtitle": "效率、需求與反彈效應",
+      "context": "首爾一家設計工作室每月產出 20,000 張人工智能校樣。據估算，數據中心計及冷卻後每張耗電 12 瓦時。新模型能做出相若的校樣，每張只需 6 瓦時。供應商建議順勢取消整個項目的生成張數上限。",
+      "decision": "工作室應如何推出新模型？",
+      "options": [
+        "取消限額，讓各組自由生成。",
+        "保留原有月度張數上限。",
+        "只有能證明追加校樣有實際效益的項目才可獲較高配額。"
+      ],
+      "reveal": "無限額試行的一個月內，共生成 46,000 張校樣。獲批比率由 10% 降至 5%，所有獲批校樣仍須逐張接受人工質素檢查。",
+      "followup": "試行期比原來多用還是少用電？你會限制生成張數、總用電，還是每張獲批校樣的用電？",
+      "takeaway": "單張效率提高，不代表總用電下降。要同時看生成量和真正用得上的產出。",
+      "alt": "分析員對照兩份附有用電圖表的報告。",
+      "anchor": "國際能源署在 2025 年以模型分析人工智能需求和設備效率如何共同影響未來數據中心用電。"
+    },
+    "cn": {
+      "title": "单张耗电减半，总用电反而上升？",
+      "subtitle": "效率、需求与反弹效应",
+      "context": "首尔一家设计工作室每月用人工智能生成 2 万张校样。按数据中心的用电估算，计入制冷后每张需要 12 瓦时。新模型每张只用 6 瓦时，效果相近。供应商建议取消整套项目的生成数量限制。",
+      "decision": "工作室该如何上线新模型？",
+      "options": [
+        "取消限额，开放生成。",
+        "保留原有月度张数上限。",
+        "有证据表明新增校样确实有用的项目，可以增加额度。"
+      ],
+      "reveal": "不限额试行的一个月里，工作室生成了 4.6 万张校样。通过率从 10% 降到 5%，每张通过的校样仍须经过一次人工质检。",
+      "followup": "试行期间比原流程耗电多还是少？你会限制张数、总用电，还是每张获批校样的用电量？",
+      "takeaway": "单张耗电下降并不保证总用电下降。要同时关注生成量和真正有用的产出。",
+      "alt": "分析员对照两份附有用电图表的报告。",
+      "anchor": "国际能源署 2025 年通过建模分析人工智能需求和设备效率如何共同影响未来数据中心用电。"
+    }
+  },
+  {
+    "id": "AI-48",
+    "art": {
+      "scene": "Hong Kong insurance operations manager puts a drafting stopwatch beside a second clock at a crowded review desk"
+    },
+    "sources": [
+      {
+        "title": "Brynjolfsson, Rock and Syverson — The Productivity J-Curve",
+        "url": "https://www.nber.org/papers/w25148",
+        "en": "Explains why investments in skills and processes can precede measurable gains.",
+        "hk": "解釋為何企業可能先投資培訓及流程，之後才見到生產力回報。",
+        "cn": "解释为什么培训和流程改造往往先发生，可衡量的收益稍后才出现。"
+      },
+      {
+        "title": "Noy and Zhang — Productivity effects of generative AI",
+        "url": "https://doi.org/10.1126/science.adh2586",
+        "en": "A randomized writing experiment measures time and independently rated output quality.",
+        "hk": "以寫作隨機實驗量度用時，並由獨立評審評估成品質素。",
+        "cn": "用随机写作实验记录耗时，由独立评审评价成品质量。"
+      },
+      {
+        "title": "Dell’Acqua et al. — Navigating the Jagged Technological Frontier",
+        "url": "https://doi.org/10.1287/orsc.2025.21838",
+        "en": "Shows why productivity and quality gains on one consulting task should not be extrapolated to another.",
+        "hk": "說明顧問工作中，一項任務的提速和質素改善未必在另一項重現。",
+        "cn": "说明一类咨询任务上的速度和质量改善不能直接外推到另一类任务。"
+      },
+      {
+        "title": "Brynjolfsson, Li and Raymond — Generative AI at Work",
+        "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "en": "Measures gains in customer support and shows how outcomes vary by worker experience.",
+        "hk": "量度客戶支援的生產力變化，並比較不同經驗員工的表現。",
+        "cn": "测量客服团队的生产率变化，并按员工经验分析差异。"
+      },
+      {
+        "title": "Dell’Acqua et al. — The Cybernetic Teammate",
+        "url": "https://www.nber.org/system/files/working_papers/w33641/w33641.pdf",
+        "en": "Separates individual and team performance in a field experiment on AI-assisted product innovation.",
+        "hk": "以產品創新的實地實驗，分開衡量人工智能輔助下個人和團隊的表現。",
+        "cn": "以产品创新现场实验分别衡量人工智能辅助下个人和团队的表现。"
+      }
+    ],
+    "en": {
+      "title": "Drafts go faster. When does the client benefit?",
+      "subtitle": "Measuring return on AI investment",
+      "context": "One team at a Hong Kong insurance broker pilots AI drafting for policy review memos. Drafting time falls from 40 to 25 minutes per memo. The operations director is considering a licence costing HK$18,000 per month. Across the company, 1,200 such memos are normally completed in a month.",
+      "decision": "Is the drafting result enough to justify a company-wide purchase?",
+      "options": [
+        "Buy licences now and track usage.",
+        "Extend the pilot with end-to-end time and quality measures.",
+        "Cancel the pilot until a team can show more savings."
+      ],
+      "reveal": "Independent quality checks require 12 more minutes per AI-drafted memo. Reviewers are already at capacity, and the pilot’s average time from request to delivery has not improved.",
+      "followup": "What one comparison would you run next to decide whether the extra review pays for itself?",
+      "takeaway": "Evaluate the whole flow, including review and waiting time. Faster drafting is not the same as faster delivery or cash savings.",
+      "alt": "A manager studies a cost-and-usage report beside a laptop.",
+      "anchor": "Noy and Zhang’s 2023 writing experiment measured speed and independently rated quality separately."
+    },
+    "hk": {
+      "title": "初稿快了，客戶何時得益？",
+      "subtitle": "如何量度人工智能投資回報",
+      "context": "香港一家保險經紀公司的團隊試用人工智能草擬保單審閱備忘。每份初稿由原來 40 分鐘減至 25 分鐘。營運主管考慮每月付 HK$18,000 購買使用授權；全公司平常每月完成約 1,200 份這類備忘。",
+      "decision": "單憑草擬時間，是否足以支持全公司採用？",
+      "options": [
+        "先買授權，再追蹤使用量。",
+        "延長試驗，量度由接單到交付的時間和成品質素。",
+        "暫停試驗，待有團隊證明節省更多再考慮。"
+      ],
+      "reveal": "獨立質檢每份人工智能初稿要多花 12 分鐘。覆核同事的工作已排滿，試行期間從收到要求到交付的平均時間沒有縮短。",
+      "followup": "下一輪試驗你會怎樣比較，才能判斷額外覆核是否值得？",
+      "takeaway": "量度整個流程，包括覆核和輪候。初稿快，不等於交付快，也不表示現金支出減少。",
+      "alt": "經理在手提電腦旁研究成本及使用量報告。",
+      "anchor": "Noy 與 Zhang 的 2023 年寫作實驗分開量度用時及由獨立評審評定的作品質素。"
+    },
+    "cn": {
+      "title": "初稿写快了，客户何时受益？",
+      "subtitle": "怎样衡量人工智能投资回报",
+      "context": "香港一家保险经纪公司的某个团队试用人工智能起草保单审阅备忘录，单份起草时间从 40 分钟减到 25 分钟。运营主管在考虑购买每月 1.8 万港元的使用许可。公司通常每月完成 1,200 份此类备忘录。",
+      "decision": "只看起草结果，能不能决定全公司采购？",
+      "options": [
+        "立即购买许可，后续统计使用量。",
+        "延长试点，衡量端到端耗时与输出质量。",
+        "暂缓试点，等有团队证明能省下更多时间再决定。"
+      ],
+      "reveal": "每份人工智能初稿的独立质检要比以前多用 12 分钟。审核人员已经满负荷运行，试点期间从接单到交付的平均时间并未缩短。",
+      "followup": "下一轮你会做哪项对比，判断增加的审核工作是否值得？",
+      "takeaway": "回报要看全流程，包括审核和等待。写得快，不一定交得快，也不一定省下现金。",
+      "alt": "经理在笔记本电脑旁研究成本和使用量报告。",
+      "anchor": "诺伊和张在 2023 年的写作实验中分别记录任务耗时，并请独立评审打分衡量作品质量。"
+    }
+  },
+  {
+    "id": "AI-49",
+    "art": {
+      "scene": "Hong Kong surveyor pauses over a signature while a colleague matches an AI draft to an official planning map"
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Judiciary — Guidelines on Generative AI",
+        "url": "https://www.judiciary.hk/doc/en/court_services_facilities/guidelines_on_the_use_of_generative_ai.pdf",
+        "en": "A judicial-sector comparison for checking generated material and retaining personal responsibility; it is not a rule for consultancy firms.",
+        "hk": "作司法界的比較例子，說明核實人工智能內容和保留個人責任的重要性；並非顧問公司的規則。",
+        "cn": "作为司法领域的对照，说明核验生成内容和保留个人责任的重要性，并非适用于咨询公司的规则。"
+      },
+      {
+        "title": "NIST — Generative AI Profile",
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "en": "Provides a framework for testing, monitoring and assigning responsibilities across the AI lifecycle.",
+        "hk": "就人工智能的全生命周期，提出測試、監察和劃分責任的框架。",
+        "cn": "为人工智能全生命周期的测试、监测和职责划分提供框架。"
+      },
+      {
+        "title": "Hong Kong PCPD — Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Provides a Hong Kong framework for AI procurement, risk assessment and protection of personal data.",
+        "hk": "就人工智能採購、風險評估和保障個人資料提供香港本地參考。",
+        "cn": "介绍香港在人工智能采购、风险评估和个人资料保护方面的参考框架。"
+      },
+      {
+        "title": "HKMA — Generative AI Sandbox Practical Insights",
+        "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/20251031-6-EN",
+        "en": "Reports lessons from controlled trials, useful when designing tests before a broader rollout.",
+        "hk": "整理受控試驗的經驗，可用作設計正式推出前的測試。",
+        "cn": "汇总受控试验经验，可为正式推出产品前的评估提供参考。"
+      },
+      {
+        "title": "Dell’Acqua et al. — Navigating the Jagged Technological Frontier",
+        "url": "https://doi.org/10.1287/orsc.2025.21838",
+        "en": "Shows why productivity and quality gains on one consulting task should not be extrapolated to another.",
+        "hk": "說明顧問工作中，一項任務的提速和質素改善未必在另一項重現。",
+        "cn": "说明一类咨询任务上的速度和质量改善不能直接外推到另一类任务。"
+      }
+    ],
+    "en": {
+      "title": "The draft is automated. The signature is not.",
+      "subtitle": "Professional responsibility and review capacity",
+      "context": "A Hong Kong surveying firm wants to use AI to draft planning due-diligence notes. A vendor sells its basic tool with no reimbursement for errors. A premium contract reimburses eligible direct losses, capped at HK$30,000 per incident. The client will rely on the firm’s signed note to decide whether to bid for a site.",
+      "decision": "What safeguard should the managing partner insist on first?",
+      "options": [
+        "Use the basic tool and require documented source checks before sign-off.",
+        "Buy the premium contract and keep the existing sign-off process.",
+        "Use the tool only to locate source material, leaving advice entirely to surveyors."
+      ],
+      "reveal": "A reviewer catches a wrong permitted-use description just before sign-off. The client estimates that relying on it would have led to HK$180,000 of wasted pre-bid work. The vendor says wrong-source selections may fall outside premium coverage.",
+      "followup": "How should the firm separate reimbursement terms from its approval rule, and who should be able to withhold sign-off?",
+      "takeaway": "A vendor warranty reallocates a defined slice of loss. It does not establish that professional advice was properly checked.",
+      "alt": "Two colleagues review a marked-up document before sign-off.",
+      "anchor": "The Hong Kong Judiciary’s 2024 guidelines retain personal responsibility for materials produced in an officer’s own name even when AI is used."
+    },
+    "hk": {
+      "title": "初稿由工具寫，簽名由誰負責？",
+      "subtitle": "專業責任與覆核安排",
+      "context": "香港一家測量師事務所想讓人工智能起草規劃盡職審查備忘。基本方案不就錯誤作出補償；高級方案可彌補符合條款的直接損失，每宗上限 HK$30,000。客戶會根據事務所簽署的意見決定是否投標買地。",
+      "decision": "主管合夥人首先應要求甚麼保障？",
+      "options": [
+        "選基本方案，簽署前核對原始依據並留底。",
+        "購買高級方案，沿用現行簽署程序。",
+        "人工智能只用於找資料，專業意見由測量師自行撰寫。"
+      ],
+      "reveal": "覆核人員在簽署前發現，初稿寫錯地塊的准許用途。客戶估計若依此準備投標，前期支出會白花 HK$180,000。供應商說，選錯資料來源可能不在高級方案保障內。",
+      "followup": "補償條款與簽署門檻應怎樣分開？誰應當有權暫緩簽署？",
+      "takeaway": "供應商保證只轉移合約列明的一部分損失，不能取代對專業意見的核實。",
+      "alt": "兩名同事在簽批前核對畫有重點的文件。",
+      "anchor": "香港司法機構 2024 年的指引指出，即使使用人工智能，以本人名義製作的材料仍須由本人承擔責任。"
+    },
+    "cn": {
+      "title": "初稿可以自动写，签字不能自动担责",
+      "subtitle": "专业责任与复核安排",
+      "context": "香港一家测量师事务所想让人工智能起草规划尽职调查备忘录。基础方案不赔偿错误造成的损失；高级方案赔付符合条款的直接损失，每起事故最多 3 万港元。客户将根据事务所签署的意见决定是否竞买地块。",
+      "decision": "管理合伙人首先应该把哪项保障落实？",
+      "options": [
+        "选基础方案，签字前核验原始依据并留下记录。",
+        "购买高级方案，保留原有签字流程。",
+        "工具只用于检索资料，专业意见由测量师撰写。"
+      ],
+      "reveal": "签字前，复核人员发现工具写错了用地许可范围。客户估计，如果照着错误说明准备投标，将白花 18 万港元。厂商称，选错资料来源可能不在高级方案赔偿范围内。",
+      "followup": "你会怎样把合同赔付与签字门槛分开？谁有权暂停签字？",
+      "takeaway": "厂商的合同保证只能转移约定范围内的损失，不能替代对专业意见的核验。",
+      "alt": "两名同事在签批前核对标有重点的文件。",
+      "anchor": "香港司法机构 2024 年的指引强调，使用人工智能不改变个人对以本人名义制作的材料所负的责任。"
+    }
+  },
+  {
+    "id": "AI-50",
+    "art": {
+      "scene": "Ho Chi Minh City translation cooperative members distribute coloured time blocks between a customer delivery board and a mentoring table"
+    },
+    "sources": [
+      {
+        "title": "Brynjolfsson, Li and Raymond — Generative AI at Work",
+        "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+        "en": "Measures gains in customer support and shows how outcomes vary by worker experience.",
+        "hk": "量度客戶支援的生產力變化，並比較不同經驗員工的表現。",
+        "cn": "测量客服团队的生产率变化，并按员工经验分析差异。"
+      },
+      {
+        "title": "ILO — A Refined Global Index of Occupational Exposure",
+        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+        "en": "Distinguishes an occupation’s exposure to generative AI from evidence of jobs lost.",
+        "hk": "區分職業受生成式人工智能影響的程度，與實際職位流失的證據。",
+        "cn": "区分职业受生成式人工智能影响的程度与实际岗位流失的证据。"
+      },
+      {
+        "title": "Brynjolfsson, Rock and Syverson — The Productivity J-Curve",
+        "url": "https://www.nber.org/papers/w25148",
+        "en": "Explains why investments in skills and processes can precede measurable gains.",
+        "hk": "解釋為何企業可能先投資培訓及流程，之後才見到生產力回報。",
+        "cn": "解释为什么培训和流程改造往往先发生，可衡量的收益稍后才出现。"
+      },
+      {
+        "title": "Noy and Zhang — Productivity effects of generative AI",
+        "url": "https://doi.org/10.1126/science.adh2586",
+        "en": "A randomized writing experiment measures time and independently rated output quality.",
+        "hk": "以寫作隨機實驗量度用時，並由獨立評審評估成品質素。",
+        "cn": "用随机写作实验记录耗时，由独立评审评价成品质量。"
+      },
+      {
+        "title": "Dell’Acqua et al. — The Cybernetic Teammate",
+        "url": "https://www.nber.org/system/files/working_papers/w33641/w33641.pdf",
+        "en": "Separates individual and team performance in a field experiment on AI-assisted product innovation.",
+        "hk": "以產品創新的實地實驗，分開衡量人工智能輔助下個人和團隊的表現。",
+        "cn": "以产品创新现场实验分别衡量人工智能辅助下个人和团队的表现。"
+      }
+    ],
+    "en": {
+      "title": "Who gets the hour that AI saves?",
+      "subtitle": "Sharing productivity gains",
+      "context": "A Vietnamese translation cooperative introduces AI-assisted drafting. At current demand it frees 80 staff-hours a month after ordinary review. The co-op must decide whether to cut client prices, pay a shared bonus, or set aside time for consultation and mentoring.",
+      "decision": "How should the co-op allocate its monthly productivity gain?",
+      "options": [
+        "Cut prices to win more work.",
+        "Pay a team bonus and keep existing prices.",
+        "Split time between reduced overtime and protected mentoring sessions."
+      ],
+      "reveal": "A second month shows that senior translators are absorbing 30 additional hours of exception review that the first estimate did not count. Two clients offer extra work, but only with turnaround times that would use most of the remaining capacity.",
+      "followup": "How would you redesign the sharing rule so it rewards actual net gains without hiding overtime or starving training?",
+      "takeaway": "Agree how to measure and share net gains before promising more work. Extra review and learning time belong in the calculation.",
+      "alt": "Team members discuss a productivity chart at a meeting.",
+      "anchor": "Brynjolfsson, Li and Raymond’s 2025 customer-support study found that generative AI’s productivity effects varied with workers’ experience and skill."
+    },
+    "hk": {
+      "title": "人工智能省下的時間，誰分得到？",
+      "subtitle": "如何分享生產力收益",
+      "context": "越南一家翻譯合作社以人工智能輔助草擬。在現有需求量下，扣除常規覆核時間，每月估計騰出 80 個工時。社員要在幾種方案之間取捨：降價搶單、發放團隊獎金，或留時間與客戶溝通和培訓新人。",
+      "decision": "合作社應怎樣分配每月新增的生產力收益？",
+      "options": [
+        "調低收費，爭取更多訂單。",
+        "維持收費，發放團隊獎金。",
+        "把騰出的時間分配給減少加班和固定的帶教時段。"
+      ],
+      "reveal": "到第二個月才看清楚：資深譯員每月還要花 30 小時覆核特殊個案，原估算未計這部分。兩個客戶願意增加訂單，但其交付期會佔去餘下大部分工時。",
+      "followup": "你會怎樣改寫分配規則，既獎勵實際淨收益，也不掩蓋加班或犧牲培訓？",
+      "takeaway": "承諾多接工作前，先約定如何量度和分享淨收益。額外覆核和學習所需時間也應入帳。",
+      "alt": "團隊成員在會上討論生產力圖表。",
+      "anchor": "Brynjolfsson、Li 和 Raymond 在 2025 年發表的客戶支援研究顯示，生成式人工智能的生產力效應因員工經驗及技能而異。"
+    },
+    "cn": {
+      "title": "人工智能省下的时间，谁来分？",
+      "subtitle": "怎样分配生产率红利",
+      "context": "越南一家翻译合作社引入人工智能辅助起草。在目前的订单量下，扣除日常审核后，估计每月可以腾出 80 个工时。团队需要决定：降价吸引客户、发放集体奖金，还是留出时间做客户沟通和新人指导。",
+      "decision": "合作社应该怎样分配每月新增的生产率收益？",
+      "options": [
+        "降低报价，争取更多订单。",
+        "维持现价，发放团队奖金。",
+        "一部分时间用于减少加班，一部分留给固定的新人指导。"
+      ],
+      "reveal": "第二个月发现，资深译员每月还要额外花 30 小时处理异常稿件，早先的估计没有计入。两位客户愿意加单，但按他们要求的交付期限，剩余产能大多会被占用。",
+      "followup": "怎样改进分配规则，既按实际净收益奖励团队，又不掩盖加班或挤掉培训？",
+      "takeaway": "先约定怎样计算和分配净收益，再承诺接更多工作。额外审核和学习时间也要纳入计算。",
+      "alt": "团队成员在会上讨论生产率图表。",
+      "anchor": "布林约尔松、李和雷蒙德 2025 年发表的客服研究发现，生成式人工智能对生产率的影响随员工经验和技能而异。"
+    }
+  }
+]

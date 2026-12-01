@@ -60,6 +60,11 @@
       "code": "HSP",
       "name": "Hospitality, tourism, property and service management",
       "label": "Hospitality"
+    },
+    {
+      "code": "AI",
+      "name": "Artificial intelligence in teaching, research and business",
+      "label": "Artificial intelligence"
     }
   ],
   "cases": [
@@ -4262,6 +4267,356 @@
       "slug": "one-ticket-two-entries",
       "area": "Hospitality, tourism, property and service management",
       "title": "One ticket. Can we promise a return?"
+    },
+    {
+      "legacy_id": 601,
+      "code": "AI-01",
+      "slug": "ai-01",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "How much of a hint?"
+    },
+    {
+      "legacy_id": 602,
+      "code": "AI-02",
+      "slug": "ai-02",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "What are you grading?"
+    },
+    {
+      "legacy_id": 603,
+      "code": "AI-03",
+      "slug": "ai-03",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "When a flag is not a finding"
+    },
+    {
+      "legacy_id": 604,
+      "code": "AI-04",
+      "slug": "ai-04",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Same assignment, different access"
+    },
+    {
+      "legacy_id": 605,
+      "code": "AI-05",
+      "slug": "ai-05",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Two subtitle tracks, one meaning"
+    },
+    {
+      "legacy_id": 606,
+      "code": "AI-06",
+      "slug": "ai-06",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Fast feedback, checked by whom?"
+    },
+    {
+      "legacy_id": 607,
+      "code": "AI-07",
+      "slug": "ai-07",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Did the skill travel?"
+    },
+    {
+      "legacy_id": 608,
+      "code": "AI-08",
+      "slug": "ai-08",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "What did the team actually write?"
+    },
+    {
+      "legacy_id": 609,
+      "code": "AI-09",
+      "slug": "ai-09",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Can everyone read the chart?"
+    },
+    {
+      "legacy_id": 610,
+      "code": "AI-10",
+      "slug": "ai-10",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "No name, still identifiable"
+    },
+    {
+      "legacy_id": 611,
+      "code": "AI-11",
+      "slug": "ai-11",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The papers below the line"
+    },
+    {
+      "legacy_id": 612,
+      "code": "AI-12",
+      "slug": "ai-12",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The reference opens. Does it prove the point?"
+    },
+    {
+      "legacy_id": 613,
+      "code": "AI-13",
+      "slug": "ai-13",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "“Not too bad” is not always approval"
+    },
+    {
+      "legacy_id": 614,
+      "code": "AI-14",
+      "slug": "ai-14",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The interview was approved. Was the upload?"
+    },
+    {
+      "legacy_id": 615,
+      "code": "AI-15",
+      "slug": "ai-15",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "A thousand answers, but from whom?"
+    },
+    {
+      "legacy_id": 616,
+      "code": "AI-16",
+      "slug": "ai-16",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "One trial, two differences"
+    },
+    {
+      "legacy_id": 617,
+      "code": "AI-17",
+      "slug": "ai-17",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The table ran once"
+    },
+    {
+      "legacy_id": 618,
+      "code": "AI-18",
+      "slug": "ai-18",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "A review under seal"
+    },
+    {
+      "legacy_id": 619,
+      "code": "AI-19",
+      "slug": "ai-19",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Who signs the result?"
+    },
+    {
+      "legacy_id": 620,
+      "code": "AI-20",
+      "slug": "ai-20",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Open code, closed rows?"
+    },
+    {
+      "legacy_id": 621,
+      "code": "AI-21",
+      "slug": "ai-21",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Quick to close, quick to reopen"
+    },
+    {
+      "legacy_id": 622,
+      "code": "AI-22",
+      "slug": "ai-22",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The bot promised a return"
+    },
+    {
+      "legacy_id": 623,
+      "code": "AI-23",
+      "slug": "ai-23",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The memo is ready. Is the cash there?"
+    },
+    {
+      "legacy_id": 624,
+      "code": "AI-24",
+      "slug": "ai-24",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "A better forecast, one van short"
+    },
+    {
+      "legacy_id": 625,
+      "code": "AI-25",
+      "slug": "ai-25",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The same accuracy, different defects"
+    },
+    {
+      "legacy_id": 626,
+      "code": "AI-26",
+      "slug": "ai-26",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The lowest bid costs more"
+    },
+    {
+      "legacy_id": 627,
+      "code": "AI-27",
+      "slug": "ai-27",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Both handbooks say “approved”"
+    },
+    {
+      "legacy_id": 628,
+      "code": "AI-28",
+      "slug": "ai-28",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Twelve good posters, one idea"
+    },
+    {
+      "legacy_id": 629,
+      "code": "AI-29",
+      "slug": "ai-29",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Cheap to run, expensive to review"
+    },
+    {
+      "legacy_id": 630,
+      "code": "AI-30",
+      "slug": "ai-30",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "They finish the file. Can they explain it?"
+    },
+    {
+      "legacy_id": 631,
+      "code": "AI-31",
+      "slug": "ai-31",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Can a job break count against you?"
+    },
+    {
+      "legacy_id": 632,
+      "code": "AI-32",
+      "slug": "ai-32",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The chatbot you cannot get past"
+    },
+    {
+      "legacy_id": 633,
+      "code": "AI-33",
+      "slug": "ai-33",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "An appeal before the offer expires"
+    },
+    {
+      "legacy_id": 634,
+      "code": "AI-34",
+      "slug": "ai-34",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Delete the chat, keep the receipt?"
+    },
+    {
+      "legacy_id": 635,
+      "code": "AI-35",
+      "slug": "ai-35",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The assistant can read it. Can it send it?"
+    },
+    {
+      "legacy_id": 636,
+      "code": "AI-36",
+      "slug": "ai-36",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "What should a good test try to break?"
+    },
+    {
+      "legacy_id": 637,
+      "code": "AI-37",
+      "slug": "ai-37",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Roll back the model, or undo the damage?"
+    },
+    {
+      "legacy_id": 638,
+      "code": "AI-38",
+      "slug": "ai-38",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Recognise the CFO, verify the instruction"
+    },
+    {
+      "legacy_id": 639,
+      "code": "AI-39",
+      "slug": "ai-39",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Name the artist, check the rights"
+    },
+    {
+      "legacy_id": 640,
+      "code": "AI-40",
+      "slug": "ai-40",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Which savings can the board sign off?"
+    },
+    {
+      "legacy_id": 641,
+      "code": "AI-41",
+      "slug": "ai-41",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Build the model, or own the workflow?"
+    },
+    {
+      "legacy_id": 642,
+      "code": "AI-42",
+      "slug": "ai-42",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "A cheaper answer, an expensive correction"
+    },
+    {
+      "legacy_id": 643,
+      "code": "AI-43",
+      "slug": "ai-43",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The files can move. Can the business?"
+    },
+    {
+      "legacy_id": 644,
+      "code": "AI-44",
+      "slug": "ai-44",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "When the model stops being the moat"
+    },
+    {
+      "legacy_id": 645,
+      "code": "AI-45",
+      "slug": "ai-45",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "One budget, three ways to read"
+    },
+    {
+      "legacy_id": 646,
+      "code": "AI-46",
+      "slug": "ai-46",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The GPUs arrive first"
+    },
+    {
+      "legacy_id": 647,
+      "code": "AI-47",
+      "slug": "ai-47",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Half the power per image, more power in all?"
+    },
+    {
+      "legacy_id": 648,
+      "code": "AI-48",
+      "slug": "ai-48",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Drafts go faster. When does the client benefit?"
+    },
+    {
+      "legacy_id": 649,
+      "code": "AI-49",
+      "slug": "ai-49",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "The draft is automated. The signature is not."
+    },
+    {
+      "legacy_id": 650,
+      "code": "AI-50",
+      "slug": "ai-50",
+      "area": "Artificial intelligence in teaching, research and business",
+      "title": "Who gets the hour that AI saves?"
     }
   ]
 }

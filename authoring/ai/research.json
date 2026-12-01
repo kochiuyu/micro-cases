@@ -1,0 +1,912 @@
+[
+  {
+    "id": "AI-11",
+    "art": {
+      "scene": "Research librarians at a Hong Kong university compare bilingual stacks and pinned screening cards."
+    },
+    "sources": [
+      {
+        "title": "PRISMA 2020",
+        "url": "https://www.prisma-statement.org/prisma-2020",
+        "en": "The reporting checklist and flow diagram show how to account for records at each review stage.",
+        "hk": "清單與流程圖示範如何交代每輪文獻篩選的紀錄。",
+        "cn": "清单和流程图说明如何报告各阶段的文献筛选情况。"
+      },
+      {
+        "title": "Cochrane Handbook: Searching for and selecting studies",
+        "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04",
+        "en": "Chapter 4 distinguishes finding studies, screening records and deciding eligibility.",
+        "hk": "第 4 章區分檢索文獻、篩選紀錄和判斷研究是否符合納入準則。",
+        "cn": "第 4 章区分研究检索、文献筛选与纳入资格判定。"
+      },
+      {
+        "title": "van de Schoot et al.: ASReview",
+        "url": "https://www.nature.com/articles/s42256-020-00287-7",
+        "en": "The original ASReview study uses active learning to prioritize records for screening.",
+        "hk": "ASReview 的原始研究以主動學習排列待篩選文獻的優先次序。",
+        "cn": "ASReview 的原始研究展示了如何用主动学习调整文献筛选顺序。"
+      },
+      {
+        "title": "SAFE procedure for active-learning screening",
+        "url": "https://link.springer.com/article/10.1186/s13643-024-02502-7",
+        "en": "The authors propose a practical stopping heuristic, not a guarantee that no eligible records remain.",
+        "hk": "作者提出實務上的停止準則，但不保證未篩選文獻中沒有合資格研究。",
+        "cn": "作者提出了可操作的停止规则，但不能据此断定剩余文献均不符合纳入条件。"
+      },
+      {
+        "title": "Rethlefsen et al.: PRISMA-S",
+        "url": "https://link.springer.com/article/10.1186/s13643-020-01542-z",
+        "en": "This extension specifies how to report search sources, strategies and limits.",
+        "hk": "這份延伸指引列出檢索來源、策略及限制條件的報告要求。",
+        "cn": "该扩展指南列明了检索来源、检索策略与限制条件的报告要求。"
+      }
+    ],
+    "en": {
+      "title": "The papers below the line",
+      "subtitle": "When should an AI-ranked literature search stop?",
+      "context": "A Hong Kong team is reviewing studies of flexible work and staff turnover. Two reviewers have one week for 1,200 records in English and Chinese. The AI ranks records by similarity to examples the team has already accepted. It does not decide eligibility. The next 250 records are mostly low-ranked.",
+      "decision": "How should the team use its remaining screening time?",
+      "options": [
+        "Stop at the cutoff and disclose it.",
+        "Screen a stratified sample below the cutoff before deciding whether to stop.",
+        "Extend manual screening for all remaining records and postpone the review."
+      ],
+      "reveal": "In a check of 60 low-ranked records, reviewers find four eligible studies: three are Chinese-language studies and one is an English paper with no abstract. None of the initial examples had either feature.",
+      "followup": "What should the team change before it treats the review as complete?",
+      "takeaway": "A cutoff sets the coverage of the evidence, not just the workload.",
+      "alt": "Three researchers compare search results beside stacks of books.",
+      "anchor": "In 2021, the ASReview team showed how active learning can prioritize titles and abstracts for human screening."
+    },
+    "hk": {
+      "title": "排得後，就不看了？",
+      "subtitle": "用 AI 為文獻排序，何時才可以停止篩選？",
+      "context": "香港一個研究團隊整理彈性工作與員工流失的研究。兩位審閱員要在一星期內處理 1,200 筆中英文文獻紀錄。AI 會參照已納入的例子排列優先次序，但不會判定資格。接下來的 250 筆大多排得較後。",
+      "decision": "餘下時間應如何分配？",
+      "options": [
+        "按目前的截點停止，並在報告中交代。",
+        "從截點以下的文獻分層抽樣，覆核後再決定是否停止。",
+        "延後報告，逐筆以人手篩選餘下文獻。"
+      ],
+      "reveal": "審閱員抽查了 60 筆排名較後的紀錄，發現四項合資格研究：三項用中文發表，另一項是沒有摘要的英文論文。最初給 AI 參考的文獻全都不屬這兩類。",
+      "followup": "在宣告文獻綜述完成前，團隊應改動哪一個步驟？",
+      "takeaway": "截點不單決定還有多少工作，也決定哪些證據有機會被看見。",
+      "alt": "三名研究人員在一疊疊書旁比較搜尋結果。",
+      "anchor": "2021 年，ASReview 團隊示範如何以主動學習排列題名與摘要，供審閱員優先篩選。"
+    },
+    "cn": {
+      "title": "排在后面，就不看了？",
+      "subtitle": "AI 给文献排序，筛选什么时候可以结束？",
+      "context": "香港一个团队要综述弹性工作与员工流失之间的关系。两名审阅人员必须在一周内处理 1,200 条中英文文献记录。AI 参考已纳入的文献给其余记录排序，但不判定文献是否符合条件。接下来 250 条记录大多排名靠后。",
+      "decision": "剩下的时间该怎么用？",
+      "options": [
+        "按当前截点停止筛选，并在报告中披露截点。",
+        "对截点以下的文献分层抽样，人工复核后再决定停不停。",
+        "推迟出报告，把剩余文献逐条筛完。"
+      ],
+      "reveal": "抽检 60 条低排名记录后，审阅人员发现四项符合条件的研究：三项以中文发表，另一项是没有摘要的英文论文。起初用于模型参考的文献不含这两类。",
+      "followup": "要认定综述已经完成，团队还得调整哪一步？",
+      "takeaway": "截点不仅决定工作量，也划定了证据覆盖范围。",
+      "alt": "三名研究人员在一摞摞书旁对照检索结果。",
+      "anchor": "2021 年，ASReview 团队展示了如何用主动学习给标题和摘要排序，辅助人工筛选。"
+    }
+  },
+  {
+    "id": "AI-12",
+    "art": {
+      "scene": "A desk with a manuscript, an open article and three reference cards that do not line up."
+    },
+    "sources": [
+      {
+        "title": "Walters and Wilder: Fabrication and errors in AI citations",
+        "url": "https://www.nature.com/articles/s41598-023-41032-5",
+        "en": "The authors distinguish invented works from bibliographic errors in real works.",
+        "hk": "研究將根本不存在的文獻，與真實文獻的書目錯漏分開檢查。",
+        "cn": "研究区分了虚构文献和真实文献中的书目信息错误。"
+      },
+      {
+        "title": "Crossref REST API",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+        "en": "Publisher-deposited metadata help verify citation identity, not the claim the citation is used to support.",
+        "hk": "出版商提交的書目資料有助核對文獻身分，卻不能證明引文支持文中的說法。",
+        "cn": "出版商登记的元数据可用于核对文献身份，不能证明文献支持所引用的论点。"
+      },
+      {
+        "title": "DOI Foundation: Resolution",
+        "url": "https://www.doi.info/the-identifier/resources/handbook",
+        "en": "Explains what happens when a DOI is resolved to a resource.",
+        "hk": "說明 DOI 如何聯繫至對應資源。",
+        "cn": "解释 DOI 如何解析并指向相应资源。"
+      },
+      {
+        "title": "Crossref: Retraction Watch data",
+        "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+        "en": "The source describes records that help determine whether an identified work was retracted.",
+        "hk": "說明如何查閱撤稿紀錄，以核實已找到的文獻有否被撤回。",
+        "cn": "介绍如何利用撤稿记录核实一篇已找到的文献是否被撤回。"
+      },
+      {
+        "title": "Nature: Editorial policy on artificial intelligence",
+        "url": "https://www.nature.com/nature/editorial-policies/ai",
+        "en": "Nature sets out disclosure and accountability expectations for AI use in its publications.",
+        "hk": "Nature 說明其出版物對 AI 使用披露及研究責任的要求。",
+        "cn": "Nature 列明了其出版物对于 AI 使用披露与责任承担的要求。"
+      }
+    ],
+    "en": {
+      "title": "The reference opens. Does it prove the point?",
+      "subtitle": "Verifying the claim behind an AI-suggested citation",
+      "context": "A Hong Kong team is entering a grant competition. To strengthen a sentence claiming remote work improves retention for all new hires, an assistant asks AI for references. The tool supplies eight, six with links. The deadline is tonight, and the team has one hour for a source check.",
+      "decision": "What should the team verify before submitting?",
+      "options": [
+        "Check that every link opens.",
+        "Read the methods and results for the citations supporting the central claim, then narrow or remove unsupported claims.",
+        "Keep all suggestions as leads, but submit a shorter proposal without the contested evidence."
+      ],
+      "reveal": "Two links point to different titles. The seemingly strongest paper does exist, but it measures intention to stay, not actual retention, and only for experienced staff.",
+      "followup": "What wording or evidence would make the grant claim defensible?",
+      "takeaway": "A working link, a real paper and evidence for this claim are three different checks.",
+      "alt": "A researcher checks a paper against material on a laptop in a library.",
+      "anchor": "In 2023, Walters and Wilder documented both invented references and incorrect details for real works in ChatGPT outputs."
+    },
+    "hk": {
+      "title": "連結開得到，就有證據？",
+      "subtitle": "核對 AI 推薦的引文，不只看書目",
+      "context": "香港一個團隊準備遞交資助申請，想為「遙距工作提高所有新入職員工的留任率」找證據。助理請 AI 推薦文獻，得到八條引文，其中六條附有連結。今晚就是截止時間，只餘一小時核對。",
+      "decision": "遞交前應優先核實甚麼？",
+      "options": [
+        "逐條確認連結能否開啟。",
+        "閱讀支持核心說法的文獻方法及結果，再收窄或刪去缺乏證據的說法。",
+        "把推薦文獻留作日後查找，先遞交刪去爭議證據的較短版本。"
+      ],
+      "reveal": "兩個連結跳到題目不同的文獻。看來最有力的論文確實存在，研究卻只問資深員工有多想留任，沒有量度實際留任率。",
+      "followup": "要讓申請書的說法站得住腳，你會改寫哪一句，或補上甚麼證據？",
+      "takeaway": "連結能開、文獻存在、文獻支持所述論點，是三回事。",
+      "alt": "研究人員在圖書館對照論文與電腦上的資料。",
+      "anchor": "2023 年，Walters 和 Wilder 發現 ChatGPT 的書目既有虛構的文獻，也有真實文獻的資料錯漏。"
+    },
+    "cn": {
+      "title": "链接能打开，就算有证据吗？",
+      "subtitle": "核验 AI 推荐的引用，别只核查书目信息",
+      "context": "香港一个团队正在申报研究资助，想为“远程办公提高所有新员工的留任率”找证据。助理请 AI 推荐参考文献，得到八条，其中六条带链接。申报今晚截止，核查时间只剩一个小时。",
+      "decision": "提交前，团队应该优先核查什么？",
+      "options": [
+        "逐条确认链接是否有效。",
+        "阅读支撑核心判断的文献的方法和结果，收窄或删除缺乏证据的说法。",
+        "先把推荐文献保留为线索，提交删去争议证据的精简版申请。"
+      ],
+      "reveal": "两个链接打开后，文章标题对不上。看起来最有力的研究确实存在，却只调查了资深员工的留任意愿，并未测量实际留任率。",
+      "followup": "要让申请中的判断有据可依，你会改写哪一句，或补充什么证据？",
+      "takeaway": "链接可用、文献真实、证据能支持具体说法，是三项不同的核查。",
+      "alt": "研究人员在图书馆对照论文和电脑上的资料。",
+      "anchor": "2023 年，Walters 和 Wilder 发现，ChatGPT 生成的书目既包含虚构文献，也会写错真实文献的信息。"
+    }
+  },
+  {
+    "id": "AI-13",
+    "art": {
+      "scene": "Researchers check Cantonese interview cards beside a timeline and a folded tram map."
+    },
+    "sources": [
+      {
+        "title": "Bijker et al.: ChatGPT for qualitative content analysis",
+        "url": "https://www.jmir.org/2024/1/e59050",
+        "en": "The study compares model performance across several coding approaches and tasks.",
+        "hk": "研究比較模型在不同編碼方式和工作環節的表現。",
+        "cn": "研究对比了模型在不同编码方法和任务中的表现。"
+      },
+      {
+        "title": "Prompts, Pearls, Imperfections",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202826/",
+        "en": "This comparison documents differences between model-generated themes and a human researcher’s interpretation.",
+        "hk": "研究比較模型整理出的主題與研究員的解讀，並記錄兩者的差異。",
+        "cn": "该研究对比模型生成的主题与研究人员的解读，并记录两者的差异。"
+      },
+      {
+        "title": "ChatGPT in thematic analysis: Can AI become a research assistant?",
+        "url": "https://link.springer.com/article/10.1007/s11135-025-02165-z",
+        "en": "The study describes where human checking fits into a four-stage template-analysis workflow.",
+        "hk": "研究以四階段模板分析為例，交代人手核對應放在哪些環節。",
+        "cn": "研究以四阶段模板分析为例，说明人工复核应安排在哪些环节。"
+      },
+      {
+        "title": "Gilardi et al.: ChatGPT outperforms crowd workers for text annotation",
+        "url": "https://arxiv.org/abs/2303.15056",
+        "en": "The original comparison covers specific annotation tasks; use it to ask how performance might shift across settings.",
+        "hk": "原研究比較特定文本標註任務，可用來討論成效能否移用到其他語境。",
+        "cn": "原研究针对特定文本标注任务，可用来讨论其表现能否推广到其他情境。"
+      },
+      {
+        "title": "Yan et al.: Human–AI collaboration in thematic analysis",
+        "url": "https://arxiv.org/abs/2311.03999",
+        "en": "The user study describes both the efficiency gains and the need to validate a model’s interpretation.",
+        "hk": "使用者研究同時記錄了效率上的得益，以及覆核模型解讀的需要。",
+        "cn": "该用户研究既记录了效率提升，也说明了验证模型解读的必要性。"
+      }
+    ],
+    "en": {
+      "title": "“Not too bad” is not always approval",
+      "subtitle": "Who checks what an interview code means?",
+      "context": "A Hong Kong research team has interviewed 30 shift workers about a new timetable. Using de-identified extracts cleared for analysis in an approved environment, an AI coder labels each passage as support, concern or neutral. Coding saves two days, and a small checked sample shows high agreement overall.",
+      "decision": "How should the team use the AI labels?",
+      "options": [
+        "Adopt all labels because they agreed in the sample.",
+        "Have bilingual reviewers code a further sample, oversampling ambiguous language and unusual shifts.",
+        "Treat all labels as leads only and code the full set manually."
+      ],
+      "reveal": "Bilingual staff check ten clips that contain polite understatement. In six, workers whom the model marked as supportive were explaining that they had no realistic way to object. Most worked the late shift.",
+      "followup": "Which finding should be revisited before the team reports the share of workers who support the change?",
+      "takeaway": "An average agreement score can conceal the one meaning that changes the conclusion.",
+      "alt": "Researchers sort coloured interview cards on a table.",
+      "anchor": "In 2024, Bijker and colleagues found that performance varied across qualitative coding tasks when they tested ChatGPT on forum posts."
+    },
+    "hk": {
+      "title": "「都可以啦」不是贊成票",
+      "subtitle": "訪談編碼該由誰核對語意？",
+      "context": "香港一個團隊訪問了 30 名輪班員工，了解他們對新更表的看法。團隊在獲准的環境，以獲准用作分析的去識別化摘錄讓 AI 將每段訪談標為支持、有疑慮或中立。工作快了兩天，小樣本抽查的整體一致度亦很高。",
+      "decision": "團隊應如何採用 AI 的編碼？",
+      "options": [
+        "既然抽查大致一致，直接採用所有標籤。",
+        "請熟悉兩種語言的審閱員加抽一批，刻意多看含糊說法和較少見的更次。",
+        "把標籤當成提示，再以人手為全部訪談編碼。"
+      ],
+      "reveal": "雙語同事核對十段以客氣語氣表達的訪談。模型標為「支持」的片段中，有六段其實在說自己根本沒有反對的餘地。當事人多數上夜更。",
+      "followup": "公布支持新更表的人數比例前，哪一項結果需要重新檢視？",
+      "takeaway": "整體一致度再高，也可能掩蓋足以改變結論的語意偏差。",
+      "alt": "研究團隊在桌上整理不同顏色的訪談卡。",
+      "anchor": "2024 年，Bijker 等人以網上論壇帖文測試 ChatGPT，發現它在不同質性編碼任務的表現並不相同。"
+    },
+    "cn": {
+      "title": "“还行吧”不等于赞成",
+      "subtitle": "访谈编码里的言外之意，谁来核对？",
+      "context": "香港一个团队访谈了 30 名轮班员工，了解他们对新排班表的看法。团队在获批准的环境中，用获准用于分析的去标识化摘录让 AI 把每段访谈标为支持、担忧或中立。编码节省了两天，小样本抽查的总体一致度也很高。",
+      "decision": "团队该如何使用这些 AI 标签？",
+      "options": [
+        "抽查一致度高，全部采用。",
+        "请双语审阅人员扩大抽查，重点检查委婉表达和少见班次。",
+        "只把标签当作提示，全部访谈重新人工编码。"
+      ],
+      "reveal": "双语同事核查了十段含有委婉措辞的访谈。其中六段被模型标为“支持”，员工实际表达的是自己没有现实的反对渠道。他们大多上夜班。",
+      "followup": "在报告支持新排班的员工比例前，哪项结论必须重新审视？",
+      "takeaway": "很高的总体一致度，也可能掩盖足以改变结论的语义偏差。",
+      "alt": "研究团队在桌上整理不同颜色的访谈卡。",
+      "anchor": "2024 年，Bijker 等人用论坛帖子测试 ChatGPT，发现它在不同质性编码任务中的表现并不相同。"
+    }
+  },
+  {
+    "id": "AI-14",
+    "art": {
+      "scene": "A field researcher holding a recorder and consent sheet at a ferry pier, beside a sealed laptop."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong PCPD: AI Model Personal Data Protection Framework",
+        "url": "https://www.pcpd.org.hk/english/resources_centre/publications/files/ai_protection_framework.pdf",
+        "en": "Hong Kong’s privacy regulator outlines risk assessment and controls for organizational AI adoption.",
+        "hk": "香港私隱專員公署說明機構採用 AI 時如何評估風險及設定保障措施。",
+        "cn": "香港隐私监管机构说明组织采用 AI 时应如何评估风险、设置保护措施。"
+      },
+      {
+        "title": "Asia Pacific Privacy Authorities: Practical anonymisation guide",
+        "url": "https://www.appaforum.org/wp-content/uploads/2025/06/APPA-Anonymisation-Guide-Jun-2025.pdf",
+        "en": "The guide explains indirect identifiers and why re-identification risk depends on context.",
+        "hk": "指南解釋間接識別資料，並說明再識別風險為何取決於使用情境。",
+        "cn": "指南解释了间接标识符，以及重新识别风险为何取决于使用场景。"
+      },
+      {
+        "title": "CUHK: Survey and Behavioural Research Ethics Committee guidelines",
+        "url": "https://www.gs.cuhk.edu.hk/download/VII-C.pdf",
+        "en": "Offers a local university example of research ethics review and participant safeguards.",
+        "hk": "以香港大學院校為例，介紹研究倫理審查與參與者保障。",
+        "cn": "以香港高校为例，介绍研究伦理审查和参与者保护。"
+      },
+      {
+        "title": "The Belmont Report",
+        "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+        "en": "Sets out respect for participants, beneficence and justice as principles for human-subject research.",
+        "hk": "提出尊重參與者、增進福祉和公正三項原則，供涉及人類參與者的研究遵循。",
+        "cn": "提出尊重参与者、增进福祉和公正三项涉及人类参与者的研究原则。"
+      },
+      {
+        "title": "European Commission: Responsible use of generative AI in research",
+        "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf",
+        "en": "The research guidance addresses responsibility, transparency and confidentiality when using generative AI.",
+        "hk": "指引說明研究人員使用生成式 AI 時應如何兼顧責任、透明度和保密。",
+        "cn": "指南说明研究人员使用生成式 AI 时应如何落实责任、透明与保密要求。"
+      }
+    ],
+    "en": {
+      "title": "The interview was approved. Was the upload?",
+      "subtitle": "Consent for a faster transcription workflow",
+      "context": "A Hong Kong team interviewed 18 ferry workers about irregular hours. The consent form says named team members can listen to recordings and that anonymized quotations may be published. Transcribing takes six hours a week. A vendor offers AI transcription with automatic speaker separation.",
+      "decision": "How should the project lead respond before any recording is transferred?",
+      "options": [
+        "Keep the approved workflow while asking the ethics office whether an amendment and new consent are needed.",
+        "Use only selected snippets after stripping speakers’ names from filenames.",
+        "Explore an approved local workflow without external transfer, and confirm it fits the existing protocol."
+      ],
+      "reveal": "The vendor says the service retains recordings for 30 days. One recording includes the name of a single overnight route and a distinctive accent that could make the worker recognizable.",
+      "followup": "Which use or technical arrangement would you propose for review, and what would workers need to be told?",
+      "takeaway": "Consent to record is not consent to give another service the recording.",
+      "alt": "A researcher reviews a consent sheet with a participant.",
+      "anchor": "In 2024, Hong Kong’s privacy regulator published a framework for assessing personal data risks when organizations adopt AI."
+    },
+    "hk": {
+      "title": "同意錄音，也同意上載？",
+      "subtitle": "加快轉錄之前，先弄清同意的範圍",
+      "context": "香港一個團隊訪問了 18 名渡輪員工，了解不定時工作的影響。同意書列明指定團隊成員可聆聽錄音，研究亦可刊出匿名引文。每周轉錄需時六小時，有供應商提出以 AI 自動轉錄，並區分不同說話者。",
+      "decision": "在轉交任何錄音之前，項目負責人應怎樣做？",
+      "options": [
+        "維持現行獲批流程，向倫理審查單位查詢是否要修訂方案及重新徵求同意。",
+        "從檔案名稱刪去受訪者姓名，只上載選定錄音片段。",
+        "研究經批准、不向外部傳送資料的本機流程，並確認符合現有方案。"
+      ],
+      "reveal": "供應商表示錄音會保留 30 日。其中一段提到僅有一條的通宵航線，說話者的口音又很有辨識度，身份可能被認出。",
+      "followup": "你會提交甚麼安排讓倫理單位審查？應向員工交代哪些事？",
+      "takeaway": "同意接受錄音，不代表同意將錄音交由另一項服務處理。",
+      "alt": "研究人員與參加者一同查看同意書。",
+      "anchor": "2024 年，香港私隱專員公署發布框架，協助機構評估採用 AI 涉及的個人資料風險。"
+    },
+    "cn": {
+      "title": "同意录音，等于同意上传吗？",
+      "subtitle": "缩短转录时间之前，先确认知情同意的范围",
+      "context": "香港一个研究团队访谈了 18 名渡轮员工，了解不定时工作带来的影响。知情同意书写明，可由指定团队成员收听录音，也可发表匿名引语。每周转录需要六小时。一家供应商可以用 AI 自动转录并区分发言者。",
+      "decision": "在传输任何录音之前，项目负责人该怎么做？",
+      "options": [
+        "维持已获批的流程，向伦理审查机构确认是否需要修改方案并重新征得同意。",
+        "从文件名中删除受访者姓名，只上传选定的录音片段。",
+        "考虑不向外传输录音的合规本地方案，并确认它符合现有研究方案。"
+      ],
+      "reveal": "供应商表示录音将保留 30 天。一段录音中提到了当地唯一的夜间航线，发言者的口音又很有辨识度，可能让人认出其身份。",
+      "followup": "你会提交哪种处理方案供审查？应该向员工说明哪些信息？",
+      "takeaway": "同意录音不等于同意把录音交给另一项服务处理。",
+      "alt": "研究人员与参与者一同查看知情同意书。",
+      "anchor": "2024 年，香港隐私监管机构发布框架，帮助组织评估采用 AI 时涉及的个人数据风险。"
+    }
+  },
+  {
+    "id": "AI-15",
+    "art": {
+      "scene": "A survey lead compares a market-stall wall of printed responses with one small strip of interview cards."
+    },
+    "sources": [
+      {
+        "title": "Argyle et al.: Out of One, Many",
+        "url": "https://doi.org/10.1017/pan.2023.2",
+        "en": "A study of how conditioned language-model responses can resemble selected human survey patterns.",
+        "hk": "研究觀察按受訪者特徵設定的模型，如何重現若干真人問卷的結果模式。",
+        "cn": "研究检验按受访者特征设定的模型能否复现部分真人调查结果。"
+      },
+      {
+        "title": "Bisbee et al.: Synthetic Replacements for Human Survey Data?",
+        "url": "https://doi.org/10.1017/pan.2024.5",
+        "en": "The study tests the limits of replacing human survey data with model-generated answers.",
+        "hk": "研究檢驗以模型生成答案取代真人問卷資料，有哪些限制。",
+        "cn": "研究检验用模型生成的回答替代真人调查数据有哪些局限。"
+      },
+      {
+        "title": "AAPOR: Responsible AI integration in survey research",
+        "url": "https://aapor.org/wp-content/uploads/2026/05/Responsible-AI-Integration-In-Survey-Research.pdf",
+        "en": "The task-force report distinguishes uses such as piloting from using synthetic respondents as population evidence.",
+        "hk": "工作小組報告區分問卷試測，與將合成受訪者視作母體證據兩種用途。",
+        "cn": "工作组报告区分了用 AI 试测问卷和用合成受访者推断总体这两类做法。"
+      },
+      {
+        "title": "UK ONS: Synthetic data policy",
+        "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/datastrategy/datapolicies/syntheticdatapolicy",
+        "en": "ONS asks users to specify which features synthetic data are meant to preserve and where they fall short.",
+        "hk": "英國國家統計局要求說明合成數據擬保留哪些特徵，又有哪些局限。",
+        "cn": "英国国家统计局要求说明合成数据拟保留的特征及其使用局限。"
+      },
+      {
+        "title": "J-PAL: Questionnaire piloting",
+        "url": "https://www.povertyactionlab.org/resource/questionnaire-piloting",
+        "en": "The field guide shows what piloting can establish about questions before estimating population quantities.",
+        "hk": "實地研究指南說明，在估算母體數值前，可以用試測了解問卷設計的哪些問題。",
+        "cn": "实地研究指南说明，在估计总体指标之前，问卷试测可以发现哪些设计问题。"
+      }
+    ],
+    "en": {
+      "title": "A thousand answers, but from whom?",
+      "subtitle": "Synthetic respondents and small human samples",
+      "context": "A team in Kuala Lumpur wants to know whether night-market vendors would pay for shared cold storage. A short grant buys 80 vendor interviews. The supervisor suggests asking a language model for 1,000 additional responses based on vendor profiles, then using both sets to inform the price.",
+      "decision": "How should the team spend its limited survey budget?",
+      "options": [
+        "Merge the extra responses into the pricing sample.",
+        "Use simulated replies to pilot the questions, and let real interviews supply the estimates.",
+        "Use the simulated sample to explore pricing scenarios, and publish it separately from the field results."
+      ],
+      "reveal": "For an illustrative price, 48 of 80 interviewed vendors say they would subscribe. The synthetic sample also gives 60%. Among the 20 interviewed mobile vendors, only 4 say yes; simulated mobile vendors still register 60%.",
+      "followup": "What would you tell the market board about the headline agreement and who is likely to subscribe?",
+      "takeaway": "Matching an overall average does not validate a model for groups making different choices.",
+      "alt": "Two survey researchers compare material in differently coloured folders.",
+      "anchor": "In 2024, Bisbee and colleagues compared AI-generated survey responses with human answers and documented limits to substitution."
+    },
+    "hk": {
+      "title": "答卷多了，誰填的？",
+      "subtitle": "合成受訪者與小規模真人調查",
+      "context": "吉隆坡一個團隊想了解夜市檔販願不願意付費使用共享冷藏設施。經費只夠訪問 80 位檔販。督導建議按不同檔販的背景，請語言模型多生成 1,000 份答案，再把兩批答案合起來作定價參考。",
+      "decision": "調查經費有限，應如何安排？",
+      "options": [
+        "把額外的合成答卷納入定價樣本。",
+        "用模擬答卷試題，估算則以真人訪問為依據。",
+        "用模擬答卷探索定價情境，與實地調查結果分開發布。"
+      ],
+      "reveal": "以其中一個定價為例，80 位真正受訪檔販中有 48 位表示願意使用，合成樣本同樣是 60%。但 20 位受訪流動檔販中只有 4 位願意，合成的流動檔販卻仍有 60% 答願意。",
+      "followup": "總體比例相同，你會如何向夜市管理方交代哪些檔販最可能使用？",
+      "takeaway": "整體平均吻合，不表示模型也能反映各群組的選擇。",
+      "alt": "兩名調查員比較不同顏色文件夾內的資料。",
+      "anchor": "2024 年，Bisbee 等人比較 AI 生成答卷與真人調查答案，指出以合成答案取代真人回答的局限。"
+    },
+    "cn": {
+      "title": "多出一千份答卷，谁填的？",
+      "subtitle": "合成受访者能否补足小规模真人调查？",
+      "context": "吉隆坡一个团队想了解夜市摊贩是否愿意付费使用共享冷藏设施。经费只够访问 80 名摊贩。负责人提议让语言模型模拟不同类型的摊贩，再生成 1,000 份答卷，与真人答卷一起作为定价依据。",
+      "decision": "调查经费有限，团队该如何安排？",
+      "options": [
+        "把生成的答卷并入定价样本。",
+        "用模拟回答试测问卷，用真人访谈结果作估计。",
+        "用模拟答卷探索定价情景，但与实地调查结果分开发布。"
+      ],
+      "reveal": "在某个试算价格下，80 名真人受访者中有 48 人表示愿意使用，与合成样本的 60% 一致。不过，20 名受访流动摊贩中只有 4 人愿意，模拟流动摊贩的同意率仍是 60%。",
+      "followup": "整体结果看似一致，该如何向夜市管理方说明哪些摊贩最可能购买服务？",
+      "takeaway": "总体平均值相同，不代表模型能反映不同群体的实际选择。",
+      "alt": "两名调查员对照不同颜色文件夹里的资料。",
+      "anchor": "2024 年，Bisbee 等人将 AI 生成的问卷回答与真人回答对照，指出了合成回答作为替代品的局限。"
+    }
+  },
+  {
+    "id": "AI-16",
+    "art": {
+      "scene": "An experiment team compares two instruction cards on laptops in a university lab."
+    },
+    "sources": [
+      {
+        "title": "Noy and Zhang: Experimental evidence on generative AI productivity",
+        "url": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf",
+        "en": "The randomized study provides a concrete example of defining access and measuring task outcomes.",
+        "hk": "這項隨機實驗示範如何界定工具使用安排，以及量度工作成效。",
+        "cn": "这项随机实验展示了如何界定工具使用条件、衡量任务结果。"
+      },
+      {
+        "title": "Dell’Acqua et al.: Navigating the jagged technological frontier",
+        "url": "https://doi.org/10.1287/orsc.2025.21838",
+        "en": "The field experiment illustrates how the effect of AI assistance depends on the task.",
+        "hk": "這項實地實驗說明，AI 輔助是否有效視乎所處理的任務。",
+        "cn": "这项现场实验说明，AI 辅助的效果随任务而异。"
+      },
+      {
+        "title": "About the AEA RCT Registry",
+        "url": "https://www.aeaweb.org/journals/policies/rct-registry",
+        "en": "The registry gives social-science teams a place to document a randomized trial in advance.",
+        "hk": "美國經濟學會提供登記平台，讓社會科學研究團隊事先記錄隨機試驗設計。",
+        "cn": "美国经济学会的注册平台可供社会科学团队预先登记随机试验方案。"
+      },
+      {
+        "title": "Center for Open Science: Preregistration",
+        "url": "https://www.cos.io/initiatives/prereg",
+        "en": "Explains how preregistration separates planned decisions from decisions made after seeing data.",
+        "hk": "說明預註冊如何把事先訂好的安排，與看過數據才作的決定分開。",
+        "cn": "说明预注册如何区分事先确定的方案和看到数据后作出的决定。"
+      },
+      {
+        "title": "Brynjolfsson, Li and Raymond: Generative AI at Work",
+        "url": "https://www.nber.org/papers/w31161",
+        "en": "A workplace deployment study provides a contrast to a randomized classroom experiment.",
+        "hk": "有關 AI 在職場推行的研究，可用來對照課堂內的隨機實驗。",
+        "cn": "这项职场部署研究可与课堂随机实验对照比较。"
+      }
+    ],
+    "en": {
+      "title": "One trial, two differences",
+      "subtitle": "What precisely did the randomized groups receive?",
+      "context": "A Singapore team plans to randomly assign 120 students to solve a supplier-selection problem. Half get a generative AI assistant; the other half get a static search page. The protocol calls for 20 minutes in both groups and scores the final decision. The pilot runs on Friday.",
+      "decision": "What should the team compare before opening the experiment?",
+      "options": [
+        "Check that assignment works, then start enrollment.",
+        "Check assignment plus both delivered screens and timers, and freeze the approved version.",
+        "Run a separate pilot on task difficulty and postpone the main trial."
+      ],
+      "reveal": "The AI interface shows the cheap supplier first and starts the timer only after the welcome screen. The comparison interface lists suppliers alphabetically and starts timing immediately. In the pilot, the AI group works about two minutes longer.",
+      "followup": "Would you correct the interfaces or redefine the treatment, and what would your resulting comparison estimate?",
+      "takeaway": "Random assignment balances participants; it does not tell you which difference between the two screens mattered.",
+      "alt": "A team compares two versions of a display in a classroom.",
+      "anchor": "In 2023, Noy and Zhang published a randomized study of AI access on professional writing tasks."
+    },
+    "hk": {
+      "title": "一次實驗，兩種差別",
+      "subtitle": "隨機分組後，兩組實際拿到甚麼？",
+      "context": "新加坡一個研究團隊計劃將 120 名學生隨機分成兩組，請他們選擇供應商。一組可用生成式 AI 助手，另一組只可用靜態搜尋頁。方案規定兩組同樣有 20 分鐘，以最後選擇評分，星期五先試行。",
+      "decision": "正式收集數據前，團隊應檢查甚麼？",
+      "options": [
+        "確認隨機分組運作正常，便開始招募。",
+        "檢查分組、兩組實際見到的畫面及計時，然後鎖定獲批版本。",
+        "另行試行以評估題目難度，延後正式實驗。"
+      ],
+      "reveal": "AI 畫面把平價供應商放在首位，離開歡迎頁才開始計時；對照組按字母排序，一開頁便開始計時。試行時，AI 組實際多做了約兩分鐘。",
+      "followup": "你會修正畫面，還是重新界定實驗處置？改動後，兩組的差距代表甚麼？",
+      "takeaway": "隨機分組令參與者可比，卻不能分辨兩個畫面的哪項差異起了作用。",
+      "alt": "研究團隊在課室比較兩個版本的畫面。",
+      "anchor": "2023 年，Noy 和 Zhang 發表隨機實驗，研究使用生成式 AI 對專業寫作任務的影響。"
+    },
+    "cn": {
+      "title": "一次试验，混进了两种差异",
+      "subtitle": "随机分组以后，两组实际体验到了什么？",
+      "context": "新加坡一个研究团队计划将 120 名学生随机分为两组，让他们完成供应商选择任务。一组可以使用生成式 AI 助手，另一组只使用静态搜索页。方案规定两组都用 20 分钟，以最终选择评分，周五先试运行。",
+      "decision": "在正式收集数据前，团队应该核对什么？",
+      "options": [
+        "确认随机分组能正常运行，然后开始招募。",
+        "检查分组、两组实际看到的页面及计时逻辑，再锁定获批版本。",
+        "先单独试测任务难度，推迟正式试验。"
+      ],
+      "reveal": "AI 页面把价格较低的供应商排在最前，退出欢迎页才开始计时；对照组按字母顺序显示，一打开页面就开始计时。试运行中，AI 组实际多做了约两分钟。",
+      "followup": "你会修正页面，还是重新定义干预？改完以后，两组差异能说明什么？",
+      "takeaway": "随机分组让参与者可比，却不能判断两个页面之间究竟哪项差异产生了影响。",
+      "alt": "研究团队在教室比较两个版本的画面。",
+      "anchor": "2023 年，Noy 和 Zhang 发表了一项随机试验，考察使用生成式 AI 对专业写作任务的影响。"
+    }
+  },
+  {
+    "id": "AI-17",
+    "art": {
+      "scene": "Analysts compare a printed regression table and a laptop in a Hong Kong university workspace."
+    },
+    "sources": [
+      {
+        "title": "AEA Data and Code Availability Policy",
+        "url": "https://www.aeaweb.org/journals/data/data-code-policy",
+        "en": "An economics journal policy on making data, code and documentation available, with provisions for restrictions.",
+        "hk": "經濟學期刊的資料、程式碼及文件開放政策，亦交代如何處理存取限制。",
+        "cn": "经济学期刊的数据、代码和文档共享政策，也说明如何处理访问限制。"
+      },
+      {
+        "title": "National Academies: Reproducibility and Replicability in Science",
+        "url": "https://www.nationalacademies.org/projects/DBASSE-BBCSS-17-03/publication/25303",
+        "en": "Distinguishes reproducing results with the same inputs from testing the result with new data.",
+        "hk": "區分用原有資料重現結果，以及用新資料檢驗同一研究發現。",
+        "cn": "区分使用原有输入复现结果，与利用新数据验证研究发现。"
+      },
+      {
+        "title": "J-PAL: Guide to publishing research data",
+        "url": "https://www.povertyactionlab.org/sites/default/files/research-resources/J-PAL-guide-to-publishing-research-data.pdf",
+        "en": "The checklist helps teams identify which files, scripts and descriptions belong in a reproduction package.",
+        "hk": "這份清單可供核對重現研究結果所需的資料檔案、程式及說明。",
+        "cn": "该清单用于核对复现包应包含哪些数据文件、脚本和说明。"
+      },
+      {
+        "title": "Wilkinson et al.: The FAIR Guiding Principles",
+        "url": "https://doi.org/10.1038/sdata.2016.18",
+        "en": "The original principles distinguish findability and controlled accessibility; FAIR need not mean fully open.",
+        "hk": "原則原文區分可尋找與可按條件存取；符合 FAIR 不等於一律公開。",
+        "cn": "原则原文区分可发现性与按条件访问；符合 FAIR 不等于全部公开。"
+      },
+      {
+        "title": "European Commission: Responsible use of generative AI in research",
+        "url": "https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf",
+        "en": "The research guidance addresses responsibility, transparency and confidentiality when using generative AI.",
+        "hk": "指引說明研究人員使用生成式 AI 時應如何兼顧責任、透明度和保密。",
+        "cn": "指南说明研究人员使用生成式 AI 时应如何落实责任、透明与保密要求。"
+      }
+    ],
+    "en": {
+      "title": "The table ran once",
+      "subtitle": "What should a reproducible AI-assisted analysis archive?",
+      "context": "A Hong Kong team used an AI coding assistant to help clean retail transactions and build its main table. The script runs on the author’s laptop. The journal asks for a reproduction package, and a coauthor has three hours for independent checking.",
+      "decision": "What should the team prioritize in those three hours?",
+      "options": [
+        "Inspect the AI chat history and archive it as the main record.",
+        "Run the archived inputs and scripts on a clean machine and compare the results with the paper.",
+        "Check the table formatting and submit the scripts with a note that they ran locally."
+      ],
+      "reveal": "The script completes on a second machine, but there are 200 more observations. A package update changed how blank returns are read. The new coefficient has the opposite sign.",
+      "followup": "What should be fixed or disclosed before the package is certified?",
+      "takeaway": "A script finishing is not the same as reproducing the reported result.",
+      "alt": "Two analysts compare their results on adjacent screens.",
+      "anchor": "In 2019, the US National Academies distinguished computational reproducibility from testing a finding with new data."
+    },
+    "hk": {
+      "title": "跑得完，卻不是同一張表",
+      "subtitle": "AI 協助寫程式後，哪些東西要一同保存？",
+      "context": "香港一個團隊借助 AI 程式助手整理零售交易，並產生論文的主結果表。程式在作者的手提電腦上跑得完。期刊要求提交重現研究結果的材料包，一名合作者只有三小時可以獨立覆核。",
+      "decision": "三小時應優先做甚麼？",
+      "options": [
+        "閱讀並存下 AI 對話紀錄，當作主要依據。",
+        "在乾淨的環境，用封存的輸入資料和程式重跑，再與論文對照。",
+        "核對結果表格式，附上程式並註明曾在作者電腦成功執行。"
+      ],
+      "reveal": "程式在第二部電腦也跑得完，但多出了 200 筆觀測值。套件更新後，空白退貨欄位的讀取方式有所改變，新的係數正負號與原來相反。",
+      "followup": "確認材料包可以重現結果前，你會修正或披露甚麼？",
+      "takeaway": "程式成功執行，不代表能重現論文報告的結果。",
+      "alt": "兩名分析員比較相鄰螢幕上的結果。",
+      "anchor": "2019 年，美國國家科學院等機構在報告中區分了用同一資料重現計算結果，與用新資料檢驗結果兩回事。"
+    },
+    "cn": {
+      "title": "程序跑完了，结果却变了",
+      "subtitle": "用 AI 辅助分析后，复现包该保留什么？",
+      "context": "香港一个团队借助 AI 编程助手清洗零售交易记录，生成论文的主要结果表。脚本在作者电脑上能够跑通。期刊要求提交复现包，一名合作者只有三个小时可以独立核查。",
+      "decision": "这三个小时应该优先做什么？",
+      "options": [
+        "检查并保存 AI 对话，把它当作主要记录。",
+        "在全新环境中用归档的输入文件和脚本重跑，对照论文结果。",
+        "核对表格格式，提交脚本并注明它在作者电脑上成功运行过。"
+      ],
+      "reveal": "程序在第二台电脑上也跑完了，却多出 200 条观测。软件包更新改变了空白退货字段的读取方式，新系数与原来的符号相反。",
+      "followup": "在确认复现包无误之前，你会修复或披露什么？",
+      "takeaway": "程序能运行，与论文中的结果能复现，是两回事。",
+      "alt": "两名分析员比较相邻屏幕上的结果。",
+      "anchor": "2019 年，美国国家科学院等机构在报告中区分了使用相同数据复现计算结果与使用新数据验证发现。"
+    }
+  },
+  {
+    "id": "AI-18",
+    "art": {
+      "scene": "A reviewer with a sealed journal manuscript, calendar and laptop at a small library desk."
+    },
+    "sources": [
+      {
+        "title": "Springer Nature: AI use in peer review",
+        "url": "https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-peer-review",
+        "en": "The policy explains what reviewers may do with tools and how they should protect confidential manuscripts.",
+        "hk": "政策交代審稿人可以如何使用工具，以及如何保障未公開稿件。",
+        "cn": "政策说明审稿人可如何使用工具，以及如何保护未公开的稿件。"
+      },
+      {
+        "title": "Wiley: Peer-review confidentiality policy",
+        "url": "https://authors-sit.wiley.com/Reviewers/journal-reviewers/tools-and-resources/review-confidentiality-policy.html",
+        "en": "The publisher distinguishes manuscript content from the reviewer’s report and describes confidentiality obligations.",
+        "hk": "出版商區分稿件內容與審稿報告，並說明各項保密責任。",
+        "cn": "出版商区分稿件内容和评审报告，并说明相应的保密义务。"
+      },
+      {
+        "title": "COPE: Ethical guidelines for peer reviewers",
+        "url": "https://members.publicationethics.org/sites/default/files/cope-ethical-guidelines-peer-reviewers-v2_0.pdf",
+        "en": "The guidelines set out peer-review confidentiality and expectations about enlisting others.",
+        "hk": "指引列出審稿保密原則，以及請他人協助時應注意的事項。",
+        "cn": "指南列出同行评审的保密原则及请他人协助时的要求。"
+      },
+      {
+        "title": "NSF: Generative AI in merit review",
+        "url": "https://www.nsf.gov/policies/ai/merit-review",
+        "en": "NSF sets out a separate example of confidentiality controls in grant proposal review.",
+        "hk": "美國國家科學基金會提供另一例子，說明資助申請評審如何保障保密。",
+        "cn": "美国国家科学基金会以资助申请评审为例，说明相应的保密要求。"
+      },
+      {
+        "title": "ICMJE: AI use by reviewers",
+        "url": "https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html",
+        "en": "The recommendations address reviewer disclosure and permission to use AI in peer review.",
+        "hk": "建議交代審稿人使用 AI 時的披露和事先許可問題。",
+        "cn": "建议涉及审稿人在同行评审中使用 AI 时的披露与许可要求。"
+      }
+    ],
+    "en": {
+      "title": "A review under seal",
+      "subtitle": "Can a reviewer outsource a source check?",
+      "context": "A Taipei academic agrees to review an unpublished manuscript about a survey method. The reviewer wants to ask a personal AI assistant to check whether the manuscript’s methodological criticism makes sense. The journal prohibits uploading manuscripts to external AI tools. The deadline is tomorrow.",
+      "decision": "How should the reviewer handle the check?",
+      "options": [
+        "Describe the method using an invented, unrelated example and consult published material.",
+        "Upload only the methods section after removing the title and authors.",
+        "Ask the editor for more time or for permission to consult a named specialist."
+      ],
+      "reveal": "The unusual survey sequence in the methods section also appears in a small preprint from the same lab, but the current manuscript’s results are new and not public. A reader familiar with the area could infer the connection.",
+      "followup": "What information can you use outside the review process without disclosing confidential material?",
+      "takeaway": "Removing names does not necessarily protect the underlying ideas or unpublished results.",
+      "alt": "A reviewer sits beside a manuscript folder closed with a clasp.",
+      "anchor": "In 2023, the US National Science Foundation issued guidance on keeping grant proposals confidential when generative AI tools are available."
+    },
+    "hk": {
+      "title": "審稿內容不出門",
+      "subtitle": "想核對研究方法，可以交給誰？",
+      "context": "台北一名學者答應審閱一篇未公開的問卷方法論文，想請私人 AI 助手判斷稿件對某個方法的批評是否合理。期刊禁止把稿件上載到外部 AI 工具，明天便是期限。",
+      "decision": "審稿人可以怎樣核對？",
+      "options": [
+        "用自行構作、與稿件無關的例子理解方法，並查閱已發表材料。",
+        "刪去題目和作者姓名，只上載方法一節。",
+        "向編輯要求延長期限，或徵求同意向指定專家請教。"
+      ],
+      "reveal": "方法一節列出的問卷次序很少見，同一實驗室一份流傳不廣的預印本也用過。不過，現稿的結果是新的，未曾公開。熟悉這領域的人有可能看出關聯。",
+      "followup": "在不披露稿件機密的前提下，哪些資料可以拿到審稿流程以外使用？",
+      "takeaway": "刪去姓名，未必能保住原創構想或未發表結果的機密。",
+      "alt": "審稿人在桌前查看一個扣上的稿件文件夾。",
+      "anchor": "2023 年，美國國家科學基金會發布指引，說明在生成式 AI 工具普及下如何保障資助申請的機密。"
+    },
+    "cn": {
+      "title": "审稿内容不能外传",
+      "subtitle": "想核查研究方法，可以找谁帮忙？",
+      "context": "台北一名学者受邀评审一篇尚未公开的调查方法论文，想让个人 AI 助手判断文中对某种方法的质疑是否成立。期刊禁止把稿件上传到外部 AI 工具，明天就是审稿截止日。",
+      "decision": "审稿人该如何核查？",
+      "options": [
+        "自拟一个与稿件无关的例子理解方法，并查阅公开文献。",
+        "去掉论文标题和作者姓名，只上传方法部分。",
+        "向编辑申请延期，或请求许可，向指定专家请教。"
+      ],
+      "reveal": "方法部分采用的调查题目顺序很少见，同一实验室一篇流传不广的预印本也曾使用。新稿的结果从未公开，但熟悉领域的人可能认出两者的联系。",
+      "followup": "为了不泄露稿件信息，哪些材料可以在审稿流程之外使用？",
+      "takeaway": "删除姓名，不一定能保护稿件所含的研究构想和未公开数据结果。",
+      "alt": "审稿人在桌前查看一个扣起来的稿件文件夹。",
+      "anchor": "2023 年，美国国家科学基金会就生成式 AI 环境下资助申请的保密问题发布了指南。"
+    }
+  },
+  {
+    "id": "AI-19",
+    "art": {
+      "scene": "A small research team places contribution cards around a journal manuscript."
+    },
+    "sources": [
+      {
+        "title": "NISO: CRediT contributor roles",
+        "url": "https://credit.niso.org/",
+        "en": "The taxonomy helps report actual contributions, including data curation, software, and validation.",
+        "hk": "這套分類可具體交代數據整理、軟件與驗證等實際貢獻。",
+        "cn": "该分类系统可用于明确报告数据整理、软件和验证等实际贡献。"
+      },
+      {
+        "title": "COPE: Authorship and AI tools",
+        "url": "https://doi.org/10.24318/cCVRZBms",
+        "en": "The authorship position explains why tools cannot take responsibility as named authors.",
+        "hk": "出版倫理委員會解釋 AI 工具為何不能以作者身分承擔責任。",
+        "cn": "出版伦理委员会解释了为什么 AI 工具无法以署名作者的身份承担责任。"
+      },
+      {
+        "title": "ICMJE: Defining authors and contributors",
+        "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+        "en": "The recommendations separate authorship criteria from acknowledgment and contribution reporting.",
+        "hk": "建議區分作者資格、致謝和貢獻聲明。",
+        "cn": "建议区分作者资格、致谢与贡献说明。"
+      },
+      {
+        "title": "WAME: Chatbots and scholarly manuscripts",
+        "url": "https://wame.org/pdf/Chatbots-Generative-AI-and-Scholarly-Manuscripts.pdf",
+        "en": "The editorial recommendations address transparency and responsibility for chatbot-assisted work.",
+        "hk": "編輯建議說明如何披露聊天機械人協助，以及由誰對成果負責。",
+        "cn": "编辑建议说明如何披露聊天机器人协助，以及由谁承担研究成果责任。"
+      },
+      {
+        "title": "Nature: Editorial policy on artificial intelligence",
+        "url": "https://www.nature.com/nature/editorial-policies/ai",
+        "en": "Nature sets out disclosure and accountability expectations for AI use in its publications.",
+        "hk": "Nature 說明其出版物對 AI 使用披露及研究責任的要求。",
+        "cn": "Nature 列明了其出版物对于 AI 使用披露与责任承担的要求。"
+      }
+    ],
+    "en": {
+      "title": "Who signs the result?",
+      "subtitle": "Giving credit and assigning responsibility for AI-assisted research",
+      "context": "A Shenzhen team is submitting a study of delivery delays. A doctoral student used generative AI to draft data-cleaning scripts. The supervisor proposes a generic note saying that AI was used. The student asks how the paper will describe the people who made and checked the analysis.",
+      "decision": "How should the team report the work?",
+      "options": [
+        "List the supervisor and student, and add a single broad statement about AI assistance.",
+        "Map human contributions, apply journal authorship criteria, and separately describe the tool’s role in the methods.",
+        "Add the AI tool to the author list to show how much work it performed."
+      ],
+      "reveal": "The research assistant rebuilt the cleaning rules and found that AI-written code had silently excluded multi-stop deliveries. That correction changed the paper’s main estimate. The research assistant is not yet listed anywhere.",
+      "followup": "How would you recognize that contribution, and who should be able to defend the corrected result?",
+      "takeaway": "Tools can be disclosed. Credit and accountability still belong to people.",
+      "alt": "Co-authors compare pages of a draft around a table.",
+      "anchor": "In 2023, the Committee on Publication Ethics advised that AI tools should not be listed as authors because they cannot take responsibility for a submission."
+    },
+    "hk": {
+      "title": "誰在結果上簽名？",
+      "subtitle": "AI 參與研究，功勞和責任怎樣交代？",
+      "context": "深圳一個團隊將投稿，研究送貨延誤。博士生曾用生成式 AI 起草整理數據的程式。導師打算籠統加一句「曾使用 AI」。博士生想知道，論文會如何交代誰做了分析、誰覆核過。",
+      "decision": "團隊應怎樣報告這些工作？",
+      "options": [
+        "列出導師和博士生，再加一句概括的 AI 使用聲明。",
+        "列明各人的實際工作，按期刊規則處理署名，另在方法一節說明工具如何使用。",
+        "把 AI 工具列入作者名單，以反映它做了多少工作。"
+      ],
+      "reveal": "研究助理重寫資料清理規則，發現 AI 生成的程式漏掉了有多個停靠點的送貨紀錄。修正後，論文的主要估計改變了。稿件仍未提及這位研究助理。",
+      "followup": "你會怎樣肯定這項貢獻？誰應有能力解釋並捍衛修正後的結果？",
+      "takeaway": "工具的作用可以披露；研究功勞與責任仍要落到人身上。",
+      "alt": "幾名合著者圍坐在桌旁對照草稿。",
+      "anchor": "2023 年，出版倫理委員會指出，AI 工具不能對投稿內容負責，因此不應列為作者。"
+    },
+    "cn": {
+      "title": "研究结果该由谁署名？",
+      "subtitle": "AI 参与研究后，如何说明贡献和责任？",
+      "context": "深圳一个团队准备投稿一项配送延误研究。博士生借助生成式 AI 起草了数据清洗脚本。导师想笼统写一句“使用过 AI”。博士生想弄清，论文打算怎么说明谁做了分析、谁复核了分析。",
+      "decision": "团队该怎样报告这项工作？",
+      "options": [
+        "列出导师和博士生，再加一句笼统的 AI 使用声明。",
+        "说明每个人的实际贡献，按期刊标准确定署名，在方法部分另行交代工具用途。",
+        "把 AI 工具加进作者名单，以体现它完成的工作量。"
+      ],
+      "reveal": "研究助理重建了数据清洗规则，发现 AI 写的代码把需要在多个地点停靠的配送记录悄悄排除在外。修正改变了论文的主要估计结果，但稿件尚未提及这名助理。",
+      "followup": "这项贡献应当如何体现？谁应该能够解释并为修正后的结果负责？",
+      "takeaway": "可以披露工具的作用，研究贡献和责任仍要落实到人。",
+      "alt": "几名合著者围坐在桌旁对照草稿。",
+      "anchor": "2023 年，出版伦理委员会指出，AI 工具无法为投稿内容承担责任，因此不应列为作者。"
+    }
+  },
+  {
+    "id": "AI-20",
+    "art": {
+      "scene": "A researcher compares a printed public release checklist with confidential field records in a locked cabinet."
+    },
+    "sources": [
+      {
+        "title": "Asia Pacific Privacy Authorities: Practical anonymisation guide",
+        "url": "https://www.appaforum.org/wp-content/uploads/2025/06/APPA-Anonymisation-Guide-Jun-2025.pdf",
+        "en": "The guide explains indirect identifiers and why re-identification risk depends on context.",
+        "hk": "指南解釋間接識別資料，並說明再識別風險為何取決於使用情境。",
+        "cn": "指南解释了间接标识符，以及重新识别风险为何取决于使用场景。"
+      },
+      {
+        "title": "UK ONS: Synthetic data policy",
+        "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/datastrategy/datapolicies/syntheticdatapolicy",
+        "en": "ONS asks users to specify which features synthetic data are meant to preserve and where they fall short.",
+        "hk": "英國國家統計局要求說明合成數據擬保留哪些特徵，又有哪些局限。",
+        "cn": "英国国家统计局要求说明合成数据拟保留的特征及其使用局限。"
+      },
+      {
+        "title": "ICPSR: Approaches to confidentiality",
+        "url": "https://www.icpsr.umich.edu/sites/ICPSR/about/policies/confidentiality",
+        "en": "The data archive describes how it manages restricted access and disclosure risk.",
+        "hk": "資料庫介紹如何管理受限制的存取安排及披露風險。",
+        "cn": "数据档案机构说明如何管理限制访问和披露风险。"
+      },
+      {
+        "title": "J-PAL: Data de-identification",
+        "url": "https://www.povertyactionlab.org/resource/data-de-identification",
+        "en": "Shows why rare combinations of indirect identifiers make a row easier to link to a person.",
+        "hk": "說明即使沒有姓名，罕見的特徵組合仍可令人追查到個別參與者。",
+        "cn": "说明即使删除姓名，罕见的特征组合仍可能将记录关联到个人。"
+      },
+      {
+        "title": "AEA Data and Code Availability Policy",
+        "url": "https://www.aeaweb.org/journals/data/data-code-policy",
+        "en": "An economics journal policy on making data, code and documentation available, with provisions for restrictions.",
+        "hk": "經濟學期刊的資料、程式碼及文件開放政策，亦交代如何處理存取限制。",
+        "cn": "经济学期刊的数据、代码和文档共享政策，也说明如何处理访问限制。"
+      }
+    ],
+    "en": {
+      "title": "Open code, closed rows?",
+      "subtitle": "Releasing an AI-assisted study without exposing participants",
+      "context": "A Hong Kong research team studied 85 family-run shops. It wants to publish a replication package. Names have been removed; a generative AI tool also produced a separate synthetic file for testing the code. The journal will accept an explanation if the original records cannot be shared openly.",
+      "decision": "What should go in the public package?",
+      "options": [
+        "Post the coded original rows and scripts, because names are gone.",
+        "Post code and a clearly labeled demonstration file only after disclosure review, with instructions for controlled access to the originals.",
+        "Publish the aggregate tables only and document why both files are withheld pending assessment."
+      ],
+      "reveal": "A check finds a real shop with a rare district, business type and opening-year combination. That combination also appears unchanged in the synthetic file. The journal still needs to know whether independent analysts can verify the reported estimate.",
+      "followup": "Which files should go public, and what verification route would you offer without releasing those rows?",
+      "takeaway": "Running code on demonstration data and verifying the published estimate are different promises.",
+      "alt": "A team checks a box of materials before release.",
+      "anchor": "In 2025, the Asia Pacific Privacy Authorities Technology Working Group published a practical guide explaining why anonymisation must account for indirect identification."
+    },
+    "hk": {
+      "title": "程式公開，原始紀錄呢？",
+      "subtitle": "怎樣開放研究材料而不暴露參與者？",
+      "context": "香港一個團隊研究了 85 家家庭式商戶，準備公開重現結果的材料。原始紀錄已刪除店名；團隊另用生成式 AI 製作合成數據檔案來測試程式。期刊容許團隊解釋為何不能公開原始資料。",
+      "decision": "哪些材料適合公開？",
+      "options": [
+        "店名已刪去，公開原始編碼紀錄和程式。",
+        "做過披露風險評估後，公開程式和標明用途的示範檔案，另列明如何申請受控存取原始資料。",
+        "暫只公開匯總表，交代兩份數據檔案為何都要待評估後再處理。"
+      ],
+      "reveal": "覆核時發現某商戶的地區、業務和開業年份組合相當罕見。合成檔案竟然原樣重現了同一組合。期刊仍要知道，獨立分析員能否核實論文報告的估計。",
+      "followup": "你會公開甚麼檔案？不釋出這些紀錄，又可以怎樣安排核實？",
+      "takeaway": "示範數據能跑通程式，與能核實已公布的估計，並非同一承諾。",
+      "alt": "團隊在發布前核對箱內的研究材料。",
+      "anchor": "2025 年，亞太區私隱機構的科技工作小組發表實務指南，闡明匿名化亦須考慮間接識別風險。"
+    },
+    "cn": {
+      "title": "代码能公开，原始记录呢？",
+      "subtitle": "怎样开放研究材料，又不暴露参与者？",
+      "context": "香港一个团队调查了 85 家家庭经营的小店，打算发布复现材料。原始记录已删除店名；团队还用生成式 AI 另做了一份合成数据，供测试代码使用。若原始数据不能公开，期刊允许团队作出说明。",
+      "decision": "公开的复现材料该包括什么？",
+      "options": [
+        "既然删除了店名，就公开原始编码记录和代码。",
+        "通过披露风险评估后，公开代码和标明用途的示例数据，同时说明如何申请受控访问原始数据。",
+        "先只发布汇总表，并说明为什么两份数据都暂缓发布、等待评估。"
+      ],
+      "reveal": "核查发现，一家真实店铺所在的地区、经营类型和开业年份构成了罕见组合，而合成文件也原样保留了这一组合。期刊仍需知道独立分析人员能否核验论文中的估计值。",
+      "followup": "哪些文件可以公开？不公开这些记录，又该如何安排独立核验？",
+      "takeaway": "让代码用示例数据跑通，与让别人核验已发表的估计结果，并非同一个承诺。",
+      "alt": "团队在发布前核对箱内的研究材料。",
+      "anchor": "2025 年，亚太隐私保护机构技术工作组发布实务指南，说明匿名化还需考虑间接识别风险。"
+    }
+  }
+]
