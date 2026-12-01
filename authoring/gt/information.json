@@ -1,0 +1,912 @@
+[
+  {
+    "id": "GT-21",
+    "art": {
+      "scene": "Hong Kong used-vehicle lot, dealer and shopper compare two electric cars beside a portable battery diagnostic."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Government, False trade description on a second-hand vehicle (2023)",
+        "url": "https://www.info.gov.hk/gia/general/202306/30/P2023063000599.htm",
+        "en": "A local example of why an independently verifiable vehicle attribute matters.",
+        "hk": "本地執法個案說明為何車輛資料需要獨立核證。",
+        "cn": "本地执法案例说明为何车辆信息需要独立核实。"
+      },
+      {
+        "title": "Akerlof, The Market for “Lemons” (1970)",
+        "url": "https://pims.math.ca/files/Akerlof1970.pdf",
+        "en": "The original model of how quality uncertainty can drive quality out of the market.",
+        "hk": "原文說明品質不明如何把優質貨品擠出市場。",
+        "cn": "原文说明质量不透明如何把优质商品挤出市场。"
+      },
+      {
+        "title": "Levin, Information and the Market for Lemons (2001)",
+        "url": "https://stanford.edu/~jdlevin/Papers/Lemons.pdf",
+        "en": "Models how changing the information available to either side can alter trade.",
+        "hk": "探討掌握資訊的程度如何左右交易。",
+        "cn": "分析买卖双方掌握的信息如何改变成交情况。"
+      },
+      {
+        "title": "Lewis, Adverse Selection and Online Disclosure: The Case of eBay Motors (2011)",
+        "url": "https://scholar.harvard.edu/files/lewis/files/aer2e1012e42e1535.pdf",
+        "en": "Studies how disclosure matters in online used-vehicle sales.",
+        "hk": "分析二手車網上交易的披露行為。",
+        "cn": "分析网上二手车交易中的信息披露。"
+      },
+      {
+        "title": "Grossman, The Informational Role of Warranties and Private Disclosure (1981)",
+        "url": "https://people.duke.edu/~qc2/BA532/1981%20JLE%20grossman.pdf",
+        "en": "Connects quality verification and warranties to what buyers infer about sellers.",
+        "hk": "連繫品質核證、保用承諾與買家對賣家的推斷。",
+        "cn": "解释质量核实和保修承诺如何影响买家对卖家的判断。"
+      }
+    ],
+    "en": {
+      "title": "The car that leaves the lot",
+      "subtitle": "Adverse selection | When a common price changes who sells",
+      "anchor": "In June 2023 the Hong Kong Government reported a conviction involving a vehicle sold with a false mileage description. The battery scenario and all figures below are fictional.",
+      "context": "A Hong Kong dealer accepts cars that look identical online. Owners know battery condition. Half of the cars are healthy, worth HK$90,000 to buyers, and half are worn, worth HK$30,000. Healthy-car owners require at least HK$65,000; worn-car owners require HK$20,000. The dealer can post one price or let sellers buy a perfectly accurate, verifiable battery test for HK$8,000. Ignore dealer costs and let risk-neutral buyers pay no more than expected value.",
+      "decision": "What would you put on the listing page?",
+      "options": [
+        "Post one price for all cars",
+        "Offer voluntary verification",
+        "Require verification for every listing"
+      ],
+      "reveal": "The dealer can now negotiate a HK$12,000 test. A second marketplace still takes untested cars, and owners can switch without charge. Battery quality stays fixed; the test measures it, not improves it.",
+      "followup": "At what test price does a worn-car seller stop preferring a mandatory-verification market to the untested alternative?",
+      "takeaway": "HK$60,000 would attract only worn cars, so beliefs must revise and the untested ceiling becomes HK$30,000. With optional verification, healthy owners can net HK$82,000 at the original fee. Mandatory testing at HK$12,000 leaves worn owners just HK$18,000, below both their reservation and the HK$30,000 outside price. A worn owner never strictly prefers testing at a positive fee when the outside price is also HK$30,000. An untested buyer must infer who actually lists rather than averaging original inventory.",
+      "alt": "A seller watches as a buyer examines second-hand equipment."
+    },
+    "hk": {
+      "title": "哪一輛車會留下來？",
+      "subtitle": "逆向選擇｜一口價會改變誰願意放售",
+      "anchor": "香港政府在2023年6月公布一宗二手車里數商品說明失實的定罪個案。以下電池情境和數字均屬虛構。",
+      "context": "香港一間車行在網上放售看似一樣的電動車。車主知道電池狀況：一半電池良好，買家願付90,000港元，車主至少要65,000港元；其餘已老化，買家願付30,000港元，車主至少要20,000港元。車行可劃一叫價，也可讓車主付8,000港元驗電池；結果準確，可獨立核證。不計車行成本，風險中性的買家最多只付期望價值。",
+      "decision": "你會怎樣安排放盤？",
+      "options": [
+        "所有車輛劃一叫價",
+        "讓車主自選是否驗車",
+        "每輛車放盤前必須驗車"
+      ],
+      "reveal": "檢測費改為12,000港元。另一平台仍接受未驗車輛，車主可免費轉平台。檢測只量度電池狀況，不會改善電池。",
+      "followup": "相對於轉往免檢平台，驗車費到甚麼水平，老化車的車主就不再偏好強制檢測市場？",
+      "takeaway": "叫價60,000港元只吸引電池老化的車主；買家重估後，未驗車只值30,000港元。原先驗車費下，優質車主可淨收82,000港元；強制驗車而費用為12,000港元時，老化車主只淨收18,000港元，低於最低願收價，也不及另一平台的30,000港元。只要免檢平台成交價同為30,000港元，任何正檢測費都令老化車主較傾向免檢。買家應按實際放盤車輛推斷，而不是按原有車輛平均。",
+      "alt": "買家檢查二手設備，賣家在旁觀看。"
+    },
+    "cn": {
+      "title": "哪一辆车还会挂牌？",
+      "subtitle": "逆向选择｜统一定价会改变卖家的构成",
+      "anchor": "香港政府于2023年6月公布了一起二手车里程描述失实的定罪案例。以下电池情境和数字均为虚构。",
+      "context": "香港一家车行网上挂牌的电动车外观看起来一样，车主却知道电池状况。一半电池良好，买家估值90,000港元，车主至少要65,000港元；其余电池老化，买家估值30,000港元，车主至少要20,000港元。车行可统一报价，或让车主支付8,000港元接受结果准确且可核验的检测。不计车行成本，风险中性的买家最多支付期望价值。",
+      "decision": "你会怎样设计挂牌规则？",
+      "options": [
+        "所有车辆统一报价",
+        "让车主自愿检测",
+        "每辆车挂牌前必须检测"
+      ],
+      "reveal": "检测费改为12,000港元。另一平台仍接受未检测车辆，车主可以免费转平台。检测只反映电池状况，不会改善电池。",
+      "followup": "相较于转往免检平台，检测费高到什么程度，老化车的车主就不再偏好强制检测的市场？",
+      "takeaway": "60,000港元只会吸引电池老化的车主，买家调整判断后，未检车辆只值30,000港元。按原检测费，优质车辆的车主可净得82,000港元；强制检测且收费12,000港元，老化车主只净得18,000港元，既低于最低接受价格，也比不上另一平台的30,000港元。如果免检平台的成交价同样为30,000港元，任何正检测费都会令老化车主更倾向免检。买家应根据真正挂牌的车辆推断，而不是按原先车辆构成取平均。",
+      "alt": "买家检查二手设备，卖家在一旁观看。"
+    }
+  },
+  {
+    "id": "GT-22",
+    "art": {
+      "scene": "A creative freelancer reviews a sample storyboard and training receipt in a Kowloon co-working studio."
+    },
+    "sources": [
+      {
+        "title": "Spence, Job Market Signaling (1973)",
+        "url": "https://academic.oup.com/qje/article-abstract/87/3/355/1909092",
+        "en": "Explains why variation in the cost of obtaining a signal can allow types to separate.",
+        "hk": "解釋不同類型付出的訊號成本如何影響分離。",
+        "cn": "解释不同类型获取信号的成本差异如何促成分离。"
+      },
+      {
+        "title": "Pallais, Inefficient Hiring in Entry-Level Labor Markets (2014)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.104.11.3565",
+        "en": "An experiment estimates the effect of initial work and publicly reported performance on later employment.",
+        "hk": "實驗估計首次工作及公開表現評價對後續就業的影響。",
+        "cn": "通过实验估计初次工作和公开的绩效评价对后续就业的影响。"
+      },
+      {
+        "title": "Grossman, The Informational Role of Warranties and Private Disclosure (1981)",
+        "url": "https://people.duke.edu/~qc2/BA532/1981%20JLE%20grossman.pdf",
+        "en": "Connects quality verification and warranties to what buyers infer about sellers.",
+        "hk": "連繫品質核證、保用承諾與買家對賣家的推斷。",
+        "cn": "解释质量核实和保修承诺如何影响买家对卖家的判断。"
+      },
+      {
+        "title": "Lewis, Adverse Selection and Online Disclosure: The Case of eBay Motors (2011)",
+        "url": "https://scholar.harvard.edu/files/lewis/files/aer2e1012e42e1535.pdf",
+        "en": "Studies how disclosure matters in online used-vehicle sales.",
+        "hk": "分析二手車網上交易的披露行為。",
+        "cn": "分析网上二手车交易中的信息披露。"
+      },
+      {
+        "title": "Rothschild and Stiglitz, Equilibrium in Competitive Insurance Markets (1976)",
+        "url": "https://academic.oup.com/qje/article-abstract/90/4/629/1886620",
+        "en": "Shows how price and coverage together can induce self-selection.",
+        "hk": "說明價格及保障水平如何令不同類型自行選擇。",
+        "cn": "说明价格和保障水平如何促使不同类型自行选择。"
+      }
+    ],
+    "en": {
+      "title": "A portfolio with a price",
+      "subtitle": "Costly signalling | When the same badge costs different people different amounts",
+      "anchor": "In 1973 Michael Spence modelled schooling as a signal whose cost may differ by worker type. The following hiring marketplace is fictional.",
+      "context": "A Kowloon design platform considers a badge for a simulated client brief. The badge certifies completing the brief, not its quality, and changes no one’s ability. At equal base pay, clients will pay an extra 30 credits if a badge identifies a strong designer. Completing it costs a strong designer 8 credits and a less experienced designer 36. Neither type pays if they skip it. In the hypothesised separating outcome, unbadged applicants get no premium.",
+      "decision": "Should the platform treat the badge as evidence of skill?",
+      "options": [
+        "Use the badge alone",
+        "Pair it with paid work samples",
+        "Give no special weight to the badge"
+      ],
+      "reveal": "A tool cuts the completion cost for less experienced designers to 18 credits; other costs stay fixed. A paid work sample independently graded on output is also available.",
+      "followup": "Would the badge still support the proposed premium? What evidence would you switch to?",
+      "takeaway": "At the proposed premium, strong designers gain 22 credits and less experienced designers would lose 6 by copying. With the cheaper tool, imitation instead gains 12 under those same beliefs, so this separating outcome cannot persist. This does not imply badges never help: a different cost structure or a performance-based assessment could support a different inference.",
+      "alt": "A seller presents a quality demonstration to a prospective buyer."
+    },
+    "hk": {
+      "title": "作品履歷的代價",
+      "subtitle": "成本訊號｜同一枚徽章，不同人付出的代價不一樣",
+      "anchor": "Spence在1973年用教育說明：同一訊號對不同能力的求職者，成本未必相同。以下招聘平台及分數均屬虛構。",
+      "context": "九龍一個設計平台擬設徽章，證明設計師完成模擬客戶簡報，但不評核品質，也不改變能力。基本報酬相同；若徽章能識別能力較強的人，客戶願多付30點。能力較強者完成需8點，經驗較淺者需36點；不做則無成本。在假設的分離結果中，沒有徽章的人不獲溢價。",
+      "decision": "平台應否把徽章當作能力證據？",
+      "options": [
+        "只憑徽章判斷",
+        "同時安排有酬作品測試",
+        "不特別看重徽章"
+      ],
+      "reveal": "新工具把經驗較淺者的成本降至18點，其餘成本不變。平台亦可安排有酬作品測試，由獨立人士評核成果。",
+      "followup": "徽章還能支持原先的溢價嗎？你會改看甚麼證據？",
+      "takeaway": "原本能力較強者淨得22點，經驗較淺者模仿反而蝕6點。工具普及後，若客戶維持原有判斷，模仿可賺12點，原先的分離結果因而不能維持。若成本結構改變，或徽章真正評核作品，推斷亦可不同。",
+      "alt": "賣方向準買家示範如何檢驗品質。"
+    },
+    "cn": {
+      "title": "履历徽章值多少钱？",
+      "subtitle": "成本信号｜同一枚徽章，不同人的成本不同",
+      "anchor": "Spence于1973年用教育说明，同一种信号对不同能力的求职者可能有不同成本。以下招聘平台与分值均为虚构。",
+      "context": "九龙一家设计平台考虑发放徽章，证明设计师完成模拟客户任务，但不评价成果质量，也不提高能力。基本报酬相同；若徽章能识别能力较强的人，客户愿多付30点。能力较强者完成任务耗费8点，经验较少者耗费36点；跳过则没有成本。在假设的分离结果中，未获得徽章的人没有溢价。",
+      "decision": "平台应把徽章当作技能证据吗？",
+      "options": [
+        "仅凭徽章判断",
+        "同时安排有偿作品测试",
+        "不特别看重徽章"
+      ],
+      "reveal": "新工具把经验较少者的成本降到18点，其他成本不变。平台还可以安排独立评审的有偿作品测试。",
+      "followup": "徽章还能支撑原先的溢价吗？你会改看什么证据？",
+      "takeaway": "原先能力较强者净得22点，经验较少者模仿则净亏6点。工具普及后，按客户原先的判断，模仿可赚12点，原先的分离结果无法维持。若成本结构不同，或者徽章基于作品表现，推断也会不同。",
+      "alt": "卖方向潜在买家演示如何检验质量。"
+    }
+  },
+  {
+    "id": "GT-23",
+    "art": {
+      "scene": "Shenzhen retail desk with phone protection contracts laid out side by side, customer compares coverage."
+    },
+    "sources": [
+      {
+        "title": "Rothschild and Stiglitz, Equilibrium in Competitive Insurance Markets (1976)",
+        "url": "https://academic.oup.com/qje/article-abstract/90/4/629/1886620",
+        "en": "Shows how price and coverage together can induce self-selection.",
+        "hk": "說明價格及保障水平如何令不同類型自行選擇。",
+        "cn": "说明价格和保障水平如何促使不同类型自行选择。"
+      },
+      {
+        "title": "Einav, Finkelstein and Cullen, Estimating Welfare in Insurance Markets (2010)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016055/",
+        "en": "Uses price variation to identify selection and quantify welfare in an insurance market.",
+        "hk": "利用價格變化辨識選擇效應及估計福利。",
+        "cn": "利用价格变化识别选择效应并估计福利。"
+      },
+      {
+        "title": "Einav et al., Selection on Moral Hazard in Health Insurance (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3989940/",
+        "en": "Empirically distinguishes selection based on expected behavioral responses from baseline risk.",
+        "hk": "用實證區分因預期行為反應而作的選擇與基礎風險。",
+        "cn": "以实证区分基于预期行为反应的选择和基础风险。"
+      },
+      {
+        "title": "Karlan and Zinman, Observing Unobservables (2009)",
+        "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA5781",
+        "en": "Uses experimental variation in loan terms to distinguish selection from incentive effects.",
+        "hk": "利用貸款條款的實驗變化區分選擇效應與誘因效應。",
+        "cn": "利用贷款条款的随机变化区分选择效应与激励效应。"
+      },
+      {
+        "title": "Spence, Job Market Signaling (1973)",
+        "url": "https://academic.oup.com/qje/article-abstract/87/3/355/1909092",
+        "en": "Explains why variation in the cost of obtaining a signal can allow types to separate.",
+        "hk": "解釋不同類型付出的訊號成本如何影響分離。",
+        "cn": "解释不同类型获取信号的成本差异如何促成分离。"
+      }
+    ],
+    "en": {
+      "title": "Which protection plan would you pick?",
+      "subtitle": "Screening menu | Let customers reveal their type by choosing",
+      "anchor": "In 1976 Rothschild and Stiglitz showed how insurers can use premiums and coverage together to induce customers to select different contracts. The phone shop below is fictional.",
+      "context": "A Shenzhen phone shop sells optional repair cover. A customer privately knows whether they are low or high risk. Expected-value utility from Basic is 7 for low risk and 10 for high risk; from Plus it is 10 and 21, respectively, before premiums. Basic costs the shop 3 for low-risk buyers, 6 for high-risk buyers; Plus costs 5 and 11. Outside utility is zero. Half of buyers are each type; all figures are in tens of yuan.",
+      "decision": "Which product menu would you put on the counter?",
+      "options": [
+        "Basic at 5 and Plus at 13",
+        "Only Plus at 8",
+        "Only Basic at 6"
+      ],
+      "reveal": "The merchant wants to discount Plus to 7 while keeping Basic at 5. Buyers act on the same expected benefits and can freely choose either plan.",
+      "followup": "Do you expect both types to switch? Calculate the shop’s average margin before and after.",
+      "takeaway": "At 5/13, low risk prefers Basic (2 versus −3), high risk Plus (8 versus 5), and average margin is 2. At 5/7, both prefer Plus (3 and 14, respectively); average Plus cost is 8 and margin is −1. A seemingly attractive discount changes who buys which contract, so old unit margins do not carry over.",
+      "alt": "A customer compares two folders on the counter."
+    },
+    "hk": {
+      "title": "基本保障，還是升級？",
+      "subtitle": "甄別合約｜讓客人用選擇透露類型",
+      "anchor": "Rothschild和Stiglitz在1976年說明，保費和保障範圍可以一併設計，讓不同風險的客戶自行選出合適合約。以下手機門市屬虛構。",
+      "context": "深圳一間手機店售賣維修保障。客人知道自己屬低風險還是高風險。未扣保費，基本計劃對低、高風險客人的期望效用分別為7和10；升級計劃為10和21。基本計劃為店方帶來的成本分別為3和6；升級為5和11。兩類客人各佔一半，不買的效用為零。數字以十元人民幣為單位。",
+      "decision": "你會在櫃枱推出哪一組？",
+      "options": [
+        "基本5、升級13",
+        "只售升級，收8",
+        "只售基本，收6"
+      ],
+      "reveal": "店方想把升級減至7，基本仍收5。客人的期望收益不變，可自由挑選計劃。",
+      "followup": "兩類客人會否都轉向升級？比較減價前後的平均利潤。",
+      "takeaway": "收費5和13時，低風險客人選基本（2高於−3），高風險客人選升級（8高於5），平均利潤為2。改收5和7後，兩類均選升級，所得效用分別為3和14；升級平均成本為8，每客平均蝕1。減價改變投保組合，不可沿用原先的單位利潤。",
+      "alt": "顧客在櫃枱比較兩份文件。"
+    },
+    "cn": {
+      "title": "你会选哪种维修保障？",
+      "subtitle": "甄别合约｜让客户用选择透露类型",
+      "anchor": "Rothschild和Stiglitz于1976年说明，保费和保障范围可以组合设计，让不同风险的客户自行选择合约。以下手机门店为虚构。",
+      "context": "深圳一家手机店销售维修保障。顾客私下知道自己是低风险还是高风险。扣费前，基础方案给两类顾客的期望效用分别为7和10，升级方案为10和21。基础方案给商家带来的成本分别为3和6，升级方案为5和11。两类顾客各占一半，不买的效用为零。数字以十元人民币为单位。",
+      "decision": "柜台应提供哪组方案？",
+      "options": [
+        "基础5、升级13",
+        "只卖升级，售价8",
+        "只卖基础，售价6"
+      ],
+      "reveal": "商家拟把升级降到7，基础仍收5。顾客的期望收益不变，可以自由选择。",
+      "followup": "两类顾客都会转向升级方案吗？降价前后的平均利润是多少？",
+      "takeaway": "收费为5和13时，低风险顾客选基础（2高于−3），高风险顾客选升级（8高于5），平均利润为2。改收5和7后，两类都选升级，效用分别为3和14。升级的平均成本为8，平均每位顾客亏1。降价改变了投保人的构成，原来的单位利润不再成立。",
+      "alt": "顾客在柜台比较两份文件。"
+    }
+  },
+  {
+    "id": "GT-24",
+    "art": {
+      "scene": "A van driver inspecting trolley straps beside a Hong Kong wholesale loading dock and a depot manager."
+    },
+    "sources": [
+      {
+        "title": "Holmström, Moral Hazard and Observability (1979)",
+        "url": "https://fenix.iseg.ulisboa.pt/downloadFile/281608120761452/Holmstrom%201979%20moral%20hazard.pdf",
+        "en": "Explains when a signal about hidden effort improves an incentive contract.",
+        "hk": "說明何時有關隱藏努力的訊號可改善合約。",
+        "cn": "解释何时有关隐蔽努力的信号能改进合约。"
+      },
+      {
+        "title": "Arnott and Stiglitz, Equilibrium in Competitive Insurance Markets with Moral Hazard (1991)",
+        "url": "https://www.nber.org/papers/w3588",
+        "en": "Studies how insurance coverage changes incentives to take precautions.",
+        "hk": "探討保障水平如何影響採取預防措施的誘因。",
+        "cn": "探讨保障水平如何影响采取防范措施的激励。"
+      },
+      {
+        "title": "Einav et al., Selection on Moral Hazard in Health Insurance (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3989940/",
+        "en": "Empirically distinguishes selection based on expected behavioral responses from baseline risk.",
+        "hk": "用實證區分因預期行為反應而作的選擇與基礎風險。",
+        "cn": "以实证区分基于预期行为反应的选择和基础风险。"
+      },
+      {
+        "title": "Karlan and Zinman, Observing Unobservables (2009)",
+        "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA5781",
+        "en": "Uses experimental variation in loan terms to distinguish selection from incentive effects.",
+        "hk": "利用貸款條款的實驗變化區分選擇效應與誘因效應。",
+        "cn": "利用贷款条款的随机变化区分选择效应与激励效应。"
+      },
+      {
+        "title": "Holmström and Milgrom, Multitask Principal–Agent Analyses (1991)",
+        "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf",
+        "en": "Models how rewards on one task redirect effort away from another.",
+        "hk": "分析獎勵某項工作如何把努力從其他工作引走。",
+        "cn": "分析奖励某项任务如何将努力从其他任务重新分配过来。"
+      }
+    ],
+    "en": {
+      "title": "Who straps down the boxes?",
+      "subtitle": "Moral hazard | Protection changes hidden precautions",
+      "anchor": "In 1979 Bengt Holmström showed why a contract can benefit from a signal that tells the firm about an unobservable action. The logistics arrangement below is fictional.",
+      "context": "A Hong Kong delivery contractor decides whether to spend four credits securing a load. The chance of damage drops from 30% to 10% with this care. The customer bears 50 credits per damaged load under full protection; a proposed deductible would make the contractor bear the first 25. The customer cannot observe effort, both sides are risk neutral, and contract prices are held fixed.",
+      "decision": "Which clause best preserves an incentive to secure the load?",
+      "options": [
+        "Full protection",
+        "A 25-credit deductible",
+        "Full protection with a promised safety briefing"
+      ],
+      "reveal": "A new scanner records photographs for an independently verifiable strapping check. The customer can now pay a five-credit bonus only when the approved securing process was completed. No genuine new effort costs beyond the four credits arise.",
+      "followup": "Can the observed check replace the deductible? Compare incentives and risk sharing.",
+      "takeaway": "With full protection the contractor avoids none of the expected loss and skips care. With a deductible of 25, care saves 0.20×25=5, more than its cost of 4. The verified bonus of 5 also induces care without shifting accident risk if the check is accurate and manipulation-proof. The overall contract price would still determine who participates.",
+      "alt": "Two colleagues discuss a work choice that is hard to observe."
+    },
+    "hk": {
+      "title": "貨箱會綁穩嗎？",
+      "subtitle": "道德風險｜誰承擔損失，會改變看不見的預防行動",
+      "anchor": "Holmström在1979年說明，若訊號有助判斷不可觀察的行動，合約就值得考慮採用。以下物流安排及數字均屬虛構。",
+      "context": "香港一間運輸外判商可花4點把貨物綁穩，令受損機率由30%降至10%。若由客戶全數承擔，每宗損失為50點；另有方案讓外判商先承擔25點，即自付額。客戶看不到是否綁好，雙方都屬風險中性，合約價格暫不變。",
+      "decision": "哪項條款最能保留綁穩貨物的誘因？",
+      "options": [
+        "由客戶承擔全部損失",
+        "外判商自付25點",
+        "客戶全付，但先作安全簡介"
+      ],
+      "reveal": "新掃描器可拍照，使用指定程序固定貨物一事現可獨立核證。客戶可只向完成程序的外判商發5點獎金，固定貨物的額外成本仍是4點。",
+      "followup": "核證完成後的獎金可否取代自付額？比較誘因和風險分擔。",
+      "takeaway": "由客戶全付時，外判商不能靠預防減少自己的損失，因而不會綁穩。自付25點時，綁穩可節省的期望損失為0.20×25＝5，多於成本4。若核證準確且不能造假，5點獎金也能達到同樣的預防效果，卻不用轉嫁意外風險。雙方是否願意簽約仍取決於整份合約的收費。",
+      "alt": "兩位同事討論一項難以直接觀察的工作選擇。"
+    },
+    "cn": {
+      "title": "谁来把货箱绑牢？",
+      "subtitle": "道德风险｜损失由谁承担，会改变看不见的预防行动",
+      "anchor": "Holmström于1979年说明，如果信号能反映无法直接观察的行为，就可能改善激励合同。以下物流情境及数字均为虚构。",
+      "context": "香港一家运输承包商可以花4点把货绑牢，把损坏概率从30%降至10%。全额保障时，客户承担每次50点的损失；另一方案由承包商先承担25点免赔额。客户看不到承包商是否绑牢，双方都风险中性，合同价格暂时不变。",
+      "decision": "哪项条款最能保留绑牢货物的动机？",
+      "options": [
+        "损失全由客户承担",
+        "承包商承担25点免赔额",
+        "客户全付，但先做安全培训"
+      ],
+      "reveal": "新扫描设备可拍照，是否按规定程序固定货物现在可以独立核验。客户可仅向完成程序的承包商发5点奖金，实际防护成本仍为4点。",
+      "followup": "可核验的奖金能代替免赔额吗？比较激励和风险分担。",
+      "takeaway": "全由客户承担时，承包商无法通过防护节省自己的损失，因此不会绑牢。免赔额为25时，防护减少的期望损失为0.20×25＝5，超过成本4。只要核验准确且不可操纵，5点奖金也能诱导防护，却不必转嫁事故风险。双方是否愿意签约仍取决于合同总价。",
+      "alt": "两位同事讨论一项难以直接观察的工作选择。"
+    }
+  },
+  {
+    "id": "GT-25",
+    "art": {
+      "scene": "Penang packaging station where a worker compares a production tally with sample inspection."
+    },
+    "sources": [
+      {
+        "title": "Holmström and Milgrom, Multitask Principal–Agent Analyses (1991)",
+        "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf",
+        "en": "Models how rewards on one task redirect effort away from another.",
+        "hk": "分析獎勵某項工作如何把努力從其他工作引走。",
+        "cn": "分析奖励某项任务如何将努力从其他任务重新分配过来。"
+      },
+      {
+        "title": "Holmström, Moral Hazard and Observability (1979)",
+        "url": "https://fenix.iseg.ulisboa.pt/downloadFile/281608120761452/Holmstrom%201979%20moral%20hazard.pdf",
+        "en": "Explains when a signal about hidden effort improves an incentive contract.",
+        "hk": "說明何時有關隱藏努力的訊號可改善合約。",
+        "cn": "解释何时有关隐蔽努力的信号能改进合约。"
+      },
+      {
+        "title": "Lazear, Performance Pay and Productivity (1996 working paper)",
+        "url": "https://www.nber.org/papers/w5672",
+        "en": "Measures what happened when an auto-glass company introduced piece rates.",
+        "hk": "以汽車玻璃公司的資料估計改用計件工資後的變化。",
+        "cn": "利用汽车玻璃企业数据估计改用计件工资后的变化。"
+      },
+      {
+        "title": "Pallais, Inefficient Hiring in Entry-Level Labor Markets (2014)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.104.11.3565",
+        "en": "An experiment estimates the effect of initial work and publicly reported performance on later employment.",
+        "hk": "實驗估計首次工作及公開表現評價對後續就業的影響。",
+        "cn": "通过实验估计初次工作和公开的绩效评价对后续就业的影响。"
+      },
+      {
+        "title": "Karlan and Zinman, Observing Unobservables (2009)",
+        "url": "https://onlinelibrary.wiley.com/doi/10.3982/ECTA5781",
+        "en": "Uses experimental variation in loan terms to distinguish selection from incentive effects.",
+        "hk": "利用貸款條款的實驗變化區分選擇效應與誘因效應。",
+        "cn": "利用贷款条款的随机变化区分选择效应与激励效应。"
+      }
+    ],
+    "en": {
+      "title": "The fast line’s blind spot",
+      "subtitle": "Multitask incentives | What gets rewarded gets the attention",
+      "anchor": "In 1991 Bengt Holmström and Paul Milgrom showed that paying for a measurable task can redirect effort away from other tasks. The packaging line below is fictional.",
+      "context": "A Penang supervisor wants output and quality. Identical time, wage and effort cost let workers choose Speed: 12 packs with 4 expected failures; or Check: 8 packs with 1 expected failure. The current bonus is two credits per pack produced. Failed packs have zero value; each saleable pack brings the firm five credits and a failure costs the firm four credits to clean up.",
+      "decision": "Which performance rule should the supervisor announce?",
+      "options": [
+        "Keep the output bonus",
+        "Pay two credits for each saleable pack instead",
+        "Add a verified quality charge to the bonus"
+      ],
+      "reveal": "A reliable end-of-shift test can attribute failures fairly. The trial contract pays a six-credit base bonus plus two credits per pack, less three per failure. No worker loses base wages; workers are risk neutral and compare expected totals.",
+      "followup": "Which work practice would workers choose under the trial? What could go wrong if failures are hard to attribute?",
+      "takeaway": "The output bonus gives 24 versus 16, rewarding Speed. Saleable-pack bonuses are 16 versus 14, still favouring Speed. Under the trial, Speed earns 18 and Check 19. Before bonus payments, their contributions are 24 and 31 respectively. A quality charge works in this example because attribution is reliable; noise or concealment could change its effects.",
+      "alt": "Two colleagues examine different performance measures."
+    },
+    "hk": {
+      "title": "快線的盲點",
+      "subtitle": "多任務誘因｜獎勵甚麼，員工就把心力放在哪裏",
+      "anchor": "Holmström和Milgrom在1991年說明，獎勵容易量度的任務，可能使員工少做其他任務。以下包裝線及數字均屬虛構。",
+      "context": "檳城一間工場既要產量也要品質。工人用同樣時間、工資及努力成本，可選「快」：包12件、預計4件不合格；或「檢」：包8件、預計1件不合格。現行獎金按產量每件2點。合格品每件為公司帶來5點，不合格品沒有售價，還要每件花4點處理。",
+      "decision": "主管應公布哪種獎金規則？",
+      "options": [
+        "維持按產量發獎金",
+        "每件合格品發2點",
+        "在原有獎金加入經核證的品質扣減"
+      ],
+      "reveal": "收工測試可可靠及公平地辨識誰負責。試行方案有6點基本獎金，每包加2點、每件不合格扣3點；底薪不受影響。工人屬風險中性，按期望獎金比較。",
+      "followup": "試行後工人會選哪一種做法？若難以辨識責任，可能出甚麼問題？",
+      "takeaway": "按產量，「快」取24點，「檢」取16點；只獎合格品，「快」仍以16比14勝出。試行方案下，「快」得18點，「檢」得19點；未計獎金時兩者為公司帶來24和31點。此例的扣減有用，靠的是可靠歸責；量度誤差或隱瞞都會改變效果。",
+      "alt": "兩位同事比較不同的績效指標。"
+    },
+    "cn": {
+      "title": "快线的盲点",
+      "subtitle": "多任务激励｜奖励决定注意力流向",
+      "anchor": "Holmström和Milgrom于1991年说明，奖励容易计量的任务可能让员工把精力从其他任务挪走。以下包装线与数字均为虚构。",
+      "context": "槟城一家工厂既要产量，也要质量。员工的工时、工资与努力成本相同，可以选「快」：包12件，预计4件不合格；或选「检」：包8件，预计1件不合格。现行奖金按产量每件2点。合格品为公司带来5点，不合格品没有售价，处理每件还要花4点。",
+      "decision": "主管应采用哪套奖金规则？",
+      "options": [
+        "保留产量奖金",
+        "出售合格品每件奖2点",
+        "在原奖金中加入可核验的质量扣减"
+      ],
+      "reveal": "下班前的检测可以准确且公平地确认责任。试行方案的基本奖金为6点，每包加2点，每件不合格扣3点，基本工资不受影响。工人风险中性，比较期望奖金。",
+      "followup": "试行后，员工会选哪种做法？如果责任难以归属，规则可能出什么问题？",
+      "takeaway": "按产量，「快」得24点，「检」得16点；仅奖励合格品时，「快」仍以16比14胜出。试行方案下，「快」赚18点，「检」赚19点；扣奖金前两者为企业分别创造24和31点。质量扣减在本例有效，依赖可靠归责；计量误差和隐瞒会影响结果。",
+      "alt": "两位同事比较不同的绩效指标。"
+    }
+  },
+  {
+    "id": "GT-26",
+    "art": {
+      "scene": "A Manila distributor examines a trade-show lead sheet before choosing whether to open a showroom."
+    },
+    "sources": [
+      {
+        "title": "Bikhchandani, Hirshleifer and Welch, Informational Cascades (1992)",
+        "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/261849",
+        "en": "Models learning from others' actions when those actions reflect private signals.",
+        "hk": "分析如何從反映私人訊號的他人行動中學習。",
+        "cn": "分析如何从反映私人信号的他人行动中学习。"
+      },
+      {
+        "title": "Grossman and Stiglitz, On the Impossibility of Informationally Efficient Markets (1980)",
+        "url": "https://www.pims.math.ca/files/Grossman_Stiglitz1980.pdf",
+        "en": "Explains why costly information can remain incompletely revealed in prices.",
+        "hk": "解釋有成本的資訊為何未必完全反映在價格上。",
+        "cn": "解释有成本的信息为何未必完全反映在价格中。"
+      },
+      {
+        "title": "Kamenica and Gentzkow, Bayesian Persuasion (2009 working paper)",
+        "url": "https://www.nber.org/papers/w15540",
+        "en": "Studies strategic choice of a committed rule mapping states to messages.",
+        "hk": "研究事先承諾如何依狀態發訊息的策略。",
+        "cn": "研究如何策略性地事先承诺按不同状态发送消息。"
+      },
+      {
+        "title": "Bergemann and Morris, Information Design and Bayesian Persuasion (2016)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.p20161046",
+        "en": "Separates the information designer's choice of signals from the recipient's action.",
+        "hk": "區分設計者選擇訊號與接收者自行行動。",
+        "cn": "区分设计者选择信号与接收者自主选择行动。"
+      },
+      {
+        "title": "Lewis, Adverse Selection and Online Disclosure: The Case of eBay Motors (2011)",
+        "url": "https://scholar.harvard.edu/files/lewis/files/aer2e1012e42e1535.pdf",
+        "en": "Studies how disclosure matters in online used-vehicle sales.",
+        "hk": "分析二手車網上交易的披露行為。",
+        "cn": "分析网上二手车交易中的信息披露。"
+      }
+    ],
+    "en": {
+      "title": "When the queue is a signal",
+      "subtitle": "Bayesian updating | Ask how the signal was produced",
+      "anchor": "In 1992 Sushil Bikhchandani, David Hirshleifer and Ivo Welch modelled how people learn from others’ choices. The showroom decision below is fictional.",
+      "context": "A Manila distributor can enter a district for a gain of 8 credits if demand is high, or a loss of 7 if low. Not entering pays zero. Before a trade show it assigns 30% probability to high demand. In comparable shows a leading retailer opened a showroom 80% of the time under high demand and 20% under low demand. The leading retailer now opens its doors.",
+      "decision": "Given the historical rates, what would you do?",
+      "options": [
+        "Enter",
+        "Stay out",
+        "Make the lease conditional on another demand check"
+      ],
+      "reveal": "The trade-show organiser begins subsidising the leading retailer in low-demand districts. Assume the probability that the retailer opens when demand is low rises to 50%; the high-demand probability and the distributor’s payoffs do not change.",
+      "followup": "Would seeing the retailer open still be enough? Recompute the posterior and the break-even probability.",
+      "takeaway": "Bayes’ rule gives 0.24/(0.24+0.14), or 63.2%, at first. Entering breaks even at 7/15, or 46.7%. With the subsidy the same action implies 0.24/(0.24+0.35), or 40.7%; stay out on these payoffs. An observed move is evidence only after modelling its incentives.",
+      "alt": "A team compares a chart with other records."
+    },
+    "hk": {
+      "title": "排隊的人，透露甚麼？",
+      "subtitle": "貝葉斯更新｜先問行動是怎樣形成的",
+      "anchor": "Bikhchandani、Hirshleifer和Welch在1992年分析，人們如何從他人選擇中學習。以下展銷中心個案及數字均屬虛構。",
+      "context": "馬尼拉一間分銷商可進駐新區。需求高則賺8點，需求低則蝕7點；不進駐為零。展覽前估計需求高的機率為30%。在同類展覽中，市場領先的零售商在需求高時開設展銷中心的機率為80%，需求低時則是20%。這次領先零售商開了展銷中心。",
+      "decision": "按過去的機率，你會怎樣做？",
+      "options": [
+        "進駐",
+        "不進駐",
+        "再核實需求才簽租約"
+      ],
+      "reveal": "主辦方開始補貼領先零售商在低需求地區開設展銷中心。假設低需求時的開店機率升至50%，高需求時的機率及分銷商收益不變。",
+      "followup": "見到對方開店，還足以支持進駐嗎？重算後驗機率及打和所需的機率。",
+      "takeaway": "貝葉斯法則給出0.24÷（0.24＋0.14），即63.2%；進駐須高於7/15（46.7%）才有正期望值。補貼後，同一行動只代表0.24÷（0.24＋0.35），即40.7%，按題設應不進駐。他人行動的資訊價值取決於他採取行動的誘因。",
+      "alt": "團隊將圖表與其他紀錄對照。"
+    },
+    "cn": {
+      "title": "排队的人透露了什么？",
+      "subtitle": "贝叶斯更新｜先问行为由什么驱动",
+      "anchor": "Bikhchandani、Hirshleifer和Welch于1992年分析了人们如何从他人的选择中学习。以下展厅案例与数字均为虚构。",
+      "context": "马尼拉一家分销商考虑进驻新区。需求高则赚8点，需求低则亏7点，不进驻为零。展会前判断高需求的概率为30%。在可比展会中，领先零售商在高需求时有80%的概率开设展厅，低需求时则是20%。这次领先零售商已开设展厅。",
+      "decision": "根据过往数据，你会怎么做？",
+      "options": [
+        "进驻",
+        "不进驻",
+        "等另一项需求核查再签租约"
+      ],
+      "reveal": "主办方开始补贴领先零售商在低需求片区开设展厅。假定低需求时开设展厅的概率升至50%，高需求时的概率和分销商的收益不变。",
+      "followup": "看到对方开设展厅，仍足以支持进驻吗？重算后验概率和盈亏平衡所需的概率。",
+      "takeaway": "根据贝叶斯法则，原先的后验概率为0.24÷（0.24＋0.14），约63.2%；进驻的盈亏平衡点是7/15，约46.7%。补贴后，同一行为对应的后验概率降至0.24÷（0.24＋0.35），约40.7%，按设定不应进驻。他人的行为能说明什么，取决于他为什么行动。",
+      "alt": "团队将图表与其他记录对照。"
+    }
+  },
+  {
+    "id": "GT-27",
+    "art": {
+      "scene": "A Singapore retailer hears a supplier’s advice across a table with fabric swatches and a purchase order."
+    },
+    "sources": [
+      {
+        "title": "Crawford and Sobel, Strategic Information Transmission (1982)",
+        "url": "https://econweb.ucsd.edu/~vcrawfor/CrawfordSobel82EMT.pdf",
+        "en": "Shows when preference differences limit what unverifiable advice conveys.",
+        "hk": "說明偏好差異何時限制不可核證的建議所能傳遞的資訊。",
+        "cn": "说明偏好差异何时限制不可核实建议传递的信息。"
+      },
+      {
+        "title": "Cai and Wang, Overcommunication in Strategic Information Transmission Games (2006)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0899825605000692",
+        "en": "Tests strategic communication and preference conflict in a laboratory.",
+        "hk": "以實驗檢驗偏好衝突如何影響策略性溝通。",
+        "cn": "通过实验检验偏好冲突如何影响策略性沟通。"
+      },
+      {
+        "title": "Kamenica and Gentzkow, Bayesian Persuasion (2009 working paper)",
+        "url": "https://www.nber.org/papers/w15540",
+        "en": "Studies strategic choice of a committed rule mapping states to messages.",
+        "hk": "研究事先承諾如何依狀態發訊息的策略。",
+        "cn": "研究如何策略性地事先承诺按不同状态发送消息。"
+      },
+      {
+        "title": "Bergemann and Morris, Information Design and Bayesian Persuasion (2016)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.p20161046",
+        "en": "Separates the information designer's choice of signals from the recipient's action.",
+        "hk": "區分設計者選擇訊號與接收者自行行動。",
+        "cn": "区分设计者选择信号与接收者自主选择行动。"
+      },
+      {
+        "title": "Holmström, Moral Hazard and Observability (1979)",
+        "url": "https://fenix.iseg.ulisboa.pt/downloadFile/281608120761452/Holmstrom%201979%20moral%20hazard.pdf",
+        "en": "Explains when a signal about hidden effort improves an incentive contract.",
+        "hk": "說明何時有關隱藏努力的訊號可改善合約。",
+        "cn": "解释何时有关隐蔽努力的信号能改进合约。"
+      }
+    ],
+    "en": {
+      "title": "The supplier always says “large”",
+      "subtitle": "Cheap talk | Advice is credible only if the incentives fit",
+      "anchor": "In 1982 Vincent Crawford and Joel Sobel modelled when a better-informed party conveys information despite a preference conflict. The retailer below is fictional.",
+      "context": "A Singapore boutique must order a small or a large fabric lot. Firm payoffs from Small are 0 in either state. Large pays +6 if demand is strong and −10 if weak; both states are equally likely. The supplier observes demand first and may send any free, unverifiable message. The supplier earns 3 from Large and 1 from Small in either state and cannot commit to a reporting rule.",
+      "decision": "How should the buyer respond to “demand is strong”?",
+      "options": [
+        "Order Large immediately",
+        "Ask the supplier to repeat the recommendation",
+        "Ignore the message unless incentives or evidence change"
+      ],
+      "reveal": "Customers can now submit verifiable advance orders. Add a three-credit penalty for the supplier if it recommends Large, the buyer orders Large and verified demand is weak. All other payoffs remain unchanged.",
+      "followup": "Could recommending Large only in the strong state now hold up? Check the weak-state incentive.",
+      "takeaway": "Without an enforceable difference, both types prefer Large and a separating recommendation is not credible. Ignoring the message makes expected Large payoff −2. In the weak state the new penalty makes recommending Large, if followed, pay 0 instead of 1 for inducing Small; strong-state Large still pays 3. Truthful recommendations can now be sustained with the buyer's matching responses.",
+      "alt": "An adviser whispers to a decision-maker before a choice."
+    },
+    "hk": {
+      "title": "供應商總說「買大批」",
+      "subtitle": "廉價談話｜建議可信與否，取決於利益是否一致",
+      "anchor": "Crawford和Sobel在1982年分析，雙方偏好不一致時，掌握較多資訊的一方仍能傳達多少資料。以下零售個案及數字均屬虛構。",
+      "context": "新加坡一間時裝店要選小批或大批布料。小批在兩種需求下都得0點；大批在需求旺時賺6點、淡時蝕10點，兩種情況機率相同。供應商先知道需求，可免費說任何不可核證的話。無論旺淡，供應商的大批、小批回報分別為3和1，且不能承諾按某規則報告。",
+      "decision": "供應商說「需求旺」，買家應如何回應？",
+      "options": [
+        "立即買大批",
+        "請供應商重複建議",
+        "除非誘因或證據改變，否則不採信"
+      ],
+      "reveal": "現在可核證顧客的預訂。若供應商建議大批、店方跟從，而核實後需求淡，供應商要付3點罰款；其餘收益不變。",
+      "followup": "如今能否僅在旺市建議大批？檢查淡市時供應商的誘因。",
+      "takeaway": "沒有可執行的差異時，兩種情況供應商都想做大批；分離式建議不可信。忽略建議時，大批的期望回報為−2。新條款下，在淡市誘使對方買大批只得0，低於促成小批的1；旺市促成大批仍賺3。買家作相應回應時，供應商可以如實建議。",
+      "alt": "顧問在決策前低聲向負責人進言。"
+    },
+    "cn": {
+      "title": "供应商总说“订大批”",
+      "subtitle": "廉价谈话｜建议是否可信，取决于激励",
+      "anchor": "Crawford和Sobel于1982年分析，当双方偏好不同时，掌握更多信息的一方还能传递多少信息。以下零售场景与数字均为虚构。",
+      "context": "新加坡一家服装店需选小批或大批布料。小批在两种需求下都得0点；大批在需求旺时赚6点，需求淡时亏10点，两种情况等概率。供应商先知道需求，可免费传递任何无法核验的消息。无论旺淡，供应商从大批赚3点、小批赚1点，而且无法事先承诺报告规则。",
+      "decision": "供应商说“需求旺”，采购方应怎样回应？",
+      "options": [
+        "立刻订大批",
+        "让供应商再说一遍建议",
+        "除非激励或证据改变，否则不采信"
+      ],
+      "reveal": "现在可以核验客户预订。若供应商建议大批、买方照做，而需求经核实为淡，供应商需付3点罚款；其他收益不变。",
+      "followup": "现在能否只在需求旺时建议大批？检查需求淡时的激励。",
+      "takeaway": "没有可执行的差异时，两种情况下的供应商都想做大单，分离式建议不可信。忽略建议的话，大单的期望收益为−2。新规则下，淡季诱导大单只赚0点，低于小单的1点；旺季促成大单仍赚3点。买方采取相应行动时，可以维持如实建议。",
+      "alt": "顾问在决策前低声向负责人提出建议。"
+    }
+  },
+  {
+    "id": "GT-28",
+    "art": {
+      "scene": "Hong Kong shop aisle with three LED fixtures; a shopper compares efficiency labels while the clerk holds a lab-report folder."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Government, Fourth phase of energy-efficiency labelling (2024)",
+        "url": "https://www.info.gov.hk/gia/general/202411/29/P2024112900141.htm",
+        "en": "Identifies which extra product categories came under mandatory labelling.",
+        "hk": "列出納入第四階段強制標籤的新增產品類別。",
+        "cn": "列出纳入第四阶段强制标签的新增产品类别。"
+      },
+      {
+        "title": "Grossman, The Informational Role of Warranties and Private Disclosure (1981)",
+        "url": "https://people.duke.edu/~qc2/BA532/1981%20JLE%20grossman.pdf",
+        "en": "Connects quality verification and warranties to what buyers infer about sellers.",
+        "hk": "連繫品質核證、保用承諾與買家對賣家的推斷。",
+        "cn": "解释质量核实和保修承诺如何影响买家对卖家的判断。"
+      },
+      {
+        "title": "Milgrom, Good News and Bad News (1981)",
+        "url": "https://web.stanford.edu/~milgrom/publishedarticles/Good%20News%20and%20Bad%20News.pdf",
+        "en": "Analyzes the incentives to reveal or withhold verifiable attributes.",
+        "hk": "分析披露或隱藏可核證資料的誘因。",
+        "cn": "分析披露或隐瞒可核验信息的激励。"
+      },
+      {
+        "title": "Lewis, Adverse Selection and Online Disclosure: The Case of eBay Motors (2011)",
+        "url": "https://scholar.harvard.edu/files/lewis/files/aer2e1012e42e1535.pdf",
+        "en": "Studies how disclosure matters in online used-vehicle sales.",
+        "hk": "分析二手車網上交易的披露行為。",
+        "cn": "分析网上二手车交易中的信息披露。"
+      },
+      {
+        "title": "Jin and Leslie, The Effect of Information on Product Quality (2003)",
+        "url": "https://academic.oup.com/qje/article-abstract/118/2/409/1899578",
+        "en": "Estimates how public restaurant hygiene grades changed demand and quality.",
+        "hk": "估計公開食肆衛生評級如何改變需求和品質。",
+        "cn": "估计公开的餐厅卫生等级如何影响需求和质量。"
+      }
+    ],
+    "en": {
+      "title": "What does a blank label say?",
+      "subtitle": "Verifiable disclosure | Silence can be informative, until it isn’t",
+      "anchor": "On 1 December 2024 Hong Kong extended mandatory energy labels to more product types, including LED lamps within the scheme. This exercise models voluntary online display of an extra independent test, not compliance with that law.",
+      "context": "An online lighting store lists equal numbers of top, middle and low efficiency models, worth 9, 6 and 3 credits to risk-neutral buyers. Each seller knows its grade and initially has a costless, authentic certificate from a private test. Sellers can display it or say nothing; false certificates are impossible. Assume the platform price equals buyers’ expected value, all sellers participate, and sellers want the highest price.",
+      "decision": "Would you pay the three-grade average for an unlabelled listing?",
+      "options": [
+        "Pay 6 on the original product mix",
+        "Infer grades from which sellers would disclose",
+        "Treat silence as evidence of highest efficiency"
+      ],
+      "reveal": "Half the sellers in each grade cannot obtain the extra certificate due to testing capacity. Buyers know those fractions but cannot distinguish unavailability from deliberate silence. Assume access is independent of grade.",
+      "followup": "If only certified top and middle sellers display, what price follows for silence, and do those sellers prefer that pattern?",
+      "takeaway": "Without access limits, top sellers prefer to reveal; then middle sellers reveal rather than average with low. A silent low seller earns 3 and is indifferent to disclosure. With access limits and the proposed pattern, silent grades have probabilities 1/4, 1/4 and 1/2, worth 5.25. Certified top and middle still gain by displaying; silence now pools both low grades and missed tests.",
+      "alt": "A seller compares two product reports."
+    },
+    "hk": {
+      "title": "空白標籤透露甚麼？",
+      "subtitle": "可核證披露｜沉默未必一直代表壞消息",
+      "anchor": "香港於2024年12月1日把強制能源標籤擴展至更多類別，包括計劃涵蓋的LED燈。此題只模擬商戶自願公布額外獨立測試，並非討論法例規定。",
+      "context": "網上燈飾店的高、中、低能源效益型號數目相等，風險中性買家的估值分別為9、6、3點。賣家知道級別，最初均可免費取得真實的私人測試證書；可以展示，也可以不說，不能造假。假設平台價格等於買家期望估值，所有賣家都參與，並希望賣得最高價。",
+      "decision": "你會否按三個級別的平均價買沒有額外標籤的型號？",
+      "options": [
+        "按原有組合出價6點",
+        "先想哪些賣家會披露再推斷級別",
+        "把沉默看成最高能源效益的證據"
+      ],
+      "reveal": "檢測名額所限，每個級別各有一半賣家未能取得額外證書。買家知道比例，但分不出哪個賣家沒有證書，哪個是有意不公布。假設有否檢測與級別無關。",
+      "followup": "若只有持證的高、中級別賣家展示，沉默對應甚麼價格？各類賣家會否有誘因改變做法？",
+      "takeaway": "人人有證時，高級別先披露；中級別也不願跟低級別混在一起。沉默的低級別可賣3點，披露亦一樣。檢測受限且按題設披露時，沉默的三類機率為1/4、1/4、1/2，估值5.25。持證的高、中級別展示仍划算；沉默不再等同低級別，亦可能只是未檢。",
+      "alt": "賣家比較兩份產品報告。"
+    },
+    "cn": {
+      "title": "空白标签说明什么？",
+      "subtitle": "可核验披露｜沉默并不总意味着坏消息",
+      "anchor": "香港于2024年12月1日把强制能效标签扩展到更多产品类别，包括计划涵盖的LED灯。此题只模拟商家自愿发布额外的独立检测，不讨论法定标签要求。",
+      "context": "网上灯饰店的高、中、低能效产品数量相等，风险中性的买家估值分别为9、6、3点。卖家知道等级，起初均可免费获得真实的私人检测证书，既可以展示，也可保持沉默，无法造假。假设平台成交价等于买家的期望估值，所有卖家均参与并希望卖得更贵。",
+      "decision": "对于没有额外标签的产品，你会按三个等级的平均价购买吗？",
+      "options": [
+        "按原始构成出价6点",
+        "先判断谁会披露再推测等级",
+        "把沉默当成最高能效的证据"
+      ],
+      "reveal": "由于检测名额有限，每个等级都有一半卖家拿不到证书。买家知道比例，但无法区分无法披露和有意不披露。假定证书能否取得与等级无关。",
+      "followup": "若仅有证书的高、中等级卖家披露，沉默对应什么价格？各类卖家愿意改变做法吗？",
+      "takeaway": "人人都有证书时，高等级先披露；中等级也不愿和低等级被一起定价。沉默的低等级卖家得3点，和披露一样。检测受限且按题设披露时，沉默对应的等级概率为1/4、1/4和1/2，期望估值5.25。持证的高、中等级披露仍合算；沉默既可能意味着低等级，也可能只是没做检测。",
+      "alt": "卖家比较两份产品报告。"
+    }
+  },
+  {
+    "id": "GT-29",
+    "art": {
+      "scene": "Taipei independent bookseller and publisher compare pilot results on a table of sample books."
+    },
+    "sources": [
+      {
+        "title": "Kamenica and Gentzkow, Bayesian Persuasion (2009 working paper)",
+        "url": "https://www.nber.org/papers/w15540",
+        "en": "Studies strategic choice of a committed rule mapping states to messages.",
+        "hk": "研究事先承諾如何依狀態發訊息的策略。",
+        "cn": "研究如何策略性地事先承诺按不同状态发送消息。"
+      },
+      {
+        "title": "Bergemann and Morris, Information Design and Bayesian Persuasion (2016)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.p20161046",
+        "en": "Separates the information designer's choice of signals from the recipient's action.",
+        "hk": "區分設計者選擇訊號與接收者自行行動。",
+        "cn": "区分设计者选择信号与接收者自主选择行动。"
+      },
+      {
+        "title": "Crawford and Sobel, Strategic Information Transmission (1982)",
+        "url": "https://econweb.ucsd.edu/~vcrawfor/CrawfordSobel82EMT.pdf",
+        "en": "Shows when preference differences limit what unverifiable advice conveys.",
+        "hk": "說明偏好差異何時限制不可核證的建議所能傳遞的資訊。",
+        "cn": "说明偏好差异何时限制不可核实建议传递的信息。"
+      },
+      {
+        "title": "Cai and Wang, Overcommunication in Strategic Information Transmission Games (2006)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0899825605000692",
+        "en": "Tests strategic communication and preference conflict in a laboratory.",
+        "hk": "以實驗檢驗偏好衝突如何影響策略性溝通。",
+        "cn": "通过实验检验偏好冲突如何影响策略性沟通。"
+      },
+      {
+        "title": "Milgrom, Good News and Bad News (1981)",
+        "url": "https://web.stanford.edu/~milgrom/publishedarticles/Good%20News%20and%20Bad%20News.pdf",
+        "en": "Analyzes the incentives to reveal or withhold verifiable attributes.",
+        "hk": "分析披露或隱藏可核證資料的誘因。",
+        "cn": "分析披露或隐瞒可核验信息的激励。"
+      }
+    ],
+    "en": {
+      "title": "Which books get a green light?",
+      "subtitle": "Information design | Set the rule before seeing the result",
+      "anchor": "In a 2009 working paper, Emir Kamenica and Matthew Gentzkow analysed how a sender can commit to an information rule. The publishing example and figures below are fictional.",
+      "context": "A Taipei publisher wants a bookshop to start a display, whether demand is strong or weak. The shop gains 1 in strong demand and loses 3 in weak demand; no display earns zero. Demand is initially equally likely to be strong or weak. The publisher learns the state after committing publicly to a rule; the shop sees only the rule and its green or red outcome. At a tie the shop displays.",
+      "decision": "Which rule should the publisher choose if it only wants displays?",
+      "options": [
+        "Always green",
+        "Green on all strong and no weak days",
+        "Green on all strong and one-third of weak days"
+      ],
+      "reveal": "The store’s loss in weak demand rises from 3 to 4, with the strong payoff still 1. The publisher can revise its rule before learning the next book's demand state.",
+      "followup": "What fraction of weak-demand states can get green while the shop still agrees to display on green?",
+      "takeaway": "Always green leaves 50% strong, too low. Full revelation gets a display half the time. Pooling all strong with one-third of weak gives 75% strong conditional on green, just enough, and green appears two-thirds of the time. With a loss of 4, the shop requires 80%, so the weak-state fraction must be at most one-quarter if all strong states get green. Higher display frequency is the publisher’s objective, not a claim of higher total welfare.",
+      "alt": "A coordinator sorts reports into three trays."
+    },
+    "hk": {
+      "title": "哪本書獲准上架推廣？",
+      "subtitle": "資訊設計｜先定規則，再看結果",
+      "anchor": "Kamenica和Gentzkow在2009年的工作論文分析，發訊一方如何事先承諾資訊發布規則。以下圖書推廣情境及數字均屬虛構。",
+      "context": "台北一間出版社希望書店不論需求旺淡都辦專櫃。旺市時書店賺1點，淡市蝕3點，不設專櫃收益為零。兩種需求最初機率相同。出版社公開承諾發紅燈或綠燈的規則後才得知需求，書店只看到規則及結果。收支打和時，書店會辦專櫃。",
+      "decision": "若出版社只想增加專櫃次數，它應選哪項規則？",
+      "options": [
+        "一律發綠燈",
+        "只在旺市發綠燈",
+        "旺市全發綠燈，淡市三分一發綠燈"
+      ],
+      "reveal": "淡市時，書店的損失由3點增至4點，旺市仍賺1點。出版社可在知道下一本書的需求前修改規則。",
+      "followup": "在書店見綠燈仍願意辦專櫃的前提下，最多可向幾多比例的淡市發綠燈？",
+      "takeaway": "一律綠燈只得50%機會屬旺市，不足以說服書店；照實公布有一半機會辦專櫃。旺市全發綠燈、淡市三分一發綠燈，綠燈時旺市機率恰好75%，綠燈總機率為三分二。淡市蝕4點則要80%；若旺市全發綠燈，淡市最多四分一。專櫃增加是出版社的目標，不代表總福利一定較高。",
+      "alt": "統籌人員把報告分類放入三個文件盤。"
+    },
+    "cn": {
+      "title": "哪本书能获得展台？",
+      "subtitle": "信息设计｜先确定规则，再看结果",
+      "anchor": "Kamenica和Gentzkow在2009年的工作论文中分析，发送方如何事先承诺信息发布规则。以下图书推广及数字均为虚构。",
+      "context": "台北一家出版社希望书店无论需求旺淡都为新书设展台。旺时书店赚1点，淡时亏3点，不设展台收益为零。两种需求先验等概率。出版社公开承诺发红灯或绿灯的规则之后才得知需求，书店只看到规则与信号。盈亏平衡时，书店同意布置。",
+      "decision": "如果出版社只希望提高布展频率，应该选哪条规则？",
+      "options": [
+        "始终发绿灯",
+        "只有需求旺才发绿灯",
+        "旺时全发绿灯，淡时三分之一发绿灯"
+      ],
+      "reveal": "书店在需求淡时的亏损从3点增至4点，旺时仍赚1点。出版社可以在获知下一本书的需求前调整规则。",
+      "followup": "想让书店看到绿灯仍愿意布展，最多可以给多少比例的淡市发绿灯？",
+      "takeaway": "始终发绿灯意味着旺市概率只有50%，不足以说服书店；完全披露有一半概率布展。旺市全发绿灯，淡市三分之一发绿灯，绿灯时旺市概率恰好75%，绿灯出现的总概率为三分之二。淡市亏损变成4点时，书店所需概率升到80%；若旺市全发绿灯，淡市至多四分之一。提高布展频率是出版社的目标，并不意味着总福利一定更高。",
+      "alt": "协调员把报告分类放入三个文件盘。"
+    }
+  },
+  {
+    "id": "GT-30",
+    "art": {
+      "scene": "Two Hong Kong ferry cooperatives inspect a shared ticket gate and a public announcement board."
+    },
+    "sources": [
+      {
+        "title": "Carlsson and van Damme, Global Games and Equilibrium Selection (1993)",
+        "url": "https://portal.research.lu.se/en/publications/global-games-and-equilibrium-selection/",
+        "en": "Studies equilibrium selection when players receive noisy information about payoffs.",
+        "hk": "探討玩家收到含雜訊的回報資訊時如何選擇均衡。",
+        "cn": "探讨玩家收到含噪声的收益信息时如何选择均衡。"
+      },
+      {
+        "title": "Morris and Shin, Unique Equilibrium in a Model of Self-Fulfilling Currency Attacks (1998)",
+        "url": "https://economics.mit.edu/sites/default/files/publications/morris-uniqueequilibriuminamodelofselffulfillingat.pdf",
+        "en": "Applies dispersed private signals to a specific strategic-complementarity setting.",
+        "hk": "以分散私人訊號分析特定的策略互補情境。",
+        "cn": "用分散的私人信号分析特定的策略互补情形。"
+      },
+      {
+        "title": "Chwe, Rational Ritual: Introduction (2001)",
+        "url": "https://assets.press.princeton.edu/chapters/s7098.pdf",
+        "en": "Explains how public communication can generate common knowledge.",
+        "hk": "說明公開溝通如何形成共同知識。",
+        "cn": "说明公开沟通如何形成共同知识。"
+      },
+      {
+        "title": "Van Huyck, Battalio and Beil, Tacit Coordination Games (1990)",
+        "url": "https://econweb.ucsd.edu/~jandreon/Econ264/papers/Van%20Huyck%20et%20al%20AER%201990.pdf",
+        "en": "Reports experiments on coordination failure under strategic uncertainty.",
+        "hk": "報告在策略不確定下出現協調失敗的實驗。",
+        "cn": "报告策略不确定条件下协调失败的实验。"
+      },
+      {
+        "title": "Bergemann and Morris, Information Design and Bayesian Persuasion (2016)",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.p20161046",
+        "en": "Separates the information designer's choice of signals from the recipient's action.",
+        "hk": "區分設計者選擇訊號與接收者自行行動。",
+        "cn": "区分设计者选择信号与接收者自主选择行动。"
+      }
+    ],
+    "en": {
+      "title": "Both operators got the memo. Who knows that?",
+      "subtitle": "Common knowledge | Knowing the facts is not knowing what others know",
+      "anchor": "In 1993 Hans Carlsson and Eric van Damme showed how noisy private information can select an equilibrium in some coordination games. This ferry ticketing exercise is fictional.",
+      "context": "Two ferry operators in Hong Kong choose separately whether to support a shared pass. If both join, each earns 5 credits; joining alone costs 5. Staying out pays zero regardless. Each has privately seen the same successful compatibility result, but neither knows that the other got the same result. Suppose each initially assigns a 40% chance that the other joins.",
+      "decision": "What should an operator do given that belief?",
+      "options": [
+        "Join immediately",
+        "Stay out for now",
+        "Seek a common announcement and credible opt-in"
+      ],
+      "reveal": "At a joint briefing the port authority displays the report to both operators, and each sees the other acknowledge it. The report becomes common knowledge; adoption is still voluntary, with no contractual guarantee.",
+      "followup": "What changes if the announcement lifts your belief the other will join to 70%? Does common knowledge guarantee joint adoption?",
+      "takeaway": "At 40%, joining yields 0.4(5)+0.6(−5)=−1. At 70% it yields 2. Expected gains turn positive only above 50%. The same payoffs allow both all-join and all-stay-out equilibria: public delivery can coordinate beliefs, but it does not make adoption dominant. The case illustrates the distinction, not a proof of global-game uniqueness.",
+      "alt": "Two people read a notice board separately."
+    },
+    "hk": {
+      "title": "兩家船公司都收到通知，誰知道對方也收到？",
+      "subtitle": "共同知識｜知道結果，不等於知道對方知道",
+      "anchor": "Carlsson和van Damme在1993年說明，在某些協調博弈中，含雜訊的私人資訊能選出均衡。以下渡輪聯票情境及數字均屬虛構。",
+      "context": "香港兩家渡輪公司各自決定應否加入聯票。兩家都加入，各賺5點；單方面加入則蝕5點；不加入一律得零。兩家各自收到同一份相容測試通過報告，但都不知道對方也收到同一結果。假設兩家最初估計對方加入的機率均為40%。",
+      "decision": "按這個估計，船公司應怎樣做？",
+      "options": [
+        "立刻加入",
+        "暫不加入",
+        "要求共同公布和可信的參與確認"
+      ],
+      "reveal": "港口管理方在聯席簡報展示報告。兩公司親眼見到對方確認，報告成為共同知識。不過參與仍屬自願，沒有合約保證。",
+      "followup": "若公布後你估計對方加入的機率為70%，決定會變嗎？共同知識是否保證雙方加入？",
+      "takeaway": "按40%機率，加入期望收益為0.4×5＋0.6×（−5）＝−1；按70%則為2。只有機率高於50%，期望收益才為正。相同收益下，雙方同進及雙方不進都是均衡。公開公布可協調信念，但不會使加入成為支配策略。此題說明其中分別，並非證明全局博弈均衡唯一。",
+      "alt": "兩人各自查看同一塊告示板。"
+    },
+    "cn": {
+      "title": "两家渡轮公司都收到通知，谁知道对方也收到了？",
+      "subtitle": "共同知识｜知道结果，不等于知道对方也知道",
+      "anchor": "Carlsson和van Damme于1993年说明，在某些协调博弈中，带噪声的私人信息能够选出均衡。以下渡轮联票场景和数字均为虚构。",
+      "context": "香港两家渡轮公司分别决定是否加入联票。两家都加入，各赚5点；只有一家加入，加入方亏5点；不加入始终为零。两家分别收到同一份通过兼容性测试的报告，但均不知道对方是否收到同样的结果。假定两家起初都估计对方加入的概率是40%。",
+      "decision": "按这个判断，渡轮公司应当怎么做？",
+      "options": [
+        "立即加入",
+        "暂不加入",
+        "要求共同公告和可信的加入确认"
+      ],
+      "reveal": "港口管理方召开联合说明会公开展示报告，两家公司都看到对方当场确认。报告成为共同知识，参加仍然自愿，没有合同保证。",
+      "followup": "若公布后你估计另一家加入的概率是70%，决定会改变吗？共同知识保证双方都加入吗？",
+      "takeaway": "按40%的概率，加入的期望收益为0.4×5＋0.6×（−5）＝−1；按70%则为2。只有概率超过50%，期望收益才为正。收益不变时，双方都加入和双方都不加入都是均衡。公开披露可能协调信念，却不使加入成为占优策略。此题旨在区分这些概念，并非证明全局博弈均衡唯一。",
+      "alt": "两人各自查看同一块告示板。"
+    }
+  }
+]

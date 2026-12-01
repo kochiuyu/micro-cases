@@ -1,0 +1,912 @@
+[
+  {
+    "id": "GT-11",
+    "art": {
+      "scene": "Two Hong Kong book fair collaborators weighing a sample book beside a printing calendar"
+    },
+    "sources": [
+      {
+        "title": "Rosenthal (1981), Games of Perfect Information, Predatory Pricing and the Chain-Store Paradox",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022053181900181",
+        "en": "Explains backward reasoning when moves are observed.",
+        "hk": "探討在行動可觀察時如何逆向推理。",
+        "cn": "探讨行动可观察时如何逆向推理。"
+      },
+      {
+        "title": "Selten (1975), Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games",
+        "url": "https://link.springer.com/article/10.1007/BF01766400",
+        "en": "Foundational analysis of credibility at later decision points.",
+        "hk": "為分析後續決策的可信性奠下基礎。",
+        "cn": "为分析后续决策的可信度奠定基础。"
+      },
+      {
+        "title": "Rubinstein (1982), Perfect Equilibrium in a Bargaining Model",
+        "url": "https://www.jstor.org/stable/1912531",
+        "en": "Derives bargaining outcomes from the timing and continuation payoffs.",
+        "hk": "從出價時序及延續收益推導議價結果。",
+        "cn": "从出价时序及延续收益推导谈判结果。"
+      },
+      {
+        "title": "Selten (1978), The Chain Store Paradox",
+        "url": "https://link.springer.com/article/10.1007/BF00131770",
+        "en": "Finitely many entry decisions and the credibility of responses.",
+        "hk": "分析有限次進入決策及回應的可信性。",
+        "cn": "分析有限次进入决策及回应的可信度。"
+      },
+      {
+        "title": "Fudenberg and Tirole (1985), Preemption and Rent Equalization in the Adoption of New Technology",
+        "url": "https://academic.oup.com/restud/article-abstract/52/3/383/1521386",
+        "en": "Models how the threat of being preempted alters technology adoption.",
+        "hk": "以模型說明被搶先的風險如何改變採用新技術的時機。",
+        "cn": "用模型说明被抢先的风险如何改变采用新技术的时机。"
+      }
+    ],
+    "en": {
+      "title": "Print the sample or pass?",
+      "subtitle": "Backward induction | book publishing",
+      "anchor": "In 1981, Rosenthal examined backward reasoning in finite games where players observe previous moves.",
+      "context": "At a Hong Kong book fair, a publisher can sell an exhibition slot now or ask a design studio to expand the display. Payoffs (publisher, studio) are fictional points. Selling gives (3,1). After the request, the studio can keep the display small for (1,4) or expand it for (6,3). All moves and payoffs are known.",
+      "decision": "What should the publisher do now, and why?",
+      "options": [
+        "Sell the slot now.",
+        "Request expansion and budget for a bigger display.",
+        "Request expansion but expect the studio to stay small."
+      ],
+      "reveal": "A fair sponsor now awards two extra points to the studio only if it expands. The expanded display therefore pays (6,5). No other branch changes.",
+      "followup": "Which choice now survives backward induction?",
+      "takeaway": "Initially the studio prefers 4 to 3, so the publisher sells rather than earn 1. The sponsor flips the studio’s choice to 5 rather than 4; the publisher now requests expansion for 6.",
+      "alt": "A team draws a sequence of choices on a board."
+    },
+    "hk": {
+      "title": "先賣攤位，還是請人擴展展區？",
+      "subtitle": "逆向歸納｜圖書出版",
+      "anchor": "1981 年，Rosenthal 研究了在參與者觀察到先前行動的有限期博弈中，如何逆向推理。",
+      "context": "香港書展上一家出版社可以即時轉讓攤位，或請設計工作室擴展展區。收益以虛構分數表示，次序為（出版社、工作室）。即時轉讓得（3，1）；收到要求後，工作室可以維持原有規模，得（1，4），也可擴展，得（6，3）。雙方均知道行動及收益。",
+      "decision": "出版社應該先做甚麼？為甚麼？",
+      "options": [
+        "即時轉讓攤位。",
+        "提出擴展要求，並預留擴展預算。",
+        "提出要求，但預計工作室維持原有規模。"
+      ],
+      "reveal": "書展贊助商現只在展區擴展時額外給工作室 2 分。擴展的收益變為（6，5），其餘分支不變。",
+      "followup": "重新作逆向歸納後，出版社會怎樣選？",
+      "takeaway": "原先工作室寧取 4 分而非 3 分，出版社寧取 3 分轉讓，而非只得 1 分。贊助令工作室改取 5 分，出版社便會要求擴展，得 6 分。",
+      "alt": "團隊在白板上列出一連串抉擇。"
+    },
+    "cn": {
+      "title": "先转让展位，还是请人扩大展区？",
+      "subtitle": "逆向归纳｜图书出版",
+      "anchor": "1981 年，Rosenthal 研究了在参与者观察到先前行动的有限期博弈中如何逆向推理。",
+      "context": "香港书展上一家出版社可以立即转让展位，或请设计工作室扩大展区。收益以虚构分数表示，顺序为（出版社、工作室）。立即转让得（3，1）；收到要求后，工作室可以维持规模，得（1，4），也可以扩大，得（6，3）。双方均知道行动和收益。",
+      "decision": "出版社应该先做什么？为什么？",
+      "options": [
+        "立即转让展位。",
+        "提出扩大要求，并预留扩大展区的预算。",
+        "提出要求，但预计工作室维持原有规模。"
+      ],
+      "reveal": "书展赞助商现在只在展区扩大时额外给工作室 2 分。扩大的收益变为（6，5），其余分支不变。",
+      "followup": "重新做逆向归纳后，出版社会怎样选？",
+      "takeaway": "原先工作室宁取 4 分而非 3 分，出版社宁取 3 分转让，而不是只得 1 分。赞助使工作室改取 5 分，出版社于是会要求扩大展区，得 6 分。",
+      "alt": "团队在白板上列出一连串决策。"
+    }
+  },
+  {
+    "id": "GT-12",
+    "art": {
+      "scene": "Two bicycle-shop operators outside neighbouring shops in Taipei, one holding a lease offer"
+    },
+    "sources": [
+      {
+        "title": "Selten (1978), The Chain Store Paradox",
+        "url": "https://link.springer.com/article/10.1007/BF00131770",
+        "en": "Finitely many entry decisions and the credibility of responses.",
+        "hk": "分析有限次進入決策及回應的可信性。",
+        "cn": "分析有限次进入决策及回应的可信度。"
+      },
+      {
+        "title": "Rosenthal (1981), Games of Perfect Information, Predatory Pricing and the Chain-Store Paradox",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022053181900181",
+        "en": "Explains backward reasoning when moves are observed.",
+        "hk": "探討在行動可觀察時如何逆向推理。",
+        "cn": "探讨行动可观察时如何逆向推理。"
+      },
+      {
+        "title": "Selten (1975), Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games",
+        "url": "https://link.springer.com/article/10.1007/BF01766400",
+        "en": "Foundational analysis of credibility at later decision points.",
+        "hk": "為分析後續決策的可信性奠下基礎。",
+        "cn": "为分析后续决策的可信度奠定基础。"
+      },
+      {
+        "title": "Dixit (1980), The Role of Investment in Entry-Deterrence",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/dixit-entry-barriers80.pdf",
+        "en": "Studies commitment through irreversible capacity investment.",
+        "hk": "研究不可逆產能投資如何形成承諾。",
+        "cn": "研究不可逆产能投资如何形成承诺。"
+      },
+      {
+        "title": "Milgrom and Roberts (1982), Predation, Reputation, and Entry Deterrence",
+        "url": "https://www.kellogg.northwestern.edu/research/math/papers/427.pdf",
+        "en": "Formalizes reputation when later competitors observe earlier actions.",
+        "hk": "把後來的對手如何從早期行動推斷聲譽納入模型。",
+        "cn": "将后来的对手如何从早期行动推断声誉纳入模型。"
+      }
+    ],
+    "en": {
+      "title": "Is the rival’s repair offer credible?",
+      "subtitle": "Entry threats | repair retail",
+      "anchor": "Selten’s 1978 chain-store model distinguished a threat announced before entry from a profitable response after entry.",
+      "context": "A Taipei bicycle repair chain threatens a costly weekend service expansion if a new shop enters. Payoffs (entrant, chain), in fictional points: staying out yields (0,8). After entry, expansion gives (−2,1), while keeping normal hours gives (3,5). The chain chooses only after seeing entry; no commitment binds it.",
+      "decision": "Sign the new lease or walk away?",
+      "options": [
+        "Sign and forecast normal hours.",
+        "Walk away because expansion was threatened.",
+        "Sign but forecast expansion."
+      ],
+      "reveal": "The chain now has an enforceable third-party contract paying it 5 extra points if it expands after entry. The entrant’s payoffs do not change.",
+      "followup": "Re-evaluate the entrant’s decision. What made the threat credible?",
+      "takeaway": "Originally the chain prefers 5 over 1, so entry earns 3. With the contract, expansion earns the chain 6 rather than 5; the entrant prefers 0 over −2.",
+      "alt": "A prospective shopkeeper studies an established storefront."
+    },
+    "hk": {
+      "title": "對手會真的延長維修服務嗎？",
+      "subtitle": "市場進入威脅｜單車維修",
+      "anchor": "Selten 在 1978 年的連鎖店模型區分了進入前作出的威脅，以及進入後真正有利的回應。",
+      "context": "台北一家單車維修連鎖店聲稱，若新店進場，就會不惜成本延長週末服務。虛構收益次序為（新店、連鎖店）：不進場得（0，8）；進場後，連鎖店延長服務得（−2，1），維持原有時間得（3，5）。連鎖店看到新店進場後才選擇，並未受到承諾約束。",
+      "decision": "你會簽租約，還是放棄進場？",
+      "options": [
+        "簽租約，預計對手維持原有時間。",
+        "因對手聲言延長服務而放棄。",
+        "簽租約，但預計對手會延長服務。"
+      ],
+      "reveal": "連鎖店現與第三方簽訂可執行合約：若在新店進場後延長服務，它可多得 5 分。新店收益不變。",
+      "followup": "重新評估是否進場。甚麼令威脅變得可信？",
+      "takeaway": "原先連鎖店寧取 5 分而非 1 分，進場可得 3 分。有合約後，延長服務給連鎖店 6 分，高於 5 分；新店寧願不進場，得 0 分，而非虧 2 分。",
+      "alt": "一位打算開店的人打量現有店舖的門面。"
+    },
+    "cn": {
+      "title": "对手真会延长维修服务吗？",
+      "subtitle": "市场进入威胁｜自行车维修",
+      "anchor": "Selten 在 1978 年的连锁店模型中区分了进入前作出的威胁，以及进入后真正有利的回应。",
+      "context": "台北一家自行车维修连锁店声称，若新店进入，就会不惜成本延长周末服务。虚构收益顺序为（新店、连锁店）：不进入得（0，8）；进入后，连锁店延长服务得（−2，1），维持原有时间得（3，5）。连锁店看到新店进入后才选择，不受承诺约束。",
+      "decision": "你会签租约，还是放弃进入？",
+      "options": [
+        "签租约，预计对手维持原有时间。",
+        "因对手声称会延长服务而放弃。",
+        "签租约，但预计对手会延长服务。"
+      ],
+      "reveal": "连锁店现与第三方签订可执行合同：若在新店进入后延长服务，它可多得 5 分。新店收益不变。",
+      "followup": "重新评估是否进入。什么让威胁变得可信？",
+      "takeaway": "原先连锁店宁取 5 分而非 1 分，进入可得 3 分。有合同后，延长服务给连锁店 6 分，高于 5 分；新店宁愿不进入，得 0 分，而非亏 2 分。",
+      "alt": "一位打算开店的人打量现有店铺的门面。"
+    }
+  },
+  {
+    "id": "GT-13",
+    "art": {
+      "scene": "Singapore cold-chain depot manager looking at a sealed price document and a tray of fruit"
+    },
+    "sources": [
+      {
+        "title": "Dixit (1980), The Role of Investment in Entry-Deterrence",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/dixit-entry-barriers80.pdf",
+        "en": "Studies commitment through irreversible capacity investment.",
+        "hk": "研究不可逆產能投資如何形成承諾。",
+        "cn": "研究不可逆产能投资如何形成承诺。"
+      },
+      {
+        "title": "Selten (1975), Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games",
+        "url": "https://link.springer.com/article/10.1007/BF01766400",
+        "en": "Foundational analysis of credibility at later decision points.",
+        "hk": "為分析後續決策的可信性奠下基礎。",
+        "cn": "为分析后续决策的可信度奠定基础。"
+      },
+      {
+        "title": "Rubinstein (1982), Perfect Equilibrium in a Bargaining Model",
+        "url": "https://www.jstor.org/stable/1912531",
+        "en": "Derives bargaining outcomes from the timing and continuation payoffs.",
+        "hk": "從出價時序及延續收益推導議價結果。",
+        "cn": "从出价时序及延续收益推导谈判结果。"
+      },
+      {
+        "title": "Maskin and Tirole (1999), Unforeseen Contingencies and Incomplete Contracts",
+        "url": "https://academic.oup.com/restud/article-abstract/66/1/83/1666396",
+        "en": "Examines when contractual design can overcome difficulties arising from unanticipated contingencies.",
+        "hk": "探討合約設計何時能克服未預見情況帶來的困難。",
+        "cn": "探讨合同设计何时能克服未预见情形带来的困难。"
+      },
+      {
+        "title": "Grossman and Hart (1986), The Costs and Benefits of Ownership",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/261404",
+        "en": "Links control over assets to incentives for noncontractible investments.",
+        "hk": "把資產控制權與不可寫入合約的投資誘因連起來。",
+        "cn": "将资产控制权与不可契约化投资的激励联系起来。"
+      }
+    ],
+    "en": {
+      "title": "Can a producer trust tomorrow’s fee?",
+      "subtitle": "Credible commitment | cold-chain storage",
+      "anchor": "Dixit’s 1980 entry model used irreversible investment to show why actions can commit a firm where words cannot.",
+      "context": "A Singapore depot announces a low fee. A grower may send fruit or walk away. After delivery the depot may keep the low fee, worth (6,4), or raise it, worth (−1,9). Walking away gives (0,0). The pair is (grower, depot) in fictional points. Before the grower decides, the depot can post a visible bond costing 1 point to arrange. Raising the fee forfeits 6 further depot points.",
+      "decision": "Should the depot post the bond?",
+      "options": [
+        "Post the bond to secure delivery.",
+        "Promise the low fee without bonding.",
+        "Refrain from making an offer."
+      ],
+      "reveal": "A facilitator offers a smaller bond that costs the same 1 point, but forfeits just 4 points if the depot raises the fee.",
+      "followup": "Which bond changes behavior after delivery?",
+      "takeaway": "With the 6-point bond, keeping the fee yields the depot 3 versus 2 for raising, so the grower delivers and the depot gets 3 instead of 0. With the 4-point bond, raising yields 4 versus 3; delivery is not credible.",
+      "alt": "Two sides discuss a commitment beside a sealed document."
+    },
+    "hk": {
+      "title": "明天的收費，農戶信得過嗎？",
+      "subtitle": "可信承諾｜冷鏈倉儲",
+      "anchor": "Dixit 在 1980 年的進入模型中以不可逆投資說明：單靠口頭保證做不到的事，有時可以靠行動作出承諾。",
+      "context": "新加坡一家冷庫報出低價，農戶可送貨或放棄。送貨後冷庫可維持低價，得（6，4），也可加價，得（−1，9）。放棄得（0，0）。虛構收益次序為（農戶、冷庫）。農戶決定前，冷庫可以花 1 分設立公開保證金；如加價，另沒收冷庫 6 分。",
+      "decision": "冷庫應否繳付保證金？",
+      "options": [
+        "繳付保證金，讓農戶放心送貨。",
+        "只承諾低價，不繳付保證金。",
+        "不向農戶報價。"
+      ],
+      "reveal": "中介提出一個沒收額較低的方案：設立同樣花 1 分，但加價只會沒收 4 分。",
+      "followup": "哪種保證金會改變冷庫收貨後的行為？",
+      "takeaway": "沒收 6 分時，冷庫維持低價得 3 分，加價得 2 分；農戶送貨，冷庫得 3 分而非 0 分。只沒收 4 分時，加價得 4 分，高於 3 分，農戶不會送貨。",
+      "alt": "雙方在一份有封印的文件旁商討承諾。"
+    },
+    "cn": {
+      "title": "明天的收费，种植户敢信吗？",
+      "subtitle": "可信承诺｜冷链仓储",
+      "anchor": "Dixit 在 1980 年的进入模型中以不可逆投资说明：仅靠口头保证做不到的事，有时可以通过行动作出承诺。",
+      "context": "新加坡一家冷库报出低价，种植户可以送货或放弃。送货后冷库可维持低价，得（6，4），也可涨价，得（−1，9）。放弃得（0，0）。虚构收益顺序为（种植户、冷库）。种植户决定前，冷库可以花 1 分设立公开保证金；如涨价，另没收冷库 6 分。",
+      "decision": "冷库应不应该缴纳保证金？",
+      "options": [
+        "缴纳保证金，让种植户放心送货。",
+        "只承诺低价，不缴纳保证金。",
+        "不向种植户报价。"
+      ],
+      "reveal": "中介提出一种没收额更低的方案：设立同样花 1 分，但涨价只会没收 4 分。",
+      "followup": "哪种保证金会改变冷库收货后的行为？",
+      "takeaway": "没收 6 分时，冷库维持低价得 3 分，涨价得 2 分；种植户送货，冷库得到 3 分而非 0 分。只没收 4 分时，涨价得 4 分，高于 3 分，种植户不送货。",
+      "alt": "双方在一份盖有印章的文件旁商讨承诺。"
+    }
+  },
+  {
+    "id": "GT-14",
+    "art": {
+      "scene": "Shenzhen factory technician with a custom mould and a reusable adapter"
+    },
+    "sources": [
+      {
+        "title": "Klein, Crawford and Alchian (1978), Vertical Integration, Appropriable Rents, and the Competitive Contracting Process",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/466922",
+        "en": "Examines the exposure of relationship-specific investments to renegotiation.",
+        "hk": "分析關係專用投資面對重新議價時的風險。",
+        "cn": "分析关系专用投资面临重新谈判时的风险。"
+      },
+      {
+        "title": "Grossman and Hart (1986), The Costs and Benefits of Ownership",
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/261404",
+        "en": "Links control over assets to incentives for noncontractible investments.",
+        "hk": "把資產控制權與不可寫入合約的投資誘因連起來。",
+        "cn": "将资产控制权与不可契约化投资的激励联系起来。"
+      },
+      {
+        "title": "Hart (1995), A Discussion of the Foundations of the Incomplete Contracting Model",
+        "url": "https://academic.oup.com/book/3631/chapter-abstract/144950190",
+        "en": "Distinguishes bargaining over sunk investments from the design of ownership.",
+        "hk": "區分對沉沒投資的重新議價與所有權設計。",
+        "cn": "区分对沉没投资的重新谈判和所有权设计。"
+      },
+      {
+        "title": "Maskin and Tirole (1999), Unforeseen Contingencies and Incomplete Contracts",
+        "url": "https://academic.oup.com/restud/article-abstract/66/1/83/1666396",
+        "en": "Examines when contractual design can overcome difficulties arising from unanticipated contingencies.",
+        "hk": "探討合約設計何時能克服未預見情況帶來的困難。",
+        "cn": "探讨合同设计何时能克服未预见情形带来的困难。"
+      },
+      {
+        "title": "Rubinstein (1982), Perfect Equilibrium in a Bargaining Model",
+        "url": "https://www.jstor.org/stable/1912531",
+        "en": "Derives bargaining outcomes from the timing and continuation payoffs.",
+        "hk": "從出價時序及延續收益推導議價結果。",
+        "cn": "从出价时序及延续收益推导谈判结果。"
+      }
+    ],
+    "en": {
+      "title": "Build the mould before agreeing on a price?",
+      "subtitle": "Hold-up | dedicated tooling",
+      "anchor": "In 1978 Klein, Crawford and Alchian examined how relationship-specific investment creates quasi-rents vulnerable to renegotiation.",
+      "context": "A Shenzhen parts maker can spend 4 points on a mould for one buyer or not invest for 0. After investment the buyer names a price, 3 or 6; trade gives the buyer gross value 9. The mould has resale value 0. The maker accepts any offer above resale value and has no further costs. All values are fictional.",
+      "decision": "Should the maker order the mould before signing?",
+      "options": [
+        "Order; trade could create 5 net points.",
+        "Do not order under the current terms.",
+        "Order and rely on the buyer voluntarily choosing 6."
+      ],
+      "reveal": "A reusable adapter raises the mould’s resale value to 4.5; total investment cost stays 4. If refused, the buyer earns 0 and the maker receives resale value less investment cost.",
+      "followup": "Does investment become privately worthwhile? What offer follows?",
+      "takeaway": "Originally the buyer offers 3 for a payoff of 6, leaving the maker −1 net. With resale worth 4.5, the maker rejects 3. The buyer offers 6 to earn 3 rather than 0; the maker invests and earns 2.",
+      "alt": "A technician and a buyer meet beside a custom machine."
+    },
+    "hk": {
+      "title": "未談妥價格，就先開模？",
+      "subtitle": "套牢問題｜專用模具",
+      "anchor": "1978 年，Klein、Crawford 和 Alchian 分析了關係專用投資所產生的準租，為何可能在重新議價時被對方攫取。",
+      "context": "深圳一家零件廠可以花 4 分為一個買家開模，也可以不投資，得 0 分。投資後買家開價 3 或 6 分；買家拿到貨的價值是 9 分。模具轉售值 0 分；零件廠接受高於轉售值的出價，沒有其他成本。數字均屬虛構。",
+      "decision": "零件廠應否在簽約前開模？",
+      "options": [
+        "應該，交易可帶來 5 分淨收益。",
+        "現有條款下不應開模。",
+        "先開模，相信買家會自願出 6 分。"
+      ],
+      "reveal": "加裝可重用的轉接件，模具轉售值升至 4.5 分，總投資成本仍是 4 分。如果出價被拒，買家得 0 分，零件廠得轉售值減投資成本。",
+      "followup": "投資現在對零件廠有利嗎？買家會出甚麼價？",
+      "takeaway": "原先買家出 3 分，自得 6 分，零件廠扣除成本後虧 1 分。轉售值升至 4.5 分後，工廠會拒絕 3 分；買家出 6 分可得 3 分，好過 0 分。工廠於是投資，淨賺 2 分。",
+      "alt": "技術員與買家在訂製機器旁商談。"
+    },
+    "cn": {
+      "title": "价格没谈妥，就先开模？",
+      "subtitle": "套牢问题｜专用模具",
+      "anchor": "1978 年，Klein、Crawford 和 Alchian 分析了关系专用投资产生的准租，为何可能在重新谈判时被对方攫取。",
+      "context": "深圳一家零件厂可以花 4 分为一个买家开模，也可以不投资，得 0 分。投资后买家出价 3 或 6 分；货品对买家的价值是 9 分。模具转售值 0 分；零件厂接受高于转售值的报价，没有其他成本。数字均为虚构。",
+      "decision": "零件厂应不应该在签约前开模？",
+      "options": [
+        "应该，交易可带来 5 分净收益。",
+        "现有条款下不应开模。",
+        "先开模，相信买家会自愿出 6 分。"
+      ],
+      "reveal": "加装可重复使用的适配件，模具转售值升至 4.5 分，总投资成本仍是 4 分。如果出价被拒，买家得 0 分，零件厂得到转售值减投资成本。",
+      "followup": "投资现在对零件厂有利吗？买家会出什么价？",
+      "takeaway": "原先买家出 3 分，自己得 6 分，零件厂扣除成本净亏 1 分。转售值升至 4.5 分后，工厂会拒绝 3 分；买家出 6 分可得 3 分，好过 0 分。工厂于是投资，净赚 2 分。",
+      "alt": "技术员与买家在定制机器旁商谈。"
+    }
+  },
+  {
+    "id": "GT-15",
+    "art": {
+      "scene": "Two Osaka parcel operators studying dispatch allocation with a manager’s bonus plan"
+    },
+    "sources": [
+      {
+        "title": "Fershtman and Judd (1987), Equilibrium Incentives in Oligopoly",
+        "url": "https://kenjudd.org/wp-content/uploads/2021/11/1987-Equilibrium-Incentives-in-Oligopoly.pdf",
+        "en": "Owners choose incentives before managers compete.",
+        "hk": "東主先訂激勵方案，經理其後競爭。",
+        "cn": "所有者先定激励方案，经理随后竞争。"
+      },
+      {
+        "title": "Dixit (1980), The Role of Investment in Entry-Deterrence",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/dixit-entry-barriers80.pdf",
+        "en": "Studies commitment through irreversible capacity investment.",
+        "hk": "研究不可逆產能投資如何形成承諾。",
+        "cn": "研究不可逆产能投资如何形成承诺。"
+      },
+      {
+        "title": "Fudenberg and Tirole (1985), Preemption and Rent Equalization in the Adoption of New Technology",
+        "url": "https://academic.oup.com/restud/article-abstract/52/3/383/1521386",
+        "en": "Models how the threat of being preempted alters technology adoption.",
+        "hk": "以模型說明被搶先的風險如何改變採用新技術的時機。",
+        "cn": "用模型说明被抢先的风险如何改变采用新技术的时机。"
+      },
+      {
+        "title": "Fershtman (1985), Managerial Incentives as a Strategic Variable in Duopolistic Environment",
+        "url": "https://www.sciencedirect.com/science/article/pii/0167718785900074",
+        "en": "Models bonuses that reward sales as well as profits.",
+        "hk": "以模型分析兼顧銷量和利潤的獎金。",
+        "cn": "用模型分析兼顾销量和利润的奖金。"
+      },
+      {
+        "title": "Huck, Müller and Normann (2004), Strategic Delegation in Experimental Markets",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167718704000025",
+        "en": "Tests strategic delegation in a two-firm laboratory market.",
+        "hk": "在雙寡頭實驗市場檢驗策略性委託。",
+        "cn": "在双寡头实验市场检验策略性委托。"
+      }
+    ],
+    "en": {
+      "title": "Pay for profit or for dispatches?",
+      "subtitle": "Strategic delegation | parcel routes",
+      "anchor": "In 1987, Fershtman and Judd modeled owners selecting observable managerial incentives before product-market competition.",
+      "context": "An Osaka parcel operator gives its dispatcher a public profit-only or volume-target contract. The dispatcher then chooses light or heavy service, simultaneously with rival B choosing limited or full service. Fictional firm payoffs (operator,B) by outcome: light–limited (8,6); light–full (2,8); heavy–limited (6,2); heavy–full (0,0). The dispatcher maximizes the operator’s payoff under profit-only and always chooses heavy under the volume target, which costs the operator 1 point.",
+      "decision": "Which mandate should owner A choose?",
+      "options": [
+        "Choose profit-only.",
+        "Choose the volume target.",
+        "The two contracts yield the same net profit."
+      ],
+      "reveal": "The enforceable volume target now costs 5 points. It remains publicly observed before both firms choose their service levels.",
+      "followup": "At what contract cost is the owner indifferent?",
+      "takeaway": "With profit-only, light strictly dominates for the dispatcher and B chooses full; the owner gets 2. The volume target commits the dispatcher to heavy, so B chooses limited. The owner gets 6 less the contract cost: 5 initially, 1 after the change. Break-even cost: 4.",
+      "alt": "A manager hands a folder to a colleague across the table."
+    },
+    "hk": {
+      "title": "獎勵利潤，還是獎勵運量？",
+      "subtitle": "策略性委託｜快遞路線",
+      "anchor": "1987 年，Fershtman 和 Judd 以模型分析東主如何在產品市場競爭前，先訂下對手看得到的經理激勵方案。",
+      "context": "大阪一間快遞商與調度主管公開訂立利潤優先或運量目標合約。主管隨後選輕量或重點服務；對手 B 同時選有限或全面服務。虛構收益（快遞商，B）：輕量配有限（8，6）、輕量配全面（2，8）、重點配有限（6，2）、重點配全面（0，0）。利潤方案下，主管最大化快遞商收益；運量目標令主管必選重點服務，但東主須付 1 分。",
+      "decision": "A 的東主應選哪個方案？",
+      "options": [
+        "採用利潤優先。",
+        "採用運量目標。",
+        "兩個方案的淨收益相同。"
+      ],
+      "reveal": "可執行的運量目標合約成本升至 5 分。兩家作服務決策前仍可看到合約。",
+      "followup": "合約成本是多少時，東主會覺得兩個方案一樣好？",
+      "takeaway": "利潤優先下，主管選輕量是嚴格優勢策略，B 選全面，東主得 2 分。運量目標令主管必選重點服務，B 改選有限，東主得 6 分減合約成本：原先淨得 5 分，成本上升後只得 1 分。打和成本為 4 分。",
+      "alt": "經理隔着會議桌把文件夾交給同事。"
+    },
+    "cn": {
+      "title": "奖励利润，还是奖励运量？",
+      "subtitle": "策略性委托｜快递路线",
+      "anchor": "1987 年，Fershtman 和 Judd 用模型分析所有者如何在产品市场竞争前，先设定对手观察得到的经理激励方案。",
+      "context": "大阪一家快递企业与调度主管公开订立利润优先或运量目标合同。主管随后选低运力或高运力；竞争对手 B 同时选有限或全面服务。虚构收益（快递企业，B）：低运力配有限（8，6）、低运力配全面（2，8）、高运力配有限（6，2）、高运力配全面（0，0）。利润方案下，主管最大化企业收益；运量目标使主管必选高运力，但所有者要付 1 分。",
+      "decision": "A 的所有者应选哪个方案？",
+      "options": [
+        "采用利润优先。",
+        "采用运量目标。",
+        "两个方案的净收益相同。"
+      ],
+      "reveal": "可执行的运量目标合同成本升至 5 分。两家做服务决策前仍能看到合同。",
+      "followup": "合同成本是多少时，所有者会认为两个方案一样好？",
+      "takeaway": "利润优先下，主管选低运力是严格占优策略，B 选全面，所有者得 2 分。运量目标使主管必选高运力，B 改选有限，所有者得 6 分减合同成本：原先净得 5 分，成本上升后只得 1 分。盈亏平衡成本为 4 分。",
+      "alt": "经理隔着会议桌把文件夹交给同事。"
+    }
+  },
+  {
+    "id": "GT-16",
+    "art": {
+      "scene": "Two Hong Kong campus clubs selling food at a three-day fair, sharing a chilled display case"
+    },
+    "sources": [
+      {
+        "title": "Andreoni and Miller (1993), Rational Cooperation in the Finitely Repeated Prisoner’s Dilemma: Experimental Evidence",
+        "url": "https://academic.oup.com/ej/article-abstract/103/418/570/5157331",
+        "en": "Tests cooperation experimentally in finite interactions.",
+        "hk": "在實驗中檢驗有限期互動的合作行為。",
+        "cn": "通过实验检验有限期互动中的合作行为。"
+      },
+      {
+        "title": "Kreps, Milgrom, Roberts and Wilson (1982), Rational Cooperation in the Finitely Repeated Prisoners’ Dilemma",
+        "url": "https://www.sciencedirect.com/science/article/pii/0022053182900291",
+        "en": "Shows how incomplete information can sustain early cooperation despite a known end date.",
+        "hk": "說明即使終點已知，資訊不完全仍可能支持早期合作。",
+        "cn": "说明即使终点已知，不完全信息仍可能支持早期合作。"
+      },
+      {
+        "title": "Dal Bó (2005), Cooperation under the Shadow of the Future",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/000282805775014434",
+        "en": "Uses random continuation and a fixed-horizon control in the laboratory.",
+        "hk": "在實驗中比較隨機延續與固定期數。",
+        "cn": "在实验中比较随机延续与固定期数。"
+      },
+      {
+        "title": "Kreps and Wilson (1982), Reputation and Imperfect Information",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022053182900308",
+        "en": "Shows why uncertainty about types can change behavior in a finite game.",
+        "hk": "說明類型的不確定性如何改變有限期博弈的行為。",
+        "cn": "说明类型不确定性如何改变有限期博弈中的行为。"
+      },
+      {
+        "title": "Selten (1975), Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games",
+        "url": "https://link.springer.com/article/10.1007/BF01766400",
+        "en": "Foundational analysis of credibility at later decision points.",
+        "hk": "為分析後續決策的可信性奠下基礎。",
+        "cn": "为分析后续决策的可信度奠定基础。"
+      }
+    ],
+    "en": {
+      "title": "Will either club clean on Sunday?",
+      "subtitle": "Finite repetition | campus co-operation",
+      "anchor": "Andreoni and Miller’s 1993 laboratory study examined how cooperation evolves in finitely repeated prisoners’ dilemmas.",
+      "context": "Two Hong Kong campus clubs run stalls at a three-day fair. Each evening they simultaneously choose to clean or skip, and both observe the result. Fictional daily points: both clean, 3 each; one cleans, cleaner 0 and skipper 5; both skip, 1 each. Both maximize total points. Sunday is the known final day; neither has any other stake.",
+      "decision": "Which pattern does backward induction predict?",
+      "options": [
+        "Both clean each day.",
+        "Both skip each day.",
+        "Both clean until the final day."
+      ],
+      "reveal": "Only on Sunday, the organizer now awards 3 additional points to every club that cleans, even if its partner skips. Earlier payoffs are unchanged.",
+      "followup": "Which days change? Could a conditional bonus make a bigger difference?",
+      "takeaway": "Originally skipping dominates on Sunday and then on each prior day. The unconditional bonus makes cleaning dominate on Sunday (6 beats 5; 3 beats 1). Its payoff does not depend on earlier actions, so both still skip on Friday and Saturday.",
+      "alt": "Two partners look through a calendar together."
+    },
+    "hk": {
+      "title": "星期日還有人肯清理嗎？",
+      "subtitle": "有限次重複博弈｜校園合作",
+      "anchor": "Andreoni 和 Miller 在 1993 年的實驗研究中，探討有限次重複囚徒困境的合作行為如何演變。",
+      "context": "香港兩個學生會在三天市集擺檔。每天收市後，雙方同時選擇清理或不清理，結果彼此可見。每日虛構收益：兩會都清理，各得 3 分；只有一會清理，清理者得 0 分、另一方得 5 分；都不清理，各得 1 分。雙方只求總分最高，均知道星期日是最後一天。",
+      "decision": "逆向歸納預測哪種做法？",
+      "options": [
+        "三天都清理。",
+        "三天都不清理。",
+        "前兩天清理，最後一天不清理。"
+      ],
+      "reveal": "主辦方現只在星期日額外給每個清理的學生會 3 分，不論對手有沒有清理。較早兩天收益不變。",
+      "followup": "哪些日子的選擇會變？附帶條件的獎分會否更有效？",
+      "takeaway": "原先星期日不清理是優勢策略，倒推至前兩天也是如此。無條件獎分令星期日改為清理佔優（6 大於 5，3 大於 1）。星期日收益不受前兩天行動影響，所以星期五和星期六仍不清理。",
+      "alt": "兩位合作夥伴一同查看日曆。"
+    },
+    "cn": {
+      "title": "星期日还会有人清理吗？",
+      "subtitle": "有限次重复博弈｜校园合作",
+      "anchor": "Andreoni 和 Miller 在 1993 年的实验研究考察了有限次重复囚徒困境中合作行为如何演变。",
+      "context": "香港两个学生社团在为期三天的市集摆摊。每天收摊后，双方同时选择清理或不清理，结果彼此可见。每日虚构收益：都清理，各得 3 分；只有一方清理，清理者得 0 分，另一方得 5 分；都不清理，各得 1 分。双方只求总分最高，均知道星期日是最后一天。",
+      "decision": "逆向归纳预测哪种做法？",
+      "options": [
+        "三天都清理。",
+        "三天都不清理。",
+        "前两天清理，最后一天不清理。"
+      ],
+      "reveal": "主办方现在只在星期日额外给每个负责清理的社团 3 分，不管另一方清不清理。前两天收益不变。",
+      "followup": "哪些日子的选择会改变？附带条件的奖励会不会更有效？",
+      "takeaway": "原先星期日不清理是占优策略，倒推到前两天也一样。无条件奖励使星期日改为清理占优（6 大于 5，3 大于 1）。星期日收益不受前两天行动影响，所以星期五和星期六仍不清理。",
+      "alt": "两位合作伙伴一同查看日历。"
+    }
+  },
+  {
+    "id": "GT-17",
+    "art": {
+      "scene": "Two warehouse managers in Busan scanning reusable delivery crates at a shared dock"
+    },
+    "sources": [
+      {
+        "title": "Dal Bó (2005), Cooperation under the Shadow of the Future",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/000282805775014434",
+        "en": "Uses random continuation and a fixed-horizon control in the laboratory.",
+        "hk": "在實驗中比較隨機延續與固定期數。",
+        "cn": "在实验中比较随机延续与固定期数。"
+      },
+      {
+        "title": "Dal Bó and Fréchette (2007 working paper), The Evolution of Cooperation in Infinitely Repeated Games",
+        "url": "https://economics.brown.edu/sites/default/files/papers/2007-7_paper.pdf",
+        "en": "Measures learning across repeated-game experiments and distinguishes feasibility from observed cooperation.",
+        "hk": "量度重複博弈實驗的學習效果，區分合作可行與合作實際出現。",
+        "cn": "衡量重复博弈实验中的学习效应，区分合作可行与实际发生。"
+      },
+      {
+        "title": "Kreps, Milgrom, Roberts and Wilson (1982), Rational Cooperation in the Finitely Repeated Prisoners’ Dilemma",
+        "url": "https://www.sciencedirect.com/science/article/pii/0022053182900291",
+        "en": "Shows how incomplete information can sustain early cooperation despite a known end date.",
+        "hk": "說明即使終點已知，資訊不完全仍可能支持早期合作。",
+        "cn": "说明即使终点已知，不完全信息仍可能支持早期合作。"
+      },
+      {
+        "title": "Andreoni and Miller (1993), Rational Cooperation in the Finitely Repeated Prisoner’s Dilemma: Experimental Evidence",
+        "url": "https://academic.oup.com/ej/article-abstract/103/418/570/5157331",
+        "en": "Tests cooperation experimentally in finite interactions.",
+        "hk": "在實驗中檢驗有限期互動的合作行為。",
+        "cn": "通过实验检验有限期互动中的合作行为。"
+      },
+      {
+        "title": "Fudenberg, Levine and Maskin (1994), The Folk Theorem with Imperfect Public Information",
+        "url": "https://economics.mit.edu/sites/default/files/inline-files/folk.pdf",
+        "en": "Studies repeated play when actions are inferred from public signals.",
+        "hk": "研究參與者只可透過公共訊號推斷行動時的重複博弈。",
+        "cn": "研究参与者只能依据公共信号推断行动时的重复博弈。"
+      }
+    ],
+    "en": {
+      "title": "When does tomorrow pay for returning a crate?",
+      "subtitle": "Indefinite repetition | reusable logistics",
+      "anchor": "In 2005 Dal Bó used random continuation in lab experiments to study how the prospect of future rounds affects cooperation.",
+      "context": "Two Busan wholesalers can return or keep each other’s crates weekly. Fictional weekly points: both return, 4 each; one keeps, keeper 6 and returner 0; both keep, 2 each. Both see the actions and value future weeks as much as the present if the relationship survives. It survives each week independently with probability 0.7. Consider both returning until either keeps; thereafter both always keep.",
+      "decision": "Can that rule support mutual returns?",
+      "options": [
+        "Yes, the future loss outweighs the gain.",
+        "No, keeping earns 6 instead of 4.",
+        "Only if the relationship has a fixed final date."
+      ],
+      "reveal": "A customer consolidation reduces the weekly continuation probability to 0.4. No weekly payoff changes.",
+      "followup": "At what continuation probability does the rule break even?",
+      "takeaway": "Returning gives 4/(1−p); keeping once gives 6+2p/(1−p). Returning is optimal at p ≥ 0.5, so the rule works at 0.7 but not 0.4. Keeping after a breach is credible because keeping is a one-week best reply to keeping.",
+      "alt": "Two partners review a list of upcoming deliveries."
+    },
+    "hk": {
+      "title": "為了下星期，今星期值得還貨箱嗎？",
+      "subtitle": "不定期重複博弈｜循環物流",
+      "anchor": "Dal Bó 在 2005 年的實驗以隨機延續模擬未來互動，研究合作如何受影響。",
+      "context": "釜山兩家批發商每週可歸還或扣起對方的貨箱。虛構週收益：都還，各 4 分；只有一方扣起，扣起者得 6 分、還箱者得 0 分；都扣起，各 2 分。雙方都看到行動；只要關係持續，未來一週的分數與本週等值。每週獨立以 0.7 的機率續期。考慮雙方先還箱，一旦有人扣箱，雙方此後一律扣箱。",
+      "decision": "這規則能維持互相還箱嗎？",
+      "options": [
+        "能，未來損失比即時收益大。",
+        "不能，扣箱可得 6 分而非 4 分。",
+        "只有訂明最終日才可行。"
+      ],
+      "reveal": "客戶整合後，每週續期機率降至 0.4。每週收益不變。",
+      "followup": "續期機率最低要多少，規則才可維持？",
+      "takeaway": "還箱得 4/(1−p)；先扣一次得 6+2p/(1−p)。p 至少 0.5，還箱才不吃虧；所以 0.7 可行，0.4 不可行。有人扣箱後繼續扣箱也可信，因扣箱是對扣箱的單期最佳回應。",
+      "alt": "兩位合作夥伴檢視接下來的送貨安排。"
+    },
+    "cn": {
+      "title": "为了下周，本周值得还货箱吗？",
+      "subtitle": "不定期重复博弈｜循环物流",
+      "anchor": "Dal Bó 在 2005 年的实验中用随机延续模拟未来互动，研究合作如何受影响。",
+      "context": "釜山两家批发商每周可归还或扣留对方的货箱。虚构周收益：都归还，各 4 分；只有一方扣留，扣留者得 6 分、归还者得 0 分；都扣留，各 2 分。双方都能看到行动；只要关系持续，未来一周的分数与本周等值。每周独立以 0.7 的概率续期。考虑双方先归还货箱，一旦有人扣留，此后双方都扣留。",
+      "decision": "这条规则能维持相互归还吗？",
+      "options": [
+        "能，未来损失比即时收益大。",
+        "不能，扣留能得 6 分而非 4 分。",
+        "只有规定最后一天才可行。"
+      ],
+      "reveal": "客户整合后，每周续期概率降至 0.4。每周收益不变。",
+      "followup": "续期概率至少要多高，规则才可维持？",
+      "takeaway": "归还得 4/(1−p)；先扣留一次得 6+2p/(1−p)。p 至少要达到 0.5，归还才不吃亏；所以 0.7 可行，0.4 不可行。有人扣留后继续扣留也可信，因为扣留是对扣留的单期最佳回应。",
+      "alt": "两位合作伙伴查看接下来的送货安排。"
+    }
+  },
+  {
+    "id": "GT-18",
+    "art": {
+      "scene": "An owner of a Penang packaging workshop studying one supplier’s inspected order record"
+    },
+    "sources": [
+      {
+        "title": "Kreps and Wilson (1982), Reputation and Imperfect Information",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022053182900308",
+        "en": "Shows why uncertainty about types can change behavior in a finite game.",
+        "hk": "說明類型的不確定性如何改變有限期博弈的行為。",
+        "cn": "说明类型不确定性如何改变有限期博弈中的行为。"
+      },
+      {
+        "title": "Milgrom and Roberts (1982), Predation, Reputation, and Entry Deterrence",
+        "url": "https://www.kellogg.northwestern.edu/research/math/papers/427.pdf",
+        "en": "Formalizes reputation when later competitors observe earlier actions.",
+        "hk": "把後來的對手如何從早期行動推斷聲譽納入模型。",
+        "cn": "将后来的对手如何从早期行动推断声誉纳入模型。"
+      },
+      {
+        "title": "Kreps, Milgrom, Roberts and Wilson (1982), Rational Cooperation in the Finitely Repeated Prisoners’ Dilemma",
+        "url": "https://www.sciencedirect.com/science/article/pii/0022053182900291",
+        "en": "Shows how incomplete information can sustain early cooperation despite a known end date.",
+        "hk": "說明即使終點已知，資訊不完全仍可能支持早期合作。",
+        "cn": "说明即使终点已知，不完全信息仍可能支持早期合作。"
+      },
+      {
+        "title": "Fudenberg and Levine (1994), Efficiency and Observability with Long-Run and Short-Run Players",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022053184710064",
+        "en": "Separates long-run incentives from what outsiders can observe.",
+        "hk": "區分長期誘因和外人可以觀察的資料。",
+        "cn": "区分长期激励与外部可以观察到的信息。"
+      },
+      {
+        "title": "Andreoni and Miller (1993), Rational Cooperation in the Finitely Repeated Prisoner’s Dilemma: Experimental Evidence",
+        "url": "https://academic.oup.com/ej/article-abstract/103/418/570/5157331",
+        "en": "Tests cooperation experimentally in finite interactions.",
+        "hk": "在實驗中檢驗有限期互動的合作行為。",
+        "cn": "通过实验检验有限期互动中的合作行为。"
+      }
+    ],
+    "en": {
+      "title": "How much does one fulfilled order tell you?",
+      "subtitle": "Reputation under incomplete information | supplier reliability",
+      "anchor": "In 1982 Kreps and Wilson showed that uncertainty about another player’s type can give early choices reputational value, even with a finite horizon.",
+      "context": "A Penang buyer faces a supplier that is either quality-first, with prior probability 0.2, or flexible. Quality-first suppliers always meet the standard; flexible ones met it on earlier small orders half the time. You see one compliant order before committing to a new large one. Assume on the large order only the quality-first type will comply. Buying yields +6 if compliant, −4 otherwise; not buying yields 0. All figures are fictional.",
+      "decision": "Would you place the order?",
+      "options": [
+        "Buy, treating one compliance as proof.",
+        "Decline after updating the probability.",
+        "Buy without changing the prior."
+      ],
+      "reveal": "You learn that flexible suppliers complied on a comparable small order only one quarter of the time, not half. The quality-first type and other assumptions are unchanged.",
+      "followup": "How should the new likelihood affect the decision?",
+      "takeaway": "At the old likelihood the posterior is 0.2/(0.2+0.8×0.5)=1/3, and expected profit is −2/3. Now the posterior is 1/2, giving +1. The break-even belief is 0.4. This is a stated-likelihood inference, not an equilibrium estimate of type behaviour.",
+      "alt": "A customer considers the reputation of a possible supplier."
+    },
+    "hk": {
+      "title": "一次達標，值多少信任？",
+      "subtitle": "不完全資訊下的聲譽｜供應商",
+      "anchor": "1982 年，Kreps 和 Wilson 說明：當對手類型不確定，即使互動期數有限，早期行動也能影響聲譽。",
+      "context": "檳城一名買家面對兩類供應商：先驗機率 0.2 為品質優先型，否則為彈性型。品質優先型總是達標，彈性型以往小單有一半達標。你看到一張達標小單，須決定是否下大單。假設大單只有品質優先型會達標；下單後達標賺 6 分，不達標虧 4 分；不下單得 0 分。數字均屬虛構。",
+      "decision": "你會下大單嗎？",
+      "options": [
+        "會，一次達標已足以證明可靠。",
+        "更新機率後不下單。",
+        "會，但不改變先驗機率。"
+      ],
+      "reveal": "新資料指出，彈性型在可比小單的達標率原來只有四分之一，而非一半。品質優先型及其餘假設不變。",
+      "followup": "新的條件機率如何改變你的決定？",
+      "takeaway": "舊資料的後驗機率為 0.2/(0.2+0.8×0.5)=1/3，預期收益 −2/3 分。新資料的後驗機率為 1/2，預期收益 +1 分。打和機率是 0.4。這是根據給定似然推斷，不是推算供應商策略的均衡。",
+      "alt": "顧客衡量一位潛在供應商的聲譽。"
+    },
+    "cn": {
+      "title": "一次达标，值得多少信任？",
+      "subtitle": "不完全信息下的声誉｜供应商",
+      "anchor": "1982 年，Kreps 和 Wilson 说明：当对手类型不确定时，即使互动期数有限，早期行动也能影响声誉。",
+      "context": "槟城一名买家面对两类供应商：先验概率 0.2 为品质优先型，否则为灵活型。品质优先型总是达标，灵活型以往小单有一半达标。你看到一笔达标小单，须决定是否下大单。假设大单只有品质优先型会达标；下单后达标赚 6 分，不达标亏 4 分；不下单得 0 分。数字均为虚构。",
+      "decision": "你会下大单吗？",
+      "options": [
+        "会，一次达标已足以证明可靠。",
+        "更新概率后不下单。",
+        "会，但不改变先验概率。"
+      ],
+      "reveal": "新资料表明，灵活型在可比小单的达标率原来只有四分之一，而非一半。品质优先型及其余假设不变。",
+      "followup": "新的条件概率如何改变你的决定？",
+      "takeaway": "旧资料下的后验概率为 0.2/(0.2+0.8×0.5)=1/3，预期收益 −2/3 分。新资料下的后验概率为 1/2，预期收益 +1 分。盈亏平衡概率是 0.4。这是根据给定似然推断，不是在求解供应商策略的均衡。",
+      "alt": "顾客权衡一位潜在供应商的声誉。"
+    }
+  },
+  {
+    "id": "GT-19",
+    "art": {
+      "scene": "Two Ho Chi Minh City wholesalers comparing a blank barcode and a public shipment log"
+    },
+    "sources": [
+      {
+        "title": "Fudenberg, Levine and Maskin (1994), The Folk Theorem with Imperfect Public Information",
+        "url": "https://economics.mit.edu/sites/default/files/inline-files/folk.pdf",
+        "en": "Studies repeated play when actions are inferred from public signals.",
+        "hk": "研究參與者只可透過公共訊號推斷行動時的重複博弈。",
+        "cn": "研究参与者只能依据公共信号推断行动时的重复博弈。"
+      },
+      {
+        "title": "Fudenberg, Rand and Dreber (2012), Slow to Anger and Fast to Forgive",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.102.2.720",
+        "en": "Tests how mistakes in implementing chosen actions change experimental cooperation.",
+        "hk": "以實驗檢驗執行行動時出錯如何影響合作。",
+        "cn": "以实验检验行动执行出错如何影响合作。"
+      },
+      {
+        "title": "Dal Bó (2005), Cooperation under the Shadow of the Future",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/000282805775014434",
+        "en": "Uses random continuation and a fixed-horizon control in the laboratory.",
+        "hk": "在實驗中比較隨機延續與固定期數。",
+        "cn": "在实验中比较随机延续与固定期数。"
+      },
+      {
+        "title": "Dal Bó and Fréchette (2007 working paper), The Evolution of Cooperation in Infinitely Repeated Games",
+        "url": "https://economics.brown.edu/sites/default/files/papers/2007-7_paper.pdf",
+        "en": "Measures learning across repeated-game experiments and distinguishes feasibility from observed cooperation.",
+        "hk": "量度重複博弈實驗的學習效果，區分合作可行與合作實際出現。",
+        "cn": "衡量重复博弈实验中的学习效应，区分合作可行与实际发生。"
+      },
+      {
+        "title": "Fudenberg and Levine (1994), Efficiency and Observability with Long-Run and Short-Run Players",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022053184710064",
+        "en": "Separates long-run incentives from what outsiders can observe.",
+        "hk": "區分長期誘因和外人可以觀察的資料。",
+        "cn": "区分长期激励与外部可以观察到的信息。"
+      }
+    ],
+    "en": {
+      "title": "Should one missing scan end the partnership?",
+      "subtitle": "Imperfect monitoring | delivery records",
+      "anchor": "In 2012 Fudenberg, Rand and Dreber experimentally studied lenient and forgiving strategies when intended actions could be implemented incorrectly.",
+      "context": "Two Ho Chi Minh City vendors share a delivery route. Each publicly observed missing scan could mean a skipped handoff or equipment error. Per 100 cooperative handoffs, 10 are flagged by error. Compare automatic suspension (costs 6 joint points per flag) with a one-point audit per flag. An audit correctly clears a true handoff and catches a deliberate miss. Figures are fictional.",
+      "decision": "Which rule costs less if every handoff is made?",
+      "options": [
+        "Suspend after any flag.",
+        "Audit flagged handoffs.",
+        "Both enforcement rules cost the same."
+      ],
+      "reveal": "The dock buys a better scanner: only one flag per 100 cooperative handoffs. A verified audit system also requires a fixed fee of 8 points per 100 handoffs, plus the same per-flag charge.",
+      "followup": "Which rule costs less just for false flags now? What else is needed before choosing a rule?",
+      "takeaway": "Originally, suspension loses 60 points versus 10 to audit. Now it loses 6 versus 9. That cost comparison holds only under cooperation. A stable repeated arrangement also needs to deter deliberate misses; compare gains from skipping and losses after a verified violation.",
+      "alt": "Two people examine a printed record of an incident."
+    },
+    "hk": {
+      "title": "一次漏掃，就要中止合作嗎？",
+      "subtitle": "不完美監測｜送貨紀錄",
+      "anchor": "2012 年，Fudenberg、Rand 和 Dreber 以實驗研究：當原定行動有機會執行出錯，如何透過克制與寬容維持合作。",
+      "context": "胡志明市兩家供應商共用送貨路線。公開紀錄中的漏掃可能是沒有交收，也可能是機器出錯。每 100 次正常交收，10 次被誤報。比較立即暫停合作（每次警報合計損失 6 分）與逐次覆核（每次 1 分）。覆核可正確排除正常交收，並查出故意不交收。數字均屬虛構。",
+      "decision": "若雙方每次都有交收，哪種規則的成本較低？",
+      "options": [
+        "任何警報均立即暫停。",
+        "有警報時先覆核。",
+        "兩種執行規則的成本相同。"
+      ],
+      "reveal": "碼頭換機後，每 100 次正常交收只會誤報一次。合規覆核系統另需每 100 次交收付固定費 8 分，每宗覆核仍需 1 分。",
+      "followup": "只計誤報，哪種規則現在較便宜？真正選規則前還要知道甚麼？",
+      "takeaway": "原先暫停損失 60 分，覆核花 10 分。現在變成 6 分對 9 分。這個比較只適用於雙方都合作時；要維持長期合作，還要比較故意不交收的收益及確認違規後的代價。",
+      "alt": "兩人細看一份印出來的事故紀錄。"
+    },
+    "cn": {
+      "title": "一次漏扫，就要中止合作吗？",
+      "subtitle": "不完美监测｜送货记录",
+      "anchor": "2012 年，Fudenberg、Rand 和 Dreber 用实验研究：当预定行动可能执行出错时，克制与宽容如何影响合作。",
+      "context": "胡志明市两家供应商共用送货路线。公开记录中的漏扫可能是没有交接，也可能是设备出错。每 100 次正常交接，10 次被误报。比较立即暂停合作（每次警报合计损失 6 分）与逐次复核（每次 1 分）。复核可正确排除正常交接，并查出故意不交接。数字均为虚构。",
+      "decision": "如果双方每次都交接，哪种规则的成本更低？",
+      "options": [
+        "任何警报都立刻暂停。",
+        "出现警报先复核。",
+        "两种执行规则的成本相同。"
+      ],
+      "reveal": "码头换机后，每 100 次正常交接只误报一次。合规复核系统另需每 100 次交接支付固定费 8 分，每次复核仍需 1 分。",
+      "followup": "只计误报，哪种规则现在更便宜？真正选规则前还需要知道什么？",
+      "takeaway": "原先暂停损失 60 分，复核花 10 分。现在变成 6 分对 9 分。这个比较只适用于双方都合作时；要维持长期合作，还要比较故意不交接的收益及确认违规后的代价。",
+      "alt": "两人细看一份打印出来的事故记录。"
+    }
+  },
+  {
+    "id": "GT-20",
+    "art": {
+      "scene": "Two Seoul kiosk founders comparing a working prototype with a blank autumn launch calendar"
+    },
+    "sources": [
+      {
+        "title": "Fudenberg and Tirole (1985), Preemption and Rent Equalization in the Adoption of New Technology",
+        "url": "https://academic.oup.com/restud/article-abstract/52/3/383/1521386",
+        "en": "Models how the threat of being preempted alters technology adoption.",
+        "hk": "以模型說明被搶先的風險如何改變採用新技術的時機。",
+        "cn": "用模型说明被抢先的风险如何改变采用新技术的时机。"
+      },
+      {
+        "title": "Dixit (1980), The Role of Investment in Entry-Deterrence",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/dixit-entry-barriers80.pdf",
+        "en": "Studies commitment through irreversible capacity investment.",
+        "hk": "研究不可逆產能投資如何形成承諾。",
+        "cn": "研究不可逆产能投资如何形成承诺。"
+      },
+      {
+        "title": "Fershtman and Judd (1987), Equilibrium Incentives in Oligopoly",
+        "url": "https://kenjudd.org/wp-content/uploads/2021/11/1987-Equilibrium-Incentives-in-Oligopoly.pdf",
+        "en": "Owners choose incentives before managers compete.",
+        "hk": "東主先訂激勵方案，經理其後競爭。",
+        "cn": "所有者先定激励方案，经理随后竞争。"
+      },
+      {
+        "title": "Selten (1975), Reexamination of the Perfectness Concept for Equilibrium Points in Extensive Games",
+        "url": "https://link.springer.com/article/10.1007/BF01766400",
+        "en": "Foundational analysis of credibility at later decision points.",
+        "hk": "為分析後續決策的可信性奠下基礎。",
+        "cn": "为分析后续决策的可信度奠定基础。"
+      },
+      {
+        "title": "Rosenthal (1981), Games of Perfect Information, Predatory Pricing and the Chain-Store Paradox",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022053181900181",
+        "en": "Explains backward reasoning when moves are observed.",
+        "hk": "探討在行動可觀察時如何逆向推理。",
+        "cn": "探讨行动可观察时如何逆向推理。"
+      }
+    ],
+    "en": {
+      "title": "Launch first or let the rival learn first?",
+      "subtitle": "Move order | digital kiosks",
+      "anchor": "In 1985 Fudenberg and Tirole published a technology-adoption model in which the threat of being preempted changes when firms adopt.",
+      "context": "A Seoul start-up can launch its kiosk app this month or wait. A rival observes that choice and then may enter or stay out. Fictional profits (start-up, rival): launch then enter (3,2); launch then stay out (6,0); wait then rival enters first (5,4); wait then rival stays out (1,0). The start-up’s delayed payoff already includes learning from the rival’s pilot.",
+      "decision": "Should the start-up launch now or wait?",
+      "options": [
+        "Launch to get the first-mover payoff.",
+        "Wait and expect the rival to go first.",
+        "Wait and expect the rival to stay out."
+      ],
+      "reveal": "A supplier grants the first live adopter this month a one-time discount worth 3 points. Add it only to the firm that launches first, not to the other firm.",
+      "followup": "Does the discount reverse the recommendation?",
+      "takeaway": "The rival enters after either choice, so waiting initially gives 5 versus 3. With the discount, launching first yields 6 versus 5 from waiting. Moving first is not inherently valuable; what matters is the payoff after competitors react.",
+      "alt": "Two would-be entrants discuss a shopfront."
+    },
+    "hk": {
+      "title": "先推出，還是等對手先試水？",
+      "subtitle": "先後手優勢｜自助服務機",
+      "anchor": "Fudenberg 和 Tirole 在 1985 年發表技術採用模型，指出被對手搶先的風險會改變企業採用技術的時間。",
+      "context": "首爾一家初創可本月推出自助服務機的應用程式，也可等待。對手看到選擇後才決定是否進場。虛構利潤（初創、對手）：先推出而對手進場（3，2）、先推出而對手不進場（6，0）、等待而對手先進場（5，4）、等待而對手不進場（1，0）。等待的利潤已計入向對手試點學習的好處。",
+      "decision": "初創應立即推出還是等待？",
+      "options": [
+        "立即推出，以取得先行者收益。",
+        "等待，預計對手先進場。",
+        "等待，預計對手不進場。"
+      ],
+      "reveal": "供應商給本月最先正式上線的公司一次性折扣，價值 3 分。只加到首先推出的一方，另一方不受惠。",
+      "followup": "折扣會否改變你的建議？",
+      "takeaway": "無論初創怎選，對手都會進場。原先等候得 5 分，高於先推出的 3 分。有折扣後先推出得 6 分，高於等候的 5 分。先行不一定有利，要看對手回應後留下的收益。",
+      "alt": "兩位考慮入行的人在店門口商量。"
+    },
+    "cn": {
+      "title": "先推出，还是等对手先试水？",
+      "subtitle": "先后手优势｜自助终端",
+      "anchor": "Fudenberg 和 Tirole 在 1985 年发表技术采用模型，说明被对手抢先的风险会改变企业采用技术的时机。",
+      "context": "首尔一家初创公司可本月推出自助终端应用，也可等待。对手看到选择后才决定是否进入。虚构利润（初创公司、对手）：先推出且对手进入（3，2）、先推出且对手不进入（6，0）、等待且对手先进入（5，4）、等待且对手不进入（1，0）。等待一方的收益已计入从对手试点中学习的好处。",
+      "decision": "初创公司应立即推出，还是等待？",
+      "options": [
+        "立即推出，以获得先行者收益。",
+        "等待，预计对手先进入。",
+        "等待，预计对手不进入。"
+      ],
+      "reveal": "供应商给本月最先正式上线的公司一次性折扣，价值 3 分。只加给首先推出的一方，另一方不受益。",
+      "followup": "折扣会不会改变你的建议？",
+      "takeaway": "无论初创公司怎么选，对手都会进入。原先等待得 5 分，高于先推出的 3 分。有折扣后先推出得 6 分，高于等待的 5 分。先行不一定有利，要看对手回应后的收益。",
+      "alt": "两位考虑入行的人在店门口商量。"
+    }
+  }
+]

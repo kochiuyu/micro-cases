@@ -1,0 +1,912 @@
+[
+  {
+    "id": "GT-41",
+    "art": {
+      "scene": "Two theatre producers in a Kowloon rehearsal room compare booking sheets beside folding chairs."
+    },
+    "sources": [
+      {
+        "title": "Nash (1950), The Bargaining Problem",
+        "url": "https://www.jstor.org/stable/1907266",
+        "en": "The benchmark maximizes the product of gains above disagreement.",
+        "hk": "以相對談判破裂所得的增益乘積作基準。",
+        "cn": "以相对谈判破裂所得的增益乘积为基准。"
+      },
+      {
+        "title": "Nash (1953), Two-Person Cooperative Games",
+        "url": "https://jmvidal.cse.sc.edu/library/nash53a.pdf",
+        "en": "Extends the benchmark to examine threat choices.",
+        "hk": "延伸模型，分析威脅策略的選擇。",
+        "cn": "扩展模型，分析威胁策略的选择。"
+      },
+      {
+        "title": "Kalai and Smorodinsky (1975), Other Solutions to Nash’s Bargaining Problem",
+        "url": "https://www.haverford.edu/sites/default/files/KalaiSmorodinsky1975.pdf",
+        "en": "Proposes an alternative benchmark based on attainable gains.",
+        "hk": "提出另一套以可達增益為基礎的基準。",
+        "cn": "提出另一套以可达增益为基础的基准。"
+      },
+      {
+        "title": "Rubinstein (1982), Perfect Equilibrium in a Bargaining Model",
+        "url": "https://www.jstor.org/stable/1912531",
+        "en": "Derives agreement outcomes under alternating offers and costly delay.",
+        "hk": "分析交替出價與延誤成本如何影響協議。",
+        "cn": "分析交替出价与延误成本如何影响协议。"
+      },
+      {
+        "title": "Yildiz, Nash Meets Rubinstein in Final-Offer Arbitration",
+        "url": "https://economics.mit.edu/sites/default/files/publications/nashrubinsteinEL.pdf",
+        "en": "Compare Nash and alternating-offer outcomes in the arbitration setting studied in this paper.",
+        "hk": "比較文中仲裁設定下的納什解與交替出價結果。",
+        "cn": "比较文中仲裁设定下的纳什解与交替出价结果。"
+      }
+    ],
+    "en": {
+      "title": "Split the gains, not the bill",
+      "subtitle": "Nash bargaining and fallback payoffs",
+      "anchor": "In 1950 John Nash formalized two-party bargaining around what each party receives if talks fail.",
+      "context": "Two Kowloon theatre producers can earn HK$100,000 together. Separately, A can earn 20 and B 10, in thousands of Hong Kong dollars. Both are risk-neutral. A mediator gives their gains above these fallback payoffs equal weight by maximizing the product of those gains. Fictional example.",
+      "decision": "What total payout to A and B would you put on the offer sheet?",
+      "options": [
+        "50 to A and 50 to B.",
+        "55 to A and 45 to B.",
+        "60 to A and 40 to B."
+      ],
+      "reveal": "Before signing, A obtains a binding alternative worth 40. B’s fallback and the joint total are unchanged.",
+      "followup": "What split now follows from the same rule? Is an extra 20 in A’s fallback worth an extra 20 in the deal?",
+      "takeaway": "Initially both gain 35 over their fallbacks, giving (55,45). Now both gain 25, giving (65,35). A’s fallback rises 20, but the bargaining surplus shrinks 20, so the deal payout rises only 10. This is a benchmark, not a prediction of offers.",
+      "alt": "Two sides weigh a deal against their alternatives."
+    },
+    "hk": {
+      "title": "平分的是增益，不是總收入",
+      "subtitle": "納什議價與談判破裂所得",
+      "anchor": "1950 年，約翰・納什把雙方談判破裂時各自所得納入議價模型。",
+      "context": "兩名九龍劇場製作人合作可賺 10 萬港元。若各自營辦，甲賺 20、乙賺 10（單位：千港元），兩人均屬風險中性。調解員不偏任何一方，以兩人相對各自底線的增益乘積最大為準。數字屬虛構。",
+      "decision": "你會把甲、乙的總所得定為多少？",
+      "options": [
+        "甲 50、乙 50。",
+        "甲 55、乙 45。",
+        "甲 60、乙 40。"
+      ],
+      "reveal": "簽約前，甲取得一項有約束力的替代方案，可賺 40；乙的底線及合作總所得不變。",
+      "followup": "按原規則應如何分配？甲的底線多了 20，協議所得也會多 20 嗎？",
+      "takeaway": "原方案中雙方各增 35，所得為（55，45）。現在各增 25，所得為（65，35）。甲的底線提高 20，但可分的合作盈餘亦減少 20，所以甲在協議下只多得 10。這是分配基準，並非預測實際開價。",
+      "alt": "談判雙方比較協議和各自的替代方案。"
+    },
+    "cn": {
+      "title": "平分的是增益，不是总收入",
+      "subtitle": "纳什议价与谈判破裂收益",
+      "anchor": "1950 年，约翰·纳什把双方谈判破裂时各自所得纳入议价模型。",
+      "context": "两名九龙剧场制作人合作可赚 10 万港元。若单独运营，甲赚 20、乙赚 10（单位：千港元），两人均为风险中性。调解员对双方一视同仁，以两人相对各自底线的增益乘积最大为准。数字为虚构。",
+      "decision": "你会如何确定甲、乙各自的总收益？",
+      "options": [
+        "甲 50、乙 50。",
+        "甲 55、乙 45。",
+        "甲 60、乙 40。"
+      ],
+      "reveal": "签约前，甲获得一项有约束力的替代方案，可赚 40；乙的底线和合作总收益不变。",
+      "followup": "按原规则该如何分配？甲的底线多了 20，协议收益也会多 20 吗？",
+      "takeaway": "原方案中双方各增加 35，收益为（55，45）。现在各增加 25，收益为（65，35）。甲的底线提高 20，但可分的合作剩余也少了 20，因此甲的协议收益只提高 10。这是分配基准，不是对实际开价的预测。",
+      "alt": "谈判双方比较协议和各自的备选方案。"
+    }
+  },
+  {
+    "id": "GT-42",
+    "art": {
+      "scene": "Equipment lessor and bakery owner alternate paper offers across a table beside industrial mixers."
+    },
+    "sources": [
+      {
+        "title": "Rubinstein (1982), Perfect Equilibrium in a Bargaining Model",
+        "url": "https://www.jstor.org/stable/1912531",
+        "en": "Derives agreement outcomes under alternating offers and costly delay.",
+        "hk": "分析交替出價與延誤成本如何影響協議。",
+        "cn": "分析交替出价与延误成本如何影响协议。"
+      },
+      {
+        "title": "Nash (1950), The Bargaining Problem",
+        "url": "https://www.jstor.org/stable/1907266",
+        "en": "The benchmark maximizes the product of gains above disagreement.",
+        "hk": "以相對談判破裂所得的增益乘積作基準。",
+        "cn": "以相对谈判破裂所得的增益乘积为基准。"
+      },
+      {
+        "title": "Nash (1953), Two-Person Cooperative Games",
+        "url": "https://jmvidal.cse.sc.edu/library/nash53a.pdf",
+        "en": "Extends the benchmark to examine threat choices.",
+        "hk": "延伸模型，分析威脅策略的選擇。",
+        "cn": "扩展模型，分析威胁策略的选择。"
+      },
+      {
+        "title": "Yildiz, Nash Meets Rubinstein in Final-Offer Arbitration",
+        "url": "https://economics.mit.edu/sites/default/files/publications/nashrubinsteinEL.pdf",
+        "en": "Compare Nash and alternating-offer outcomes in the arbitration setting studied in this paper.",
+        "hk": "比較文中仲裁設定下的納什解與交替出價結果。",
+        "cn": "比较文中仲裁设定下的纳什解与交替出价结果。"
+      },
+      {
+        "title": "Multi-agent Bilateral Bargaining and the Nash Bargaining Solution",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0304406805000674",
+        "en": "Studies how the order of bilateral meetings affects the division of surplus.",
+        "hk": "分析雙邊會面次序如何改變盈餘分配。",
+        "cn": "分析双边会面顺序如何改变剩余分配。"
+      }
+    ],
+    "en": {
+      "title": "Who can wait until tomorrow?",
+      "subtitle": "Alternating offers and patience",
+      "anchor": "In 1982 Ariel Rubinstein showed how alternating offers and delay can determine the first-round split.",
+      "context": "A Singapore bakery and an equipment lessor can divide 100 profit points. The bakery offers today. If rejected, the lessor makes a final offer tomorrow; rejection then yields both zero. Each values tomorrow’s payoff at 80% of today’s. Assume a party accepts when indifferent. Fictional example.",
+      "decision": "What is the smallest share the bakery should offer the lessor today?",
+      "options": [
+        "0 points.",
+        "50 points.",
+        "80 points."
+      ],
+      "reveal": "The lessor now discounts tomorrow’s payoff to 60% of its face value. The bakery’s discount is unchanged.",
+      "followup": "What does the bakery offer now? Why does the bakery’s own discount rate not bind in this version?",
+      "takeaway": "Tomorrow the lessor can keep 100 and offer 0, so today its continuation value falls from 80 to 60. Accepting at indifference, the bakery keeps 20 initially and 40 after the change. The bakery gets zero on the last round regardless of its discount factor.",
+      "alt": "Two negotiators consider offers as time passes."
+    },
+    "hk": {
+      "title": "誰等得起明天？",
+      "subtitle": "交替出價與耐性",
+      "anchor": "1982 年，阿里爾・魯賓斯坦分析交替出價與等待如何決定首輪分配。",
+      "context": "新加坡一家麵包店與設備出租方可分 100 點利潤。麵包店今天先出價；若被拒絕，出租方明天作最後出價；再拒絕則雙方均為零。兩人都把明天的收益按今天價值的 80% 計。假設得失相同時會接受。虛構例子。",
+      "decision": "麵包店今天最少應給出租方多少？",
+      "options": [
+        "0 點。",
+        "50 點。",
+        "80 點。"
+      ],
+      "reveal": "出租方現在只按面值的 60% 看待明天的收益。麵包店的折現因子不變。",
+      "followup": "麵包店現在應出價多少？為何在這個版本中，自身的折現因子不影響結果？",
+      "takeaway": "出租方明天可以留 100、給對方 0，故其今天的延續價值由 80 降至 60。無差異時接受，麵包店的所得由 20 增至 40。最後一輪麵包店所得為零，折現因子不改變零的價值。",
+      "alt": "兩位談判者隨着時間推移考慮不同出價。"
+    },
+    "cn": {
+      "title": "谁等得起明天？",
+      "subtitle": "交替出价与耐心",
+      "anchor": "1982 年，阿里尔·鲁宾斯坦分析交替出价与等待如何决定首轮分配。",
+      "context": "新加坡一家面包店与设备出租方可分配 100 点利润。面包店今天先出价；若被拒绝，出租方明天作最后出价；再次拒绝则双方都得零。双方都将明天收益按今天价值的 80% 计算。假设无差异时就接受。虚构示例。",
+      "decision": "面包店今天最少应给出租方多少？",
+      "options": [
+        "0 点。",
+        "50 点。",
+        "80 点。"
+      ],
+      "reveal": "出租方现在只按面值的 60% 评价明天的收益。面包店的贴现因子不变。",
+      "followup": "面包店现在应出价多少？为什么在这个版本中，自身的贴现因子不影响结果？",
+      "takeaway": "出租方明天可以留 100、给对方 0，因此其今天的延续价值由 80 降至 60。无差异时接受，面包店所得由 20 增至 40。面包店末轮所得为零，贴现因子不改变零的价值。",
+      "alt": "两位谈判者随着时间推移考虑不同报价。"
+    }
+  },
+  {
+    "id": "GT-43",
+    "art": {
+      "scene": "A wholesaler weighs identical crates and two blank tags at a wholesale flower stall."
+    },
+    "sources": [
+      {
+        "title": "O’Brien (2002), Welfare Effects of Third-Degree Price Discrimination in Intermediate-Good Markets: The Case of Bargaining",
+        "url": "https://www.ftc.gov/sites/default/files/documents/reports/welfare-effects-third-degree-price-discrimination-intermediate-good-markets-case-bargaining/wp245_0.pdf",
+        "en": "Separates negotiated prices from a seller’s take-it-or-leave-it offers.",
+        "hk": "區分議價成交價與賣方一次性開價。",
+        "cn": "区分议价成交价与卖方一次性报价。"
+      },
+      {
+        "title": "FTC, Price Discrimination: Robinson-Patman Violations",
+        "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/price-discrimination-robinson-patman-violations",
+        "en": "Illustrates real institutional constraints in the US, not the rules of the fictional case.",
+        "hk": "說明美國的制度限制，並非個案規則。",
+        "cn": "说明美国的制度限制，并非案例规则。"
+      },
+      {
+        "title": "Input Price Discrimination, Demand Forms, and Welfare",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joie.12306",
+        "en": "Shows that demand patterns matter for welfare comparisons of different input prices.",
+        "hk": "說明比較不同投入品價格的福利效果時，需求結構不可忽略。",
+        "cn": "说明比较不同投入品价格的福利效果时，需求结构不可忽略。"
+      },
+      {
+        "title": "Third-Degree Price Discrimination, Quality Choice, and Welfare",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0165176509003255",
+        "en": "Shows how endogenous quality can change price discrimination comparisons.",
+        "hk": "說明品質選擇如何改變差別定價的比較。",
+        "cn": "说明质量选择如何改变差别定价的比较。"
+      },
+      {
+        "title": "Corominas-Bosch (2004), Bargaining in a Network of Buyers and Sellers",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022053103001108",
+        "en": "Studies bargaining when a network limits who can trade.",
+        "hk": "分析網絡限制交易對手時的談判。",
+        "cn": "分析网络限制交易对象时的谈判。"
+      }
+    ],
+    "en": {
+      "title": "One price for two shops?",
+      "subtitle": "Uniform pricing and one-to-many offers",
+      "anchor": "In 2002 Daniel O’Brien extended an input price discrimination model to allow bargaining by buyers.",
+      "context": "One flower wholesaler can supply one crate each to two retailers at HK$20 per crate. The shops value their crates at 100 and 60. Each accepts if its value covers the price; there is no resale. The seller makes simultaneous take-it-or-leave-it offers, not alternating bargains. Fictional example.",
+      "decision": "Which uniform price maximizes profit?",
+      "options": [
+        "60 alone maximizes profit.",
+        "100 alone maximizes profit.",
+        "60 and 100 tie for maximum profit."
+      ],
+      "reveal": "The lower valuation falls to 50. Compare the best uniform price with individualized offers.",
+      "followup": "Who trades and who gains from personalized prices now? Are the seller’s and total gains the same?",
+      "takeaway": "Originally both 60 and 100 yield profit 80. After the change, the best uniform price is 100 (profit 80). Separate prices of 100 and 50 earn 110 and raise total surplus from 80 to 110 by creating a second trade. Buyers gain no surplus at those separate prices.",
+      "alt": "A shopkeeper considers a single price in front of two customers."
+    },
+    "hk": {
+      "title": "兩家花店，要同一口價嗎？",
+      "subtitle": "統一定價與一對多開價",
+      "anchor": "2002 年，丹尼爾・奧布萊恩把買方議價納入投入品差別定價模型。",
+      "context": "花卉批發商可向兩家店各供一箱，每箱成本 20 港元；兩家店的估值為 100 及 60。估值不低於定價就接受，不能轉售。賣方同時開價，買方只能接受或拒絕，並無輪流議價。虛構例子。",
+      "decision": "哪個統一價格可令利潤最高？",
+      "options": [
+        "只有 60 達到最高利潤。",
+        "只有 100 達到最高利潤。",
+        "60 和 100 的利潤並列最高。"
+      ],
+      "reveal": "較低估值降至 50。請比較最佳統一定價與分別開價。",
+      "followup": "改用分別定價後，誰會成交、誰得益？賣方增益與總盈餘增幅是否相同？",
+      "takeaway": "原先定 60 或 100 都賺 80。估值變動後，最佳統一價為 100，利潤仍是 80；分別定為 100 和 50 可賺 110。新增一宗交易令總盈餘亦從 80 增至 110，但分別定價下買方盈餘為零。",
+      "alt": "店主在兩名顧客面前考慮統一價格。"
+    },
+    "cn": {
+      "title": "两家花店，要同一个价吗？",
+      "subtitle": "统一价格与一对多报价",
+      "anchor": "2002 年，丹尼尔·奥布莱恩把买方议价纳入投入品差别定价模型。",
+      "context": "花卉批发商可向两家商店各供一箱，每箱成本 20 港元；两家商店的估值为 100 和 60。估值不低于价格就接受，不能转卖。卖方同时报价，买方只能接受或拒绝，没有交替议价。虚构示例。",
+      "decision": "哪个统一价格使利润最高？",
+      "options": [
+        "只有 60 达到最高利润。",
+        "只有 100 达到最高利润。",
+        "60 和 100 的利润并列最高。"
+      ],
+      "reveal": "较低估值降为 50。请比较最优统一价格与分别报价。",
+      "followup": "采用分别定价后，谁会成交、谁获益？卖方增益与总剩余增幅相同吗？",
+      "takeaway": "原先定 60 或 100 都赚 80。估值变化后，最优统一价格为 100，利润仍是 80；分别定为 100 和 50 则赚 110。新增一笔交易使总剩余也从 80 增至 110，但分别定价下买方剩余为零。",
+      "alt": "店主面对两名顾客考虑统一定价。"
+    }
+  },
+  {
+    "id": "GT-44",
+    "art": {
+      "scene": "Three food vendors place a shared cold-room floor plan on a market table."
+    },
+    "sources": [
+      {
+        "title": "Airport Games: The Core and Its Center (2016)",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165489616300336",
+        "en": "Analyzes coalition constraints in airport cost allocation.",
+        "hk": "分析機場成本分攤的聯盟約束。",
+        "cn": "分析机场成本分摊的联盟约束。"
+      },
+      {
+        "title": "Shapley (1953), A Value for n-Person Games",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400881970-018/html",
+        "en": "Defines a value based on average marginal contributions.",
+        "hk": "以平均邊際貢獻定義分配值。",
+        "cn": "以平均边际贡献定义分配值。"
+      },
+      {
+        "title": "Potters and Sudhölter (1999), Airport Problems and Consistent Allocation Rules",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165489699000049",
+        "en": "Connects consistent airport cost allocations to the core.",
+        "hk": "說明機場成本分攤的一致性與核心的關係。",
+        "cn": "说明机场成本分摊的一致性与核心的关系。"
+      },
+      {
+        "title": "Littlechild and Owen (1973), A Simple Expression for the Shapley Value in a Special Case",
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.20.3.370",
+        "en": "Shows how to split the costs of nested requirements.",
+        "hk": "示範如何分攤層層疊加的設施成本。",
+        "cn": "示范如何分摊逐层叠加的设施成本。"
+      },
+      {
+        "title": "Multi-agent Bilateral Bargaining and the Nash Bargaining Solution",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0304406805000674",
+        "en": "Studies how the order of bilateral meetings affects the division of surplus.",
+        "hk": "分析雙邊會面次序如何改變盈餘分配。",
+        "cn": "分析双边会面顺序如何改变剩余分配。"
+      }
+    ],
+    "en": {
+      "title": "Will two partners leave?",
+      "subtitle": "Coalitions and the core",
+      "anchor": "The study Airport Games: The Core and Its Center (2016) analyzed allocations that no coalition would find worth abandoning.",
+      "context": "Three food stalls can earn 100 points of extra savings in a shared cold room. A and B can obtain 80 together, A and C 70, and B and C 40, excluding the third stall. Alone, each obtains 0. Savings are transferable. A group blocks a split if it can make all its members strictly better off. Fictional example.",
+      "decision": "Which proposed split is in the core, in A, B, C order?",
+      "options": [
+        "(50,30,20).",
+        "(34,33,33).",
+        "(60,20,20)."
+      ],
+      "reveal": "A new quote raises B and C’s joint savings to 55. The grand coalition still saves 100.",
+      "followup": "Can any agreement now satisfy all three pairs? What could the partners renegotiate other than their split?",
+      "takeaway": "Initially (50,30,20) gives pairs 80,70,50 and fits all constraints. The other splits leave a blocking pair. Afterward the pairs require at least 80+70+55=205. Since pair totals count each payout twice, only 200 is available across those constraints. The core is empty unless the deal changes.",
+      "alt": "Three partners discuss which parts of a plan go together."
+    },
+    "hk": {
+      "title": "兩檔會否另組聯盟？",
+      "subtitle": "聯盟與核心",
+      "anchor": "2016 年一項機場博弈研究分析哪些分配不會被其他聯盟推翻。",
+      "context": "三個熟食檔共用冷藏室可額外節省 100 點。排除第三方後，甲乙合作可省 80，甲丙省 70，乙丙省 40。單獨營運各省 0；節省額可轉讓。若小組另行合作能讓所有成員嚴格改善，便可阻擋原分配。虛構例子。",
+      "decision": "哪個按甲、乙、丙排列的分配屬於核心？",
+      "options": [
+        "（50，30，20）。",
+        "（34，33，33）。",
+        "（60，20，20）。"
+      ],
+      "reveal": "新報價令乙丙合作可省 55，三方合作仍只節省 100。",
+      "followup": "現在有沒有分配能同時留住三對搭檔？除了分賬，還可以重談甚麼？",
+      "takeaway": "原先（50，30，20）分別給三對 80、70、50，滿足全部約束，其餘方案均有小組可阻擋。新條件要求三對合計最少 205，但每份分配只被計兩次，合計只得 200。不改變方案，核心為空。",
+      "alt": "三位合作夥伴商量如何把不同方案組合起來。"
+    },
+    "cn": {
+      "title": "两家会另组联盟吗？",
+      "subtitle": "联盟与核心",
+      "anchor": "2016 年一项机场博弈研究分析了哪些分配不会被其他联盟推翻。",
+      "context": "三个熟食摊共用冷藏室可额外节省 100 点。排除第三方后，甲乙合作可省 80，甲丙省 70，乙丙省 40。单独运营各省 0；节省额可转让。如果一组人另行合作能让所有成员严格改善，就能阻挡原分配。虚构示例。",
+      "decision": "哪个按甲、乙、丙排列的分配属于核心？",
+      "options": [
+        "（50，30，20）。",
+        "（34，33，33）。",
+        "（60，20，20）。"
+      ],
+      "reveal": "新报价使乙丙合作可省 55，三方合作仍只节省 100。",
+      "followup": "现在还有没有分配能留住所有合作伙伴？除了分账，还可以重谈什么？",
+      "takeaway": "原先（50，30，20）分别给三个两人组 80、70、50，满足全部约束，其他方案都有阻挡联盟。新条件要求三个两人组至少共得 205，但每份分配只被算两次，合计只有 200。不改变方案，核心为空。",
+      "alt": "三位合作伙伴商量如何组合不同方案。"
+    }
+  },
+  {
+    "id": "GT-45",
+    "art": {
+      "scene": "Three co-op members compare progressively larger press beds in a shared print studio."
+    },
+    "sources": [
+      {
+        "title": "Littlechild and Owen (1973), A Simple Expression for the Shapley Value in a Special Case",
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.20.3.370",
+        "en": "Shows how to split the costs of nested requirements.",
+        "hk": "示範如何分攤層層疊加的設施成本。",
+        "cn": "示范如何分摊逐层叠加的设施成本。"
+      },
+      {
+        "title": "Shapley (1953), A Value for n-Person Games",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781400881970-018/html",
+        "en": "Defines a value based on average marginal contributions.",
+        "hk": "以平均邊際貢獻定義分配值。",
+        "cn": "以平均边际贡献定义分配值。"
+      },
+      {
+        "title": "Potters and Sudhölter (1999), Airport Problems and Consistent Allocation Rules",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165489699000049",
+        "en": "Connects consistent airport cost allocations to the core.",
+        "hk": "說明機場成本分攤的一致性與核心的關係。",
+        "cn": "说明机场成本分摊的一致性与核心的关系。"
+      },
+      {
+        "title": "Airport Games: The Core and Its Center (2016)",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165489616300336",
+        "en": "Analyzes coalition constraints in airport cost allocation.",
+        "hk": "分析機場成本分攤的聯盟約束。",
+        "cn": "分析机场成本分摊的联盟约束。"
+      },
+      {
+        "title": "Axiomatizations of the Sequential Equal Contributions Rule",
+        "url": "https://cris.maastrichtuniversity.nl/ws/files/1058985/guid-096ace08-5d74-4cb9-a94d-f65006a3be57-ASSET1.0.pdf",
+        "en": "Characterizes the staged equal-contribution allocation.",
+        "hk": "刻畫逐級均分成本的規則。",
+        "cn": "刻画逐级均分成本的规则。"
+      }
+    ],
+    "en": {
+      "title": "Who pays for the bigger press?",
+      "subtitle": "Shapley value and nested costs",
+      "anchor": "In 1973 Littlechild and Owen derived a shortcut for allocating runway costs when users need different lengths.",
+      "context": "Three makers in a shared print studio need bed sizes S, M, and L. The smallest press adequate for S costs 30; the M press costs 60; the L press costs 120. Any larger press can serve smaller jobs. A group pays for the least expensive press that serves everyone; units are thousands of dollars. Fictional example.",
+      "decision": "What is the Shapley cost allocation for S, M and L?",
+      "options": [
+        "(40,40,40).",
+        "(10,25,85).",
+        "(30,30,60)."
+      ],
+      "reveal": "A quote for L falls from 120 to 90. S and M prices are unchanged.",
+      "followup": "Which makers benefit under Shapley sharing? What would change if the larger press could not serve smaller jobs?",
+      "takeaway": "Split the first 30 among all three, the next 30 between M and L, and the final 60 to L alone: (10,25,85). The new final increment is 30, giving (10,25,55). The layer shortcut depends on nested requirements; if they are not nested, calculate coalition costs anew.",
+      "alt": "Three people consider how to share the cost of a joint service."
+    },
+    "hk": {
+      "title": "大印床的費用由誰承擔？",
+      "subtitle": "夏普利值與逐級成本",
+      "anchor": "1973 年，利特爾柴爾德與歐文提出一種分攤不同跑道長度需求的簡便方法。",
+      "context": "共用印刷工場有三名用戶，需要印床尺寸 S、M、L。足以應付 S 的印刷機成本為 30，M 為 60，L 為 120。大機可印小件。每組人只買能應付整組需求的最便宜設備，單位為千元。虛構例子。",
+      "decision": "按夏普利值，S、M、L 應各付多少？",
+      "options": [
+        "（40，40，40）。",
+        "（10，25，85）。",
+        "（30，30，60）。"
+      ],
+      "reveal": "L 機的報價由 120 降至 90；S 和 M 的價格不變。",
+      "followup": "按夏普利值，誰受惠？若大機不能印小件，計法又有甚麼不同？",
+      "takeaway": "首段 30 由三人平分，第二段 30 由 M 與 L 平分，最後 60 由 L 負擔，得（10，25，85）。最後一段降至 30，變為（10，25，55）。逐級算法須假設大尺寸也能應付小尺寸，否則要重算各聯盟成本。",
+      "alt": "三人商討如何分攤共用服務的成本。"
+    },
+    "cn": {
+      "title": "大印台的费用由谁承担？",
+      "subtitle": "夏普利值与逐级成本",
+      "anchor": "1973 年，利特尔柴尔德和欧文提出一种分摊不同跑道长度需求的简便方法。",
+      "context": "共享印刷车间有三名用户，需要尺寸 S、M、L 的印台。能满足 S 的印刷机成本为 30，M 为 60，L 为 120。大机器也能印小件。每个组只买满足全组需求的最便宜设备，单位为千元。虚构示例。",
+      "decision": "按夏普利值，S、M、L 各应支付多少？",
+      "options": [
+        "（40，40，40）。",
+        "（10，25，85）。",
+        "（30，30，60）。"
+      ],
+      "reveal": "L 机器的报价由 120 降到 90；S 和 M 的报价不变。",
+      "followup": "按夏普利值，谁受益？如果大机器不能印小件，算法有什么不同？",
+      "takeaway": "前 30 由三人均摊，中间 30 由 M 和 L 均摊，最后 60 由 L 承担，得（10，25，85）。最后一段降到 30，变成（10，25，55）。逐级算法要求尺寸需求逐级包含，否则应重新计算各联盟的成本。",
+      "alt": "三人商讨如何分摊共用服务的成本。"
+    }
+  },
+  {
+    "id": "GT-46",
+    "art": {
+      "scene": "Three coastal delivery operators draw routes connecting three ferry terminals."
+    },
+    "sources": [
+      {
+        "title": "Jackson and Wolinsky (1996), A Strategic Model of Social and Economic Networks",
+        "url": "https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/jackson-wolinsky-1996.pdf",
+        "en": "Introduces pairwise stability and distinguishes it from total efficiency.",
+        "hk": "引入成對穩定，並與整體效率區分。",
+        "cn": "引入成对稳定，并与整体效率区分。"
+      },
+      {
+        "title": "Jackson and Watts (2002), The Evolution of Social and Economic Networks",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022053101929035",
+        "en": "Studies how networks evolve as agents add and sever links.",
+        "hk": "研究成員建立及中止連結時網絡如何演變。",
+        "cn": "研究成员建立及断开连接时网络如何演变。"
+      },
+      {
+        "title": "Corominas-Bosch (2004), Bargaining in a Network of Buyers and Sellers",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0022053103001108",
+        "en": "Studies bargaining when a network limits who can trade.",
+        "hk": "分析網絡限制交易對手時的談判。",
+        "cn": "分析网络限制交易对象时的谈判。"
+      },
+      {
+        "title": "Strategic Formation of Homogeneous Bargaining Networks (2017)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0899825617301665",
+        "en": "Studies incentives to create bargaining links.",
+        "hk": "研究建立議價連結的誘因。",
+        "cn": "研究建立议价连接的激励。"
+      },
+      {
+        "title": "Matching Structure and Bargaining Outcomes in Buyer–Seller Networks",
+        "url": "https://link.springer.com/article/10.1007/s00355-015-0935-y",
+        "en": "Examines how available matches shape bargaining outcomes.",
+        "hk": "分析配對選擇如何改變談判結果。",
+        "cn": "分析匹配选择如何改变谈判结果。"
+      }
+    ],
+    "en": {
+      "title": "Do the two ends need a link?",
+      "subtitle": "Network formation and pairwise stability",
+      "anchor": "In 1996 Jackson and Wolinsky showed that stable and collectively efficient networks can differ.",
+      "context": "Three island distributors form links by mutual consent. Either endpoint may sever a link. Each firm earns 6 points per direct partner and 3 per partner reached only through an intermediary. A direct link costs 4 per endpoint. Current links are A–B and B–C. No transfers are allowed. Fictional example.",
+      "decision": "Should A and C agree to add their link?",
+      "options": [
+        "Add it; both gain from having a direct link.",
+        "Do not add it; both lose despite the direct connection.",
+        "Add it; the end firms lose but their gains at B compensate them."
+      ],
+      "reveal": "A shared booking system reduces each link’s cost from 4 to 2 for every endpoint. Direct and indirect benefits are unchanged.",
+      "followup": "Is the path still pairwise stable? Compare it with the triangle at the new cost.",
+      "takeaway": "At cost 4, A and C earn 5 each on the path but 4 in a triangle, so neither adds the link. B earns 4 and would earn 2 after cutting one link, and an end would fall from 5 to 0 by cutting its sole link; the path is stable. At cost 2 each end goes from 7 to 8 by adding the link, and no triangle member benefits from cutting it.",
+      "alt": "Partners trace possible connections on a transport map."
+    },
+    "hk": {
+      "title": "兩端商戶有需要直連嗎？",
+      "subtitle": "網絡形成與成對穩定",
+      "anchor": "1996 年，傑克遜與沃林斯基證明，穩定的網絡未必最有利於整體。",
+      "context": "三家離島分銷商要雙方同意才可建立連結，任何一方可中止連結。每個直接夥伴帶來 6 點收益，經中介連接的夥伴帶來 3 點；每條直接連結各自付 4 點。現有甲乙、乙丙兩條連結，不能轉移支付。虛構例子。",
+      "decision": "甲和丙應否同意直接連結？",
+      "options": [
+        "應該，直連會令雙方得益。",
+        "不應，直連後雙方所得反而下降。",
+        "應該，兩端雖有損失，乙的增益卻可補償。"
+      ],
+      "reveal": "共用預訂系統把每條連結各方的成本從 4 降至 2，直接和間接連結的收益不變。",
+      "followup": "這條鏈還符合成對穩定嗎？請以新成本比較鏈狀與三角形網絡。",
+      "takeaway": "成本為 4 時，甲丙在鏈狀網絡各得 5，三角形各得 4，因此不會加建連結。乙目前得 4，斷一條只得 2，故鏈狀穩定。成本降至 2 後，甲丙加建連結可由 7 增至 8；三角形中任何成員斷鏈都不會得益。",
+      "alt": "合作夥伴在交通圖上研究可行的接駁。"
+    },
+    "cn": {
+      "title": "两端商家有必要直接连接吗？",
+      "subtitle": "网络形成与成对稳定",
+      "anchor": "1996 年，杰克逊与沃林斯基证明，稳定的网络未必最有利于整体。",
+      "context": "三家离岛分销商须双方同意才能建立连接，任一方都可以中止。每个直接伙伴带来 6 点收益，经中介连接的伙伴带来 3 点；每条直接连接的两端各付 4 点。目前只有甲乙、乙丙两条连接，不允许转移支付。虚构示例。",
+      "decision": "甲、丙应不应该同意直接连起来？",
+      "options": [
+        "应该，直接连接对双方都有好处。",
+        "不应该，直接连接后双方收益反而下降。",
+        "应该，两端虽有损失，但乙的增益能补偿他们。"
+      ],
+      "reveal": "共享预订系统把每条连接两端各自的成本从 4 降到 2，直接和间接连接的收益不变。",
+      "followup": "这条链还满足成对稳定吗？请按新成本比较链状网络和三角形。",
+      "takeaway": "成本为 4 时，甲丙在链状网络各得 5，三角形各得 4，因此不增设连接。乙目前得 4，断开一条只得 2，所以链状网络成对稳定。成本降到 2 后，甲丙增设连接各从 7 增至 8；三角形中任何一方断开连接都不能获益。",
+      "alt": "合作伙伴在交通图上研究可行的连接。"
+    }
+  },
+  {
+    "id": "GT-47",
+    "art": {
+      "scene": "A café owner and a coffee roaster arrange delivery and promotion cards on a café counter."
+    },
+    "sources": [
+      {
+        "title": "Raiffa (1982), The Art and Science of Negotiation",
+        "url": "https://www.pon.harvard.edu/shop/art-science-of-negotiation-the/",
+        "en": "Develops analysis of packages and joint gains in negotiation.",
+        "hk": "以方案組合與共同收益分析談判。",
+        "cn": "以方案组合与共同收益分析谈判。"
+      },
+      {
+        "title": "Negotiation Analysis: From Games to Inferences to Decisions to Deals",
+        "url": "https://doi.org/10.1111/j.1571-9979.2009.00238.x",
+        "en": "Connects negotiating games and practical joint decision analysis.",
+        "hk": "把談判博弈與實務決策分析連接起來。",
+        "cn": "把谈判博弈与实践决策分析结合起来。"
+      },
+      {
+        "title": "Nash (1950), The Bargaining Problem",
+        "url": "https://www.jstor.org/stable/1907266",
+        "en": "The benchmark maximizes the product of gains above disagreement.",
+        "hk": "以相對談判破裂所得的增益乘積作基準。",
+        "cn": "以相对谈判破裂所得的增益乘积为基准。"
+      },
+      {
+        "title": "Kalai and Smorodinsky (1975), Other Solutions to Nash’s Bargaining Problem",
+        "url": "https://www.haverford.edu/sites/default/files/KalaiSmorodinsky1975.pdf",
+        "en": "Proposes an alternative benchmark based on attainable gains.",
+        "hk": "提出另一套以可達增益為基礎的基準。",
+        "cn": "提出另一套以可达增益为基础的基准。"
+      },
+      {
+        "title": "Hart and Moore (1988), Incomplete Contracts and Renegotiation",
+        "url": "https://dspace.mit.edu/entities/publication/f5d14137-5200-4cd3-b9e3-7681a96844e8",
+        "en": "The authors’ working-paper version examines trade after unverifiable changes.",
+        "hk": "作者的工作論文版本分析不可驗證變化後的交易。",
+        "cn": "作者的工作论文版本分析不可验证变化后的交易。"
+      }
+    ],
+    "en": {
+      "title": "Trade the issue you care about less",
+      "subtitle": "Multi-issue bargaining and logrolling",
+      "anchor": "In 1982 Howard Raiffa analyzed why negotiators should compare complete packages instead of settling each issue separately.",
+      "context": "A cafe and its roaster are choosing who controls delivery timing and the first-week promotion. Control yields 8 and 2 points respectively to the cafe, and 3 and 7 to the roaster; each issue can go to either side. Points add and losing control yields zero. No cash transfers. Fictional example.",
+      "decision": "Which split could improve on giving timing to the roaster and promotion to the cafe?",
+      "options": [
+        "Timing to the cafe; promotion to the roaster.",
+        "Give both controls to the cafe.",
+        "Give both controls to the roaster."
+      ],
+      "reveal": "The roaster’s promotion now requires the cafe to pay an implementation cost, worth 8 points to the cafe. All packages with roaster promotion incur the cost.",
+      "followup": "Does the same package still improve both sides? What could the parties change other than who has control?",
+      "takeaway": "The trade moves the payoffs from (2,3) to (8,7), so both benefit. The cafe’s new cost makes that package (0,7), no longer a Pareto improvement on (2,3). Try redesigning the promotion or sharing its implementation cost rather than assuming trades across issues always work.",
+      "alt": "Two negotiators compare delivery and calendar commitments."
+    },
+    "hk": {
+      "title": "用不太在意的一項換更重要的一項",
+      "subtitle": "多議題談判與互讓",
+      "anchor": "1982 年，霍華德・雷法分析為甚麼談判應比較整套方案，而非逐項議定。",
+      "context": "咖啡店和烘焙商要分配送貨時間及首周推廣的決定權。咖啡店對兩項權利分別估值 8、2 點；烘焙商分別估值 3、7 點。兩項可分別交予任何一方，價值可相加；未取得權利得零，不作現金轉移。虛構例子。",
+      "decision": "若原方案由烘焙商定送貨、咖啡店定推廣，哪個改動可令雙方都得益？",
+      "options": [
+        "咖啡店定送貨，烘焙商定推廣。",
+        "全部交予咖啡店。",
+        "全部交予烘焙商。"
+      ],
+      "reveal": "現時凡由烘焙商決定推廣，咖啡店都要承擔相當於 8 點的執行成本。",
+      "followup": "互換權利是否仍可令雙方得益？除了決定權，還可改動甚麼？",
+      "takeaway": "互讓把（2，3）變成（8，7），雙方都得益。但加入成本後只剩（0，7），不再是相對（2，3）的帕累托改善。可重新設計推廣或分攤成本，不宜假定跨議題交換必然有利。",
+      "alt": "兩位談判者對照送貨安排及日期承諾。"
+    },
+    "cn": {
+      "title": "用不太在意的一项换更重要的一项",
+      "subtitle": "多议题谈判与利益交换",
+      "anchor": "1982 年，霍华德·雷法分析了为什么谈判应比较整套方案，而不是逐项商定。",
+      "context": "咖啡馆与烘焙商要分配送货时间和首周推广的决定权。咖啡馆对两项权利分别估值 8、2 点；烘焙商分别估值 3、7 点。两项权利分别交给任一方，价值可以相加；未获权利得零，不做现金转移。虚构示例。",
+      "decision": "如果原方案由烘焙商定送货、咖啡馆定推广，哪个改动能让双方都受益？",
+      "options": [
+        "咖啡馆定送货，烘焙商定推广。",
+        "两项都给咖啡馆。",
+        "两项都给烘焙商。"
+      ],
+      "reveal": "现在只要推广由烘焙商决定，咖啡馆就要承担相当于 8 点的执行成本。",
+      "followup": "互换权利仍能让双方受益吗？除了决定权，还有哪些条件可以调整？",
+      "takeaway": "利益交换把（2，3）变成（8，7），双方都受益。但加入成本后变为（0，7），不再是相对（2，3）的帕累托改进。可以重新设计推广或分摊执行成本，不要假定跨议题交换必然造福双方。",
+      "alt": "两位谈判者对照配送安排与日期承诺。"
+    }
+  },
+  {
+    "id": "GT-48",
+    "art": {
+      "scene": "Two market vendors compare a busy entrance stall with an interior stall on a folded market map."
+    },
+    "sources": [
+      {
+        "title": "Varian (1974), Equity, Envy, and Efficiency",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/0022053174900751",
+        "en": "Distinguishes absence of envy from Pareto efficiency.",
+        "hk": "區分無嫉妒與帕累托效率。",
+        "cn": "区分无嫉妒与帕累托效率。"
+      },
+      {
+        "title": "Brams and Taylor (1995), An Envy-Free Cake Division Protocol",
+        "url": "https://www.tandfonline.com/doi/abs/10.1080/00029890.1995.11990526",
+        "en": "Constructs a protocol for envy-free division of a divisible asset.",
+        "hk": "提出可分資產的無嫉妒分配程序。",
+        "cn": "提出可分资产的无嫉妒分配程序。"
+      },
+      {
+        "title": "Aziz and Mackenzie (2016), A Discrete and Bounded Envy-Free Cake Cutting Protocol",
+        "url": "https://arxiv.org/abs/1604.03655",
+        "en": "Constructs a bounded-query protocol under divisible-good assumptions.",
+        "hk": "在物品可分的假設下提出查詢次數有上界的程序。",
+        "cn": "在物品可分的假设下提出查询次数有上界的程序。"
+      },
+      {
+        "title": "Brânzei et al. (2013), An Algorithmic Framework for Strategic Fair Division",
+        "url": "https://arxiv.org/abs/1307.2225",
+        "en": "Examines strategic behaviour under fair-division protocols.",
+        "hk": "分析公平分配程序下的策略行為。",
+        "cn": "分析公平分配程序下的策略行为。"
+      },
+      {
+        "title": "Brams and Taylor (1996), Fair Division: From Cake-Cutting to Dispute Resolution",
+        "url": "https://assets.cambridge.org/97805215/56446/excerpt/9780521556446_excerpt.pdf",
+        "en": "Explains original procedures for divisible and indivisible allocations.",
+        "hk": "闡述可分與不可分資源的原創分配程序。",
+        "cn": "阐述可分与不可分资源的原创分配程序。"
+      }
+    ],
+    "en": {
+      "title": "Fair stalls, unequal rents",
+      "subtitle": "Fair division without envy",
+      "anchor": "In 1974 Hal Varian separated the no-envy test from efficiency in his study of fair allocations.",
+      "context": "Two craft sellers, A and B, must divide entrance and interior stalls. A values them at 90 and 30, B at 80 and 40. The efficient allocation gives A the entrance and B the interior. A can pay B a transfer that subtracts from A’s bundle and adds to B’s. Both evaluate the bundles including these transfers, using their own stall values. Fictional example.",
+      "decision": "Which transfer from A to B is envy-free?",
+      "options": [
+        "0.",
+        "25.",
+        "40."
+      ],
+      "reveal": "A’s cash cap is 15, and the market does not permit credit or deferred payments.",
+      "followup": "Can the assigned stalls still be envy-free? Which rule or constraint would you reconsider?",
+      "takeaway": "A compares 90−t with 30+t, so t≤30; B compares 40+t with 80−t, so t≥20. At 25 neither envies. A cap of 15 rules out all such transfers for this assignment. Equal amounts of space, equal rents and envy-freeness are different goals.",
+      "alt": "Two people weigh different bundles of goods."
+    },
+    "hk": {
+      "title": "同樣是攤位，租金要一樣嗎？",
+      "subtitle": "公平分配與無嫉妒",
+      "anchor": "1974 年，哈爾・范里安研究公平分配時，區分無嫉妒與效率兩項準則。",
+      "context": "兩名手作商甲和乙要分入口與內街攤位。甲對兩處估值 90、30，乙估值 80、40。有效率的分法是甲得入口、乙得內街。甲可付乙一筆補償；比較兩人的組合時，雙方均用自己的攤位估值，並計入每份組合的收付款。虛構例子。",
+      "decision": "甲付乙多少可達到無嫉妒？",
+      "options": [
+        "0。",
+        "25。",
+        "40。"
+      ],
+      "reveal": "甲最多只能即付 15，市集不接受欠款或延期付款。",
+      "followup": "既定攤位分配還能做到無嫉妒嗎？你會首先重新考慮哪項規則或限制？",
+      "takeaway": "甲比較 90−t 與 30+t，因此 t≤30；乙比較 40+t 與 80−t，因此 t≥20。付 25 時無人羨慕對方的整套條件。上限 15 排除既定分配的所有可行補償。攤位一樣大、租金相同、無嫉妒是不同目標。",
+      "alt": "兩人比較裝有不同物品的組合。"
+    },
+    "cn": {
+      "title": "都是摊位，租金应一样吗？",
+      "subtitle": "公平分配与无嫉妒",
+      "anchor": "1974 年，哈尔·范里安研究公平分配时，把无嫉妒和效率区分为两个标准。",
+      "context": "两位手工艺品商家甲、乙要分配入口与内场摊位。甲对两处估值 90、30，乙估值 80、40。有效率的分法是甲得入口，乙得内场。甲可付乙一笔补偿；双方比较待遇时，都用自己对摊位的估值，并计入各自待遇所附的收付款。虚构示例。",
+      "decision": "甲付乙多少能达到无嫉妒？",
+      "options": [
+        "0。",
+        "25。",
+        "40。"
+      ],
+      "reveal": "甲最多只能即付 15，市场不允许赊账或延期付款。",
+      "followup": "既定摊位分配还能做到无嫉妒吗？你首先会重新考量哪项规则或约束？",
+      "takeaway": "甲比较 90−t 与 30+t，所以 t≤30；乙比较 40+t 与 80−t，所以 t≥20。付 25 时无人更喜欢对方的整套待遇。上限 15 排除了既定分配下所有可行补偿。面积相等、租金相同和无嫉妒是不同目标。",
+      "alt": "两人比较装有不同物品的组合。"
+    }
+  },
+  {
+    "id": "GT-49",
+    "art": {
+      "scene": "Two greenhouse growers inspect a shared water tank and its meter."
+    },
+    "sources": [
+      {
+        "title": "Ostrom, Walker and Gardner (1992), Covenants with and without a Sword",
+        "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/covenants-with-and-without-a-sword-selfgovernance-is-possible/2191864CCB589D4B3528090CB596C254",
+        "en": "Tests communication and sanctions in common-pool experiments.",
+        "hk": "以共有資源實驗檢驗溝通與制裁的作用。",
+        "cn": "用公共池塘资源实验检验沟通与制裁的作用。"
+      },
+      {
+        "title": "Gardner, Ostrom and Walker (1990), The Nature of Common-Pool Resource Problems",
+        "url": "https://journals.sagepub.com/doi/10.1177/1043463190002003005",
+        "en": "Distinguishes several kinds of strategic commons dilemma.",
+        "hk": "區分不同種類的共有資源策略困境。",
+        "cn": "区分不同类型的公共池塘资源策略困境。"
+      },
+      {
+        "title": "Ostrom, Gardner and Walker (1994), Rules, Games, and Common-Pool Resources",
+        "url": "https://press.umich.edu/Books/R/Rules-Games-and-Common-Pool-Resources",
+        "en": "Combines institutional case studies, game models and experiments.",
+        "hk": "結合制度個案、博弈模型與實驗。",
+        "cn": "结合制度案例、博弈模型与实验。"
+      },
+      {
+        "title": "Dietz, Ostrom and Stern (2003), The Struggle to Govern the Commons",
+        "url": "https://doi.org/10.1126/science.1091015",
+        "en": "Develops conditions for governance under information and enforcement constraints.",
+        "hk": "分析資訊與執行能力有限時的治理條件。",
+        "cn": "分析信息与执行能力有限时的治理条件。"
+      },
+      {
+        "title": "Ostrom (2009), A General Framework for Analyzing Sustainability of Social-Ecological Systems",
+        "url": "https://doi.org/10.1126/science.1172133",
+        "en": "Links resource units, users, and institutional rules.",
+        "hk": "把資源單位、使用者和制度規則納入同一分析框架。",
+        "cn": "把资源单位、使用者和制度规则纳入同一分析框架。"
+      }
+    ],
+    "en": {
+      "title": "Can a water cap enforce itself?",
+      "subtitle": "Commons governance and expected sanctions",
+      "anchor": "In 1992 Elinor Ostrom, James Walker and Roy Gardner reported experiments comparing communication and sanctions for shared resources.",
+      "context": "Two greenhouse growers use one tank. At normal draw both earn 10 points. Each high draw adds 5 to the user and lowers both growers’ yields by 3 each. The group can fine high draws 5 points if an audit detects them. Growers are risk-neutral; accurate audits cost neither grower anything and occur with probability 1/2. Fictional example.",
+      "decision": "Which rule makes normal draw each grower’s strict best response under these assumptions?",
+      "options": [
+        "Ask each grower to use normal draw, without monitoring.",
+        "Audit and apply the specified fine.",
+        "Keep the audit but reduce the fine to 3."
+      ],
+      "reveal": "Audit probability falls to 30% during peak season. Fines and production payoffs are unchanged.",
+      "followup": "Does the original penalty still deter overuse? What detection probability is needed for strict deterrence?",
+      "takeaway": "A high draw adds 5−3=2 to the user before penalties, regardless of the other’s action. An expected fine of 2.5 deters it; 1.5 does not. Strict deterrence requires probability above 40% at a fine of 5. This benchmark ignores monitoring costs and disputes.",
+      "alt": "A group discusses how to manage a shared natural resource."
+    },
+    "hk": {
+      "title": "用水上限如何執行？",
+      "subtitle": "共有資源治理與預期罰則",
+      "anchor": "1992 年，奧斯特羅姆、沃克及加德納發表實驗，比較溝通和制裁對共有資源的作用。",
+      "context": "兩名溫室農戶共用水缸，正常取水時各得 10 點。每次超額取水為使用者增加 5 點，但兩人產量各減 3 點。查到超額可罰 5 點；農戶屬風險中性，準確巡查機率為 1/2，兩人均毋須支付巡查費。虛構例子。",
+      "decision": "這些假設下，哪項規則使正常取水成為各人的嚴格最佳回應？",
+      "options": [
+        "不巡查，只要求各人正常取水。",
+        "巡查並按規定罰款。",
+        "保留巡查，罰款減至 3 點。"
+      ],
+      "reveal": "旺季時巡查機率降至 30%；罰款和生產收益均不變。",
+      "followup": "原罰則還能遏止過度取水嗎？查獲機率須超過多少才能嚴格遏止？",
+      "takeaway": "不論對方取水量，超額取水在罰款前使使用者淨增 5−3=2。預期罰款 2.5 足以遏止，1.5 則不足。罰 5 時須有逾 40% 的查獲機率才可嚴格遏止。此基準未計巡查成本與爭議。",
+      "alt": "一群人商討如何管理共同使用的天然資源。"
+    },
+    "cn": {
+      "title": "用水上限怎么执行？",
+      "subtitle": "公共池塘资源治理与预期罚则",
+      "anchor": "1992 年，奥斯特罗姆、沃克和加德纳发表实验，比较沟通和惩罚对共有资源的作用。",
+      "context": "两名温室农户共用水箱，正常取水时各得 10 点。每次超量取水为使用者增加 5 点，但两人的产量收益各减 3 点。查到超量可罚 5 点。农户为风险中性，准确巡查的概率为 1/2，双方均不承担巡查费用。虚构示例。",
+      "decision": "在这些假设下，哪项规则使正常取水成为每个人的严格最优回应？",
+      "options": [
+        "不巡查，只要求各人正常取水。",
+        "巡查并按规定处罚。",
+        "保留巡查，罚金减至 3 点。"
+      ],
+      "reveal": "旺季巡查概率降到 30%，处罚和生产收益不变。",
+      "followup": "原规则还能阻止过度取水吗？查获概率要超过多少才能严格阻止？",
+      "takeaway": "无论对方取水多少，处罚前超量取水都使使用者净增 5−3=2。预期罚金 2.5 能阻止超量，1.5 则不能。罚金为 5 时，查获概率须高于 40% 才能严格阻止超量。这一基准不考虑巡查成本和争议。",
+      "alt": "一群人商讨如何管理共同使用的自然资源。"
+    }
+  },
+  {
+    "id": "GT-50",
+    "art": {
+      "scene": "A retailer and supplier reopen delivery terms near boxes ready to dispatch."
+    },
+    "sources": [
+      {
+        "title": "Hart and Moore (1988), Incomplete Contracts and Renegotiation",
+        "url": "https://dspace.mit.edu/entities/publication/f5d14137-5200-4cd3-b9e3-7681a96844e8",
+        "en": "The authors’ working-paper version examines trade after unverifiable changes.",
+        "hk": "作者的工作論文版本分析不可驗證變化後的交易。",
+        "cn": "作者的工作论文版本分析不可验证变化后的交易。"
+      },
+      {
+        "title": "Hart and Tirole (1988), Contract Renegotiation and Coasian Dynamics",
+        "url": "https://academic.oup.com/restud/article-abstract/55/4/509/1585256",
+        "en": "Compares short-term contracts and renegotiable long-term contracts.",
+        "hk": "比較短期合約與可重新議定的長期合約。",
+        "cn": "比较短期合同与可重新议定的长期合同。"
+      },
+      {
+        "title": "Myerson and Satterthwaite (1983), Efficient Mechanisms for Bilateral Trading",
+        "url": "https://www.sciencedirect.com/science/article/pii/0022053183900480",
+        "en": "Shows how private information limits the efficiency of bilateral trading mechanisms.",
+        "hk": "說明私人資訊如何限制雙邊交易機制的效率。",
+        "cn": "说明私人信息如何限制双边交易机制的效率。"
+      },
+      {
+        "title": "Raiffa (1982), The Art and Science of Negotiation",
+        "url": "https://www.pon.harvard.edu/shop/art-science-of-negotiation-the/",
+        "en": "Develops analysis of packages and joint gains in negotiation.",
+        "hk": "以方案組合與共同收益分析談判。",
+        "cn": "以方案组合与共同收益分析谈判。"
+      },
+      {
+        "title": "Nash (1950), The Bargaining Problem",
+        "url": "https://www.jstor.org/stable/1907266",
+        "en": "The benchmark maximizes the product of gains above disagreement.",
+        "hk": "以相對談判破裂所得的增益乘積作基準。",
+        "cn": "以相对谈判破裂所得的增益乘积为基准。"
+      }
+    ],
+    "en": {
+      "title": "Save the order or walk away?",
+      "subtitle": "Renegotiation after a cost shock",
+      "anchor": "In 1988 Oliver Hart and John Moore modeled renegotiation when contracts cannot specify or verify every contingency.",
+      "context": "A Hong Kong retailer agreed to pay 100 for a shipment worth 120 to it. The supplier’s normal cost is 90. A disruption raises cost to 130. The simplified contract allows either party to cancel at zero payoff, and delivery can be renegotiated. All figures are in thousands of Hong Kong dollars; this is a fictional example.",
+      "decision": "If value stays at 120, what price range would make both prefer delivery to cancellation?",
+      "options": [
+        "Any price from 100 to 120.",
+        "Any price from 120 to 130.",
+        "No price makes both willing."
+      ],
+      "reveal": "A rush order raises the retailer’s value to 145 without increasing the supplier’s cost beyond 130. Both agree to split the gain over cancellation equally.",
+      "followup": "What is the renegotiated price? What if one side’s alternative after cancellation is no longer zero?",
+      "takeaway": "At value 120 and cost 130, trade destroys 10 and no price satisfies both. At value 145, the joint gain is 15; with zero fallbacks each receives 7.5 and price is 137.5. A better fallback would affect the split and may eliminate the gain altogether if it is large enough.",
+      "alt": "Two partners discuss an order affected by an uncertain shipment."
+    },
+    "hk": {
+      "title": "挽救訂單，還是取消交易？",
+      "subtitle": "成本衝擊後重新議價",
+      "anchor": "1988 年，奧利弗・哈特與約翰・穆爾分析合約未能訂明或驗證所有情況時的重新談判。",
+      "context": "香港零售商原定以 100 買入一批對它價值為 120 的貨物。供應商正常成本為 90，受阻後升至 130。簡化合約容許任何一方取消、取消後雙方收益為零，也可重新議價。單位為千港元，屬虛構例子。",
+      "decision": "若零售商估值仍為 120，哪些價格可使雙方都願意交貨而非取消？",
+      "options": [
+        "100 至 120 之間。",
+        "120 至 130 之間。",
+        "沒有任何價格。"
+      ],
+      "reveal": "一張急單把零售商估值推高至 145，供應商成本仍為 130。雙方同意平分相對取消的增益。",
+      "followup": "重談價格是多少？若其中一方取消後的收益不再是零呢？",
+      "takeaway": "估值 120、成本 130，交易損失 10，沒有價格可讓雙方都接受。估值升至 145，總增益為 15；取消所得為零時，雙方各得 7.5，價格為 137.5。一方有更好的替代方案會改變分配；若替代收益太高，交易可分盈餘也可能消失。",
+      "alt": "兩位合作夥伴商量如何處理一張付運未定的訂單。"
+    },
+    "cn": {
+      "title": "挽救订单，还是取消交易？",
+      "subtitle": "成本冲击后的重新议价",
+      "anchor": "1988 年，奥利弗·哈特与约翰·穆尔分析了合同无法写明或验证所有情形时的重新谈判。",
+      "context": "香港零售商原定以 100 买入一批对其价值为 120 的货物。供应商正常成本为 90，供应受阻后升至 130。简化合同允许任一方取消，取消后双方收益为零，也可重新议价。单位为千港元，属于虚构示例。",
+      "decision": "如果零售商估值仍为 120，什么价格能让双方都愿意交货而不是取消？",
+      "options": [
+        "100 至 120 之间。",
+        "120 至 130 之间。",
+        "没有这样的价格。"
+      ],
+      "reveal": "一笔急单将零售商的估值提高至 145，供应商成本仍为 130。双方同意平分相对于取消的增益。",
+      "followup": "重新谈成的价格是多少？如果其中一方在取消后的收益不再为零呢？",
+      "takeaway": "估值 120、成本 130，交易净损失 10，没有双方都接受的价格。估值升至 145 后总增益为 15；取消收益都为零时，每方分得 7.5，价格为 137.5。一方的替代方案改善会改变分配；如果替代收益过高，可分配的交易剩余可能消失。",
+      "alt": "两位合作伙伴商量如何处理一张运输安排尚未确定的订单。"
+    }
+  }
+]

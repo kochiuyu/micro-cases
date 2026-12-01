@@ -29,7 +29,7 @@ def expanded(base, total):
 def check(root=ROOT):
     data=json.loads((root/'case-registry.json').read_text())
     # Use the original baseline even once production has grown past 121.
-    base=copy.deepcopy(data);base['areas']=[a for a in base['areas'] if a['code']!='AI'];base['cases']=[c for c in base['cases'] if c['legacy_id']<=120]
+    base=copy.deepcopy(data);base['areas']=[a for a in base['areas'] if a['code'] not in ('AI','GT')];base['cases']=[c for c in base['cases'] if c['legacy_id']<=120]
     for total in (120,121,129,130,131,239,240,241,250,251,359,360,361,370,371,479,480,481,482,489,490,491,492,493,494,495,496,497,506,515,516,517,518,527,536,537,538,539,548,557,558,559,560,569,578,579,580,581,590,599,600):
         fixture=expanded(base,total)
         validate_registry(fixture)

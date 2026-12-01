@@ -21,7 +21,7 @@ def render(source, data):
     counts = {a['name']: sum(c['area'] == a['name'] for c in data['cases']) for a in data['areas']}
     def tile(match):
         area = html.unescape(match[1])
-        if area == 'Artificial intelligence in teaching, research and business' and area not in counts:
+        if area in ('Artificial intelligence in teaching, research and business', 'Game Theory') and area not in counts:
             return ''  # Historical regression fixture, not a production area.
         assert area in counts, f'Unknown area shortcut: {area}'
         return re.sub(r'<small>\d+ cases</small>', f'<small>{counts[area]} cases</small>', match[0])

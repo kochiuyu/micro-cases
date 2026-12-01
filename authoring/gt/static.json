@@ -1,0 +1,912 @@
+[
+  {
+    "id": "GT-01",
+    "art": {
+      "scene": "Two Hong Kong neighbourhood takeaway counters display regular and promotional delivery offers on partly visible order pads; soft amber lighting, market street."
+    },
+    "sources": [
+      {
+        "title": "Competition Commission (2023), Online food delivery commitments",
+        "url": "https://www.compcomm.hk/en/enforcement/registers/commitments/commitments_online_food_delivery_platforms.html",
+        "en": "Records the acceptance of commitments from the two named food-delivery platforms; it does not report the fictional payoffs.",
+        "hk": "記錄接納兩個外賣平台提出的承諾，並非個案收益的出處。",
+        "cn": "记录监管机构接受两家外卖平台承诺一事，不是案例收益数据的来源。"
+      },
+      {
+        "title": "Hong Kong Consumer Council, Online Price Watch",
+        "url": "https://online-price-watch.consumer.org.hk/opw/?lang=en",
+        "en": "Original consumer comparison platform for real supermarket offers.",
+        "hk": "消委會提供的超市售價比較平台。",
+        "cn": "消费者委员会推出的超市商品比价平台。"
+      },
+      {
+        "title": "Consumer Council, Online Price Watch open data",
+        "url": "https://data.gov.hk/en-data/dataset/cc-pricewatch-pricewatch/resource/dffc21ca-b326-4c65-80ae-a446a0e0699f",
+        "en": "Publishes original retailer-level price observations for independent comparison.",
+        "hk": "提供各零售商的原始價格觀察，可自行比較。",
+        "cn": "发布可供独立比较的零售商价格观测数据。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      },
+      {
+        "title": "Singh and Vives (1984), Price and Quantity Competition in a Differentiated Duopoly",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/Singh-Vives.pdf",
+        "en": "Compares price and quantity competition when buyers see the products as differentiated.",
+        "hk": "比較差異化商品市場內的價格和數量競爭。",
+        "cn": "比较差异化产品市场上的价格竞争和数量竞争。"
+      }
+    ],
+    "en": {
+      "title": "Should you run the flash offer?",
+      "subtitle": "Dominant strategy · Prisoner’s dilemma",
+      "anchor": "On 29 December 2023, Hong Kong’s Competition Commission accepted commitments from two food-delivery platforms. That decision is not a finding about the fictional merchants or their profits.",
+      "context": "Two fictional Hong Kong takeaway shops independently choose a regular menu or a flash offer for one lunch. Payoffs are profit in HK$100, A first. Both regular: (8, 8). A offers and B stays regular: (11, 2); reverse: (2, 11). Both offer: (4, 4).",
+      "decision": "Which menu will you set if you manage A and cannot see B’s choice?",
+      "options": [
+        "Stay regular.",
+        "Run the flash offer.",
+        "Predict B’s menu before committing."
+      ],
+      "reveal": "Now the app charges each flash-offer shop an extra HK$400 and leaves regular shops’ payoffs unchanged. The charge applies even if both make offers.",
+      "followup": "Which strategy now dominates? What happens to each outlet’s profit in equilibrium?",
+      "takeaway": "Originally 11 > 8 and 4 > 2 make the flash offer strictly dominant; both earn 4. After the fee, an offer gives 7 or 0 against regular or offer, versus 8 or 2 from regular. Both stay regular and earn 8. This is a change in unilateral incentives, not advice to coordinate prices.",
+      "alt": "Two shopkeepers at neighbouring market stalls weigh a price decision."
+    },
+    "hk": {
+      "title": "限時優惠，做還是不做？",
+      "subtitle": "支配策略｜囚徒困境",
+      "anchor": "2023 年 12 月 29 日，香港競爭事務委員會接納兩個外賣平台作出的承諾。該決定並非針對個案中的虛構商戶，也沒有評估它們的利潤。",
+      "context": "香港兩家虛構外賣店各自決定午市照常定價，還是推出限時優惠。收益為利潤（每單位 100 港元），甲店在前。兩店照常：(8, 8)；只有甲店做優惠：(11, 2)；只有乙店做優惠：(2, 11)；兩店都做：(4, 4)。",
+      "decision": "你管理甲店，看不到乙店的選擇，會用哪個方案？",
+      "options": [
+        "維持原價。",
+        "推出限時優惠。",
+        "先估計乙店會怎樣做，再作決定。"
+      ],
+      "reveal": "平台改為向每家做限時優惠的店收取 400 港元附加費；不做優惠的店，收益不變。即使兩家都做優惠，兩家也要各自繳費。",
+      "followup": "現在哪個策略佔優？達到均衡時，每家店賺多少？",
+      "takeaway": "起初 11 大於 8，4 也大於 2，因此優惠是嚴格支配策略，兩店各賺 4。收費後，對手照常或做優惠時，做優惠的收益只剩 7 或 0，低於照常的 8 或 2。兩店均照常，各賺 8。這是個別商戶的誘因改變，不是叫商戶協調定價。",
+      "alt": "兩位相鄰攤檔的店主正在考慮定價。"
+    },
+    "cn": {
+      "title": "要不要上限时优惠？",
+      "subtitle": "占优策略｜囚徒困境",
+      "anchor": "2023 年 12 月 29 日，香港竞争事务委员会接受了两家外卖平台作出的承诺。该决定没有认定本案例的虚拟商家行为或利润。",
+      "context": "香港两家虚构外卖店分别决定午餐时段按常规定价，还是推出限时优惠。收益为利润（每单位 100 港元），甲店在前。两家都按常规定价：(8, 8)；只有甲店促销：(11, 2)；只有乙店促销：(2, 11)；两家都促销：(4, 4)。",
+      "decision": "你经营甲店，看不到乙店的选择，会怎么定价？",
+      "options": [
+        "按常规定价。",
+        "推出限时优惠。",
+        "先预测乙店会怎么做，再决定。"
+      ],
+      "reveal": "平台改为对每家限时促销商家额外收取 400 港元，不促销的商家收益不变。即使两家都促销，也要分别缴费。",
+      "followup": "现在什么策略占优？均衡时每家店赚多少？",
+      "takeaway": "起初 11 大于 8、4 大于 2，促销严格占优，两家各赚 4。收费后，对手按常规定价或促销时，促销只能赚 7 或 0，低于常规定价的 8 或 2。两家都按常规定价，各赚 8。这是单个商家的激励变化，不是建议商家协同定价。",
+      "alt": "两位相邻摊位的店主正在考虑定价。"
+    }
+  },
+  {
+    "id": "GT-02",
+    "art": {
+      "scene": "Indoor neighbourhood market payment station, two service operators comparing their compatible QR placards, cards visible as abstract boxes with no scan-ready codes."
+    },
+    "sources": [
+      {
+        "title": "HKMA (2019), Common QR Code implementation guideline",
+        "url": "https://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/infrastructure/retail-payment-initiatives/Implementation_Guideline_on_Common_QR_Code.pdf",
+        "en": "Describes merchant-presented interoperability and the combining app.",
+        "hk": "介紹商戶展示的共用二維碼和如何合併不同付款碼。",
+        "cn": "介绍由商家出示的通用二维码和支付码合并方式。"
+      },
+      {
+        "title": "Hong Kong Interbank Clearing Limited, QR Code Standard",
+        "url": "https://fps.hkicl.com.hk/eng/fps/merchants/qr_code.php",
+        "en": "Shows which compliant merchant QR codes can be combined in practice.",
+        "hk": "列出實際可合併的合規商戶二維碼。",
+        "cn": "说明实际可合并的合规商户二维码。"
+      },
+      {
+        "title": "Van Huyck, Battalio and Beil (1990), Tacit Coordination Games",
+        "url": "https://econweb.ucsd.edu/~jandreoni/Econ264/papers/Van%20Huyck%20et%20al%20AER%201990.pdf",
+        "en": "Experiments distinguish equilibrium existence from successful coordination.",
+        "hk": "實驗區分「有均衡」與「協調得成」。",
+        "cn": "实验区分“存在均衡”和“成功协调”。"
+      },
+      {
+        "title": "Ross, Cooper, DeJong and Forsythe (1987), Selection Criteria in Coordination Games",
+        "url": "https://ideas.repec.org/p/car/ciorup/87-04.html",
+        "en": "The original working paper tests equilibrium selection in simultaneous coordination games.",
+        "hk": "原始工作論文測試同時選擇的協調博弈如何選擇均衡。",
+        "cn": "原始工作论文测试同时行动的协调博弈如何选择均衡。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Will the other wallet upgrade?",
+      "subtitle": "Coordination · Stag hunt",
+      "anchor": "In 2019, the HKMA’s implementation guideline described how merchants can combine compliant payment QR codes from participating providers.",
+      "context": "Two fictional payment providers independently choose to integrate a shared checkout interface or keep their own basic plug-in. Payoffs in points, A first: both integrate, (12, 12); only A, (0, 5); only B, (5, 0); neither, (5, 5).",
+      "decision": "Would you integrate before your competitor confirms its decision?",
+      "options": [
+        "Commit to shared integration.",
+        "Keep the basic plug-in.",
+        "Make integration contingent on an assurance."
+      ],
+      "reveal": "A neutral checkout operator offers a binding 7-point top-up to the sole integrator only; all other payoffs stay the same.",
+      "followup": "Does the top-up just improve the integration outcome, or does it eliminate the basic/basic equilibrium?",
+      "takeaway": "Without the guarantee, both integrate and both keep basic are Nash equilibria; integrating is optimal when you believe the other integrates with probability above 5/12. The top-up raises the mismatch payoff from 0 to 7, strictly above 5. Integration is now dominant and the guarantee is unpaid at the equilibrium.",
+      "alt": "Two managers talk beside harbourfront charging equipment."
+    },
+    "hk": {
+      "title": "對手也會升級電子錢包嗎？",
+      "subtitle": "協調博弈｜獵鹿博弈",
+      "anchor": "2019 年，香港金管局的推行指引說明，商戶可如何合併參與營運商提供、符合規格的付款二維碼。",
+      "context": "兩間虛構支付公司各自決定接入共用結帳介面，或保留原有的基本插件。收益以分數計，甲在前：雙方接入 (12, 12)；只有甲接入 (0, 5)；只有乙接入 (5, 0)；都不接入 (5, 5)。",
+      "decision": "對手未確認會否接入，你會先升級嗎？",
+      "options": [
+        "承諾接入共用介面。",
+        "保留基本插件。",
+        "有保障才接入。"
+      ],
+      "reveal": "中立結帳平台提出一項有約束力的保障：若只有一家接入，給該公司 7 分補貼。其他收益維持不變。",
+      "followup": "補貼只是令接入更划算，還是會消除「都不接入」的均衡？",
+      "takeaway": "沒有保障時，兩家都接入或兩家都不接入，都是納什均衡；若估計對手接入的機會高於 5/12，接入是最佳回應。新保障把單獨接入的收益由 0 加至 7，比基本方案的 5 高。接入成為嚴格支配策略，均衡時毋須支付補貼。",
+      "alt": "兩位經理在海旁的充電設備旁商議。"
+    },
+    "cn": {
+      "title": "另一家电子钱包会升级吗？",
+      "subtitle": "协调博弈｜猎鹿博弈",
+      "anchor": "2019 年，香港金管局的实施指引说明，商家如何将参与机构提供的合规支付二维码合并。",
+      "context": "两家虚构支付公司分别选择接入共享结账接口，或保留自己的基础插件。收益为点数，甲在前：都接入 (12, 12)；只有甲接入 (0, 5)；只有乙接入 (5, 0)；都不接入 (5, 5)。",
+      "decision": "对手还没表态，你会先升级吗？",
+      "options": [
+        "承诺接入共享接口。",
+        "保留基础插件。",
+        "获得保障后才接入。"
+      ],
+      "reveal": "一家中立的结账平台作出有约束力的承诺：如果只有一家公司接入，就给这家公司补 7 点，其他收益不变。",
+      "followup": "补贴只是提高了接入的收益，还是会消除“都不接入”的均衡？",
+      "takeaway": "没有保障时，都接入和都不接入都是纳什均衡；如果认为对手接入的概率高于 5/12，接入就是最优回应。保障把独自接入的收益从 0 提到 7，高于不接入时的 5。接入现在严格占优，而且均衡中不用兑现补贴。",
+      "alt": "两位经理在海滨的充电设备旁商议。"
+    }
+  },
+  {
+    "id": "GT-03",
+    "art": {
+      "scene": "Trade fair event organizers compare two booth layout designs over a paper floor plan, exhibition hall, colourful small toy displays."
+    },
+    "sources": [
+      {
+        "title": "HKTDC (2024), Hong Kong Toys & Games Fair",
+        "url": "https://mediaroom.hktdc.com/en/events/detail/1901/HKTDC%20Hong%20Kong%20Toys%20%26%20Games%20Fair%202024",
+        "en": "Confirms where the fair took place; the booth arrangement is invented.",
+        "hk": "核實展覽地點，攤位安排則屬虛構。",
+        "cn": "核实展会地点，案例的展位安排为虚构。"
+      },
+      {
+        "title": "HKTDC (2023–24), Hong Kong Toys & Games Fair catalogue",
+        "url": "https://www.hktdc.com/event/hktoyfair/wp-content/uploads/sites/46/2024/01/Fair-Catalogue.pdf",
+        "en": "The organizer’s catalogue gives the actual zones and exhibitor context.",
+        "hk": "主辦機構圖錄提供實際展區及參展商背景。",
+        "cn": "主办方会刊介绍实际展区及参展企业。"
+      },
+      {
+        "title": "Ross, Cooper, DeJong and Forsythe (1987), Selection Criteria in Coordination Games",
+        "url": "https://ideas.repec.org/p/car/ciorup/87-04.html",
+        "en": "The original working paper tests equilibrium selection in simultaneous coordination games.",
+        "hk": "原始工作論文測試同時選擇的協調博弈如何選擇均衡。",
+        "cn": "原始工作论文测试同时行动的协调博弈如何选择均衡。"
+      },
+      {
+        "title": "Van Huyck, Battalio and Beil (1990), Tacit Coordination Games",
+        "url": "https://econweb.ucsd.edu/~jandreoni/Econ264/papers/Van%20Huyck%20et%20al%20AER%201990.pdf",
+        "en": "Experiments distinguish equilibrium existence from successful coordination.",
+        "hk": "實驗區分「有均衡」與「協調得成」。",
+        "cn": "实验区分“存在均衡”和“成功协调”。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Which hall gets the demo?",
+      "subtitle": "Coordination · Competing preferences",
+      "anchor": "The January 2024 HKTDC Toys & Games Fair took place at the Hong Kong Convention and Exhibition Centre, according to its organizer.",
+      "context": "Two fictional co-exhibitors simultaneously name a hall for a single joint demo. A prefers East, B prefers West. Both choose East: (9, 6); both choose West: (6, 9); mismatched choices: (0, 0). Scores measure the value of leads, A first.",
+      "decision": "Which hall do you choose for A if changing your booking afterwards is not allowed?",
+      "options": [
+        "Choose East.",
+        "Choose West.",
+        "Randomize between the halls."
+      ],
+      "reveal": "The organizer adds East-hall promotion worth 4 points to B, but only when the joint demo actually happens in East. A gets no extra points.",
+      "followup": "Which outcomes are still equilibria? Does the new promotion remove the need to set expectations?",
+      "takeaway": "Both matching outcomes remain equilibria, despite both exhibitors now preferring East (9, 10) to West (6, 9). The intervention aligns rankings but does not make East a best reply to West. Before the promotion, A chooses East with probability 3/5 and B chooses East with 2/5 in the interior mixed equilibrium.",
+      "alt": "Two event planners compare colour-coded schedules."
+    },
+    "hk": {
+      "title": "聯合示範放在哪個展館？",
+      "subtitle": "協調博弈｜偏好有別",
+      "anchor": "香港貿發局資料顯示，2024 年 1 月的香港玩具展在香港會議展覽中心舉行。",
+      "context": "兩家虛構參展商同時為一場聯合示範選擇展館。甲喜歡東館，乙喜歡西館。都選東館：(9, 6)；都選西館：(6, 9)；選不同展館：(0, 0)。收益為潛在客戶的價值分數，甲在前。",
+      "decision": "預訂後不能改，你替甲選哪個展館？",
+      "options": [
+        "選東館。",
+        "選西館。",
+        "隨機選擇。"
+      ],
+      "reveal": "主辦方新增東館宣傳，若聯合示範確實在東館舉行，乙可多得 4 分。甲沒有額外收益。",
+      "followup": "哪些結果仍是均衡？有了宣傳，還需要協調預期嗎？",
+      "takeaway": "兩個同選一館的結果仍是均衡，雖然雙方現在都較喜歡東館 (9, 10) 而非西館 (6, 9)。收益排序一致了，但對方若選西館，最好的回應仍是西館。宣傳前的內部混合策略均衡中，甲有 3/5 機會選東館，乙有 2/5。",
+      "alt": "兩位活動策劃人員對照以不同顏色標示的時間表。"
+    },
+    "cn": {
+      "title": "联合展示该放在哪个展馆？",
+      "subtitle": "协调博弈｜偏好不同",
+      "anchor": "香港贸发局资料显示，2024 年 1 月的香港玩具展在香港会议展览中心举行。",
+      "context": "两家虚构参展商同时选择开展联合演示的展馆。甲偏爱东馆，乙偏爱西馆。都选东馆：(9, 6)；都选西馆：(6, 9)；选不同展馆：(0, 0)。收益为潜在客户价值点数，甲在前。",
+      "decision": "预订后不能改，你代表甲会选哪个展馆？",
+      "options": [
+        "选东馆。",
+        "选西馆。",
+        "随机选一个。"
+      ],
+      "reveal": "主办方增加东馆宣传。只有联合演示真的在东馆举办，乙才额外获得 4 点；甲没有额外收益。",
+      "followup": "哪些结果还是均衡？共同偏爱东馆后，还需要协调预期吗？",
+      "takeaway": "两种选到同一个馆的结果都是均衡。现在双方都更喜欢东馆 (9, 10)，但如果对方选了西馆，各自还是应选西馆。宣传前的内部混合均衡中，甲以 3/5 的概率选东馆，乙以 2/5 的概率选东馆。",
+      "alt": "两位活动策划人员对照用不同颜色标示的日程表。"
+    }
+  },
+  {
+    "id": "GT-04",
+    "art": {
+      "scene": "Two film event managers look at a screening-slot grid in a Hong Kong exhibition hall with separate film presentation booths."
+    },
+    "sources": [
+      {
+        "title": "HKTDC (2024), FILMART and EntertainmentPulse opening",
+        "url": "https://mediaroom.hktdc.com/en/pressrelease/detail/20629/FILMART%20and%20EntertainmentPulse%20open%20today",
+        "en": "Records the opening and real programme fields of the Hong Kong showcase.",
+        "hk": "記錄香港活動開幕及實際的展覽內容。",
+        "cn": "记录香港活动开幕与实际展示内容。"
+      },
+      {
+        "title": "HKTDC (2024), FILMART and EntertainmentPulse closing",
+        "url": "https://mediaroom.hktdc.com/en/pressrelease/detail/20632/FILMART%20and%20EntertainmentPulse%20conclude%20successfully",
+        "en": "Shows the mix of simultaneous exhibitor programmes; the case schedules are fictional.",
+        "hk": "展示多項同期節目的安排；案例的具體檔期是虛構的。",
+        "cn": "展示多项同期活动的安排；案例的具体时间段为虚构。"
+      },
+      {
+        "title": "Van Huyck, Battalio and Beil (1990), Tacit Coordination Games",
+        "url": "https://econweb.ucsd.edu/~jandreoni/Econ264/papers/Van%20Huyck%20et%20al%20AER%201990.pdf",
+        "en": "Experiments distinguish equilibrium existence from successful coordination.",
+        "hk": "實驗區分「有均衡」與「協調得成」。",
+        "cn": "实验区分“存在均衡”和“成功协调”。"
+      },
+      {
+        "title": "Ross, Cooper, DeJong and Forsythe (1987), Selection Criteria in Coordination Games",
+        "url": "https://ideas.repec.org/p/car/ciorup/87-04.html",
+        "en": "The original working paper tests equilibrium selection in simultaneous coordination games.",
+        "hk": "原始工作論文測試同時選擇的協調博弈如何選擇均衡。",
+        "cn": "原始工作论文测试同时行动的协调博弈如何选择均衡。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Who moves the launch?",
+      "subtitle": "Chicken · Anti-coordination",
+      "anchor": "Hong Kong’s FILMART and EntertainmentPulse opened on 11 March 2024, with film, television and entertainment technologies showcased by industry participants.",
+      "context": "Two fictional film distributors choose independently to hold their announced screening slot or move to the afternoon. Both hold: (−6, −6), as buyers split. Only A holds: (9, 2); only B holds: (2, 9). Both move: (4, 4), because the larger afternoon audience partly offsets the overlap. Scores are expected lead value, A first.",
+      "decision": "As A, would you keep the announced slot?",
+      "options": [
+        "Hold the slot.",
+        "Move to the afternoon.",
+        "Randomize rather than commit in advance."
+      ],
+      "reveal": "The venue promises each brand 8 extra points of equivalent promotion if it moves, whether or not the other moves.",
+      "followup": "Which launch pattern follows under the new incentives? How much promotion was necessary to change the comparison?",
+      "takeaway": "Originally, each wants to hold if the other moves and to move if the other holds. The two asymmetric outcomes are pure Nash equilibria. An 8-point bonus makes moving strictly dominant: 10 > −6 and 12 > 9. A bonus strictly above 5 is sufficient for dominance.",
+      "alt": "Two organisers consider competing promotions on a screen."
+    },
+    "hk": {
+      "title": "哪一家改期？",
+      "subtitle": "膽小鬼博弈｜反協調",
+      "anchor": "2024 年 3 月 11 日，香港國際影視展及亞洲影視娛樂論壇開幕，業界展示最新影視作品和娛樂科技。",
+      "context": "兩家虛構電影發行商各自選擇維持已公布的放映時段，或改到下午。都不改：買家分流，收益 (−6, −6)；只有甲不改：(9, 2)；只有乙不改：(2, 9)。都改：下午觀眾較多，抵銷部分撞期影響，收益 (4, 4)。收益為預期客源價值，甲在前。",
+      "decision": "你代表甲，會保留原定時段嗎？",
+      "options": [
+        "照原定時間。",
+        "改到下午。",
+        "隨機選擇，不先承諾。"
+      ],
+      "reveal": "場地承諾，只要改到下午，就提供折合 8 分的額外宣傳，不論另一家發行商是否也改期。",
+      "followup": "新安排會帶來哪種結果？要改變比較，最少要多少宣傳收益？",
+      "takeaway": "原本對手改期，自己最好保留；對手保留，自己最好改期。兩個不同選擇的結果是純策略納什均衡。8 分獎勵令改期嚴格佔優，因為 10 高於 −6，12 高於 9。宣傳收益嚴格高於 5 分就足以令改期嚴格佔優。",
+      "alt": "兩位籌辦人員查看畫面上的兩個宣傳方案。"
+    },
+    "cn": {
+      "title": "谁愿意把发布会改期？",
+      "subtitle": "胆小鬼博弈｜反协调",
+      "anchor": "2024 年 3 月 11 日，香港国际影视展和亚洲影视娱乐论坛开幕，业内企业展示了影视作品及娱乐科技。",
+      "context": "两家虚构电影发行商分别决定是保留已宣布的放映时段，还是改到下午。都不改：买家分流，收益 (−6, −6)；只有甲不改：(9, 2)；只有乙不改：(2, 9)。都改：下午人更多，部分弥补撞期的损失，收益 (4, 4)。收益为预计客户线索价值，甲在前。",
+      "decision": "你代表甲，会保留原来的时间吗？",
+      "options": [
+        "保留原时段。",
+        "改到下午。",
+        "不提前承诺，采用随机策略。"
+      ],
+      "reveal": "场馆承诺，只要改到下午，不管另一家改不改，都会提供价值 8 点的额外宣传。",
+      "followup": "在新激励下会出现什么结果？至少需要多大的宣传收益才能改变选择？",
+      "takeaway": "原先对手改期时，自己应保留；对手保留时，自己应改期。两种不对称结果都是纯策略纳什均衡。价值 8 点的宣传让改期严格占优：10 大于 −6，12 大于 9。多于 5 点就足以形成严格占优。",
+      "alt": "两位筹办人员查看屏幕上的两个促销方案。"
+    }
+  },
+  {
+    "id": "GT-05",
+    "art": {
+      "scene": "Evening football practice, Hong Kong neighbourhood pitch, player and goalkeeper just before a penalty; no collision."
+    },
+    "sources": [
+      {
+        "title": "Chiappori, Levitt and Groseclose (2002), Testing Mixed-Strategy Equilibria",
+        "url": "https://doi.org/10.1257/00028280260344678",
+        "en": "Tests mixed-strategy predictions against soccer penalty kicks.",
+        "hk": "以足球十二碼數據檢驗混合策略的預測。",
+        "cn": "用足球点球数据检验混合策略预测。"
+      },
+      {
+        "title": "Palacios-Huerta (2003), Professionals Play Minimax",
+        "url": "https://doi.org/10.1111/1467-937X.00249",
+        "en": "Tests whether professional kickers and keepers play unpredictably.",
+        "hk": "檢驗職業球員和門將的選擇是否難以預測。",
+        "cn": "检验职业球员和守门员的选择是否难以预测。"
+      },
+      {
+        "title": "Walker and Wooders (2001), Minimax Play at Wimbledon",
+        "url": "https://doi.org/10.1257/aer.91.5.1521",
+        "en": "Tests randomized serving strategies in professional tennis.",
+        "hk": "以職業網球賽檢驗發球的隨機策略。",
+        "cn": "用职业网球比赛检验发球的随机策略。"
+      },
+      {
+        "title": "Holt and Laury (2002), Risk Aversion and Incentive Effects",
+        "url": "https://doi.org/10.1257/000282802762024700",
+        "en": "Separates experimental risk preferences from the incentive to randomize strategically.",
+        "hk": "可用來區分風險取態與策略上刻意隨機選擇。",
+        "cn": "有助于区分实验中的风险偏好和策略性随机化。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Can the keeper read your kick?",
+      "subtitle": "Zero-sum games · Mixed strategies",
+      "anchor": "In 2002, Chiappori, Levitt and Groseclose published a test of mixed-strategy predictions using European professional soccer penalty kicks.",
+      "context": "In a fictional two-direction penalty drill, the striker aims left or right while the keeper independently dives left or right, from the striker’s viewpoint. Same direction gives the striker a 25% chance of scoring; opposite directions give 75%. The keeper wants to minimize this probability.",
+      "decision": "How should the striker choose without making the kick predictable?",
+      "options": [
+        "Always kick left.",
+        "Always kick right.",
+        "Use a random draw for each kick."
+      ],
+      "reveal": "The striker practices left-side finishing. Now left against a left dive scores 35%; the other three scoring chances are unchanged.",
+      "followup": "What left-side probabilities make the opponent indifferent now? Must both players still flip a fair coin?",
+      "takeaway": "Originally each mixes 50/50. If the probability of a left dive is q, shooting left yields .75−.40q and right .25+.50q. Equating gives q=5/9. The matrix is symmetric, so the shooter also chooses left with probability 5/9. The keeper’s indifference does not imply the choices are equally frequent.",
+      "alt": "Two people keep their cards hidden from one another."
+    },
+    "hk": {
+      "title": "門將會看穿你的射門方向嗎？",
+      "subtitle": "零和博弈｜混合策略",
+      "anchor": "2002 年，Chiappori、Levitt 和 Groseclose 發表研究，以歐洲職業足球十二碼的數據檢驗混合策略預測。",
+      "context": "在虛構的十二碼練習中，射手可射左或射右，門將同時決定撲左或撲右，方向以射手角度為準。方向相同，入球機會為 25%；相反則為 75%。門將希望入球機會最低。",
+      "decision": "射手該怎樣選，才不會被對手看穿？",
+      "options": [
+        "永遠射左。",
+        "永遠射右。",
+        "每一球都重新隨機抽選方向。"
+      ],
+      "reveal": "射手加練左路。現在射左、門將也撲左時，入球率升至 35%；其他三個入球機會不變。",
+      "followup": "要令對手對兩個方向無差異，雙方各以多大機會選左？還是各半嗎？",
+      "takeaway": "初始雙方各以 50% 機會選左。若門將撲左的機會為 q，射左的入球率為 .75−.40q，射右是 .25+.50q。令兩式相等可得 q=5/9。入球率矩陣對稱，射手同樣以 5/9 機會選左。無差異不等於兩邊出現次數各半。",
+      "alt": "兩人各自藏起手上的牌，不讓對方看見。"
+    },
+    "cn": {
+      "title": "守门员能猜到罚球方向吗？",
+      "subtitle": "零和博弈｜混合策略",
+      "anchor": "2002 年，Chiappori、Levitt 和 Groseclose 利用欧洲职业足球点球数据检验了混合策略的预测。",
+      "context": "一次虚构的点球训练中，罚球队员可以踢左边或右边，守门员同时选择扑向左边或右边，方向以罚球队员视角为准。方向相同，进球概率为 25%；方向相反，概率为 75%。守门员希望进球概率最低。",
+      "decision": "罚球队员怎样选择，才能让对手难以预测？",
+      "options": [
+        "一律踢左边。",
+        "一律踢右边。",
+        "每次罚球都重新随机选方向。"
+      ],
+      "reveal": "罚球队员加强了左路练习。现在双方都选左时，进球概率升至 35%；其余三项不变。",
+      "followup": "双方各以多大概率选左，才能让对方对两个方向无差异？还应各占一半吗？",
+      "takeaway": "起初双方各有 50% 的概率选左。若门将向左的概率为 q，踢左的进球概率为 .75−.40q，踢右为 .25+.50q；令两者相等，得到 q=5/9。进球概率矩阵对称，罚球队员也以 5/9 的概率选左。无差异不代表两个方向出现的次数相同。",
+      "alt": "两人各自藏起手里的牌，不让对方看见。"
+    }
+  },
+  {
+    "id": "GT-06",
+    "art": {
+      "scene": "Two fish suppliers examine chilled crates and a wholesale market chalkboard; no readable branding or exact figures."
+    },
+    "sources": [
+      {
+        "title": "Cournot (1838), Researches into the Mathematical Principles of the Theory of Wealth",
+        "url": "https://books.google.com/books?id=xTseAAAAIAAJ",
+        "en": "Original quantity-competition model, in English translation.",
+        "hk": "數量競爭原著的英文譯本。",
+        "cn": "数量竞争模型原著的英译本。"
+      },
+      {
+        "title": "Kreps and Scheinkman (1983), Quantity Precommitment and Bertrand Competition",
+        "url": "https://jeromemathis.fr/wp-content/uploads/2020/01/KrepsScheinkman_Bell1983.pdf",
+        "en": "Shows why capacity choices can matter even if firms ultimately name prices.",
+        "hk": "說明即使最後由企業定價，事先承諾的產能仍可左右結果。",
+        "cn": "说明即使企业最终选择价格，事先确定的产能也会影响结果。"
+      },
+      {
+        "title": "Singh and Vives (1984), Price and Quantity Competition in a Differentiated Duopoly",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/Singh-Vives.pdf",
+        "en": "Compares price and quantity competition when buyers see the products as differentiated.",
+        "hk": "比較差異化商品市場內的價格和數量競爭。",
+        "cn": "比较差异化产品市场上的价格竞争和数量竞争。"
+      },
+      {
+        "title": "Muren (2000), Quantity precommitment in an experimental oligopoly market",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0167268199000918",
+        "en": "Primary experimental evidence on capacity precommitment followed by pricing.",
+        "hk": "對先訂產能、後定售價的市場進行實驗。",
+        "cn": "对先确定产能、后定价的市场开展实验。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "How much ice will the rival bring?",
+      "subtitle": "Cournot competition · Capacity",
+      "anchor": "In 1838, Cournot formalized competition between two producers whose combined output determines the market price.",
+      "context": "Two fictional wholesale ice suppliers simultaneously choose how many blocks to bring, before seeing the other’s shipment. All blocks sell at the market-clearing price P=max(0, 120−qA−qB). Each pays HK$30 per block made. Profit is quantity times price less production cost.",
+      "decision": "How many blocks should A bring if each firm expects the other to use its best response?",
+      "options": [
+        "30 blocks.",
+        "45 blocks.",
+        "As many blocks as it can produce."
+      ],
+      "reveal": "B’s freezer develops a fault. Both firms know, before deciding shipments, that B can produce at most 20 blocks. Neither firm’s cost per block changes.",
+      "followup": "What are the new shipments and market price? Is the constrained rival’s missing output replaced one for one?",
+      "takeaway": "At the unconstrained interior solution, A’s best response to B is (90−qB)/2, and conversely. Each supplies 30; P=60. When B is capped at 20, A supplies 35; B would want 27.5 given A=35, so its cap binds. Price is HK$65. A replaces only half of B’s 10-block reduction.",
+      "alt": "Two producers compare plans for factory output."
+    },
+    "hk": {
+      "title": "對手會運來多少冰磚？",
+      "subtitle": "古諾競爭｜產能",
+      "anchor": "1838 年，古諾以數學模型分析兩個生產者如何透過總產量影響市場價格。",
+      "context": "兩家虛構批發冰商同時決定出貨量，不能先看對手的訂單。所有冰磚都能以出清價格 P=max(0, 120−q甲−q乙) 賣出。每造一磚成本 30 港元。利潤等於售價乘數量，再扣生產成本。",
+      "decision": "若雙方均預期對手會作最佳回應，甲應出貨多少？",
+      "options": [
+        "30 磚。",
+        "45 磚。",
+        "產量越多越好。"
+      ],
+      "reveal": "乙的冷藏設備故障。出貨前，兩家都知道乙最多只能造 20 磚；兩家每磚的成本都不變。",
+      "followup": "新的出貨量及價格是多少？甲會把乙減少的貨量全數補上嗎？",
+      "takeaway": "沒有產能限制時，甲對乙的內部最佳回應是 (90−q乙)/2，乙的計算一樣，故各出貨 30 磚，價格 60 港元。乙最多 20 磚時，甲出 35 磚；對 35 磚而言乙本想出 27.5 磚，所以限制確實生效。價格變為 65 港元，甲只補上乙減少的 10 磚的一半。",
+      "alt": "兩位生產商對照工廠的產量方案。"
+    },
+    "cn": {
+      "title": "对手会运来多少冰块？",
+      "subtitle": "古诺竞争｜产能",
+      "anchor": "1838 年，古诺以数学模型分析了两家生产商怎样通过合计产量影响市场价格。",
+      "context": "两家虚构的冰块批发商同时决定各自出货量，不能先知道对手的数量。所有冰块按市场出清价 P=max(0, 120−q甲−q乙) 卖出。每生产一块成本为 30 港元，利润是价格乘数量再扣生产成本。",
+      "decision": "如果两家都预期对手会作最优回应，甲该出货多少？",
+      "options": [
+        "30 块。",
+        "45 块。",
+        "产多少就发多少。"
+      ],
+      "reveal": "乙的冷柜出了故障。双方在决定之前都知道乙最多只能生产 20 块，但每块成本不变。",
+      "followup": "现在出货量和市场价格各是多少？甲会完全填补乙留下的缺口吗？",
+      "takeaway": "无约束的内点最优回应是 (90−对手出货量)/2，均衡时两家各出 30 块，价格 60 港元。乙上限为 20 时，甲出 35 块；给定甲出 35，乙本想出 27.5，因此上限确实约束了乙。新价格 65 港元，甲只补上乙减量的一半。",
+      "alt": "两位生产商对照工厂的产量方案。"
+    }
+  },
+  {
+    "id": "GT-07",
+    "art": {
+      "scene": "Two bakery owners independently inspect baskets of distinct loaves and handwritten price cards in neighbouring bakeries, warm shop lighting."
+    },
+    "sources": [
+      {
+        "title": "Singh and Vives (1984), Price and Quantity Competition in a Differentiated Duopoly",
+        "url": "https://www.sfu.ca/~wainwrig/Econ400/Singh-Vives.pdf",
+        "en": "Compares price and quantity competition when buyers see the products as differentiated.",
+        "hk": "比較差異化商品市場內的價格和數量競爭。",
+        "cn": "比较差异化产品市场上的价格竞争和数量竞争。"
+      },
+      {
+        "title": "Kreps and Scheinkman (1983), Quantity Precommitment and Bertrand Competition",
+        "url": "https://jeromemathis.fr/wp-content/uploads/2020/01/KrepsScheinkman_Bell1983.pdf",
+        "en": "Shows why capacity choices can matter even if firms ultimately name prices.",
+        "hk": "說明即使最後由企業定價，事先承諾的產能仍可左右結果。",
+        "cn": "说明即使企业最终选择价格，事先确定的产能也会影响结果。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      },
+      {
+        "title": "Hong Kong Consumer Council, Online Price Watch",
+        "url": "https://online-price-watch.consumer.org.hk/opw/?lang=en",
+        "en": "Original consumer comparison platform for real supermarket offers.",
+        "hk": "消委會提供的超市售價比較平台。",
+        "cn": "消费者委员会推出的超市商品比价平台。"
+      },
+      {
+        "title": "Consumer Council, Online Price Watch open data",
+        "url": "https://data.gov.hk/en-data/dataset/cc-pricewatch-pricewatch/resource/dffc21ca-b326-4c65-80ae-a446a0e0699f",
+        "en": "Publishes original retailer-level price observations for independent comparison.",
+        "hk": "提供各零售商的原始價格觀察，可自行比較。",
+        "cn": "发布可供独立比较的零售商价格观测数据。"
+      }
+    ],
+    "en": {
+      "title": "Will your rival match the price?",
+      "subtitle": "Differentiated Bertrand competition",
+      "anchor": "Singh and Vives’s 1984 paper compared price and quantity competition when buyers see the products as differentiated.",
+      "context": "Two fictional bakeries choose prices simultaneously. For each, daily demand is the larger of zero and 90−2×own price+rival price. Each loaf costs HK$30 to make. With positive demand, a shop’s profit is (price−30) times its demand. Both shops can meet any demand in this exercise.",
+      "decision": "Which price is a best reply if you expect the other bakery to charge HK$50?",
+      "options": [
+        "HK$30.",
+        "HK$50.",
+        "HK$60."
+      ],
+      "reveal": "A’s per-loaf cost rises to HK$42, while B’s stays at HK$30. Both see the cost change before setting prices again.",
+      "followup": "What are the new prices? Is B’s best response to copy A’s price increase exactly?",
+      "takeaway": "The positive-demand best replies meet at HK$50 each initially. Afterwards A’s reply is 43.5+0.25pB and B’s is 37.5+0.25pA; solving gives HK$56.40 and HK$51.60. Both demand levels are positive. Different goods allow positive markups; strategic complementarity here means B raises price, not that it matches.",
+      "alt": "Two managers weigh how customers might respond to competing offers."
+    },
+    "hk": {
+      "title": "對手會跟足你的加幅嗎？",
+      "subtitle": "差異化伯特蘭競爭",
+      "anchor": "Singh 與 Vives 於 1984 年比較商品有差異時，企業以價格或數量競爭的結果。",
+      "context": "兩家虛構麵包店同時定價。在本例，各店每日需求為 0 與「90−2×自己的售價＋對手售價」之中較高者。每個麵包的成本 30 港元；有銷量時，利潤為「售價減 30」乘需求量。兩家都能應付所有訂單。",
+      "decision": "若預期對手定價 50 港元，你的最佳回應是？",
+      "options": [
+        "30 港元。",
+        "50 港元。",
+        "60 港元。"
+      ],
+      "reveal": "甲的每個麵包成本升至 42 港元，乙仍為 30 港元。再定價前，兩店都知道成本有變。",
+      "followup": "新價格是多少？乙應否完全跟足甲的加幅？",
+      "takeaway": "起初有正需求的兩條最佳回應線交於各 50 港元。成本變動後，甲的回應是 43.5＋0.25×乙價，乙的回應是 37.5＋0.25×甲價；解得 56.40 和 51.60 港元，兩店需求均大於 0。產品差異容許售價高於邊際成本。在這裏，價格的策略互補性只意味着乙也加價，並非加相同金額。",
+      "alt": "兩位經理商議顧客會怎樣回應不同商戶的方案。"
+    },
+    "cn": {
+      "title": "对手会跟着你涨同样多吗？",
+      "subtitle": "差异化伯特兰竞争",
+      "anchor": "Singh 和 Vives 在 1984 年比较了消费者区分不同产品时，价格竞争与数量竞争的结果。",
+      "context": "两家虚构面包店同时定价。每家每日需求为 0 与“90−2×自家价格＋对手价格”中较高者。每个面包成本 30 港元；若有需求，利润是“价格减 30”乘以需求量。两家都能满足本案例中的需求。",
+      "decision": "若预期对手定价 50 港元，你的最优回应是什么？",
+      "options": [
+        "30 港元。",
+        "50 港元。",
+        "60 港元。"
+      ],
+      "reveal": "甲每个面包的成本涨至 42 港元，乙的成本仍为 30 港元。两家再次定价时均已知道这一变化。",
+      "followup": "新价格各是多少？乙的最优回应是不是与甲涨得一样多？",
+      "takeaway": "起初，正需求下的两条最优回应线在 50 港元处相交。之后甲的回应是 43.5＋0.25×乙价，乙的回应是 37.5＋0.25×甲价，解得 56.40 和 51.60 港元，两家需求均大于 0。产品差异使价格可以高于边际成本；这里的策略互补意味着乙也涨价，不意味着涨得一样多。",
+      "alt": "两位经理商议顾客会怎样回应不同商家的方案。"
+    }
+  },
+  {
+    "id": "GT-08",
+    "art": {
+      "scene": "A long Hong Kong covered market walkway with two independent snack vendors pointing out possible positions on a sketched layout."
+    },
+    "sources": [
+      {
+        "title": "Hotelling (1929), Stability in Competition",
+        "url": "https://doi.org/10.2307/2224214",
+        "en": "Classic treatment of competition among sellers serving buyers at different locations.",
+        "hk": "經典研究：零售商如何爭取分布在不同地點的顧客。",
+        "cn": "经典研究：商家如何争取分布在不同地点的顾客。"
+      },
+      {
+        "title": "d’Aspremont, Gabszewicz and Thisse (1979), On Hotelling’s Stability in Competition",
+        "url": "https://research.dial.uclouvain.be/entities/publication/93b14af8-a908-4118-8c5a-52c23c05ba91",
+        "en": "Shows that the tendency to cluster is not general when prices are also strategic.",
+        "hk": "定價也是策略時，地點向中心聚集未必成立。",
+        "cn": "价格也是策略时，商家未必会向中心聚集。"
+      },
+      {
+        "title": "FEHD (2024), March public market stall auctions",
+        "url": "https://www.fehd.gov.hk/english/news/details/20240227_10866.html",
+        "en": "Identifies the public market stall programme and auction context.",
+        "hk": "介紹公眾街市檔位及公開競投安排。",
+        "cn": "介绍公众街市摊位及公开竞投安排。"
+      },
+      {
+        "title": "FEHD (2024), April Hong Kong Island market stalls",
+        "url": "https://www.fehd.gov.hk/english/pleasant_environment/tidy_market/202404_hk_auction.html",
+        "en": "Shows how a real stall lease and available locations are organized.",
+        "hk": "展示實際檔位地點及租期的安排。",
+        "cn": "展示实际摊位位置和租赁期限的安排。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Do both stalls belong in the middle?",
+      "subtitle": "Spatial competition · Fixed prices",
+      "anchor": "In February 2024, Hong Kong’s FEHD announced open auctions for 91 public-market stalls. The simplified location rules below are not its actual terms.",
+      "context": "Two fictional pop-up stalls sell identical snacks at a fixed price. Shoppers are evenly spread along a 100-metre corridor and buy from the nearest stall, splitting ties evenly. Both vendors simultaneously pick metre 25, 50, or 75; they may pick the same point. Each maximizes shopper share in percentage points.",
+      "decision": "If the other vendor picks 50, where is your best reply?",
+      "options": [
+        "25.",
+        "50.",
+        "75."
+      ],
+      "reveal": "The organizer introduces a surcharge only for location 50, worth 15 percentage points of sales in the vendor’s payoff. Two vendors at 50 each pay it. Shopping behaviour is unchanged.",
+      "followup": "Can both still locate at 50 in equilibrium? Would 25 and 75 now support an equilibrium?",
+      "takeaway": "Without the surcharge, meeting at 50 gives 50 each; a unilateral move to 25 or 75 earns 37.5. With the surcharge, staying together at 50 nets 35, so a move to either side pays. At opposite side locations each gets 50; a central move nets 62.5−15=47.5, and sharing the other’s side gives 50, so opposite sides are now a weak equilibrium.",
+      "alt": "Two vendors compare stall locations on a model walkway."
+    },
+    "hk": {
+      "title": "兩個檔口都該放在中間嗎？",
+      "subtitle": "空間競爭｜固定售價",
+      "anchor": "2024 年 2 月，香港食環署公布 91 個公眾街市檔位的公開競投安排。以下簡化選址規則與真實租約條款無關。",
+      "context": "兩個虛構快閃檔口以固定價格賣相同小食。顧客均勻分布在 100 米長的通道，會選最近的檔口；等距便平分。兩檔同時選第 25、50 或 75 米，也可選同一位置。各自希望取得最高客流百分比。",
+      "decision": "若對手選 50 米，你的最佳回應是甚麼？",
+      "options": [
+        "25 米。",
+        "50 米。",
+        "75 米。"
+      ],
+      "reveal": "主辦方只對 50 米的位置收取附加費，從每個使用該位置的檔口收益扣去相當於 15 個百分點的銷量。顧客行為不變。",
+      "followup": "兩檔同選 50 米仍是均衡嗎？改成一檔 25 米、一檔 75 米呢？",
+      "takeaway": "未收費時同在 50 米各得 50；自己搬到 25 或 75 米只得 37.5。收費後同在中間只剩 35，移向一側較好。若分居 25 米及 75 米，各得 50；移至中央淨得 62.5−15=47.5，移去對手的位置只會平分，仍得 50，故兩檔分開是弱均衡。",
+      "alt": "兩位檔主在步道模型上比較攤檔位置。"
+    },
+    "cn": {
+      "title": "两个摊位都应该选中间吗？",
+      "subtitle": "空间竞争｜固定价格",
+      "anchor": "2024 年 2 月，香港食物环境卫生署公布了 91 个公众街市摊位的公开竞投安排。以下是简化的教学模型，并非实际租赁规则。",
+      "context": "两个虚构的临时摊位按固定价格卖同一种小吃。顾客均匀分布在 100 米长的走廊，就近购买；等距时平分。两家同时选择 25、50 或 75 米处，可选同一地点。每家都要让自己的客流占比最大。",
+      "decision": "若对手选 50 米处，你的最优回应是什么？",
+      "options": [
+        "25 米处。",
+        "50 米处。",
+        "75 米处。"
+      ],
+      "reveal": "主办方只对 50 米处加收费用，每个使用它的摊位收益减少相当于 15 个百分点的销量。顾客的选择不变。",
+      "followup": "都选 50 米还会是均衡吗？一家选 25 米、另一家选 75 米呢？",
+      "takeaway": "收费前，两家都在 50 米处，各占 50；单独搬到任意一侧只占 37.5。收费后，抱团居中的净收益只有 35。若分处两端，各占 50；搬到中间的净收益为 62.5−15=47.5，搬去对手的位置则仍平分为 50。所以分处两端是弱均衡。",
+      "alt": "两位摊主在步道模型上比较摊位位置。"
+    }
+  },
+  {
+    "id": "GT-09",
+    "art": {
+      "scene": "Four residential building representatives at a recycling station committee roundtable with crates and a small bin in the foreground."
+    },
+    "sources": [
+      {
+        "title": "EPD (2021), Waste Blueprint for Hong Kong 2035",
+        "url": "https://www.wastereduction.gov.hk/en-hk/resources-centre/waste-blueprint-hong-kong-2035",
+        "en": "Original government blueprint published in February 2021.",
+        "hk": "政府於 2021 年 2 月發表的原始藍圖。",
+        "cn": "政府于 2021 年 2 月发布的原始蓝图。"
+      },
+      {
+        "title": "EPD, GREEN@COMMUNITY network",
+        "url": "https://www-dr.wastereduction.gov.hk/en-hk/waste-reduction-programme/green-at-community",
+        "en": "Describes how Hong Kong’s real shared recycling network is structured.",
+        "hk": "說明香港實際社區回收網絡的服務模式。",
+        "cn": "说明香港真实社区回收网络的服务模式。"
+      },
+      {
+        "title": "Fehr and Gächter (2000), Cooperation and Punishment in Public Goods Experiments",
+        "url": "https://doi.org/10.1257/aer.90.4.980",
+        "en": "Tests how an additional enforcement option affects laboratory contributions.",
+        "hk": "測試增設制裁方式會如何影響實驗中的供款。",
+        "cn": "测试新增惩罚选项如何影响实验中的出资。"
+      },
+      {
+        "title": "Andreoni (1995), Cooperation in Public-Goods Experiments",
+        "url": "https://econweb.ucsd.edu/~jandreon/PhilanthropyAndFundraising/Volume%201/19%20Andreoni%201995.pdf",
+        "en": "Separates voluntary cooperation from confusion about contribution incentives.",
+        "hk": "將自願合作與誤解供款誘因區分開來。",
+        "cn": "区分自愿合作与对出资激励的误解。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Who will pay for the shared recycling point?",
+      "subtitle": "Public goods · Free riding",
+      "anchor": "Hong Kong issued its Waste Blueprint for Hong Kong 2035 in February 2021, including stronger community recycling support.",
+      "context": "Four fictional housing blocks can each pledge HK$10,000 to run a shared recycling point. Each pledge adds HK$6,000 in benefit to every block, including its contributor. Benefits add linearly and accrue even to blocks that do not pay. Each committee maximizes its own block’s benefit minus its own payment.",
+      "decision": "Do you pledge on behalf of your block, regardless of what the other three do?",
+      "options": [
+        "Pledge the HK$10,000.",
+        "Do not pledge.",
+        "Pledge only if someone else also pledges."
+      ],
+      "reveal": "A sponsor offers each contributing block a HK$5,000 rebate while preserving the full recycling service. The offer is binding and has no cap.",
+      "followup": "Does the programme now change the equilibrium? Whose spending is left out of the four blocks’ net gains?",
+      "takeaway": "An extra pledge supplies HK$24,000 in total benefit but only HK$6,000 to the paying block, below its HK$10,000 cost. Non-contribution is strictly dominant. The rebate makes each block’s private cost HK$5,000, so all four now contribute. The sponsor pays HK$20,000; include that cost when evaluating the whole programme.",
+      "alt": "Two market traders discuss an improvement to their shared space."
+    },
+    "hk": {
+      "title": "公用回收站由誰出錢？",
+      "subtitle": "公共物品｜搭便車",
+      "anchor": "香港在 2021 年 2 月公布《香港資源循環藍圖 2035》，提出加強社區回收支援。",
+      "context": "四座虛構住宅大廈各可承諾出 10,000 港元營運共用回收站。每多一筆供款，每座大廈，包括供款者，都得 6,000 港元效益；效益可加總，不供款一樣有。各管理委員會只計算自己大廈的效益減自己的供款。",
+      "decision": "不論其他三座怎樣選，你會以自己大廈名義供款嗎？",
+      "options": [
+        "承諾出 10,000 港元。",
+        "不供款。",
+        "有其他大廈供款才出。"
+      ],
+      "reveal": "贊助方承諾向每座供款的大廈回贈 5,000 港元。服務不縮減，回贈沒有名額上限。",
+      "followup": "新安排會否改變均衡？只計四座大廈的淨收益，漏了誰的開支？",
+      "takeaway": "一筆供款帶來 24,000 港元總效益，供款大廈自身只得 6,000，低於 10,000 港元成本。不供款是嚴格支配策略。有回贈時，各自淨成本降至 5,000 港元，故四座均會供款。評估整項計劃時，要把贊助方支出的 20,000 港元也計入。",
+      "alt": "兩位街市檔主商量如何改善共用空間。"
+    },
+    "cn": {
+      "title": "共享回收点，谁来出资？",
+      "subtitle": "公共物品｜搭便车",
+      "anchor": "2021 年 2 月，香港发布《香港资源循环蓝图 2035》，提出加强社区回收服务。",
+      "context": "四栋虚构住宅楼各可以承诺出资 10,000 港元，运营共享回收点。每增加一笔出资，四栋楼各获得 6,000 港元收益，包括自己和不出钱的楼；收益可以累加。每栋楼的委员会只考虑本楼收益减去本楼支出。",
+      "decision": "无论其他三栋楼怎么做，你愿意代表本楼出资吗？",
+      "options": [
+        "承诺出资 10,000 港元。",
+        "不出资。",
+        "有人出资我再出。"
+      ],
+      "reveal": "赞助方作出有约束力的承诺：每栋出资的楼返还 5,000 港元，名额不设上限，回收服务不减。",
+      "followup": "均衡会改变吗？只看四栋楼的净收益，漏掉了谁的支出？",
+      "takeaway": "增加一笔出资可为四栋楼合计创造 24,000 港元收益，出资楼自己只获得 6,000，低于 10,000 的成本。因此不出资严格占优。返还后，本楼的净成本为 5,000，四栋楼都会出资。评估整个计划时，还必须计入赞助方支付的 20,000 港元。",
+      "alt": "两位市场摊主商量如何改善共用空间。"
+    }
+  },
+  {
+    "id": "GT-10",
+    "art": {
+      "scene": "A Hong Kong tunnel approach with orange cones and four courier vans deciding between a toll route and a local road; stylised signs without readable lettering."
+    },
+    "sources": [
+      {
+        "title": "Hong Kong Government (2024), Legislative Council reply on tunnel congestion",
+        "url": "https://www.info.gov.hk/gia/general/202402/21/P2024022100245.htm",
+        "en": "Records the introduction date and preliminary observations on the real toll change.",
+        "hk": "記錄實際隧道收費變動的日期和初步情況。",
+        "cn": "记录实际隧道收费改革日期与初步情况。"
+      },
+      {
+        "title": "Transport Department, Environmental Report 2023",
+        "url": "https://www.td.gov.hk/filemanager/en/content_1110/er2023e.pdf",
+        "en": "Explains the policy goals for road harbour crossings.",
+        "hk": "交代過海行車隧道收費措施的政策目標。",
+        "cn": "说明过海行车隧道收费措施的政策目标。"
+      },
+      {
+        "title": "Wardrop (1952), Some Theoretical Aspects of Road Traffic Research",
+        "url": "https://doi.org/10.1680/ipeds.1952.11259",
+        "en": "Distinguishes individually optimal routing from minimum total travel time.",
+        "hk": "區分個人選路均衡與總車程時間最小化。",
+        "cn": "区分个人选路均衡与总旅行时间最小化。"
+      },
+      {
+        "title": "Braess (1968), On a Paradox of Traffic Planning",
+        "url": "https://doi.org/10.1007/BF01918335",
+        "en": "Shows how individually chosen routes can create collectively poor flows.",
+        "hk": "說明各人選擇自己的路線，整體車流未必理想。",
+        "cn": "说明个人各自选路可能造成整体交通效率低下。"
+      },
+      {
+        "title": "Nash (1950), Equilibrium points in n-person games",
+        "url": "https://doi.org/10.1073/pnas.36.1.48",
+        "en": "Defines equilibrium through mutual best responses, including randomized strategies.",
+        "hk": "以互為最佳回應界定均衡，涵蓋隨機策略。",
+        "cn": "以相互最优回应定义均衡，也允许随机策略。"
+      }
+    ],
+    "en": {
+      "title": "Who takes the express lane?",
+      "subtitle": "Congestion game · Private versus social cost",
+      "anchor": "Hong Kong introduced time-varying tolls at its road harbour crossings on 17 December 2023. This route example is fictional and uses no real toll data.",
+      "context": "Four fictional couriers each choose the express or local road simultaneously. The local road always takes 18 minutes per courier. If n couriers choose express, each of them takes 8+4n minutes, with time measured after all decisions. Couriers want to minimize their own trip duration.",
+      "decision": "How many couriers take express if nobody can save time by switching alone?",
+      "options": [
+        "One courier.",
+        "Two couriers.",
+        "Three or four couriers."
+      ],
+      "reveal": "A new express charge feels to each courier like 3 minutes of travel cost, but it does not change physical travel time. Assume the charge is a transfer when measuring total travel minutes.",
+      "followup": "How does the routing equilibrium change? Compare total minutes before and after the charge.",
+      "takeaway": "Two choose express at 16 minutes each; a local courier who joins would face 20, above 18. Total time is 68. With the charge, one chooses express (12+3), and a second would face 16+3>18. The physical total falls to 66 minutes. The change lowers total travel time under these assumptions, not necessarily every courier’s private cost.",
+      "alt": "Dispatchers compare two routes on a map."
+    },
+    "hk": {
+      "title": "誰走快速路？",
+      "subtitle": "擠塞博弈｜私人成本與社會成本",
+      "anchor": "香港於 2023 年 12 月 17 日在過海行車隧道實施分時段收費。本例路線屬虛構，並未引用真實收費數字。",
+      "context": "四名虛構速遞員同時選擇快速路或普通道路。普通道路每人固定用 18 分鐘；若有 n 人走快速路，每人便要 8＋4n 分鐘，時間按所有人選完後計算。每人希望讓自己的車程最短。",
+      "decision": "當無人可單獨改道節省時間，有多少人走快速路？",
+      "options": [
+        "1 人。",
+        "2 人。",
+        "3 或 4 人。"
+      ],
+      "reveal": "快速路新設通行費，對每名速遞員而言，金額相等於額外 3 分鐘的成本，但不影響實際車程。量度總行車分鐘時，把收費視為金錢轉移。",
+      "followup": "新收費怎樣改變路線均衡？比較收費前後的實際行車分鐘總和。",
+      "takeaway": "原來有 2 人走快速路，各用 16 分鐘；普通道路有人改行快速路便要 20 分鐘，高於 18。合計 68 分鐘。收費後，1 人走快速路的成本為 12＋3；若第二人加入，成本 16＋3 高於 18。實際時間降至 66 分鐘。這不代表每名速遞員的私人成本都下降。",
+      "alt": "調度人員在地圖上比較兩條路線。"
+    },
+    "cn": {
+      "title": "谁走快速路？",
+      "subtitle": "拥堵博弈｜私人成本与社会成本",
+      "anchor": "2023 年 12 月 17 日，香港过海行车隧道开始实行分时段收费。案例路线为虚构，并未引用实际收费数据。",
+      "context": "四名虚构快递员同时在快速路和普通道路中选择。普通道路每人固定用 18 分钟；若有 n 人走快速路，每人花 8＋4n 分钟。等大家都选完再计算时间。每人都希望缩短自己的车程。",
+      "decision": "当没人能单独换路节约时间时，有几人走快速路？",
+      "options": [
+        "1 人。",
+        "2 人。",
+        "3 或 4 人。"
+      ],
+      "reveal": "快速路新增通行费，相当于每位快递员多付 3 分钟的成本，但不增加实际行车时间。计算总行车分钟时，把通行费视作货币转移。",
+      "followup": "收费后路线均衡如何变化？前后实际行车时间加总各是多少？",
+      "takeaway": "原来有 2 人走快速路，各用 16 分钟；如果普通道路再转来一人，就要用 20 分钟，超过 18。实际共 68 分钟。收费后，只有一人选择快速路，成本 12＋3；第二人若加入就要付出 16＋3，高于 18。实际共 66 分钟，但不意味着每个快递员的私人成本都下降。",
+      "alt": "调度人员在地图上比较两条路线。"
+    }
+  }
+]

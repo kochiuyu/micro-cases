@@ -2,6 +2,7 @@
 """Render the AI cases from the reviewed trilingual sources; never fetch or publish."""
 import argparse, html, json, re
 from pathlib import Path
+from dataclasses import dataclass
 from urllib.parse import quote, urlsplit
 
 from sync_collection import render
@@ -24,31 +25,46 @@ ESC = html.escape
 BASE = 600
 MAX = 50
 
-def code(i):
-    return f'AI-{i:02}'
+@dataclass(frozen=True)
+class Edition:
+    prefix: str
+    name: str
+    catalogue: str
+    base: int
+    locales: dict
+    tracks: dict
+    intros: dict
 
-def listing(locale):
-    path = 'index.html?area=' + quote(AREA, safe='') + '#collection'
-    return path if locale == 'en' else 'ai.html'
+AI = Edition('AI', AREA, 'ai.html', BASE, LOCALES, TRACKS, {
+    'hk':'從課堂評核、研究設計到企業決策：先選方案，再看新資訊會否改變你的判斷。',
+    'cn':'从课堂评价、研究设计到企业决策：先选方案，再看新信息是否会改变你的判断。',
+})
 
-def switch(slug, locale):
+def code(i, edition=AI):
+    return f'{edition.prefix}-{i:02}'
+
+def listing(locale, edition=AI):
+    path = 'index.html?area=' + quote(edition.name, safe='') + '#collection'
+    return path if locale == 'en' else edition.catalogue
+
+def switch(slug, locale, edition=AI):
     path = '../' if locale != 'en' else ''
-    routes = {k: v[1] + (slug + '.html' if slug else listing(k)) for k,v in LOCALES.items()}
-    nav = '<nav class="lang-switch" aria-label="'+LOCALES[locale][19]+'">'
+    routes = {k: v[1] + (slug + '.html' if slug else listing(k, edition)) for k,v in edition.locales.items()}
+    nav = '<nav class="lang-switch" aria-label="'+edition.locales[locale][19]+'">'
     links = []
-    for k,label in zip(LOCALES, ('English','繁體中文','简体中文')):
-        lang = LOCALES[k][0]
+    for k,label in zip(edition.locales, ('English','繁體中文','简体中文')):
+        lang = edition.locales[k][0]
         if k == locale:
-            href = routes[k].removeprefix(LOCALES[k][1])
+            href = routes[k].removeprefix(edition.locales[k][1])
         else:
             href = path + routes[k]
         current = ' aria-current="page"' if k == locale else ''
         links.append(f'<a href="{href}" lang="{lang}" hreflang="{lang}"{current}>{label}</a>')
     return nav + ''.join(links) + '</nav>'
 
-def alternates(slug, locale):
-    routes = {k: HOME + v[1] + (slug + '.html' if slug else listing(k)) for k,v in LOCALES.items()}
-    return '<link rel="canonical" href="'+routes[locale]+'">' + ''.join(f'<link rel="alternate" hreflang="{v[0]}" href="{routes[k]}">' for k,v in LOCALES.items())
+def alternates(slug, locale, edition=AI):
+    routes = {k: HOME + v[1] + (slug + '.html' if slug else listing(k, edition)) for k,v in edition.locales.items()}
+    return '<link rel="canonical" href="'+routes[locale]+'">' + ''.join(f'<link rel="alternate" hreflang="{v[0]}" href="{routes[k]}">' for k,v in edition.locales.items())
 
 def p(text):
     return ''.join('<p>'+ESC(part)+'</p>' for part in text.split('\n') if part.strip())
@@ -56,11 +72,11 @@ def p(text):
 def options(x):
     return '<ol>' + ''.join('<li>'+ESC(t)+'</li>' for t in x['options']) + '</ol>'
 
-def validate(rows):
+def validate(rows, edition=AI):
     assert 1 <= len(rows) <= MAX
-    assert [x['id'] for x in rows] == [code(i) for i in range(1,len(rows)+1)], 'AI IDs must be unique contiguous prefix'
+    assert [x['id'] for x in rows] == [code(i, edition) for i in range(1,len(rows)+1)], 'Area IDs must be a unique contiguous prefix'
     for x in rows:
-        for locale in LOCALES:
+        for locale in edition.locales:
             v=x[locale]
             for key in ('title','subtitle','context','decision','reveal','followup','takeaway','alt','anchor'):
                 assert isinstance(v.get(key),str) and v[key].strip() and not re.search(r'https?://|<\s*/?\w', v[key]), (x['id'],locale,key)
@@ -71,19 +87,19 @@ def validate(rows):
         for s in x['sources']:
             u=urlsplit(s['url'])
             assert u.scheme=='https' and u.hostname and not u.username
-            assert all(s.get(k,'').strip() and '://' not in s[k] for k in ('title',*LOCALES))
+            assert all(s.get(k,'').strip() and '://' not in s[k] for k in ('title',*edition.locales))
 
-def case_page(template, x, loc, index, all_rows, registry):
-    lang, prefix, all_label, present, print_label, case_label, scenario, background, first, vote, round2, second, debrief, notes, sources, assumption, back, nxt, exit_label, _, duration, unit, instructor = LOCALES[loc]
-    t=x[loc]; i=index; slug=x['id'].lower(); cid=x['id']; n=BASE+i; root='../' if prefix else ''
-    track=TRACKS[loc][(i-1)//10]
+def case_page(template, x, loc, index, all_rows, registry, edition=AI):
+    lang, prefix, all_label, present, print_label, case_label, scenario, background, first, vote, round2, second, debrief, notes, sources, assumption, back, nxt, exit_label, _, duration, unit, instructor = edition.locales[loc]
+    t=x[loc]; i=index; slug=x['id'].lower(); cid=x['id']; n=edition.base+i; root='../' if prefix else ''
+    track=edition.tracks[loc][(i-1)//10]
     identity=('MICRO CASE' if loc=='en' else ('微型個案' if loc=='hk' else '微型案例'))
     title=f'{cid} · {ESC(t["title"])} · Micro Cases'
     head=template.split('<header>',1)[0].replace('<html lang="en">',f'<html lang="{lang}">').replace('href="case-navigation.css"',f'href="{root}case-navigation.css"',1)
-    head=re.sub(r'<title>.*?</title>',f'<title>{title}</title>'+alternates(slug,loc),head,count=1)
+    head=re.sub(r'<title>.*?</title>',f'<title>{title}</title>'+alternates(slug,loc,edition),head,count=1)
     # Template supplies the existing accessible presentation fitter and print rules.
     head=re.sub(r'<link[^>]+(?:tarts\.html)[^>]*>','',head)
-    header=f'<header><a href="{listing(loc)}">{all_label if loc=="en" else case_label}</a><strong>{identity} · {cid}</strong><button id="present">{present}</button><button onclick="window.print()">{print_label}</button></header>'
+    header=f'<header><a href="{listing(loc, edition)}">{all_label if loc=="en" else case_label}</a><strong>{identity} · {cid}</strong><button id="present">{present}</button><button onclick="window.print()">{print_label}</button></header>'
     img=f'<img class="scene" src="{root}{slug}-scene.jpg" width="760" height="389" alt="{ESC(t["alt"],quote=True)}">'
     def prompt(q): return f'<div class="student-prompt"><strong>{vote}</strong>{p(q)}</div>'
     refs='<div class="references"><p class="source-note">'+assumption+'</p><ol>'+''.join(f'<li><a href="{ESC(s["url"],quote=True)}">{ESC(s["title"])}</a>. {ESC(s[loc])}</li>' for s in x['sources'])+'</ol></div>'
@@ -100,8 +116,8 @@ def case_page(template, x, loc, index, all_rows, registry):
     else:
         def neighbor(j,label):
             if not 1<=j<=len(all_rows): return '<span class="nav-boundary"></span>'
-            return f'<a href="{code(j).lower()}.html"><small>{label} · {code(j)}</small><span>{ESC(all_rows[j-1][loc]["title"])}</span></a>'
-        nav=f'<nav class="case-navigation" aria-label="{case_label}">{neighbor(i-1,back)}<a href="ai.html"><small>AI · {len(all_rows)} {unit}</small><span>{case_label}</span></a>{neighbor(i+1,nxt)}</nav>'
+            return f'<a href="{code(j, edition).lower()}.html"><small>{label} · {code(j, edition)}</small><span>{ESC(all_rows[j-1][loc]["title"])}</span></a>'
+        nav=f'<nav class="case-navigation" aria-label="{case_label}">{neighbor(i-1,back)}<a href="{edition.catalogue}"><small>{edition.prefix} · {len(all_rows)} {unit}</small><span>{case_label}</span></a>{neighbor(i+1,nxt)}</nav>'
     slides=[[t['title'],img+p(t['subtitle'])],[scenario,p(t['context'])],[first,options(t)+prompt(t['decision'])],
             [round2,p(t['reveal'])],[second,prompt(t['followup'])],[debrief,p(t['takeaway'])]]
     # Slide headings are inserted as HTML by the established presenter.
@@ -112,24 +128,24 @@ def case_page(template, x, loc, index, all_rows, registry):
     tail=tail.replace("'ACC-01 · '+",f"'{cid} · '+").replace('ACC-01 classroom presentation', cid+' '+('classroom presentation' if loc=='en' else present))
     for original, translated in [('Back',back),('Next',nxt),('Exit',exit_label)]:
         tail=tail.replace(f'>{original}</button>',f'>{translated}</button>')
-    return head+header+switch(slug,loc)+body+nav+tail
+    return head+header+switch(slug,loc,edition)+body+nav+tail
 
-def author(x,i):
+def author(x,i, edition=AI):
     t=x['en']; cid=x['id']; slug=cid.lower()
-    return (f'# {t["title"]}\n\n<!-- legacy-case-id: {BASE+i} -->\n\n{cid} · 10–15 minutes · {TRACKS["en"][(i-1)//10]}\n\n'
+    return (f'# {t["title"]}\n\n<!-- legacy-case-id: {edition.base+i} -->\n\n{cid} · 10–15 minutes · {edition.tracks["en"][(i-1)//10]}\n\n'
             f'![{t["alt"]}](../{slug}-scene.jpg)\n\n## Classroom scenario\n\n{t["context"]}\n\n## Opening decision\n\n'
             + ''.join(f'{i}. {o}\n' for i,o in enumerate(t['options'],1))
             + f'\n**Student question:** {t["decision"]}\n\n## Round two\n\n{t["reveal"]}\n\n**Student question:** {t["followup"]}\n\n'
-            f'## Debrief\n\n{t["takeaway"]}\n\n## Instructor note\n\n{t.get("instructor",LOCALES["en"][-1])}\n\n'
-            f'## Sources and case assumptions · optional reference\n\n{t["anchor"]}\n\n{LOCALES["en"][15]}\n\n'
+            f'## Debrief\n\n{t["takeaway"]}\n\n## Instructor note\n\n{t.get("instructor",edition.locales["en"][-1])}\n\n'
+            f'## Sources and case assumptions · optional reference\n\n{t["anchor"]}\n\n{edition.locales["en"][15]}\n\n'
             + ''.join(f'- [{s["title"]}]({s["url"]}). {s["en"]}\n' for s in x['sources']))
 
-def localized_catalogue(rows,k):
-    L=LOCALES[k]; lang=L[0]; title=L[5]
-    intro={'hk':'從課堂評核、研究設計到企業決策：先選方案，再看新資訊會否改變你的判斷。','cn':'从课堂评价、研究设计到企业决策：先选方案，再看新信息是否会改变你的判断。'}[k]
+def localized_catalogue(rows,k, edition=AI):
+    L=edition.locales[k]; lang=L[0]; title=L[5]
+    intro=edition.intros[k]
     style='*{box-sizing:border-box}body{margin:0;background:#faf8f2;color:#172e37;font:17px/1.6 system-ui,sans-serif}main,header{max-width:1050px;width:92%;margin:auto}header{padding:1rem 0;border-bottom:1px solid #bccdc7}nav{display:flex;flex-wrap:wrap;gap:1.25em}a{color:#20574f;text-underline-offset:3px}a:focus-visible{outline:2px solid #99531d;outline-offset:3px}h1{font-size:clamp(2rem,6vw,3.25rem);line-height:1.15;margin:1em 0 .4em}ol{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:10px;margin:1rem 0 2rem}li{background:white;border:1px solid #bccdc7;border-radius:7px}li a{display:block;padding:.65rem .8rem}li span{display:block;font-size:.8em;font-weight:700}p{max-width:50ch}'
-    out=f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · Micro Cases</title>{alternates(None,k)}<style>{style}</style></head><body><header>{switch(None,k)}</header><main><h1>{title}</h1><p>{intro}</p>'
-    for i,track in enumerate(TRACKS[k]):
+    out=f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · Micro Cases</title>{alternates(None,k,edition)}<style>{style}</style></head><body><header>{switch(None,k,edition)}</header><main><h1>{title}</h1><p>{intro}</p>'
+    for i,track in enumerate(edition.tracks[k]):
         group=rows[i*10:(i+1)*10]
         if not group: continue
         out+=f'<section><h2>{track}</h2><ol>'
@@ -141,6 +157,9 @@ def localized_catalogue(rows,k):
 def build(repo,rows,write):
     validate(rows)
     registry=json.loads((repo/'case-registry.json').read_text())
+    later = any(c['legacy_id'] > BASE+MAX for c in registry['cases'])
+    if later and write:
+        raise ValueError('Regenerate AI case pages only via a targeted editor after later catalogue releases')
     registry['cases']=[c for c in registry['cases'] if c['legacy_id']<=BASE]
     assert len(registry['cases'])==BASE, 'Build from the full 600-case baseline'
     registry['areas']=[a for a in registry['areas'] if a['code']!='AI']+[dict(code='AI',name=AREA,label='Artificial intelligence')]
@@ -165,7 +184,8 @@ def build(repo,rows,write):
         cards.append(f'<a class="card" href="{slug}.html" data-case-id="{BASE+i}" data-case-code="{x["id"]}" data-discipline="{AREA}" data-concepts="{track}" data-minutes="15"><img width="760" height="389" loading="lazy" alt="" src="{slug}-scene.jpg"><div><span class="tag"><span class="case-code">{x["id"]}</span><span class="duration">10–15 minutes</span></span><h3>{ESC(t["title"])}</h3><p>{ESC(t["subtitle"])}</p><span class="discipline">{AREA}</span><small>{track}</small></div></a>')
     end=list(re.finditer(r'<a class="card".*?</a>',s,re.S))[-1].end()
     s=s.replace('.area-grid{display:grid;grid-template-columns:repeat(6,', '.area-grid{display:grid;grid-template-columns:repeat(7,', 1)
-    s=render(s[:end]+''.join(cards)+s[end:],registry)
+    if not later:
+        s=render(s[:end]+''.join(cards)+s[end:],registry)
     total=BASE+len(rows)
     led=(repo/'planning/collection-roadmap.md').read_text()
     led=re.sub(r'^# .*', '# Micro Cases in Business · Coverage and AI teaching area',led,count=1)
@@ -194,7 +214,10 @@ def build(repo,rows,write):
     if write:
         for name,value in updates.items(): (repo/name).write_text(value,encoding='utf-8')
     else:
-        for name,value in updates.items(): assert (repo/name).read_text(encoding='utf-8')==value, 'Stale generated output: '+name
+        for name,value in updates.items():
+            if later and name in {'case-registry.json','index.html','README.md','planning/collection-roadmap.md','docs/case-numbering.md'}:
+                continue  # Owned by the latest collection release, not the AI section.
+            assert (repo/name).read_text(encoding='utf-8')==value, 'Stale generated output: '+name
     print(f'PASS: {len(rows)} cases in three languages, {len(updates)} rendered files; prior IDs preserved.')
 
 if __name__=='__main__':

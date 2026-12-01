@@ -19,9 +19,9 @@ validate(rows)
 registry=json.loads((ROOT/'case-registry.json').read_text())
 codes=[x['id'] for x in rows]
 files={x.lower()+'.html' for x in codes}
-assert len(codes)==50 and len(registry['cases'])==650 and len(registry['areas'])==13
-assert [x['code'] for x in registry['cases'][600:]]==codes
-assert all(x['area']==AREA for x in registry['cases'][600:])
+assert len(codes)==50 and len(registry['cases'])>=650 and len(registry['areas'])>=13
+assert [x['code'] for x in registry['cases'][600:650]]==codes
+assert all(x['area']==AREA for x in registry['cases'][600:650])
 index=html.parse(str(ROOT/'index.html'))
 assert len(index.xpath('//a[@data-discipline=$area and contains(@class,"card")]',area=AREA))==50
 assert len(index.xpath('//button[@data-area=$area]',area=AREA))==1

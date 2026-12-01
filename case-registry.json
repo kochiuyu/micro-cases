@@ -65,6 +65,11 @@
       "code": "AI",
       "name": "Artificial intelligence in teaching, research and business",
       "label": "Artificial intelligence"
+    },
+    {
+      "code": "GT",
+      "name": "Game Theory",
+      "label": "Game Theory"
     }
   ],
   "cases": [
@@ -4617,6 +4622,356 @@
       "slug": "ai-50",
       "area": "Artificial intelligence in teaching, research and business",
       "title": "Who gets the hour that AI saves?"
+    },
+    {
+      "legacy_id": 651,
+      "code": "GT-01",
+      "slug": "gt-01",
+      "area": "Game Theory",
+      "title": "Should you run the flash offer?"
+    },
+    {
+      "legacy_id": 652,
+      "code": "GT-02",
+      "slug": "gt-02",
+      "area": "Game Theory",
+      "title": "Will the other wallet upgrade?"
+    },
+    {
+      "legacy_id": 653,
+      "code": "GT-03",
+      "slug": "gt-03",
+      "area": "Game Theory",
+      "title": "Which hall gets the demo?"
+    },
+    {
+      "legacy_id": 654,
+      "code": "GT-04",
+      "slug": "gt-04",
+      "area": "Game Theory",
+      "title": "Who moves the launch?"
+    },
+    {
+      "legacy_id": 655,
+      "code": "GT-05",
+      "slug": "gt-05",
+      "area": "Game Theory",
+      "title": "Can the keeper read your kick?"
+    },
+    {
+      "legacy_id": 656,
+      "code": "GT-06",
+      "slug": "gt-06",
+      "area": "Game Theory",
+      "title": "How much ice will the rival bring?"
+    },
+    {
+      "legacy_id": 657,
+      "code": "GT-07",
+      "slug": "gt-07",
+      "area": "Game Theory",
+      "title": "Will your rival match the price?"
+    },
+    {
+      "legacy_id": 658,
+      "code": "GT-08",
+      "slug": "gt-08",
+      "area": "Game Theory",
+      "title": "Do both stalls belong in the middle?"
+    },
+    {
+      "legacy_id": 659,
+      "code": "GT-09",
+      "slug": "gt-09",
+      "area": "Game Theory",
+      "title": "Who will pay for the shared recycling point?"
+    },
+    {
+      "legacy_id": 660,
+      "code": "GT-10",
+      "slug": "gt-10",
+      "area": "Game Theory",
+      "title": "Who takes the express lane?"
+    },
+    {
+      "legacy_id": 661,
+      "code": "GT-11",
+      "slug": "gt-11",
+      "area": "Game Theory",
+      "title": "Print the sample or pass?"
+    },
+    {
+      "legacy_id": 662,
+      "code": "GT-12",
+      "slug": "gt-12",
+      "area": "Game Theory",
+      "title": "Is the rival’s repair offer credible?"
+    },
+    {
+      "legacy_id": 663,
+      "code": "GT-13",
+      "slug": "gt-13",
+      "area": "Game Theory",
+      "title": "Can a producer trust tomorrow’s fee?"
+    },
+    {
+      "legacy_id": 664,
+      "code": "GT-14",
+      "slug": "gt-14",
+      "area": "Game Theory",
+      "title": "Build the mould before agreeing on a price?"
+    },
+    {
+      "legacy_id": 665,
+      "code": "GT-15",
+      "slug": "gt-15",
+      "area": "Game Theory",
+      "title": "Pay for profit or for dispatches?"
+    },
+    {
+      "legacy_id": 666,
+      "code": "GT-16",
+      "slug": "gt-16",
+      "area": "Game Theory",
+      "title": "Will either club clean on Sunday?"
+    },
+    {
+      "legacy_id": 667,
+      "code": "GT-17",
+      "slug": "gt-17",
+      "area": "Game Theory",
+      "title": "When does tomorrow pay for returning a crate?"
+    },
+    {
+      "legacy_id": 668,
+      "code": "GT-18",
+      "slug": "gt-18",
+      "area": "Game Theory",
+      "title": "How much does one fulfilled order tell you?"
+    },
+    {
+      "legacy_id": 669,
+      "code": "GT-19",
+      "slug": "gt-19",
+      "area": "Game Theory",
+      "title": "Should one missing scan end the partnership?"
+    },
+    {
+      "legacy_id": 670,
+      "code": "GT-20",
+      "slug": "gt-20",
+      "area": "Game Theory",
+      "title": "Launch first or let the rival learn first?"
+    },
+    {
+      "legacy_id": 671,
+      "code": "GT-21",
+      "slug": "gt-21",
+      "area": "Game Theory",
+      "title": "The car that leaves the lot"
+    },
+    {
+      "legacy_id": 672,
+      "code": "GT-22",
+      "slug": "gt-22",
+      "area": "Game Theory",
+      "title": "A portfolio with a price"
+    },
+    {
+      "legacy_id": 673,
+      "code": "GT-23",
+      "slug": "gt-23",
+      "area": "Game Theory",
+      "title": "Which protection plan would you pick?"
+    },
+    {
+      "legacy_id": 674,
+      "code": "GT-24",
+      "slug": "gt-24",
+      "area": "Game Theory",
+      "title": "Who straps down the boxes?"
+    },
+    {
+      "legacy_id": 675,
+      "code": "GT-25",
+      "slug": "gt-25",
+      "area": "Game Theory",
+      "title": "The fast line’s blind spot"
+    },
+    {
+      "legacy_id": 676,
+      "code": "GT-26",
+      "slug": "gt-26",
+      "area": "Game Theory",
+      "title": "When the queue is a signal"
+    },
+    {
+      "legacy_id": 677,
+      "code": "GT-27",
+      "slug": "gt-27",
+      "area": "Game Theory",
+      "title": "The supplier always says “large”"
+    },
+    {
+      "legacy_id": 678,
+      "code": "GT-28",
+      "slug": "gt-28",
+      "area": "Game Theory",
+      "title": "What does a blank label say?"
+    },
+    {
+      "legacy_id": 679,
+      "code": "GT-29",
+      "slug": "gt-29",
+      "area": "Game Theory",
+      "title": "Which books get a green light?"
+    },
+    {
+      "legacy_id": 680,
+      "code": "GT-30",
+      "slug": "gt-30",
+      "area": "Game Theory",
+      "title": "Both operators got the memo. Who knows that?"
+    },
+    {
+      "legacy_id": 681,
+      "code": "GT-31",
+      "slug": "gt-31",
+      "area": "Game Theory",
+      "title": "How much should the envelope say?"
+    },
+    {
+      "legacy_id": 682,
+      "code": "GT-32",
+      "slug": "gt-32",
+      "area": "Game Theory",
+      "title": "The price you write is not the price you pay"
+    },
+    {
+      "legacy_id": 683,
+      "code": "GT-33",
+      "slug": "gt-33",
+      "area": "Game Theory",
+      "title": "Winning is bad news"
+    },
+    {
+      "legacy_id": 684,
+      "code": "GT-34",
+      "slug": "gt-34",
+      "area": "Game Theory",
+      "title": "Can winning less earn more?"
+    },
+    {
+      "legacy_id": 685,
+      "code": "GT-35",
+      "slug": "gt-35",
+      "area": "Game Theory",
+      "title": "A floor price or a fuller market?"
+    },
+    {
+      "legacy_id": 686,
+      "code": "GT-36",
+      "slug": "gt-36",
+      "area": "Game Theory",
+      "title": "Should you play it safe with your first choice?"
+    },
+    {
+      "legacy_id": 687,
+      "code": "GT-37",
+      "slug": "gt-37",
+      "area": "Game Theory",
+      "title": "One price, two sides"
+    },
+    {
+      "legacy_id": 688,
+      "code": "GT-38",
+      "slug": "gt-38",
+      "area": "Game Theory",
+      "title": "The agenda can pick the winner"
+    },
+    {
+      "legacy_id": 689,
+      "code": "GT-39",
+      "slug": "gt-39",
+      "area": "Game Theory",
+      "title": "Win the contract at the other price"
+    },
+    {
+      "legacy_id": 690,
+      "code": "GT-40",
+      "slug": "gt-40",
+      "area": "Game Theory",
+      "title": "The popular slot is not the only slot"
+    },
+    {
+      "legacy_id": 691,
+      "code": "GT-41",
+      "slug": "gt-41",
+      "area": "Game Theory",
+      "title": "Split the gains, not the bill"
+    },
+    {
+      "legacy_id": 692,
+      "code": "GT-42",
+      "slug": "gt-42",
+      "area": "Game Theory",
+      "title": "Who can wait until tomorrow?"
+    },
+    {
+      "legacy_id": 693,
+      "code": "GT-43",
+      "slug": "gt-43",
+      "area": "Game Theory",
+      "title": "One price for two shops?"
+    },
+    {
+      "legacy_id": 694,
+      "code": "GT-44",
+      "slug": "gt-44",
+      "area": "Game Theory",
+      "title": "Will two partners leave?"
+    },
+    {
+      "legacy_id": 695,
+      "code": "GT-45",
+      "slug": "gt-45",
+      "area": "Game Theory",
+      "title": "Who pays for the bigger press?"
+    },
+    {
+      "legacy_id": 696,
+      "code": "GT-46",
+      "slug": "gt-46",
+      "area": "Game Theory",
+      "title": "Do the two ends need a link?"
+    },
+    {
+      "legacy_id": 697,
+      "code": "GT-47",
+      "slug": "gt-47",
+      "area": "Game Theory",
+      "title": "Trade the issue you care about less"
+    },
+    {
+      "legacy_id": 698,
+      "code": "GT-48",
+      "slug": "gt-48",
+      "area": "Game Theory",
+      "title": "Fair stalls, unequal rents"
+    },
+    {
+      "legacy_id": 699,
+      "code": "GT-49",
+      "slug": "gt-49",
+      "area": "Game Theory",
+      "title": "Can a water cap enforce itself?"
+    },
+    {
+      "legacy_id": 700,
+      "code": "GT-50",
+      "slug": "gt-50",
+      "area": "Game Theory",
+      "title": "Save the order or walk away?"
     }
   ]
 }

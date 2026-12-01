@@ -36,6 +36,8 @@ jobs:
         run: python3 tests/check_disciplines.py
       - name: Check AI classrooms and language editions
         run: python3 tests/check_ai_area.py
+      - name: Check Game Theory classrooms and language editions
+        run: python3 tests/check_game_theory.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

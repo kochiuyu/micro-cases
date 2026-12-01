@@ -1,0 +1,912 @@
+[
+  {
+    "id": "GT-31",
+    "art": {
+      "scene": "An analyst at a Kowloon office slides a sealed envelope toward a map of a vacant property; two colleagues compare cash-flow sheets, with no legible text or numbers."
+    },
+    "sources": [
+      {
+        "title": "Vickrey (1961), Counterspeculation, Auctions, and Competitive Sealed Tenders",
+        "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+        "en": "Foundational comparison of sealed bidding and second-bid payments.",
+        "hk": "比較密封投標與按次高價或次低價付款的經典論文。",
+        "cn": "比较密封投标与按次高价或次低价付款的经典论文。"
+      },
+      {
+        "title": "Milgrom and Weber (1982), A Theory of Auctions and Competitive Bidding",
+        "url": "https://doi.org/10.2307/1911865",
+        "en": "Distinguishes auction formats and the role of interdependent information.",
+        "hk": "區分不同拍賣形式，並分析估值資訊相互關聯的影響。",
+        "cn": "区分不同拍卖形式，并分析估值信息相互关联的影响。"
+      },
+      {
+        "title": "Myerson (1981), Optimal Auction Design",
+        "url": "https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/myerson.pdf",
+        "en": "Derives revenue-maximising auction rules under an explicit valuation model.",
+        "hk": "在明確的估值模型下推導收益最大化的拍賣規則。",
+        "cn": "在明确的估值模型下推导收益最大化的拍卖规则。"
+      },
+      {
+        "title": "Hong Kong Lands Department, Land Sale Result 2025/2026",
+        "url": "https://www.landsd.gov.hk/doc/en/landsale/records/2025-2026.pdf",
+        "en": "Records actual site sales and accepted tender amounts.",
+        "hk": "記錄實際售地結果及獲接納的投標價。",
+        "cn": "记录实际土地出售结果及中标金额。"
+      },
+      {
+        "title": "Hong Kong Lands Department, Land Sale",
+        "url": "https://www.landsd.gov.hk/en/land-disposal-transaction/land-sale.html",
+        "en": "Explains that public tenders are commonly used in recent land sales.",
+        "hk": "說明近年政府售地一般採用公開招標。",
+        "cn": "说明近年政府售地通常采用公开招标。"
+      }
+    ],
+    "en": {
+      "title": "How much should the envelope say?",
+      "subtitle": "First-price sealed bid · Bid shading",
+      "anchor": "Hong Kong’s Lands Department recorded a tender award for a Tuen Mun site on 13 August 2025; the classroom contest below uses its own simplified rules.",
+      "context": "A Kowloon co-working operator values one lease at 80 units. In a sealed auction, the highest offer wins and pays its own bid; missing out yields zero. Your team’s scenarios put the chances of winning with bids of 40, 50 and 60 at 30%, 70% and 90%, respectively. Ignore risk and any cost of preparing a bid. Fictional teaching figures.",
+      "decision": "Which bid should you put in the envelope?",
+      "options": [
+        "Bid 40.",
+        "Bid 50.",
+        "Bid 60."
+      ],
+      "reveal": "A well-funded rival qualifies. The estimated winning probabilities for the same three bids now drop to 10%, 40% and 80%.",
+      "followup": "Does the stronger field change your bid, and does it make the opportunity better?",
+      "takeaway": "The initial expected profits are 12, 21 and 18; choose 50. After entry they are 4, 12 and 16; choose 60, even though the best expected profit falls from 21 to 16. A higher first-price bid buys a better chance but gives up margin when it wins. These are best responses to forecasts, not equilibrium estimates.",
+      "alt": "Bidders prepare sealed envelopes at a long table."
+    },
+    "hk": {
+      "title": "密封信封內應寫多少？",
+      "subtitle": "第一價格密封拍賣｜壓低出價",
+      "anchor": "香港地政總署記錄了2025年8月13日一幅屯門用地的招標結果。以下採用獨立的簡化規則。",
+      "context": "一間九龍共享工作空間營辦商對某租約估值80單位。競投採密封方式，出價最高者按自己的標價付款；落標收益為零。若出價40、50或60，團隊估計中標機會分別為30%、70%及90%。不計風險與投標成本。數字屬虛構。",
+      "decision": "你會在標書寫下哪個出價？",
+      "options": [
+        "出40。",
+        "出50。",
+        "出60。"
+      ],
+      "reveal": "一家財力雄厚的對手獲准競投。以上三個出價的中標機會分別降至10%、40%及80%。",
+      "followup": "對手更強，你會改價嗎？這項機會有變得更好嗎？",
+      "takeaway": "原先三個出價的預期利潤為12、21及18，以50最好；新估算下則為4、12及16，改選60。雖然應提高出價，最高預期利潤卻由21跌至16。買到較高的中標機會，代價是中標時利潤較薄。這是對預測的最佳回應，不是均衡估算。",
+      "alt": "投標人在長桌前準備密封信封。"
+    },
+    "cn": {
+      "title": "密封信封里该写多少钱？",
+      "subtitle": "第一价格密封拍卖｜压低报价",
+      "anchor": "香港地政总署公布的年度记录中，包括2025年8月13日屯门一宗土地招标结果。下面的案例使用独立的简化规则。",
+      "context": "一家九龙共享办公企业对某租约估值80单位。采用密封报价，最高出价者中标，按自己的报价付款；落标收益为零。团队预计，出价40、50或60的中标概率依次为30%、70%和90%。不计风险和投标准备成本。数字为虚构。",
+      "decision": "哪一个报价适合写进标书？",
+      "options": [
+        "出40。",
+        "出50。",
+        "出60。"
+      ],
+      "reveal": "一家资金雄厚的对手取得投标资格。相同三档报价的中标概率降为10%、40%和80%。",
+      "followup": "更强的对手会让你改价吗？这笔交易变得更有吸引力了吗？",
+      "takeaway": "原来的期望利润为12、21、18，选50；更新后为4、12、16，选60。虽然报价上升，最好的期望利润反而从21降至16。提高报价能增加中标机会，却会压缩中标后的利润。这是对预测的最优回应，不是均衡估计。",
+      "alt": "投标人在长桌前准备密封信封。"
+    }
+  },
+  {
+    "id": "GT-32",
+    "art": {
+      "scene": "A small electronics repair shop owner examines a refurbished machine while comparing a parts invoice with a laptop auction listing, softly lit Kowloon workshop."
+    },
+    "sources": [
+      {
+        "title": "Vickrey (1961), Counterspeculation, Auctions, and Competitive Sealed Tenders",
+        "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+        "en": "Foundational comparison of sealed bidding and second-bid payments.",
+        "hk": "比較密封投標與按次高價或次低價付款的經典論文。",
+        "cn": "比较密封投标与按次高价或次低价付款的经典论文。"
+      },
+      {
+        "title": "Roth and Ockenfels (2002), Last-Minute Bidding",
+        "url": "https://doi.org/10.1257/00028280260344632",
+        "en": "Compares actual online auction closing rules and bid timing.",
+        "hk": "用真實網上拍賣資料比較截標規則及出價時機。",
+        "cn": "用真实网络拍卖数据比较截标规则及出价时机。"
+      },
+      {
+        "title": "Hossain and Morgan (2006), …Plus Shipping and Handling",
+        "url": "https://doi.org/10.2202/1538-0637.1429",
+        "en": "Field experiment illustrates why the all-in price matters for online bidding.",
+        "hk": "實地實驗說明網上競投要比較連附加費的總價。",
+        "cn": "实地实验说明网络竞拍要比较含附加费的总价。"
+      },
+      {
+        "title": "Milgrom and Weber (1982), A Theory of Auctions and Competitive Bidding",
+        "url": "https://doi.org/10.2307/1911865",
+        "en": "Distinguishes auction formats and the role of interdependent information.",
+        "hk": "區分不同拍賣形式，並分析估值資訊相互關聯的影響。",
+        "cn": "区分不同拍卖形式，并分析估值信息相互关联的影响。"
+      },
+      {
+        "title": "Myerson (1981), Optimal Auction Design",
+        "url": "https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/myerson.pdf",
+        "en": "Derives revenue-maximising auction rules under an explicit valuation model.",
+        "hk": "在明確的估值模型下推導收益最大化的拍賣規則。",
+        "cn": "在明确的估值模型下推导收益最大化的拍卖规则。"
+      }
+    ],
+    "en": {
+      "title": "The price you write is not the price you pay",
+      "subtitle": "Second-price auction · Private values",
+      "anchor": "Roth and Ockenfels used eBay and Amazon data in 2002 to show how online auction deadlines affect bid timing, even in auctions with a second-price feature.",
+      "context": "A Mong Kok repair shop privately values a refurbished tool at 100 units. In this fictional sealed auction, the highest bidder wins but pays the runner-up’s bid. Losing yields zero. The highest rival bid is equally likely to be 70, 95 or 115; the shop can bid 80, 100 or 120. Ignore fees and ties for now.",
+      "decision": "Which bid can you defend before seeing the rival bids?",
+      "options": [
+        "Bid 80 to leave room for profit.",
+        "Bid 100, your value.",
+        "Bid 120 to win more often."
+      ],
+      "reveal": "A compatibility check reveals an unavoidable 10-unit fitting cost if you win. It is paid separately and does not affect the rival bids.",
+      "followup": "What should your maximum bid now be, and what would happen if you left your bid at 100?",
+      "takeaway": "Before the fee, bidding 100 wins at 70 and 95; it avoids the loss at 115. Expected net payoffs for 80, 100 and 120 are 10, 35/3 and 20/3. After the fee, net value falls to 90; a bid of 100 wins at 95 for a loss of 5. Bidding net value is weakly dominant with private values and a fixed highest rival bid, because it accepts exactly the positive-surplus prices.",
+      "alt": "An auction clerk sorts submitted envelopes."
+    },
+    "hk": {
+      "title": "你寫的價錢，不是你付的價錢",
+      "subtitle": "第二價格密封拍賣｜私人估值",
+      "anchor": "羅思與奧肯費爾斯在2002年分析eBay及Amazon的實際資料，指出即使拍賣有次高價機制，截標方式仍會影響出價時機。",
+      "context": "旺角一間維修店對一部翻新工具的私人估值為100單位。在這場虛構密封競投中，出價最高者勝出，卻按次高價付款；落標收益為零。其他標價的最高值等機會為70、95或115。店方可出80、100或120，暫不計費用及同價情況。",
+      "decision": "看不到對手出價時，你會怎樣出價？",
+      "options": [
+        "出80，保留利潤空間。",
+        "出100，即自己的估值。",
+        "出120，提高中標機會。"
+      ],
+      "reveal": "檢查後發現，中標便要另付10單位的必需安裝費，對手出價不受影響。",
+      "followup": "你的最高出價應改為多少？若維持100會怎樣？",
+      "takeaway": "未計費用時，出100可用70或95購入，避開115帶來的虧損。出80、100及120的預期淨收益為10、35/3及20/3。安裝費令淨估值降至90；若照出100，以95中標便虧5。私人估值下，給定任意對手最高價，按淨估值出價會接納正剩餘的成交價，因此是弱優勢策略。",
+      "alt": "拍賣職員整理已提交的信封。"
+    },
+    "cn": {
+      "title": "你填的价格不是你付的价格",
+      "subtitle": "第二价格密封拍卖｜私人估值",
+      "anchor": "罗思与奥肯费尔斯在2002年利用eBay和Amazon的数据发现，即便拍卖具有次高价特征，截止规则仍会改变出价时机。",
+      "context": "旺角一家维修店对一部翻新设备的私人估值为100单位。在这场虚构的密封拍卖中，最高出价者中标，却只付次高价；落标收益为零。对手的最高出价等概率为70、95或115。店方只能在80、100和120中选一项，暂不计费用或平价。",
+      "decision": "不知道对手出价时，你会选哪一档？",
+      "options": [
+        "报80，保留利润空间。",
+        "报100，等于自身估值。",
+        "报120，提高中标机会。"
+      ],
+      "reveal": "检查发现，只要中标就必须另付10单位安装费。这笔钱不进入拍卖，也不会改变对手的报价。",
+      "followup": "你现在的最高报价是多少？若仍报100，会怎样？",
+      "takeaway": "未计安装费时，报100能以70或95成交，并避免在115成交时亏损。报80、100、120的期望净收益为10、35/3、20/3。安装费使净估值降到90；仍报100会在成交价95时亏5。对于私人估值，给定任意其他竞拍者的最高报价，按净估值报价能接受所有带来正剩余的价格，因此是弱占优策略。",
+      "alt": "拍卖工作人员整理已提交的信封。"
+    }
+  },
+  {
+    "id": "GT-33",
+    "art": {
+      "scene": "Three logistics appraisers stand at a Hong Kong warehouse inspecting the same sealed salvage pallet, each holding a different clipboard."
+    },
+    "sources": [
+      {
+        "title": "Kagel and Levin (1986), The Winner’s Curse and Public Information",
+        "url": "https://kylewoodward.com/blog-data/pdfs/references/kagel%2Blevin-the-american-economic-review-1986A.pdf",
+        "en": "Original common-value experiments vary bidder count and public information.",
+        "hk": "共同價值拍賣原始實驗，改變競投者數目及公開資訊。",
+        "cn": "共同价值拍卖原始实验，改变竞拍者数量及公开信息。"
+      },
+      {
+        "title": "Kagel et al. (1989), First-Price Common Value Auctions",
+        "url": "https://doi.org/10.1111/j.1465-7295.1989.tb00780.x",
+        "en": "Additional experimental evidence on overbidding in common-value settings.",
+        "hk": "補充共同價值拍賣中出價過高的實驗證據。",
+        "cn": "补充共同价值拍卖中出价过高的实验证据。"
+      },
+      {
+        "title": "Charness and Levin (2009), The Origin of the Winner’s Curse",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/mic.1.1.207",
+        "en": "Tests contingent reasoning in an experiment where winning carries information.",
+        "hk": "在中標本身透露資訊的實驗中檢驗條件推理。",
+        "cn": "在中标本身透露信息的实验中检验条件推理。"
+      },
+      {
+        "title": "Milgrom and Weber (1982), A Theory of Auctions and Competitive Bidding",
+        "url": "https://doi.org/10.2307/1911865",
+        "en": "Distinguishes auction formats and the role of interdependent information.",
+        "hk": "區分不同拍賣形式，並分析估值資訊相互關聯的影響。",
+        "cn": "区分不同拍卖形式，并分析估值信息相互关联的影响。"
+      },
+      {
+        "title": "Vickrey (1961), Counterspeculation, Auctions, and Competitive Sealed Tenders",
+        "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+        "en": "Foundational comparison of sealed bidding and second-bid payments.",
+        "hk": "比較密封投標與按次高價或次低價付款的經典論文。",
+        "cn": "比较密封投标与按次高价或次低价付款的经典论文。"
+      }
+    ],
+    "en": {
+      "title": "Winning is bad news",
+      "subtitle": "Common value · Winner’s curse",
+      "anchor": "Kagel and Levin’s 1986 laboratory study varied bidder numbers and public information in common-value auctions.",
+      "context": "Three firms bid for a pallet of untested equipment in a sealed first-price auction. Its resale value is the same to each: 120 or 60 units, initially equally likely. Your inspection signal is favourable. In a high-value state a signal is favourable 75% of the time; in a low-value state it is favourable 25%. Fictional case; pay zero if you lose.",
+      "decision": "Would you cap your bid at 72, 85 or 95?",
+      "options": [
+        "Bid 72.",
+        "Bid 85.",
+        "Bid 95."
+      ],
+      "reveal": "Each rival receives a signal with the same accuracy. Signals are independent given true value. Each rival bids 110 after a favourable signal and 70 otherwise; those bidding rules are fixed for the exercise.",
+      "followup": "Given that you win, what is the expected resale value? Which bid still makes sense?",
+      "takeaway": "Your own favourable signal raises expected value to 105. For any listed bid, winning also means both rivals saw unfavourable signals. The high-state likelihood is .75 × .25² and the low-state likelihood .25 × .75², so the high state’s conditional probability is 1/4. Expected value given winning is 75. All listed bids have the same win probability; 72 earns 3 conditional on winning, whereas 85 and 95 lose 10 and 20. This is not a claim about rivals’ equilibrium bids.",
+      "alt": "Two surveyors view the same site from different positions."
+    },
+    "hk": {
+      "title": "中標，也可能是壞消息",
+      "subtitle": "共同價值拍賣｜贏家詛咒",
+      "anchor": "卡格爾與萊文在1986年的實驗中，改變共同價值拍賣的競投人數及公開資訊。",
+      "context": "三家公司密封競投一板未經測試的設備，最高出價者按自己的標價付款。轉售價值對各方相同：120或60單位，事前各佔一半。你的檢查訊號利好；在高價值和低價值狀態，利好訊號機會分別是75%和25%。落標不用付款。情境屬虛構。",
+      "decision": "你的出價上限是72、85還是95？",
+      "options": [
+        "出72。",
+        "出85。",
+        "出95。"
+      ],
+      "reveal": "兩個對手各收到同樣準確的訊號。給定真實價值，三個訊號互相獨立。假設對手遇到利好就出110，否則出70。",
+      "followup": "已知自己中標，預期轉售價值是多少？哪個出價仍合理？",
+      "takeaway": "只看自己的利好訊號，預期價值是105。任何一個指定出價中標，都表示兩名對手訊號不利。高價值的聯合訊號似然為.75 × .25²，低價值為.25 × .75²，因此中標時高價值機會為1/4，預期價值為75。各出價中標機會相同；中標後出72賺3，出85或95分別蝕10或20。對手規則不是均衡推論。",
+      "alt": "兩位測量人員從不同位置勘察同一個地盤。"
+    },
+    "cn": {
+      "title": "赢了，为什么是个坏消息？",
+      "subtitle": "共同价值拍卖｜赢家诅咒",
+      "anchor": "卡格尔与莱文在1986年的实验中，改变了共同价值拍卖的竞拍人数和公开信息。",
+      "context": "三家公司密封竞拍一托盘未经检测的设备，报价最高者按自己的报价付款。转售价值对各方相同：120或60单位，事前概率各半。你的检测信号是利好的；如果真实价值高，出现利好信号的概率是75%；如果价值低，则为25%。落标不付款。情境为虚构。",
+      "decision": "你的出价上限是72、85还是95？",
+      "options": [
+        "报72。",
+        "报85。",
+        "报95。"
+      ],
+      "reveal": "两名对手各自获得同样准确的信号。给定真实价值，三个信号彼此独立。假定对手看到利好就报110，否则报70。",
+      "followup": "如果你中标，预期转售价值是多少？哪个报价仍合理？",
+      "takeaway": "仅凭自己的利好信号，预期价值为105。但如果你的任一备选报价中标，两名对手必定都看到了不利信号。高、低价值状态下，这组信号的似然分别是.75 × .25²和.25 × .75²，因此中标时高价值概率为1/4，条件期望价值是75。三个报价中标概率相同；中标后报72赚3，报85和95分别亏10和20。对手出价规则不是均衡结论。",
+      "alt": "两位测量人员从不同位置勘察同一处工地。"
+    }
+  },
+  {
+    "id": "GT-34",
+    "art": {
+      "scene": "At a telecom planning room window, engineering colleagues compare two adjacent coloured spectrum tiles and a network diagram, no labels on the tiles."
+    },
+    "sources": [
+      {
+        "title": "OFCA, November 2024 spectrum auction result",
+        "url": "https://www.ofca.gov.hk/en/news_info/press_releases/index_id_2365.html",
+        "en": "Reports that 300 MHz sold for HK$630 million in total.",
+        "hk": "公布拍出300兆赫，頻譜使用費合共6.3億港元。",
+        "cn": "公布拍出300兆赫，频谱使用费合计6.3亿港元。"
+      },
+      {
+        "title": "OFCA, 6/7 GHz Information Memorandum (2024)",
+        "url": "https://www.ofca.gov.hk/filemanager/ofca/en/content_1713/6_7_ghz_band_auction_IM.pdf",
+        "en": "Sets out the quantity clock, assignment phase and minimum fees.",
+        "hk": "列明時鐘競投、頻段指配階段及最低收費。",
+        "cn": "列明时钟竞拍、频段指配阶段及最低收费。"
+      },
+      {
+        "title": "OFCA, 6/7 GHz Band Licensing record",
+        "url": "https://www.ofca.gov.hk/en/industry_focus/radio_spectrum/auctions/6_7_ghz_band_auction/index.html",
+        "en": "Collects gazetted terms and subsequent bidding and assignment notices.",
+        "hk": "匯集憲報條款、競投通知及其後的指配公告。",
+        "cn": "汇集宪报条款、竞拍通知及之后的指配公告。"
+      },
+      {
+        "title": "Ausubel et al. (2014), Demand Reduction and Inefficiency",
+        "url": "https://doi.org/10.1093/restud/rdu023",
+        "en": "Shows how an extra unit bid can raise the price on units already won.",
+        "hk": "說明多爭取一個單位如何推高已可取得單位的價格。",
+        "cn": "说明多争取一个单位如何推高其他已中标单位的价格。"
+      },
+      {
+        "title": "Milgrom and Weber (1982), A Theory of Auctions and Competitive Bidding",
+        "url": "https://doi.org/10.2307/1911865",
+        "en": "Distinguishes auction formats and the role of interdependent information.",
+        "hk": "區分不同拍賣形式，並分析估值資訊相互關聯的影響。",
+        "cn": "区分不同拍卖形式，并分析估值信息相互关联的影响。"
+      }
+    ],
+    "en": {
+      "title": "Can winning less earn more?",
+      "subtitle": "Multi-unit auction · Demand reduction",
+      "anchor": "In November 2024, Hong Kong reported that 300 MHz was awarded to three operators through a 6/7 GHz auction. The classroom auction uses a different pricing rule.",
+      "context": "Two identical wireless capacity licences are up for auction. The two highest unit bids win; each pays the highest rejected bid. The operator values its first and second units at 100 and 80. Rival bids, one each, are fixed at 70 and 30. Compare bidding (100, 80) with (100, 20). Fictional teaching figures.",
+      "decision": "Do you bid for both licences at your marginal values?",
+      "options": [
+        "Bid (100, 80).",
+        "Bid (100, 20).",
+        "Bid for the first licence only, at 100."
+      ],
+      "reveal": "The regulator now changes the classroom auction to pay-as-bid. The available bids and rival bids stay fixed.",
+      "followup": "Which of these offers now gives the operator the greatest payoff? What is different about the price on the first unit?",
+      "takeaway": "Under the original rule, (100, 80) wins two at 70 each, for payoff 40. (100, 20), or bidding only 100, wins one at 30, for payoff 70. Giving up the second unit lowers the price on the first, but sacrifices ten units of total value because the rival values the second unit at 70 instead of 80. At pay-as-bid all three offered strategies earn zero: each winning unit is purchased at its own value. Other bids could be more profitable.",
+      "alt": "Two planners compare distinct coverage maps."
+    },
+    "hk": {
+      "title": "少中一段頻譜，收益反而更高？",
+      "subtitle": "多單位拍賣｜需求縮減",
+      "anchor": "香港在2024年11月公布，三家營辦商經6/7吉赫頻帶拍賣合共投得300兆赫。以下課堂練習採用另一套定價方法。",
+      "context": "拍賣兩張相同的無線容量牌照，最高的兩個單位標價勝出，每張按最高的落標價付款。營辦商對第一及第二張的邊際價值是100及80。對手各投一張，固定出價70及30。比較出價（100、80）與（100、20）。數字屬虛構。",
+      "decision": "你會按兩張牌照的邊際價值出價嗎？",
+      "options": [
+        "出（100、80）。",
+        "出（100、20）。",
+        "只為第一張出100。"
+      ],
+      "reveal": "現在主管機構改為按各自出價付款。可選出價及對手原有出價不變。",
+      "followup": "上述哪項出價的收益最高？第一張牌照的成交價有甚麼不同？",
+      "takeaway": "原規則下，（100、80）以每張70投得兩張，收益40；（100、20）或只出100，均以30投得一張，收益70。放棄第二張令第一張更便宜，但第二張由估值70而非80的對手取得，總價值少10。按標價付款時，三個指定選項每項收益都是零：中標價等於該張牌照的自身估值；其他出價仍可能賺錢。",
+      "alt": "兩位策劃人員比較兩張覆蓋範圍圖。"
+    },
+    "cn": {
+      "title": "少赢一个频段，反而赚得更多？",
+      "subtitle": "多单位拍卖｜需求缩减",
+      "anchor": "香港于2024年11月宣布，三家运营商通过6/7吉赫频段拍卖共获300兆赫。以下案例采用不同的简化定价规则。",
+      "context": "现有两张相同的无线容量牌照。两个最高单位报价中标，各按最高落标价支付。运营商对第一张和第二张的边际估值为100和80；两个对手各报一张，固定报价70和30。比较报价（100、80）与（100、20）。数字为虚构。",
+      "decision": "你会按两张牌照的边际价值分别报价吗？",
+      "options": [
+        "报（100、80）。",
+        "报（100、20）。",
+        "只为第一张报100。"
+      ],
+      "reveal": "现在改为按各自报价付款。可选报价与对手原有报价不变。",
+      "followup": "三个选项中哪个收益最大？第一张牌照的成交价有何变化？",
+      "takeaway": "原规则下，（100、80）以每张70买到两张，收益40；（100、20）或只报100，均以30买到一张，收益70。放弃第二张让第一张更便宜，但第二张落到估值70而非80的对手手中，总价值少了10。按报价支付时，三个备选策略收益都是零，因为每张中标牌照的付款恰等于自身估值；其他报价可能盈利。",
+      "alt": "两位规划人员比较两张覆盖范围图。"
+    }
+  },
+  {
+    "id": "GT-35",
+    "art": {
+      "scene": "A maker-space organiser holds a stall floor plan and two reserve-price notes at a Hong Kong community market, with unopened bid envelopes."
+    },
+    "sources": [
+      {
+        "title": "OFCA, July 2024 spectrum auction opening",
+        "url": "https://www.ofca.gov.hk/en/news_info/press_releases/index_id_2354.html",
+        "en": "Announces reserve prices and limits on the amount each bidder may obtain.",
+        "hk": "公布拍賣底價及每家競投者可取得的頻譜上限。",
+        "cn": "公布拍卖底价及每家竞拍者可取得的频谱上限。"
+      },
+      {
+        "title": "OFCA, 6/7 GHz Information Memorandum (2024)",
+        "url": "https://www.ofca.gov.hk/filemanager/ofca/en/content_1713/6_7_ghz_band_auction_IM.pdf",
+        "en": "Sets out the quantity clock, assignment phase and minimum fees.",
+        "hk": "列明時鐘競投、頻段指配階段及最低收費。",
+        "cn": "列明时钟竞拍、频段指配阶段及最低收费。"
+      },
+      {
+        "title": "OFCA, November 2024 spectrum auction result",
+        "url": "https://www.ofca.gov.hk/en/news_info/press_releases/index_id_2365.html",
+        "en": "Reports that 300 MHz sold for HK$630 million in total.",
+        "hk": "公布拍出300兆赫，頻譜使用費合共6.3億港元。",
+        "cn": "公布拍出300兆赫，频谱使用费合计6.3亿港元。"
+      },
+      {
+        "title": "Myerson (1981), Optimal Auction Design",
+        "url": "https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/myerson.pdf",
+        "en": "Derives revenue-maximising auction rules under an explicit valuation model.",
+        "hk": "在明確的估值模型下推導收益最大化的拍賣規則。",
+        "cn": "在明确的估值模型下推导收益最大化的拍卖规则。"
+      },
+      {
+        "title": "Vickrey (1961), Counterspeculation, Auctions, and Competitive Sealed Tenders",
+        "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+        "en": "Foundational comparison of sealed bidding and second-bid payments.",
+        "hk": "比較密封投標與按次高價或次低價付款的經典論文。",
+        "cn": "比较密封投标与按次高价或次低价付款的经典论文。"
+      }
+    ],
+    "en": {
+      "title": "A floor price or a fuller market?",
+      "subtitle": "Reserve prices · Revenue versus participation",
+      "anchor": "In July 2024, Hong Kong’s communications regulator published spectrum auction reserve prices, including HK$2 million per MHz for its 6/7 GHz auction.",
+      "context": "A Kowloon makers’ market sells one pop-up stall by second-price auction. A bid below the published reserve is ineligible; the winner pays the higher of the reserve and any runner-up bid. In this fictional round there is one bidder, who bids her value: 40 or 100 units with equal probability. No sale raises zero revenue.",
+      "decision": "What reserve should you post to maximise expected auction revenue?",
+      "options": [
+        "Set a reserve of 40.",
+        "Set a reserve of 90.",
+        "Set a reserve of 100."
+      ],
+      "reveal": "The market board now values each occupied stall at an additional 20 units because an active stall brings foot traffic. The bidder’s value and bid are unchanged.",
+      "followup": "If the board maximises revenue plus that activity benefit, which reserve now works best?",
+      "takeaway": "The reserves of 40, 90 and 100 produce expected revenues of 40, 45 and 50. The first always sells and the others sell half the time, because a bid equal to the reserve is eligible. Adding the activity benefit changes their expected scores to 60, 55 and 60: 40 and 100 tie. With a larger activity benefit, 40 wins among these choices.",
+      "alt": "An auctioneer considers a minimum acceptable price."
+    },
+    "hk": {
+      "title": "底價高一點，還是讓市集旺一點？",
+      "subtitle": "拍賣底價｜收入與使用率",
+      "anchor": "香港通訊辦於2024年7月公布頻譜拍賣底價，6/7吉赫頻帶的底價為每兆赫200萬港元。",
+      "context": "九龍一個手作市集以第二價格拍賣招租一個短期攤位，低於底價不獲接納；成交價為底價與次高標價兩者中較高者。假設今輪只有一人按估值出價，40及100單位各有一半機會。流標沒有收入。數字屬虛構。",
+      "decision": "若只求最高預期拍賣收入，應設甚麼底價？",
+      "options": [
+        "底價40。",
+        "底價90。",
+        "底價100。"
+      ],
+      "reveal": "委員會認為每個有營業的攤位帶動人流，額外值20單位。競投者的估值及出價不變。",
+      "followup": "若兼顧收入及人流效益，哪個底價較好？",
+      "takeaway": "底價40、90及100的預期收入為40、45及50。首個必有成交，其餘各有一半機會，因為等於底價的出價也合資格。計及人流效益後，預期總值分別為60、55及60，40與100打和。若人流效益再高一點，三個選項中40最佳。",
+      "alt": "拍賣師考慮最低可接受價格。"
+    },
+    "cn": {
+      "title": "底价高些，还是让市集热闹些？",
+      "subtitle": "拍卖底价｜收入与使用率",
+      "anchor": "香港通讯事务管理部门于2024年7月公布频谱拍卖底价，6/7吉赫频段底价为每兆赫200万港元。",
+      "context": "九龙某手作市集以第二价格拍卖出租一个快闪摊位，低于底价的报价无效；成交价取底价和次高报价中的较高者。假设本轮只有一名竞拍人，她按自身估值报价，40和100单位各有一半概率。流拍没有收入。数字为虚构。",
+      "decision": "只考虑拍卖的期望收入，底价应定多少？",
+      "options": [
+        "底价40。",
+        "底价90。",
+        "底价100。"
+      ],
+      "reveal": "委员会认为，摊位营业可以吸引客流，因此每成交一次还会额外带来20单位收益。竞拍人的估值和报价不变。",
+      "followup": "如果同时计算收入和客流收益，哪个底价更好？",
+      "takeaway": "三档底价的期望收入依次为40、45和50。第一档一定成交，另两档成交概率各半；等于底价也符合条件。计入客流收益后，期望总值变为60、55和60，40与100并列。如果客流收益再高一点，三个选项中40最好。",
+      "alt": "拍卖师考虑最低可接受价格。"
+    }
+  },
+  {
+    "id": "GT-36",
+    "art": {
+      "scene": "Three students hand ranked preference slips to a campus coordinator beside two workshop doors; the coordinator uses a temporary holding tray."
+    },
+    "sources": [
+      {
+        "title": "Gale and Shapley (1962), College Admissions and the Stability of Marriage",
+        "url": "https://www.ens-lyon.fr/DI/wp-content/uploads/2009/07/galeshapley.pdf",
+        "en": "Original deferred-acceptance algorithm and stability argument.",
+        "hk": "延遲接受演算法與穩定性論證的原始論文。",
+        "cn": "延迟接受算法与稳定性论证的原始论文。"
+      },
+      {
+        "title": "Abdulkadiroğlu and Sönmez (2003), School Choice",
+        "url": "https://www.tayfunsonmez.net/wp-content/uploads/2013/10/AbdulkadirogluSonmez-AER2003.pdf",
+        "en": "Distinguishes schools’ priority lists from students’ preferences.",
+        "hk": "區分學校的收生優先序與學生的志願次序。",
+        "cn": "区分学校的录取优先顺序与学生的志愿顺序。"
+      },
+      {
+        "title": "Abdulkadiroğlu et al. (2005), The Boston Public School Match",
+        "url": "https://doi.org/10.1257/000282805774669637",
+        "en": "Design team describes the incentives of the old assignment system.",
+        "hk": "設計團隊分析舊派位制度下家長填報志願的誘因。",
+        "cn": "设计团队分析旧分配制度下家长填报志愿的激励。"
+      },
+      {
+        "title": "Abdulkadiroğlu et al. (2009), Redesigning the NYC High School Match",
+        "url": "https://stanford.edu/~alroth/papers/aer.NYCSchools.Dec2009.pdf",
+        "en": "Analyses stable assignment with real-world priority ties.",
+        "hk": "以真實派位制度分析優先序並列時的穩定配對。",
+        "cn": "用真实分配制度分析优先级并列时的稳定匹配。"
+      },
+      {
+        "title": "Hong Kong EDB, Secondary School Places Allocation 2023/2025 FAQ",
+        "url": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/spa-systems/secondary-spa/general-info/FAQ_SSPA_2025_Apr_CA_EN.pdf",
+        "en": "Describes Hong Kong’s own bands, choices and random numbers, not the classroom rule.",
+        "hk": "說明香港實際的派位組別、選校次序及隨機編號，並非本案例規則。",
+        "cn": "说明香港实际采用的派位组别、择校顺序和随机编号，并非案例规则。"
+      }
+    ],
+    "en": {
+      "title": "Should you play it safe with your first choice?",
+      "subtitle": "Course matching · Deferred acceptance",
+      "anchor": "Gale and Shapley introduced deferred acceptance in 1962. Hong Kong’s Education Bureau documents different rules for its actual Secondary One allocation.",
+      "context": "A Hong Kong school runs two workshops, X and Y, one seat each. Students A and B both prefer X over Y; C prefers Y over X. For X the priority order is B, A, C; for Y it is A, C, B. Under student-proposing deferred acceptance a workshop holds its strongest applicant so far and can replace them. A rejected student applies to the next choice. All prefer either workshop to no seat. Fictional case.",
+      "decision": "As student A, what should you list?",
+      "options": [
+        "X, then Y.",
+        "Y, then X.",
+        "Only X."
+      ],
+      "reveal": "The school instead finalises each round’s acceptances immediately. An applicant for a workshop whose seat is already final is rejected.",
+      "followup": "Where do the students end up under truthful reports with each rule? How could A benefit by rearranging the list under the new rule?",
+      "takeaway": "Deferred acceptance first holds B at X and C at Y. A then displaces C at Y, and C cannot displace B. The outcome is B–X, A–Y, C unmatched. Immediate-acceptance finalises B–X and C–Y in round one, leaving A unmatched; listing Y first gives A that seat instead. With the original fixed priorities, capacity and complete lists, truthful reporting is weakly dominant for student proposers.",
+      "alt": "Students compare their forms as they weigh course choices."
+    },
+    "hk": {
+      "title": "第一志願要不要揀穩陣的？",
+      "subtitle": "課程配對｜延遲接受",
+      "anchor": "蓋爾和沙普利在1962年提出延遲接受演算法；香港教育局公布的實際中一派位規則與本案例不同。",
+      "context": "香港一所學校開辦X、Y兩個工作坊，各有一席。學生A、B都較喜歡X；C較喜歡Y。X的優先次序是B、A、C；Y則是A、C、B。按學生提出申請的延遲接受機制，工作坊暫留目前優先序最高者，之後有更優先的申請可取代他；被拒者轉投下一志願。三人都寧願入讀任何一班，也不願落空。情境屬虛構。",
+      "decision": "若你是A，會怎樣填志願？",
+      "options": [
+        "先X後Y。",
+        "先Y後X。",
+        "只填X。"
+      ],
+      "reveal": "校方改為每一輪即時落實取錄。若下一輪才申請已取錄學生的工作坊，即告落選。",
+      "followup": "如實填報時，兩套規則各派給誰？在新規則下，A怎樣改志願才會受惠？",
+      "takeaway": "延遲接受首輪由X暫留B、Y暫留C。A再申請Y時取代C，C轉投X又不能取代B，故B入X、A入Y，C無位。即時接受首輪已落實B入X、C入Y，A落空；但A若先填Y，就可取代C。在原有固定優先序、名額及可完整填報志願的條件下，如實填報是學生的弱優勢策略。",
+      "alt": "學生對照表格，考慮如何選課。"
+    },
+    "cn": {
+      "title": "第一志愿要不要选稳妥的？",
+      "subtitle": "课程匹配｜延迟接受",
+      "anchor": "盖尔和沙普利在1962年提出延迟接受算法。香港教育局公布的实际中一学位分配规则与案例不同。",
+      "context": "香港一所学校设X、Y两个工作坊，每个只有一个名额。学生A、B都更喜欢X；C更喜欢Y。X的优先顺序是B、A、C；Y则是A、C、B。在学生申请的延迟接受机制下，工作坊暂留目前优先级最高者，之后可以替换；被拒者转投下一志愿。三人都宁愿参加任意一班，也不愿落空。情境为虚构。",
+      "decision": "如果你是A，会怎么填志愿？",
+      "options": [
+        "先X后Y。",
+        "先Y后X。",
+        "只填X。"
+      ],
+      "reveal": "学校改为每轮立即确认录取。其后申请已满额的工作坊会被拒绝。",
+      "followup": "在两种规则下，如实填报会怎样分配？在新规则下，A如何改动志愿才能受益？",
+      "takeaway": "延迟接受首轮由X暂留B、Y暂留C。A转投Y并替换C，C转投X又无法替换B，结果为B进X、A进Y、C落空。立即接受首轮已经确定B进X、C进Y，A落空；若A将Y列为首选，反而会获得该名额。原规则在优先顺序固定、容量已定且能完整填报志愿时，如实填报对申请学生是弱占优策略。",
+      "alt": "学生对照表格，考虑如何选课。"
+    }
+  },
+  {
+    "id": "GT-37",
+    "art": {
+      "scene": "Two buyers and two stallholders in an indoor Hong Kong produce market place different coloured order cards on either side of a counter."
+    },
+    "sources": [
+      {
+        "title": "HKEX, 25 July 2016 Closing Auction launch",
+        "url": "https://www.hkex.com.hk/News/Market-Communications/2016/160725news?sc_lang=en",
+        "en": "Explains the closing auction’s use of a single execution price and executable volume.",
+        "hk": "說明收市競價如何以單一價格成交，並考慮可成交量。",
+        "cn": "说明收市竞价如何按单一价格成交并考虑可成交量。"
+      },
+      {
+        "title": "HKEX, Securities-market trading FAQ",
+        "url": "https://www.hkex.com.hk/Global/Exchange/FAQ/Securities-Market/Trading?sc_lang=en",
+        "en": "Gives detailed reference-price, order and matching rules.",
+        "hk": "詳列參考價、買賣盤及配對規則。",
+        "cn": "详列参考价、买卖申报及撮合规则。"
+      },
+      {
+        "title": "McAfee (1992), A Dominant Strategy Double Auction",
+        "url": "https://doi.org/10.1016/0022-0531(92)90091-U",
+        "en": "Designs a distinct double auction with a truth-telling incentive.",
+        "hk": "設計另一種能鼓勵如實報價的雙向拍賣。",
+        "cn": "设计另一种能激励如实报价的双向拍卖。"
+      },
+      {
+        "title": "Myerson and Satterthwaite (1983), Efficient Mechanisms for Bilateral Trading",
+        "url": "https://doi.org/10.1016/0022-0531(83)90048-0",
+        "en": "Shows why private information can make efficient self-financing trade unattainable.",
+        "hk": "指出有私人資訊時，兼顧自負盈虧和有效交易可能做不到。",
+        "cn": "指出有私人信息时，自负盈亏与有效交易可能无法兼得。"
+      },
+      {
+        "title": "Ikica et al. (2023), Competitive Market Behavior",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/iere.12630",
+        "en": "Experiments on how double-auction prices develop through order flow.",
+        "hk": "透過實驗研究雙向拍賣價格怎樣隨買賣指示形成。",
+        "cn": "通过实验研究双向拍卖价格如何随买卖指令形成。"
+      }
+    ],
+    "en": {
+      "title": "One price, two sides",
+      "subtitle": "Double auction · Market clearing",
+      "anchor": "HKEX introduced its Closing Auction Session on 25 July 2016; executable volume helps determine the common closing price. This fictional market uses its own simpler rules.",
+      "context": "Three Hong Kong cafés each bid for one crate of beans at 120, 90 and 70 units. Three roasters each offer one crate at 40, 75 and 100. At a proposed common price, willing buyers bid at least that price and willing sellers ask at most that price. Match as many as possible, highest bids to lowest asks. Assume submitted bids and asks equal values and costs in this exercise.",
+      "decision": "Which of these clearing prices trades the most crates?",
+      "options": [
+        "Price 65.",
+        "Price 80.",
+        "Price 105."
+      ],
+      "reveal": "A logistics fee of 12 units per completed order is now paid by the buyer on top of the clearing price. Offers and underlying values stay as given.",
+      "followup": "What interval of clearing prices now allows two trades? Why does 80 stop working?",
+      "takeaway": "Without the fee, 65 and 105 trade one crate each; 80 trades two with gross surplus (120 + 90) − (40 + 75) = 95. With the fee, the second seller needs at least 75 and the second buyer needs price plus 12 to be at most 90, so two trades are possible from 75 through 78, inclusive. At 80 the second buyer’s total is 92. The result assumes unchanged willingness to pay and says nothing about truthful bidding incentives under this rule.",
+      "alt": "Buy and sell requests meet at a market desk."
+    },
+    "hk": {
+      "title": "一個成交價，兩邊都要肯",
+      "subtitle": "雙向拍賣｜市場出清",
+      "anchor": "香港交易所在2016年7月25日推出收市競價時段，可成交量是決定統一收市價的因素之一。虛構案例採用獨立的簡化規則。",
+      "context": "香港三間咖啡店各買一箱豆，報價為120、90、70單位；三家烘焙商各賣一箱，叫價為40、75、100。給定一個統一價，買方出價須不低於該價，賣方叫價須不高於該價。由最高買價對最低賣價，盡量撮合。本練習假設雙方按真實估值與成本報價。",
+      "decision": "以下哪個統一成交價能成交最多？",
+      "options": [
+        "65。",
+        "80。",
+        "105。"
+      ],
+      "reveal": "每宗成交由買家在成交價以外另付12單位物流費；原有報價、估值與成本不變。",
+      "followup": "現在甚麼價位範圍可成交兩箱？80為甚麼不再可行？",
+      "takeaway": "未收費時，65及105各成交一箱，80成交兩箱，總貿易收益為（120＋90）−（40＋75）＝95。收費後，第二名賣家至少要75，第二名買家要求成交價加12不超過90，故75至78（包括兩端）都可成交兩箱。價定80時，第二名買家要付92。結果假設支付意願不變，並不表示本規則誘使人如實報價。",
+      "alt": "買賣雙方在市場櫃枱提交各自的要求。"
+    },
+    "cn": {
+      "title": "统一成交价，买卖双方都要肯",
+      "subtitle": "双向拍卖｜市场出清",
+      "anchor": "香港交易所于2016年7月25日推出收市竞价交易时段，可成交量是确定统一收市价的因素之一。案例采用独立的简化规则。",
+      "context": "香港三家咖啡店各买一箱咖啡豆，报价120、90、70单位；三家烘焙商各卖一箱，要价40、75、100。给定统一价，买家报价须不低于该价，卖家要价须不高于该价。从最高买价和最低卖价开始，尽量撮合。本练习假设买卖双方按真实估值和成本报价。",
+      "decision": "以下哪个统一成交价能成交最多？",
+      "options": [
+        "65。",
+        "80。",
+        "105。"
+      ],
+      "reveal": "每笔成交的买家除成交价外还要付12单位物流费；原有报价、估值和成本不变。",
+      "followup": "现在什么价格区间可以成交两箱？为什么80不再可行？",
+      "takeaway": "不收费时，65和105各成交一箱，80成交两箱，总交易剩余是（120＋90）−（40＋75）＝95。收费后，第二名卖家至少要75，而第二名买家要求成交价加12不超过90，所以75至78（含端点）可以成交两箱。价格为80时，第二名买家的总付款为92。这个结果假定支付意愿不变，并不意味着参与者会如实报价。",
+      "alt": "买卖双方在市场柜台提交各自的要求。"
+    }
+  },
+  {
+    "id": "GT-38",
+    "art": {
+      "scene": "A Hong Kong community centre committee sits beside a board with three distinct proposal sketches and an unmarked ballot box."
+    },
+    "sources": [
+      {
+        "title": "Arrow (1972), Prize Lecture",
+        "url": "https://www.nobelprize.org/uploads/2018/06/arrow-lecture.pdf",
+        "en": "The author discusses cycles under majority rule and the limits of aggregation.",
+        "hk": "作者解釋多數決的循環及彙總偏好的局限。",
+        "cn": "作者解释多数决的循环及汇总偏好的局限。"
+      },
+      {
+        "title": "Gibbard (1973), Manipulation of Voting Schemes",
+        "url": "https://doi.org/10.2307/1914083",
+        "en": "Original result on strategic manipulation of deterministic voting rules under unrestricted preferences.",
+        "hk": "在不限制偏好下，研究確定性投票規則遭策略操弄的經典結果。",
+        "cn": "在不限制偏好时，研究确定性投票规则被策略操纵的经典结果。"
+      },
+      {
+        "title": "Satterthwaite (1975), Strategy-proofness and Arrow’s Conditions",
+        "url": "https://www.kellogg.northwestern.edu/~/media/Files/Faculty/Research/ArticlesBookChaptersWorkingPapers/Strategy%20Proofness.ashx",
+        "en": "Independently derives strategy-proofness limits for voting procedures.",
+        "hk": "獨立推導投票制度能否防止策略性投票的限制。",
+        "cn": "独立推导投票制度能否防止策略性投票的限制。"
+      },
+      {
+        "title": "Gibbard (1977), Manipulation of Schemes that Mix Voting with Chance",
+        "url": "https://doi.org/10.2307/1911681",
+        "en": "Extends strategy-proofness analysis to rules with randomness.",
+        "hk": "把策略防範分析擴展至含隨機成分的表決規則。",
+        "cn": "把策略防范分析扩展到含随机成分的表决规则。"
+      },
+      {
+        "title": "Hong Kong Government, July 2014 consultation statement",
+        "url": "https://www.news.gov.hk/en/record/html/2014/07/20140715_143027.lin.shtml",
+        "en": "Documents a real discussion over majority thresholds and the number of voting rounds.",
+        "hk": "記錄就多數門檻及投票輪數進行的實際討論。",
+        "cn": "记录围绕多数门槛及投票轮数展开的实际讨论。"
+      }
+    ],
+    "en": {
+      "title": "The agenda can pick the winner",
+      "subtitle": "Collective choice · Condorcet cycle",
+      "anchor": "In his 1972 Nobel lecture, Kenneth Arrow discussed how majority rule can cycle even when every voter can rank the options consistently.",
+      "context": "A Kowloon community centre must pick one improvement: A, rehearsal rooms; B, study booths; C, covered outdoor space. On a fictional nine-member committee, three rank A above B above C, three rank B above C above A, and three rank C above A above B. Each pairwise contest is decided by simple majority and all members vote sincerely.",
+      "decision": "Is there an option that beats both others head-to-head?",
+      "options": [
+        "Yes, A.",
+        "Yes, B or C.",
+        "No, there is a cycle."
+      ],
+      "reveal": "The chair can choose any two proposals for round one; the winner then faces the remaining proposal. There is no abstention and preferences stay the same.",
+      "followup": "What agendas make A, B or C win? Would preannouncing the agenda solve the cycle or only limit discretion?",
+      "takeaway": "A beats B, B beats C, and C beats A, each by 6–3. Start B against C and A wins overall; start C against A and B wins; start A against B and C wins. An agenda fixed in advance limits the chair’s discretion but cannot eliminate the cycle in the pairwise preferences. Other election rules can resolve it but encode a different trade-off.",
+      "alt": "Three voters hold cards showing different preferences."
+    },
+    "hk": {
+      "title": "先表決哪一項，可能決定誰勝出",
+      "subtitle": "集體選擇｜孔多塞循環",
+      "anchor": "阿羅在1972年諾貝爾獎演講中解釋：即使每名投票者的排序一致而有條理，多數決仍有可能出現循環。",
+      "context": "九龍一間社區中心要三選一：A排練室、B自修間、C有蓋戶外空間。虛構委員會有九人，三人排序A勝B勝C，三人B勝C勝A，另三人C勝A勝B。兩兩比較時採簡單多數決，人人依實際偏好投票。",
+      "decision": "有沒有一個方案在逐一對決中都能勝過另外兩個？",
+      "options": [
+        "有，是A。",
+        "有，是B或C。",
+        "沒有，形成循環。"
+      ],
+      "reveal": "主席可任選兩個方案先表決，再讓勝出者與餘下一個對決。沒有人棄權，偏好不變。",
+      "followup": "怎樣安排議程可分別讓A、B或C出線？預先公布議程能消除循環，還是只限制主席的選擇？",
+      "takeaway": "A勝B、B勝C、C勝A，全是6比3。先比B和C，A最後勝出；先比C和A，B勝出；先比A和B，C勝出。預先確定議程可限制主席的選擇權，卻不會消除兩兩偏好中的循環。其他投票制度可以給出結果，但取捨不同。",
+      "alt": "三位投票者手持代表不同偏好的卡片。"
+    },
+    "cn": {
+      "title": "先表决哪项，可能决定谁赢",
+      "subtitle": "集体选择｜孔多塞循环",
+      "anchor": "阿罗在1972年诺贝尔奖演讲中解释：即便每位投票者的偏好排序都自洽，简单多数决仍可能出现循环。",
+      "context": "九龙某社区中心要从三项改造中选一项：A排练室、B自习间、C有顶棚的室外空间。虚构委员会有九人：三人偏好A胜于B胜于C，三人偏好B胜于C胜于A，另三人偏好C胜于A胜于B。两两表决用简单多数，每人都按真实偏好投票。",
+      "decision": "有哪个方案能在一对一表决中击败另两个？",
+      "options": [
+        "有，A。",
+        "有，B或C。",
+        "没有，三者形成循环。"
+      ],
+      "reveal": "主席可指定任意两个方案先比，首轮胜者再与剩下的一个比。没人弃权，偏好不变。",
+      "followup": "怎样安排议程能分别让A、B或C获胜？事先公布议程能消除循环，还是只能限制主席的选择权？",
+      "takeaway": "A胜B，B胜C，C胜A，都是6比3。先比B与C，最终A赢；先比C与A，最终B赢；先比A与B，最终C赢。事先定下议程会限制主席的选择权，却消除不了两两偏好中的循环。其他表决规则能给出结果，但体现的取舍不同。",
+      "alt": "三位投票者手持代表不同偏好的卡片。"
+    }
+  },
+  {
+    "id": "GT-39",
+    "art": {
+      "scene": "A Hong Kong delivery cooperative compares a refrigeration service bid with an engineer’s qualification checklist at a depot desk."
+    },
+    "sources": [
+      {
+        "title": "Vickrey (1961), Counterspeculation, Auctions, and Competitive Sealed Tenders",
+        "url": "https://doi.org/10.1111/j.1540-6261.1961.tb02789.x",
+        "en": "Foundational comparison of sealed bidding and second-bid payments.",
+        "hk": "比較密封投標與按次高價或次低價付款的經典論文。",
+        "cn": "比较密封投标与按次高价或次低价付款的经典论文。"
+      },
+      {
+        "title": "Hong Kong FSTB, Guide to Procurement",
+        "url": "https://www.fstb.gov.hk/en/treasury/gov_procurement/guide-to-procurement.htm",
+        "en": "Explains actual tender documents and evaluation; it does not describe this classroom pricing rule.",
+        "hk": "說明實際招標文件及評審方式，並非本案例的付款規則。",
+        "cn": "说明实际招标文件和评审方式，并非案例中的付款规则。"
+      },
+      {
+        "title": "WTO, Revised Agreement on Government Procurement",
+        "url": "https://www.wto.org/english/docs_e/legal_e/gpa_e.htm",
+        "en": "General procurement context on supplier qualification, specifications and unusually low offers.",
+        "hk": "提供供應商資格、規格及異常低標的政府採購背景。",
+        "cn": "提供供应商资格、技术规格和异常低报价的政府采购背景。"
+      },
+      {
+        "title": "Clarke (1971), Multipart Pricing of Public Goods",
+        "url": "https://doi.org/10.1007/BF01726210",
+        "en": "Foundational externality-pricing approach related to critical payments.",
+        "hk": "介紹與臨界付款相關的外部效應定價。",
+        "cn": "介绍与临界支付相关的外部性定价。"
+      },
+      {
+        "title": "Myerson (1981), Optimal Auction Design",
+        "url": "https://ranger.uta.edu/~weems/NOTES6319/PAPERSTWO/myerson.pdf",
+        "en": "Derives revenue-maximising auction rules under an explicit valuation model.",
+        "hk": "在明確的估值模型下推導收益最大化的拍賣規則。",
+        "cn": "在明确的估值模型下推导收益最大化的拍卖规则。"
+      }
+    ],
+    "en": {
+      "title": "Win the contract at the other price",
+      "subtitle": "Procurement · Critical payment",
+      "anchor": "In 1961, William Vickrey analysed competitive sealed tenders in which the lowest bidder could be paid the second-lowest bid. The rule below is not a description of Hong Kong government tender rules.",
+      "context": "A Hong Kong food co-operative wants an identical, verifiable maintenance service on one van. Eligible suppliers submit one sealed cost quote. The lowest quote wins and is paid the second-lowest eligible quote. Your cost is 80 units; the other eligible quotes are 100 and 130 in this fictional trial. No fees, and losing earns zero.",
+      "decision": "What would you quote if you did not know rivals’ bids when submitting?",
+      "options": [
+        "Quote 80, your cost.",
+        "Quote 90 to raise your payment.",
+        "Quote 110 to protect your margin."
+      ],
+      "reveal": "A fourth qualified supplier now quotes 75, replacing the previous threshold of 100 with 75. Quality and your own cost are unchanged.",
+      "followup": "Should you undercut 75 to keep the contract? Does the rule guarantee high quality?",
+      "takeaway": "At the original threshold, 80 and 90 both win and are paid 100, earning 20; 110 loses. At the new threshold, bidding below 75 wins but earns 75 − 80 = −5, while quoting 80 loses with zero profit. Reporting true cost wins only when the decisive payment covers cost, and is weakly dominant for a single verifiable service without side payments. Price incentives alone do not certify quality; qualification and contract performance remain separate.",
+      "alt": "A procurer and a supplier discuss terms across a counter."
+    },
+    "hk": {
+      "title": "中標按對手價收款，還要抬高報價嗎？",
+      "subtitle": "採購｜臨界付款",
+      "anchor": "維克里在1961年研究密封投標，分析最低標價者可按次低價收款的安排。下列並非香港政府的招標規則。",
+      "context": "香港一家食品合作社要為一輛車採購一項規格相同、可驗收的維修服務。合資格供應商各提交一份密封報價。最低價中標，收款按次低合資格報價計。你的成本為80單位，其他兩份合資格標價為100及130。虛構練習：沒有其他費用，不中標收益為零。",
+      "decision": "若提交前看不到對手價，你會怎樣報價？",
+      "options": [
+        "報80，即自己的成本。",
+        "報90，想多收一些。",
+        "報110，保住利潤。"
+      ],
+      "reveal": "第四家合資格供應商新報75，決定你收款與否的標價門檻由100變成75。維修質素與你的成本不變。",
+      "followup": "應否報低於75以搶回合約？這規則能保證質素嗎？",
+      "takeaway": "門檻是100時，報80、90都可中標，收100、賺20；報110則落標。門檻改為75後，報低於75會贏，但收益75 − 80＝−5；報成本80會落標而無損失。在單項可驗收服務、不牽涉其他款項的假設下，如實報成本是弱優勢策略：只有付款足以補償成本時才希望中標。資格審查及履約質素仍要另行把關。",
+      "alt": "採購人員與供應商隔着櫃枱商討條款。"
+    },
+    "cn": {
+      "title": "中标按对手价收款，还要抬高报价吗？",
+      "subtitle": "采购｜临界支付",
+      "anchor": "维克里在1961年研究竞争性密封投标，分析了让最低报价者按次低价收款的规则。下面不是香港政府采购的实际规则。",
+      "context": "香港一家食品合作社要为一辆货车采购规格统一、可以验收的维修服务。合格供应商各交一份密封报价，最低价中标，按次低合格报价收款。你的成本为80单位，另两份合格报价为100和130。虚构实验，不计其他费用，落标收益为零。",
+      "decision": "如果提交前看不到对手价，你会怎么报？",
+      "options": [
+        "报80，等于自己的成本。",
+        "报90，试图提高收入。",
+        "报110，保住利润。"
+      ],
+      "reveal": "第四家合格供应商报75，决定你能否中标的门槛由100降到75。服务质量和你的成本不变。",
+      "followup": "要不要报低于75抢回合同？这个规则能保证服务质量吗？",
+      "takeaway": "门槛为100时，报80或90都能中标，收100、赚20；报110则落标。门槛降到75后，报价低于75虽能中标，但收益是75 − 80＝−5；报成本80则落标、收益为零。对一项可按统一标准验收的服务，若无其他款项，如实申报成本是弱占优策略：仅在付款足以覆盖成本时才希望中标。质量还要另外通过资格与履约核验来把关。",
+      "alt": "采购人员与供应商隔着柜台商讨条款。"
+    }
+  },
+  {
+    "id": "GT-40",
+    "art": {
+      "scene": "A community sports centre manager arranges four booking cards beside two evening and daytime court illustrations, with teams waiting at the desk."
+    },
+    "sources": [
+      {
+        "title": "LCSD, October 2023 SmartPLAY transition announcement",
+        "url": "https://www.info.gov.hk/gia/general/202310/30/P2023102700656.htm",
+        "en": "Identifies the 9 November launch and transition between booking rounds.",
+        "hk": "列明11月9日啟用日期及預訂輪次的過渡安排。",
+        "cn": "列明11月9日上线日期及预订轮次的过渡安排。"
+      },
+      {
+        "title": "LCSD, SmartPLAY Conditions of Use",
+        "url": "https://www.smartplay.lcsd.gov.hk/website/en/about/conditions-of-use-of-smartplay.html",
+        "en": "Defines account access and the sequence for allocating remaining slots.",
+        "hk": "列明使用者登入要求及餘下時段的分配次序。",
+        "cn": "列明用户登录要求及剩余时段的分配顺序。"
+      },
+      {
+        "title": "LCSD, Booking Procedure for Fee-Charging Facilities",
+        "url": "https://www.lcsd.gov.hk/en/facilities/facilitiesbooking/procedure/feeindividual.html",
+        "en": "Distinguishes block bookings, balloting and booking the remaining sessions.",
+        "hk": "區分團體長期租用、抽籤及餘額預訂。",
+        "cn": "区分团体预留、抽签和剩余场次预订。"
+      },
+      {
+        "title": "LCSD, Booking and Enrolment with SmartPLAY",
+        "url": "https://www.smartplay.lcsd.gov.hk/website/en/how-to-use/booking-and-enrolment-with-smartplay.html",
+        "en": "Describes the booking, payment and ballot user workflow.",
+        "hk": "描述預訂、付款及抽籤的使用流程。",
+        "cn": "描述预订、付款和抽签的操作流程。"
+      },
+      {
+        "title": "LCSD, 14 November 2023 SmartPLAY operational statement",
+        "url": "https://www.lcsd.gov.hk/clpss/en/webApp/NewsDetails.do?id=18319",
+        "en": "Documents application controls shortly after launch.",
+        "hk": "記錄系統啟用初期的申請管控。",
+        "cn": "记录系统上线初期的申请管理要求。"
+      }
+    ],
+    "en": {
+      "title": "The popular slot is not the only slot",
+      "subtitle": "Capacity allocation · Eligibility and waitlists",
+      "anchor": "Hong Kong’s Leisure and Cultural Services Department announced SmartPLAY’s 9 November 2023 launch and a phased move to online balloting for specified facilities. This classroom allocation uses different rules.",
+      "context": "A fictional Hong Kong sports centre has two evening and two midday courts. Six groups each seek one slot: three can only come in the evening; three can come at either time but prefer evenings. Everyone reports these constraints truthfully. The lottery order puts all flexible groups first. If each group picks its favourite remaining acceptable slot, two flexible groups take evenings and one takes midday.",
+      "decision": "Can the centre fill all four courts in this draw?",
+      "options": [
+        "Keep the same pick order.",
+        "Offer evenings first to evening-only groups, then midday to flexible groups.",
+        "Allocate each time separately without checking duplicate wins."
+      ],
+      "reveal": "One winning evening-only group cancels an hour ahead. The remaining evening-only group cannot respond in time; one unassigned flexible group can.",
+      "followup": "Who should receive the released evening slot? What reporting incentive does evening-only priority create?",
+      "takeaway": "With the original draw, two flexible groups take evenings, one takes midday and one court is empty: three are used. Restricting evening priority to evening-only groups can fill all four, two of each. If an unusable evening priority expires after a short window, offering it to the unassigned flexible group keeps four bookings. But flexibility is private in practice: priority can reward calling yourself evening-only. Set and announce the release rule before the ballot and consider verifiable eligibility or a neutral tie-break.",
+      "alt": "A coordinator fits coloured cards into time slots."
+    },
+    "hk": {
+      "title": "最受歡迎的時段，不是唯一時段",
+      "subtitle": "名額分配｜資格與候補",
+      "anchor": "香港康文署曾公布SmartPLAY於2023年11月9日啟用，指定設施分階段採用網上抽籤。以下用另一套規則作課堂練習。",
+      "context": "虛構體育中心有兩節晚上場、兩節午間場。六隊各要一節：三隊只可晚上來；三隊兩個時段都得，但偏好晚上。各隊如實報告限制。抽籤次序恰好讓可彈性選時段的三隊排最前。若每隊順序選餘下最喜歡的可用時段，兩隊可彈性選擇的隊伍選晚上，一隊選午間。",
+      "decision": "這次抽籤，有沒有方法用盡四節場？",
+      "options": [
+        "保持原本選場次序。",
+        "晚上先給僅能晚上出席的隊伍，午間給可彈性選擇的隊伍。",
+        "兩個時段各自抽籤，不核對有沒有重複中籤。"
+      ],
+      "reveal": "一隊獲晚上場的隊伍提前一小時取消。另一隊只可於晚上出席的候補隊趕不及回覆；一支未獲場地但可彈性選時段的隊伍能回覆。",
+      "followup": "應把空出的晚上場交給誰？晚場優先會怎樣影響隊伍報告可出席時段？",
+      "takeaway": "按原次序，彈性隊伍取兩節晚場及一節午場，一節午場空置。晚上優先給只能晚上來的隊伍，可分配兩節晚場、兩節午場。若候補優先權在短時間後失效，便可把晚場給能及時接受的彈性隊伍，四節照用。但實際上只有各隊知道自己的時間限制，優先制度可能鼓勵隊伍聲稱只能晚上出席。抽籤前應公布候補補位規則，並考慮可核實資格或中立決勝方法。",
+      "alt": "統籌人員把不同顏色的卡片排進時段表。"
+    },
+    "cn": {
+      "title": "热门时段之外，场地还能怎么分？",
+      "subtitle": "容量分配｜资格与候补",
+      "anchor": "香港康乐及文化事务署宣布SmartPLAY于2023年11月9日上线，并为指定设施分阶段启用网上抽签。下面的课堂案例采用不同规则。",
+      "context": "虚构体育中心有两个晚间场、两个午间场。六队各申请一个场次：三队只能晚上来；另三队两个时段都能来，但更喜欢晚上。各队都如实报告时间限制。抽签刚好让时间灵活的三队排在最前。若各队依序选择剩余的最喜欢且能参加的场次，两支灵活队选晚上，一支选中午。",
+      "decision": "这次抽签，有没有办法把四个场次都用上？",
+      "options": [
+        "保留原来的选场顺序。",
+        "晚间先给只能晚上来的队，午间给时间灵活的队。",
+        "两个时段独立抽签，不检查重复中签。"
+      ],
+      "reveal": "一支中签晚场的队伍提前一小时取消。剩下那支只能晚上来的候补队无法及时回应；一支尚未分到场地的灵活队能回应。",
+      "followup": "空出的晚场应给谁？晚场优先会怎样影响队伍申报时间限制？",
+      "takeaway": "原顺序分掉两个晚场和一个午场，空出一个午场。给只能晚上来的队伍优先可分完两个晚场和两个午场。如果晚场候补优先权在短窗口后失效，可让及时回应的灵活队接手，保持四场都用上。但实际只有各队知道自己的时间限制，优先可能诱使它们声称只能晚上来。抽签前应公布递补规则，并考虑可核实的资格或中立的平局处理方法。",
+      "alt": "协调员把不同颜色的卡片排进时段表。"
+    }
+  }
+]

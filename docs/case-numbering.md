@@ -692,3 +692,53 @@ Cases are displayed by teaching area and two-digit sequence, for example `ACC-01
 | 648 | AI-48 | [ai-48.html](../ai-48.html) | Drafts go faster. When does the client benefit? |
 | 649 | AI-49 | [ai-49.html](../ai-49.html) | The draft is automated. The signature is not. |
 | 650 | AI-50 | [ai-50.html](../ai-50.html) | Who gets the hour that AI saves? |
+| 651 | GT-01 | [gt-01.html](../gt-01.html) | Should you run the flash offer? |
+| 652 | GT-02 | [gt-02.html](../gt-02.html) | Will the other wallet upgrade? |
+| 653 | GT-03 | [gt-03.html](../gt-03.html) | Which hall gets the demo? |
+| 654 | GT-04 | [gt-04.html](../gt-04.html) | Who moves the launch? |
+| 655 | GT-05 | [gt-05.html](../gt-05.html) | Can the keeper read your kick? |
+| 656 | GT-06 | [gt-06.html](../gt-06.html) | How much ice will the rival bring? |
+| 657 | GT-07 | [gt-07.html](../gt-07.html) | Will your rival match the price? |
+| 658 | GT-08 | [gt-08.html](../gt-08.html) | Do both stalls belong in the middle? |
+| 659 | GT-09 | [gt-09.html](../gt-09.html) | Who will pay for the shared recycling point? |
+| 660 | GT-10 | [gt-10.html](../gt-10.html) | Who takes the express lane? |
+| 661 | GT-11 | [gt-11.html](../gt-11.html) | Print the sample or pass? |
+| 662 | GT-12 | [gt-12.html](../gt-12.html) | Is the rival’s repair offer credible? |
+| 663 | GT-13 | [gt-13.html](../gt-13.html) | Can a producer trust tomorrow’s fee? |
+| 664 | GT-14 | [gt-14.html](../gt-14.html) | Build the mould before agreeing on a price? |
+| 665 | GT-15 | [gt-15.html](../gt-15.html) | Pay for profit or for dispatches? |
+| 666 | GT-16 | [gt-16.html](../gt-16.html) | Will either club clean on Sunday? |
+| 667 | GT-17 | [gt-17.html](../gt-17.html) | When does tomorrow pay for returning a crate? |
+| 668 | GT-18 | [gt-18.html](../gt-18.html) | How much does one fulfilled order tell you? |
+| 669 | GT-19 | [gt-19.html](../gt-19.html) | Should one missing scan end the partnership? |
+| 670 | GT-20 | [gt-20.html](../gt-20.html) | Launch first or let the rival learn first? |
+| 671 | GT-21 | [gt-21.html](../gt-21.html) | The car that leaves the lot |
+| 672 | GT-22 | [gt-22.html](../gt-22.html) | A portfolio with a price |
+| 673 | GT-23 | [gt-23.html](../gt-23.html) | Which protection plan would you pick? |
+| 674 | GT-24 | [gt-24.html](../gt-24.html) | Who straps down the boxes? |
+| 675 | GT-25 | [gt-25.html](../gt-25.html) | The fast line’s blind spot |
+| 676 | GT-26 | [gt-26.html](../gt-26.html) | When the queue is a signal |
+| 677 | GT-27 | [gt-27.html](../gt-27.html) | The supplier always says “large” |
+| 678 | GT-28 | [gt-28.html](../gt-28.html) | What does a blank label say? |
+| 679 | GT-29 | [gt-29.html](../gt-29.html) | Which books get a green light? |
+| 680 | GT-30 | [gt-30.html](../gt-30.html) | Both operators got the memo. Who knows that? |
+| 681 | GT-31 | [gt-31.html](../gt-31.html) | How much should the envelope say? |
+| 682 | GT-32 | [gt-32.html](../gt-32.html) | The price you write is not the price you pay |
+| 683 | GT-33 | [gt-33.html](../gt-33.html) | Winning is bad news |
+| 684 | GT-34 | [gt-34.html](../gt-34.html) | Can winning less earn more? |
+| 685 | GT-35 | [gt-35.html](../gt-35.html) | A floor price or a fuller market? |
+| 686 | GT-36 | [gt-36.html](../gt-36.html) | Should you play it safe with your first choice? |
+| 687 | GT-37 | [gt-37.html](../gt-37.html) | One price, two sides |
+| 688 | GT-38 | [gt-38.html](../gt-38.html) | The agenda can pick the winner |
+| 689 | GT-39 | [gt-39.html](../gt-39.html) | Win the contract at the other price |
+| 690 | GT-40 | [gt-40.html](../gt-40.html) | The popular slot is not the only slot |
+| 691 | GT-41 | [gt-41.html](../gt-41.html) | Split the gains, not the bill |
+| 692 | GT-42 | [gt-42.html](../gt-42.html) | Who can wait until tomorrow? |
+| 693 | GT-43 | [gt-43.html](../gt-43.html) | One price for two shops? |
+| 694 | GT-44 | [gt-44.html](../gt-44.html) | Will two partners leave? |
+| 695 | GT-45 | [gt-45.html](../gt-45.html) | Who pays for the bigger press? |
+| 696 | GT-46 | [gt-46.html](../gt-46.html) | Do the two ends need a link? |
+| 697 | GT-47 | [gt-47.html](../gt-47.html) | Trade the issue you care about less |
+| 698 | GT-48 | [gt-48.html](../gt-48.html) | Fair stalls, unequal rents |
+| 699 | GT-49 | [gt-49.html](../gt-49.html) | Can a water cap enforce itself? |
+| 700 | GT-50 | [gt-50.html](../gt-50.html) | Save the order or walk away? |
